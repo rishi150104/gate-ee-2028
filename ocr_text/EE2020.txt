@@ -1,0 +1,1124 @@
+=== PAGE 1 ===
+GATE 2020
+IT Delhi
+Organising Institute
+Graduate Aptitude Test in Engineering 2020
+Home
+Important Dates
+FAQS
+Information Brochure
+GATE International
+Pre Examination
+Contact Us
+EE: Electrical Engineering
+GA - General Aptitude
+Q1 - Q5 carry one mark each.
+This book, including all its chapters,
+Q.No. 1
+interesting. The students as well as the
+instructor
+in agreement about it.
+(A)
+is, was
+(B)
+are, are
+(C)
+is, are
+(D)
+were, was
+People were prohibited
+Q.No. 2
+theirvehiclesneartheentranceofthemainadministrative
+building.
+(A)
+to park
+from parking
+(B)
+(C)
+parking
+(D)
+to have parked
+Q.No. 3
+Select the word that fits the analogy:
+Do : Undo :: Trust :
+Entrust
+(A)
+(B)
+Intrust
+(C)
+Distrust
+(D)
+Untrust
+Stock markets
+Q.No. 4
+at the news of the coup.
+(A)
+poised
+(B)
+plunged
+(C)
+plugged
+(D)
+probed
+Q.No. 5
+If P, Q,R,S are four individuals, how many teams of size exceeding one can be formed,
+with Q as a member?
+(A)
+(B)
+(C)
+(D)
+Q6 - Q10 carry two marks each.
+Q.No. 6
+=== PAGE 2 ===
+Non-performing Assets (NPAs) of a bank in India is defined as an asset, which remains
+unpaid by a borrower for a certain period of time in terms of interest, principal, or both.
+Reserve Bank of India (RBI) has changed the definition of NPA thrice during 1993-2004,
+in terms of the holding period of loans. The holding period was reduced by one quarter
+each time. In 1993, the holding period was four quarters (360 days).
+Based on the above paragraph, the holding period of loans in 2004 after the third revision
+was
+days.
+(A)
+45
+(B)
+90
+(C)
+135
+(D)
+180
+Q.No. 7
+Select the next element of the series: Z, WV, RQP,
+(A)
+LKJI
+(B)
+JIHG
+(C)
+KJIH
+(D)
+NMLK
+Q.No. 8
+In four-digit integer numbers from 1001 to 9999, the digit group "37"(in the same
+sequence)appears
+times.
+(A)
+270
+(B)
+279
+(C)
+280
+(D)
+299
+Q.No. 9
+AC +CB
+Given a semicircle with O as the centre, as shown in the figure, the ratio
+is
+AB
+where AC, CB and AB are chords.
+(A)
+V2
+(B)
+(C)
+(D)
+Q.No. 10
+=== PAGE 3 ===
+The revenue and expenditure of four different companies P, Q, R and S in 2015 are shown
+in the figure. If the revenue of company Q in 2015 was 20% more than that in 2014, and
+company Q had earned a profit of 10% on expenditure in 2014, then its expenditure (in
+millionrupees)in2014was
+RevenueandExpenditure (inmillionrupees)offour
+companiesP,QRandSin2015
+55
+Revenue
+50
+Expenditure
+58505
+CompanyQ
+CompanyP
+CompanyR
+Companys
+(A)
+32.7
+(B)
+33.7
+(C)
+34.1
+(D)
+35.1
+EE: Electrical Engineering
+Q1 - Q25 carry one mark each.
+Q.No. 1
+ax3 + bx2 + cx + d is a polynomial on real x over real coefficients a, b, c, d
+wherein a + 0. Which of the following statements is true?
+(A)
+d can be chosen to ensure that x = O is a root for any given set a, b, c.
+(B)
+Nochoiceofcoefficientscanmakeallrootsidentical.
+(C)
+a, b, c, d can be chosen to ensure that all roots are complex.
+(D)
+c alone cannot ensurethat all roots are real.
+Q.No. 2
+Which of the following is true for all possible non-zero choices of integers
+m,n;m ± n, or all possible non-zero choices of real numbers p,q;p ± q, as
+applicable?
+(A)
+(B)
+元/2
+sinp sin qodo = 0
+2元
+一元/2
+(C)
+2元
+(D)
+lim :
+sinposinqode=0
+α-02αJ
+Q.No. 3
+Which of the following statements is true about the two sided Laplace transform?
+(A)
+It exists for every signal that may or may not have a Fourier transform.
+(B)
+It has no poles for any bounded signal that is non-zero only inside a finite time
+interval.
+(C)
+The number of finite poles and finite zeroes must be equal.
+(D)
+If a signal can be expressed as a weighted sum of shifted one sided exponentials,
+then its Laplace Transform will have no poles.
+Q.No. 4
+=== PAGE 4 ===
+Consider a signal x[n] =
+1[n], where 1[n] = 0 if n < 0, and 1[n] = 1 if
+n ≥ 0. The z-transform of x[n - k], k > 0 is 
+with region of
+z-1
+convergence being
+(A)
+[z] < 2
+(B)
+[z] > 2
+(C)
+[z] < 1/2
+(D)
+[z] > 1/2
+Q.No. 5
+The value of the following complex integral, with C representing the unit circle
+centered at origin in the counterclockwise sense, is:
+z² + 1
+zp
+ZZ - zZ
+(A)
+8元i
+(B)
+-8πi
+(C)
+-πi
+(D)
+Q.No. 6
+xr and xa are, respectively, the rms and average values of x(t) = x(t - T), and
+similarly, yR and yA are, respectively, the rms and average values of
+y(t) = kx(t). k, T are independent of t. Which of the following is true?
+(A)
+YA = kXAiYR = kXR
+(B)
+YA = kXA;YR ± kXR
+(C)
+YA + kXAiYR = kXR
+(D)
+YA + kXAiYR + kXR
+Q.No. 7
+A three-phase cylindrical rotor synchronous generator has a synchronous
+reactance X, and a negligible armature resistance. The magnitude of per phase
+terminal voltage is Va and the magnitude of per phase induced emf is Ea.
+Considering the following two statements, P and Q,
+P: For any three-phase balanced leading load connected across the
+terminals of this synchronous generator, Va is always more than Ea
+Q: For any three-phase balanced lagging load connected across the
+terminals of this synchronous generator, Va is always less than Ea
+which of thefollowing options is correct?
+(A)
+P is false and Q is true.
+(B)
+PistrueandQisfalse.
+(C)
+P is false and Q is false.
+(D)
+P is true and Q is true.
+Q.No. 8
+=== PAGE 5 ===
+A lossless transmission line with 0.2 pu reactance per phase uniformly distributed
+along the length of the line, connecting a generator bus to a load bus, is protected
+up to 80 % of its length by a distance relay placed at the generator bus. The
+generator terminal voltage is 1 pu. There is no generation at the load bus. The
+threshold pu current for operation of the distance relay for a solid three phase-to-
+ground fault on the transmission line is closest to:
+(A)
+1.00
+(B)
+3.61
+(C)
+5.00
+(D)
+6.25
+Q.No. 9
+Out of the following options, the most relevant information needed to specify the
+real power (P) at the PV buses in a load flow analysis is
+(A)
+solution of economicloaddispatch
+(B)
+rated power output of the generator
+(C)
+ratedvoltage ofthegenerator
+(D)
+basepowerof thegenerator
+Q.No. 10
+Consider a linear time-invariant system whose input r(t) and output y(t) are
+relatedbythefollowingdifferential equation:
+d?y(t)
++ 4y(t) = 6r(t)
+dt2
+The poles of this system are at
+(A)
++2j,-2j
+(B)
++2, -2
+(C)
++4,-4
+(D)
++4j,-4j
+Q.No. 11
+source supplies a series combination of finite resistance, R, and a very large
+inductance, L. The two most dominant frequency components in the source
+current are:
+(A)
+50 Hz, 0 Hz
+(B)
+50 Hz, 100 Hz
+(C)
+50 Hz,150Hz
+(D)
+150Hz,250Hz
+Q.No. 12
+=== PAGE 6 ===
+Thyristor Ti is triggered at an angle α (in degree), and T2 at angle 180° + α, in
+each cycle of the sinusoidal input voltage. Assume both thyristors to be ideal. To
+controltheloadpowerovertherangeOto2kW,theminimumrangeofvariation
+in α is:
+200V
+T2
+102-60°2
+50 Hz
+(A)
+0° to 600
+(B)
+0° to 1200
+(C)
+60° to 1200
+(D)
+60° to 1800
+Q.No. 13
+Which of the options is an equivalent representation of the signal flow graph
+shown here?
+(A)
+(+p)p
+(B)
+p(+p)
+(C)
+(D)
+Q.No. 14
+A common-source amplifier with a drain resistance, Rp =4.7k2, is powered
+using a 10 V power supply. Assuming that the transconductance, 9m, is
+520 μA/V, the voltage gain of the amplifier is closest to:
+(A)
+-2.44
+(B)
+-1.22
+(C)
+1.22
+(D)
+2.44
+Q.No. 15
+=== PAGE 7 ===
+A sequence detector is designed to detect precisely 3 digital inputs, with
+(1,1,0,1,0,0,1,1,0,1,0,1,1,0), what is the output of this detector?
+(A)
+1,1,0,0,0,0,1,1,0,1,0,0
+(B)
+0,1,0,0,0,0,0,1,0,1,00
+(C)
+0,1,0,0,0,0,0,1,0,1,1,0
+(D)
+0,1,0,0,0,0,0,0,1,0,0,0
+Q.No. 16
+Considertheinitial valueproblembelow.Thevalueof yatx=ln2,(rounded off
+to 3 decimal places) is
+dy
+2x -y,
+y(0) = 1
+dx
+Q.No. 17
+A three-phase, 50 Hz, 4-pole induction motor runs at no-load with a slip of 1 %.
+With full load, the slip increases to 5 %. The % speed regulation of the motor
+(roundedoffto2decimalplaces)is
+Q.No. 18
+Currents through ammeters A2 and A3 in the figure are 1z10°and 1z70°,
+respectively.Thereading of the ammeterA1(rounded offto3decimal places)
+is
+A.
+A2
+A1
+A3
+13
+Q.No. 19
+The Thevenin equivalent voltage, VrH, in V (rounded off to 2 decimal places) of
+thenetworkshownbelow,is
+22
+32
+VTH
+4V
+5A
+32
+Q.No. 20
+=== PAGE 8 ===
+A double pulse measurement for an inductively loaded circuit controlled by the
+IGBT switch is carried out to evaluate the reverse recovery characteristics of the
+diode, D, represented approximately as a piecewise linear plot of current vs time
+at diode turn-off. Lpar is a parasitic inductance due to the wiring of the circuit,
+and is in series with the diode. The point on the plot (indicate your choice by
+entering 1, 2, 3 or 4) at which the IGBT experiences the highest current stress is
+IGBT
+Vsource
+Rload
+Diode current
+par
+Lload
+Time
+Q.No. 21
+A single-phase, 4 kVA, 200 V/100 V, 50 Hz transformer with laminated CRG0
+steel core has rated no-load loss of 450 W. When the high-voltage winding is
+excited with 160 V, 40 Hz sinusoidal ac supply, the no-load losses are found to be
+320 W. When the high-voltage winding of the same transformer is supplied from
+100 V, 25 Hz sinusoidal ac source, the no-load losses will be
+W (rounded offto 2 decimal places).
+Q.No. 22
+A single-phase inverter is fed from a 100 V dc source and is controlled using a
+quasi-square wave modulation scheme to produce an output waveform, v(t), as
+shown. The angle o is adjusted to entirely eliminate the 3rd harmonic component
+from the output voltage. Under this condition, for v(t), the magnitude of the 5th
+harmonic component as a percentage of the magnitude of the fundamental
+componentis
+(rounded off to 2 decimal places).
+v(t)
+100V
+3元/2
+7元/2
+2元
+4元
+10
+元/2
+5元/2
+3元
+-100V
+=== PAGE 9 ===
+Q.No. 23
+A single 50 Hz synchronous generator on droop control was delivering 100 MW
+power to a system. Due to increase in load, generator power had to be increased
+by 10 MW, as a result of which, system frequency dropped to 49.75 Hz. Further
+increase in load in the system resulted in a frequency of 49.25 Hz. At this
+condition, the power in MW supplied by the generator is
+(rounded off to 2 decimal places).
+Q.No. 24
+Consider a negative unity feedback system with forward path transfer function
+G(s) = 
+where K,a,b,c are positive real numbers. For a
+(s+a)(s-b)(s+c)"
+Nyquist path enclosing the entire imaginary axis and right half of the s-plane in
+the clockwise direction, the Nyquist plot of (1 + G(s)), encircles the origin of
+(1 + G(s))-plane once in the clockwise direction and never passes through this
+G(s)
+origin for a certain value of K. Then, the number of poles of :
+lying in the
+1+G(s)
+open right half of the s-plane is
+Q.No. 25
+The cross-section of a metal-oxide-semiconductor structure is shown schematically.
+Starting from an uncharged condition, a bias of +3 V is applied to the gate contact
+with respect to the body contact. The charge inside the silicon dioxide layer is then
+measured to be +Q.The total charge contained within the dashed box shown, upon
+application of bias, expressed as a multiple of Q (absolute value in Coulombs,
+rounded off to the nearest integer) is
+GATE
+SiliconDioxide
+Si
+BODY
+DASHEDBOX
+Q26 - Q55 carry two marks each.
+Q.No. 26
+For real numbers, x and y, with y = 3x? + 3x + 1, the maximum and minimum
+valueof yfor x E [-2,o] are respectively,
+(A)
+7 and 1/4.
+(B)
+7 and 1.
+(C)
+-2 and -1/2.
+(D)
+1 and 1/4.
+Q.No. 27
+=== PAGE 10 ===
+Thevectorfunctionexpressed by
+F = ax (5y - kiz) + ay (3z + k2x) +az (k3y - 4x)
+represents a conservative field, where ax, ay, az are unit vectors along x, y and z
+directions, respectively. The values of constants ki, k2, k3 are given by:
+(A)
+k1 = 3, k2 = 3,k3 = 7
+(B)
+k1 = 3,k2 = 8,k3 = 5
+(C)
+k1 = 4,k2 = 5,k3 = 3
+(D)
+k1 = 0,k2 = 0,k = 0
+Q.No. 28
+A 250 V dc shunt motor has an armature resistance of 0.2 2 and a field resistance
+of 1oo 2. When the motor is operated on no-load at rated voltage, it draws an
+armature current of 5 A and runs at 1200 rpm. When a load is coupled to the
+motor, it draws total line current of 50 A at rated voltage, with a 5 % reduction in
+the air-gap flux due to armature reaction. Voltage drop across the brushes can be
+taken as 1 V per brush under all operating conditions. The speed of the motor, in
+rpm, under this loaded condition, is closest to:
+(A)
+1200
+(B)
+1000
+(C)
+1220
+(D)
+900
+Q.No. 29
+Two buses, i and j, are connected with a transmission line of admittance Y, at the
+two ends of which there are ideal transformers with turns ratios as shown.Bus
+admittance matrix for the system is:
+Vil
+1:ti
+tj:1
+Busi
+Busj
+[-titjY
+(A)
+tyi
+t?y
+-tit,Y
+[tit,y
+-t?Y
+(B)
+[-t?y
+tit,Y]
+t?y
+(C)
+-tit,
+[-tit,Y
+ty
+(D)
+tit,y
+[-(ti - t,)"y
+tit,Y
+Q.No. 30
+=== PAGE 11 ===
+Consider the diode circuit shown below. The diode, D, obeys the current-voltage
+characteristic Ip = Is (exp() - 1), where n > 1, V > 0, V, is the voltage
+across the diode and Ip is the current through it. The circuit is biased so that
+voltage, V > 0 and current, I < 0. If you had to design this circuit to transfer
+maximum power from the current source (I) to a resistive load (not shown) at the
+output, what values of Ri and R2 would you choose?
+R1
+(A)
+Large Ri and large R2.
+(B)
+SmallRiandsmallR2
+(C)
+Large R and small R2
+(D)
+Small Ri and large R2.
+Q.No. 31
+A non-ideal diode is biased with a voltage of -0.03 V, and a diode current of l1
+is measured. The thermal voltage is 26 mV and the ideality factor for the diode is
+15/13. The voltage, in V, at which the measured current increases to 1.511 is
+closest to:
+(A)
+-0.02
+(B)
+0.09
+(C)
+-1.50
+(D)
+-4.50
+Q.No. 32
+A benchtop dc power supply acts as an ideal 4 A current source as long as its
+terminal voltage is below 1o V. Beyond this point, it begins to behave as an ideal
+1o V voltage source for all load currents going down to O A. When connected to
+an ideal rheostat, find the load resistance value at which maximum power is
+transferred, and the corresponding load voltage and current.
+(A)
+Short, o A, 10 V
+(B)
+Open, 4 A, 0 V
+(C)
+2.5 2, 4 A, 10 V
+(D)
+2.5 2, 4 A, 5 V
+Q.No. 33
+The static electric field inside a dielectric medium with relative permittivity,
+&r = 2.25, expressed in cylindrical coordinate system is given by the following
+expression
+E = ar 2r + ap
+where ar, ap, az are unit vectors along r, p and z directions, respectively. If the
+above expression represents a valid electrostatic field inside the medium, then the
+volume charge density associated with this field in terms of free space
+permittivity, o, in SI units is given by:
+(A)
+380
+480
+(B)
+(C)
+580
+=== PAGE 12 ===
+(D)
+036
+Q.No. 34
+Consider a permanent magnet dc (PMDC) motor which is initially at rest. At
+t = O, a dc voltage of 5 V is applied to the motor. Its speed monotonically
+increasesfrom 0 rad/s to6.32 rad/s in 0.5 s and finally settles to 10 rad/s.
+Assuming that the armature inductance of the motor is negligible, the transfer
+function for the motoris
+(A)
+10
+0.5s+1
+(B)
+0.5s+1
+(C)
+$+0.5
+(D)
+$+0.5
+Q.No. 35
+Which of the following options is correct for the system shown below?
+R(s)
+Y(s)
+$+1
+20
+s+20
+(A)
+4th order and stable
+(B)
+3rd order and stable
+(C)
+4th order and unstable
+(D)
+3rd order and unstable
+Q.No. 36
+Consider a negativeunity feedback system with the forward path transfer function
+s?+$+1
+system will have some of its poles on the imaginary axis is
+(A)
+(B)
+(C)
+(D)
+Q.No. 37
+Suppose for input x(t) a linear time-invariant system with impulse response h(t)
+produces output y(t), so that x(t) * h(t) = y(t). Further, if [x(t)| * [h(t)| =
+z(t), which of the following statements is true?
+(A)
+For all t E (-00, 0), z(t) ≤y(t)
+(B)
+For some but not all t E (-oo, oo), z(t) ≤ y(t)
+(C)
+For all t E (-oo,), z(t) ≥ y(t)
+(D)
+For some but not all t E (-oo, 0), z(t) ≥ y(t)
+Q.No. 38
+The causal realization of a system transfer function H(s) having poles at
+(2, -1), (-2,1) and zeroes at (2,1), (-2, -1) will be
+(A)
+stable, real, allpass
+(B)
+unstable,complex,allpass
+=== PAGE 13 ===
+(C)
+unstable,real,highpass
+(D)
+stable,complex,lowpass
+Q.No. 39
+Which of the following options is true for a linear time-invariant discrete time
+systemthatobeysthedifferenceequation:
+y[n] - ay[n - 1] = box[n] - bix[n - 1]
+(A)
+y[n] is unaffected by the values of x[n - k]; k > 2.
+(B)
+The system is necessarily causal.
+(C)
+The system impulse response is non-zero at infinitely many instants.
+(D)
+When x[n] = 0,n < 0, the function y[n]; n > 0 is solely determined by the
+function x[n].
+Q.No. 40
+Let ar, ap and az be unit vectors along r,  and z directions, respectively in the
+cylindrical coordinate system. For the electric flux density given by
+D = (ar 15 + aβ 2r - az 3rz) Coulomb/m², the total electric flux, in Coulomb,
+emanatingfrom the volume enclosed by a solid cylinder of radius 3m and height
+5 m oriented along the z-axis with its base at the origin is:
+(A)
+54 元
+(B)
+ 06
+(C)
+108元
+(D)
+180元
+Q.No. 41
+A stable real linear time-invariant system with single pole at p, has a transfer
+s?+100
+function H(s)
+with a dc gain of 5. The smallest positive frequency, in
+s-p
+rad/s, at unity gain is closest to:
+(A)
+8.84
+(B)
+11.08
+(C)
+78.13
+(D)
+122.87
+Q.No. 42
+The number of purely real elements in a lower triangular representation of the
+given 3 x 3 matrix, obtained through the given decomposition is
+ 1[a11
+31
+[a1
+[2
+a12
+a22
+a12
+a22
+[3
+La13
+La13
+a23
+a33]
+a23
+a33J
+(A)
+(B)
+(C)
+(D)
+Q.No. 43
+=== PAGE 14 ===
+The figure below shows the per-phase Open Circuit Characteristics (measured in
+V) and Short Circuit Characteristics (measured in A) of a 14 kVA, 400 V, 50 Hz,
+4-pole, 3-phase, delta connected alternator, driven at 1500 rpm. The field current,
+Iy is measured in A. Readings taken are marked as respective (x, y) coordinates in
+the figure. Ratio of the unsaturated and saturated synchronous impedances
+(Zs(unsat)/Zs(sat) of the alternator is closest to:
+AVoc
+'sc
+OCC
+(8,400)
+(2,210)
+(1,110)
+(4,20)
+SCC
+(0,10)
+(0,0)]
+(A)
+2.100
+(B)
+2.025
+(C)
+2.000
+(D)
+1.000
+Q.No. 44
+Let ax and ay be unit vectors along x and y directions, respectively. A vector
+function is given by
+F = axy-ay x
+The line integral of the above function
+F-dl
+along the curve C, which follows the parabola y = x2 as shown below is
+(rounded off to 2 decimal places).
+-1
+Q.No. 45
+=== PAGE 15 ===
+A resistor and a capacitor are connected in series to a 1o V dc supply through a
+switch. The switch is closed at t = O, and the capacitor voltage is found to cross
+O V at t = O.4t, where t is the circuit time constant. The absolute value of
+percentage change required in the initial capacitor voltage if the zero crossing has
+to happen att = 0.2tis
+(rounded offto2decimal
+places).
+Q.No. 46
+A cylindrical rotor synchronous generator with constant real power output and
+constant terminal voltage is supplying 100 A current to a 0.9lagging power factor
+load. An ideal reactor is now connected in parallel with the load, as a result of
+which the total lagging reactive power requirement of the load is twice the
+previous value while the real power remains unchanged. The armature current is
+now
+A (rounded off to 2 decimal places).
+Q.No. 47
+Bus 1 with voltage magnitude V = 1.1 pu is sending reactive power Q12 towards
+bus 2 with voltage magnitude V2 = 1 pu through a lossless transmission line of
+reactance X. Keeping the voltage at bus 2 fixed at 1 pu, magnitude of voltage at
+bus 1 is changed, so that the reactive power Q12 sent from bus 1 is increased by
+20%. Real power flow through the line under both the conditions is zero. The new
+value of the voltage magnitude, Vi, in pu (rounded off to 2 decimal places), at bus
+lis
+Q12
+Bus 1
+Bus 2
+Q.No. 48
+Windings 'A',B'and ‘C' have 20 turns each and are wound on the same iron
+core as shown, along with winding 'X' which has 2 turns. The figure shows the
+sense (clockwise/anti-clockwise) of each of the windings only and does not
+reflect the exact number of turns. If windings ‘A',“B' and 'C' are supplied with
+balanced 3-phase voltages at 50 Hz and there is no core saturation, the no-load
+RMS voltage (in V, rounded off to 2 decimal places) across winding ‘X' is
+230/
+10°V
+230/-120°v
+230/120°V
+Q.No. 49
+=== PAGE 16 ===
+A cylindrical rotor synchronous generator has steady state synchronous reactance
+of 0.7 pu and subtransient reactance of 0.2 pu. It is operating at (1 + j0) pu
+terminal voltage with an internal emf of (1 + jo.7) pu. Following a three-phase
+solid short circuit fault at the terminal of the generator, the magnitude of the
+subtransient internal emf (rounded off to2 decimal places) is
+pu.
+Q.No. 50
+In the dc-dc converter circuit shown, switch Q is switched at a frequency of
+10 kHz with a duty ratio of 0.6. All components of the circuit are ideal, and the
+initial current in the inductor is zero. Energy stored in the inductor in mJ (rounded
+offto2decimal places)at theendof 10 complete switching cycles is
+10mH
+50V
+50V
+Q.No. 51
+A single-phase, full-bridge, fully controlled thyristor rectifier feeds a load
+comprising a 10 2 resistance in series with a very large inductance. The rectifier
+is fed from an ideal 230 V, 50 Hz sinusoidal source through cables which have
+negligible internal resistance and a total inductance of 2.28 mH. If the thyristors
+are triggered at an angle α = 45°, the commutation overlap angle in degree
+(roundedoffto2decimal places) is
+Q.No. 52A non-ideal Si-based pn junction diode is tested by sweeping the bias applied
+across its terminals from -5 V to +5 V.The effective thermal voltage, Vr,for the
+diode is measured to be (29 ± 2) mV. The resolution of the voltage source in the
+measurement range is 1 mV. The percentage uncertainty (rounded off to 2 decimal
+places) in the measured current at a bias voltage of 0.02 V is
+Q.No. 53
+=== PAGE 17 ===
+The temperature of the coolant oil bath for a transformer is monitored using the
+circuit shown. It contains a thermistor with a temperature-dependent resistance,
+Rthermistor = 2 (1 + α T) k2, where T is the temperature in °C. The temperature
+coefficient, α, is -(4± 0.25) %/C. Circuit parameters: R = 1k2, R2 = 1.3
+k2, R3 = 2.6 k2. The error in the output signal (in V, rounded off to 2 decimal
+places)at150°Cis
+3V
+Rthermistor
+R3
+0.1V
+Q.No. 54
+An 8085 microprocessor accesses two memory locations (2001H) and (2002H),
+that contain 8-bit numbers 98H and B1H, respectively. The following program is
+executed:
+LXIH,2001H
+MVIA,21H
+INX H
+ADD M
+INX H
+MOVM,A
+HLT
+At the end of this program, the memory location 2003H contains the number in
+decimal (base 10) form
+Q.No. 55
+=== PAGE 18 ===
+A conducting square loop of side length 1 m is placed at a distance of 1 m from a
+long straight wire carrying a current I = 2 A as shown below. The mutual
+inductance, in nH (rounded off to 2 decimal places), between the conducting loop
+and the long wire is
+I=2A
+a=1m
+d=1m
+a=1m
+Copyright : GATE 2020, IIT Delhi
+=== PAGE 19 ===
+GATE
+2020
+IT Delhi
+Organising Institute
+Graduate Aptitude Test in Engineering 2020
+Pre Examination
+Home
+InformationBrochure
+FAQs
+GATEInternational
+Important Dates
+Contact Us
+Answer Key - EE: Electrical Engineering
+Q.No.
+Que.Type
+Session
+Sec. Name
+Key
+Marks
+GA
+MCQ
+MCQ
+MCQ
+GA
+MCQ
+GA
+MCQ
+GA
+GA
+MCQ
+MCQ
+GA
+MCQ
+GA
+MCQ
+GA
+10
+MCQ
+GA
+MCQ
+EE
+AORD
+MCQ
+EE
+EE
+MCQ
+MCQ
+EE
+MCQ
+EE
+MCQ
+EE
+MCQ
+EE
+MCQ
+EE
+MCQ
+EE
+10
+MCQ
+EE
+MCQ
+11
+EE
+12
+MCQ
+EE
+MTA
+13
+MCQ
+EE
+MCQ
+EE
+14
+15
+MCQ
+EE
+16
+NAT
+EE
+0.8774 to 0.8952
+NAT
+17
+EE
+4.10 to 4.40
+NAT
+18
+EE
+1.700 to 1.750
+NAT
+EE
+19
+13.80 to 14.20
+20
+NAT
+EE
+3 to3
+21
+NAT
+EE
+162.41 to 162.59
+NAT
+22
+EE
+19.90 to 20.20
+23
+NAT
+EE
+123.00 to 135.00
+NAT
+EE
+24
+2 to 2
+25
+NAT
+EE
+o to０
+26
+EE
+27
+MCQ
+EE
+28
+MCQ
+EE
+29
+MCQ
+EE
+30
+MCQ
+EE
+MCQ
+EE
+31
+32
+MCQ
+EE
+MCQ
+EE
+=== PAGE 20 ===
+34
+5
+MCQ
+EE
+B
+2
+35
+5
+MCQ
+EE
+C
+2
+36
+5
+MCQ
+EE
+B
+2
+37
+5
+MCQ
+EE
+C
+2
+38
+5
+MCQ
+EE
+B
+2
+39
+5
+MCQ
+EE
+C
+2
+40
+5
+MCQ
+EE
+D
+2
+41
+5
+MCQ
+EE
+A
+2
+42
+5
+MCQ
+EE
+MTA
+2
+43
+5
+MCQ
+EE
+A
+2
+44
+5
+NAT
+EE
+  -3.05  to -2.95 
+2
+45
+5
+NAT
+EE
+54.00 to 56.00
+2
+46
+5
+NAT
+EE
+123.00 to 127.00
+2
+47
+5
+NAT
+EE
+1.11 to 1.13
+2
+48
+5
+NAT
+EE
+MTA
+2
+49
+5
+NAT
+EE
+1.01 to 1.03
+2
+50
+5
+NAT
+EE
+4.95 to 5.05
+2
+51
+5
+NAT
+EE
+4.51 to 5.10
+2
+52
+5
+NAT
+EE
+11.50 to 12.00
+2
+53
+5
+NAT
+EE
+MTA
+2
+54
+5
+NAT
+EE
+210 to 210
+2
+55
+5
+NAT
+EE
+138.10 to 139.20
+2
+Copyright : GATE 2020, IIT Delhi

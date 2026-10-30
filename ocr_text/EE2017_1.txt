@@ -1,0 +1,1124 @@
+=== PAGE 1 ===
+Graduate Aptitude Test in Engineering 2017
+Question Paper Name:
+Electrical Engineering 11th Feb 2017 Session 1
+Subject Name:
+Electrical Engineering
+Duration:
+180
+Total Marks:
+100
+Organizing
+Institute:
+Indian Institute of Technology
+Roorkee
+=== PAGE 2 ===
+Question Number : 1
+Correct : 1 Wrong : -0.33
+3-2
+1-2
+10
+The matrix A =
+has three distinct eigenvalues and one of its eigenvectors is
+1-2
+3-2
+Which one of the following can be another eigenvector of A?
+-1
+(A)
+(B)
+(C)
+(D)
+-1
+Question Number : 2
+Correct : 1 Wrong : -0.33
+2? +1
+lim
+For a complex number z
+i-2+2
+z→i
++2z
+(A) -2i
+(B) -i
+(C) i
+(D) 2i
+Question Number : 3
+Correct : 1 Wrong : -0.33
+Let z(t) = x(t) * y(t), where *" denotes convolution. Let c be a positive real-valued constant.
+Choose the corect expression for z(ct).
+(B) x(ct) * y(ct)
+(A) c x(ct) *y(ct)
+(C) c · x(t) * y(ct)
+(D) c · x(ct) *y(t)
+Question Number : 4
+Correct : 1 Wrong : -0.33
+A solid iron cylinder is placed in a region containing a uniform magnetic field such that the cylinder
+axis is parallel to the magnetic field direction. The magnetic field lines inside the cylinder will
+(A)bend closertothecylinderaxis
+(B) bend farther away from the axis
+(C) remain uniform as before
+(D) cease to exist inside the cylinder
+=== PAGE 3 ===
+Question Number : 5
+Correct : 1 Wrong : -0.33
+Consider an electron, a neutron and a proton initially at rest and placed along a straight line such
+that the neutron is exactly at the center of the line joining the electron and proton. Att = O, the
+particles are released but are constrained to move along the same straight line. Which of these will
+collide first?
+(A) the particles will never collide
+(B) all will collide together
+(C) proton and neutron
+(D) electron and neutron
+Question Number : 6
+Correct : 1 Wrong : -0.33
+Thetransferfunction ofa systemisgivenby
+V(s)
+1-s
+(s)4
+1+s
+Let the output of the system be V(t) = Vm sin(wt + ) for the input, v, (t) = Vm sin(wt). Then
+the minimum and maximum values of β (in radians) are respectively
+(B)
+(A)
+(C) 0 and=
+and 0
+and"
+(D) -π and 0
+Question Number : 7
+Correct : 1 Wrong : -0.33
+Consider the system with following input-output relation
+y[n] = (1 +(-1)") x[n]
+where, x[n] is the input and y[n] is the output. The system is
+(A) invertible and time invariant
+(B) invertible and time varying
+(C)non-invertibleand timeinvariant
+(D) non-invertible and time varying
+Question Number : 8
+Correct : 1 Wrong : -0.33
+A 4 pole induction machine is working as an induction generator. The generator supply frequency
+is 6o Hz. The rotor current frequency is 5 Hz. The mechanical speed of the rotor in RPM is
+(B) 1650
+(C) 1950
+(A) 1350
+(D) 2250
+=== PAGE 4 ===
+Question Number : 9
+Correct : 1 Wrong : -0.33
+A source is supplying a load through a 2-phase, 3-wire transmission system as shown in figure
+below. The instantaneous voltage and current in phase-a are
+y = 220 sin(100元t) V and
+i. = 10 sin(100πt) A, respectively. Similarly for phase-b, the instantaneous voltage and current are
+Vmn = 220 cos(100元t) V and i, =10 cos(100元t) A, respectively.
+Van
+ib
+b'
+Source
+Load
+Vbn
+The total instantaneous power flowing from the source to the load is
+(A)
+2200 W
+(B)
+2200 sin² (100元t) W
+(C)
+4400 W
+(D)
+2200sin(100元t)c0s(100元t)W
+Question Number : 10
+Correct : 1 Wrong : -0.33
+A 3-bus power system is shown in the figure below, where the diagonal elements of Y-bus matrix
+are: Yi = -jl2 pu, Y22 =- j15 pu and Y33 = -j7 pu .
+Bus-1
+Bus-2
+jq
+jp
+Bus-3
+The per unit values of the line reactances p, q and r shown in the figure are
+(A) p = -0.2, q = -0.1, r = -0.5
+(B) p = 0.2, q = 0.1, r = 0.5
+(C) p = -5, q = -10, r = -2
+(D) p= 5, q =10, r = 2
+=== PAGE 5 ===
+Question Number : 11
+Correct : 1 Wrong : -0.33
+A closed loop system has the characteristic equation given by s3 + Ks? +(K +2)s +3 = 0. For this
+system to be stable, which one of the following conditions should be satisfied?
+(A) 0 < K < 0.5
+(B) 0.5 <K < 1
+(C)0<K<1
+(D) K> 1
+Question Number : 12
+Correct : 1 Wrong : -0.33
+The slope and level detector circuit in a CRO has a delay of 100 ns. The start-stop sweep generator
+has a response time of 50 ns. In order to display correctly, a delay line of
+(A) 150 ns has to be inserted into the y-channel
+(B) 150 ns has to be inserted into the x-channel
+(C) 150 ns has to be inserted into both x and y channels
+(D) 1o0 ns has to be inserted into both x and y channels
+Question Number : 13
+Correct : 1 Wrong : -0.33
+The Boolean expression AB + AC + BC simplifies to
+(A) BC + AC
+B)AB +AC + B
+(C) AB + AC
+(D) AB + BC
+Question Number : 14
+Correct : 1 Wrong : -0.33
+For the circuit shown in the figure below, assume that diodes Di, D2 and Ds are ideal.
+D1
+D2
+v(t)= π sin(100元t) V
+D3
+The DC components of voltages y, and y,, respectively are
+(A)0Vand1V
+(B) -0.5 V and 0.5 V
+(C) 1 V and 0.5 V
+(D) 1 V and 1 V
+=== PAGE 6 ===
+Question Number : 15
+Correct : 1 Wrong : -0.33
+For the power semiconductor devices IGBT, MOSFET, Diode and Thyristor, which one of the
+following statements is TRUE?
+(A) All the four are majority carrier devices.
+(B) All the four are minority carrier devices.
+(C) IGBT and MOSFET are majority carrier devices, whereas Diode and Thyristor are minority
+carrierdevices.
+(D) MOSFET is majority carrier device, whereas IGBT, Diode, Thyristor are minority carrier
+devices.
+Question Number : 16
+Correct : 1 Wrong : 0
+t-[t], t≥0
+Consider g(t) =
+, where te R.
+t-[t], otherwise
+Here,
+[t ] represents the largest integer less than or equal to t and t] denotes the smallest integer
+greater than or equal to t. The coefficient of the second harmonic component of the Fourier series
+representing g(t) is
+Question Number : 17
+Correct : 1 Wrong : 0
+Let I = c JJ, xy? dxdy, where R is the region shown in the figure and c = 6 × 10-4. The value
+of I equals
+(Give the answer up to two decimal places.)
+10-
+=== PAGE 7 ===
+Question Number : 18
+Correct : 1 Wrong : 0
+The power supplied by the 25 V source in the figure shown below is
+W.
++ 17 V - +
+R2
+25 V
+0.41
+14 A+
+Question Number : 19
+Correct : 1 Wrong : 0
+The equivalent resistance between the terminals A and B is
+2.
+22
+12
+12
+Ao
+3 2
+6 2
+Bo
+0.8 2
+=== PAGE 8 ===
+Question Number : 20
+Correct : 1 Wrong : 0
+A three-phase, 5oHz, star-connected cylindrical-rotor synchronous machine is running as a motor.
+The machine is operated from a 6.6 kV grid and draws current at unity power factor (UPF). The
+synchronous reactance of the motor is 30 Q per phase. The load angle is 30. The power delivered
+to the motor in kW is
+. (Give the answer up to one decimal place)
+Question Number : 21
+Correct : 1 Wrong : 0
+A 10-bus power system consists of four generator buses indexed as Gl, G2, G3, G4 and six load
+buses indexed as Ll, L2, L3, L4, L5, L6. The generator-bus G1 is considered as slack bus, and the
+load buses L3 and L4 are voltage controlled buses. The generator at bus G2 cannot supply the
+required reactive power demand, and hence it is operating at its maximum reactive power limit. The
+number of non-linear equations required for solving the load flow problem using Newton-Raphson
+method in polar form is
+Question Number : 22
+Correct : 1 Wrong : 0
+Consider the unity feedback control system shownThe value of K that results in a phase margin of
+the system to be 30° is
+: (Give the answer up to two decimal places.)
+Y(s)
+U(s)
+Ke-s
+Question Number : 23
+Correct : 1 Wrong : 0
+The following measurements are obtained on a single phase load: V = 220 V ±l %., I = 5.0 A ± 1%
+and W = 555 W ± 2 %. If the power factor is calculated using these measurements, the worst case
+error in the calculated power factor in percent is
+. (Give answer up to one decimal place.)
+=== PAGE 9 ===
+Question Number : 24
+Correct : 1 Wrong : 0
+In the converter circuit shown below, the switches are controlled such that the load voltage y, (t) is
+a 400 Hz square wave.
+Si
+S3
+220 V
+LOAD
+(0)°a
+S2
+The RMS value of the fundamental component of y (t) in volts is
+Question Number : 25
+Correct : 1 Wrong : 0
+A 3-phase voltage source inverter is supplied from a 6ooV DC source as shown in the figure below.
+For a star connected resistive load of 20Q per phase, the load power for 12o° device conduction.
+in kW, is
+20.2
+600 V
+=== PAGE 10 ===
+Question Number : 26
+Correct : 2 Wrong : -0.66
+x<l
+A function f(x) is defined as f(x) =
+where x E R. Which one of the
+lnx+ ax? +bx, x ≥1
+following statements is TRUE?
+(A) f(x) is NOT differentiable at x =1 for any values of a and b.
+(B) f (x) is differentiable at x = 1 for the unique values of a and b.
+(C) f(x) is differentiable at x = 1 for all values of a and b such that a +b = e.
+(D) f(x) is differentiable at x =1 for all values of a and b.
+Question Number : 27
+Correct : 2 Wrong : -0.66
+Consider the differential equation (t? -81)
++ 5t y =sin(t) with y(l) = 2元. There exists a
+dt
+unique solution for this differential equation when t belongs to the interval
+(A) (-2, 2)
+(B) (-10,10)
+(C) (-10, 2)
+(D) (0,10)
+Question Number : 28
+Correct : 2 Wrong : -0.66
+Consider the line integral I =
+(r +iy')dz, where z = x + iy. The line c is shown in the figure
+below.
+(1, )
+(0,0)
+The value of I is
+(A)
+(B) 二i
+(C) -
+(D)-i
+=== PAGE 11 ===
+Question Number : 29
+Correct : 2 Wrong : -0.66
+Two passive two-port networks are connected in cascade as shown in figure. A voltage source is
+connected at port 1.
+Two-port
+Two-port
+network1
+network2
+Port 1
+Port 2
+Port 3
+Given
+V1 = A1V2 + Bil2
+I1 = Ci V2 + D12
+V2 = A2 V3 + B213
+12 = C2V3 + D213
+A, B1, Ci, Di, A2, B2, C2, and D2 are the generalized circuit constants. If the Thevenin equivalent
+circuit at port 3 consists of a voltage source V and an impedance Zr, connected in series, then
+A1B2+BiD2
+A1B2+B;D2
+V1
+Vi
+(A) VT = A1A2
+ZT :
+(B) VT =
+ ZT =
+A1A2+B1C2
+A1A2+B1C2
+A1A2
+A1B,+BiD2
+V1
+A1B2+BiD2
+(C) VT = A1+A2
+ZT =
+(D) V+ = A1A2+Bi1C2’
+A1+A2
+Question Number : 30
+Correct : 2 Wrong : -0.66
+Let a causal LTI system be characterized by the following differential equation, with initial rest
+condition
+d?y
+dy
+dx(t)
++ 10y(t) = 4x(t) + 5
+dt2
+dt
+dt
+where, x(t) and y(t) are the input and output respectively. The impulse response of the system is
+(u(t) is the unit step function)
+(A) 2e-2t u(t) - 7e-5t u(t)
+(B) -2e-2tu(t) + 7e-5tu(t)
+(C) 7e-2t u(t) - 2e-5t u(t)
+(D) -7e-2tu(t) + 2e-5tu(t)
+=== PAGE 12 ===
+Question Number : 31
+Correct : 2 Wrong : -0.66
+Let the signal
++8
+x(t)
+2000
+k=-80
+be passed through an LTI system with frequency response H(o), as given in the figure below
+H(0)
+-5000元
+5000元
+The Fourier series representation of the output is given as
+(A) 4000+4000c0s(2000元t)+4000c0s(4000元t)
+(B)2000+2000c0s(2000元t)+2000c0s(4000元t)
+(C) 4000c0s(2000元t)
+(D)2000c0s(2000元t)
+Question Number : 32
+Correct : 2 Wrong : -0.66
+In the system whose signal flow graph is shown in the figure, Ui (s) and U2 (s) are inputs. The
+Y(s)
+transferfunction
+U1(s)
+-R
+1/ s
+1/J
+1/L
+1/ s
+k1
+(A)
+JLs?+JRs+kik2
+k1-U2(R+sL)
+ki-U2(sL-R)
+(D)
+JLs2+(JR-U2L)s+kik2-U2R
+JLs2-(JR+U2L)s-k1k2+U2R
+=== PAGE 13 ===
+Question Number : 33
+Correct : 2 Wrong : -0.66
+The transfer function of the system Y(s)/U(s) whose state-space equations are given below is:
+[x (t]]
+ 1(8] + [ ()
+[x2 (t)]
+J(0) = [1 0 [x1(0]
+[x2 (t)]
+(s+2)
+(s-2)
+(A)
+(B)
+(s?-2s-2)
+(s?+s-4)
+(s-4)
+(s+4)
+(C)
+(D)
+(s?+s-4)
+(s?-s-4)
+Question Number : 34
+Correct : 2 Wrong : -0.66
+The load shown in the figureis supplied by a 4oo V (line-to-line), 3-phase source (RYB sequence)
+The load is balanced and inductive, drawing 3464 VA. When the switch S is in position N, the three
+watt-meters Wi, W, and Ws read 577.35 W each. If the switch is moved to position Y, the readings
+of the watt-meters in watts will be:
+400V,3-phase source
+LOAD
+(A) Wi = 1732
+and W, = W3 = 0
+(B) Wi = 0, W2 = 1732 and W3 =0
+=== PAGE 14 ===
+Question Number : 35
+Correct : 2 Wrong : -0.66
+The approximate transfer characteristic for the circuit shown below with an ideal operational
+amplifieranddiodewill be
+Vss
+Vin
+.Vss
+Vo
+Vo
+Vo
+Vin
+Vin
+(A)
+(B)
+Vo
+Vo 
+Vin
+Vin
+(C)
+(D)
+=== PAGE 15 ===
+Question Number : 36
+Correct : 2 Wrong : -0.66
+The output expression for the Karnaugh map shown below is
+CD
+AB
+00 01 11 10
+00
+01
+11
+10
+(A) BD + BCD
+B)BD+AB
+(C) BD + ABC
+(D) BD +ABC
+Question Number : 37
+Correct : 2 Wrong : -0.66
+The logical gate implemented using the circuit shown below where, V and V are inputs (with o V
+as digital 0 and 5 V as digital 1) and Vour is the output, is
+5 V
+1 k2
+VouT
+1 kQ
+Q1
+1 k2
+(B) NOR
+(C) NAND
+(A) NOT
+(D) XOR
+=== PAGE 16 ===
+Question Number : 38
+Correct : 2 Wrong : -0.66
+Assume that all components are ideal, inductor current is continuous, and output voltage is ripple
+free. The range of duty ratio D of the converter for which the magnitude of the steady-state output
+voltage remains constant at 48 V is
+Vo
+3-
+(B)
+≤D
+(D)
+(A)
+≤D
+C0≤DI
+Question Number : 39
+Correct : 2 Wrong : -0.66
+A load is supplied by a 230 V, 50 Hz source. The active power P and the reactive power Q
+consumed by the load are such that 1kW ≤ P ≤ 2kW and 1kVAR≤Q ≤ 2kVAR A capacitor
+connected across the load for power factor correction generates 1 kVAR reactive power. The worst
+case power factor after power factor correction is
+(B) 0.707 lag
+(C) 0.894 lag
+(A) 0.447 lag
+(D) 1
+=== PAGE 17 ===
+Question Number : 40
+Correct : 2 Wrong : -0.66
+The bus admittance matrix for a power system network is
+j20
+「-j39.9
+j20
+j20
+-j39.9
+j20
+pu.
+j20
+j20
+—j39.9]
+There is a transmission line, connected between buses 1 and 3, which is represented by the circuit
+shown in figure.
+Reactance
+is 0.05 pu
+Susceptance
+Susceptance
+is 0.05 pu
+is 0.05 pu
+If this transmission line is removed from service. what is the modified bus admittance matrix?
+j20
+j20
+[-j19.9
+J39.95
+j20
+j20
+j20
+(A)
+-j39.9
+-j39.9
+(B)
+pu
+j20
+pu
+j20
+-j19.9
+j20
+-j39.95
+j20
+j20
+-j19.95
+[-j19.95
+j20
+j20
+(D)
+j20
+j20
+-j39.9
+(C)
+-j39.9
+j20
+pu
+pu
+j20
+j20
+-j19.95
+j20
+-j19.95
+Question Number : 41
+Correct : 2 Wrong : -0.66
+The switch in the figure below was closed for a long time. It is opened at t = O. The current in the
+inductor of 2 H for t ≥ 0, is
+6 2
+82
+50 V
+32 2
+2H
+(A) 2.5e -4t
+(B) 5e-4t
+(C) 2.5e-0.25t
+(D) 5e-0.25t
+=== PAGE 18 ===
+Question Number : 42
+Correct : 2 Wrong : 0
+Only one of the real roots of f(x)= r° -x -1 lies in the interval 1≤ x ≤2 and bisection method
+is used to find its value. For achieving an accuracy of o.ool, the required minimum number of
+iterations is
+Question Number : 43
+Correct : 2 Wrong : 0
+In the circuit shown below, the maximum power transferred to the resistor R is
+W.
+3 2
+5 2
+5 2
+5V
+2A
+Question Number : 44
+Correct : 2 Wrong : 0
+The magnitude of magnetic flux density (B) in micro Teslas (uT), at the center of a loop of wire
+wound as a regular hexagon of side length 1 m carrying a current (I-l A), and placed in vacuum as
+shown in the figure is
+(Give the answer up to two decimal places.)
+=== PAGE 19 ===
+Question Number : 45
+Correct : 2 Wrong : 0
+A 375 W, 230 V, 50 Hz, capacitor start single-phase induction motor has the following constants
+for the main and auxiliary windings (at starting): Zm = (12.50 + j15.75) 2 (main winding),
+Za = (24.50 + j12.75) Q (auxiliary winding). Neglecting the magnetizing branch, the value of the
+capacitance (in μF) to be added in series with the auxiliary winding to obtain maximum torque at
+starting is
+Question Number : 46
+Correct : 2 Wrong : 0
+Two parallel connected, three-phase, 5oHz, 11 kV, star-connected synchronous machines A and B
+are operating as synchronous condensers. They together supply 0 MVAR to a 11 kV grid. Current
+supplied by both the machines are equal. Synchronous reactances of machine A and machine B are
+1Q and 3Q, respectively. Assuming the magnetic circuit to be linear, the ratio of excitation current
+of machine A to that of machine B is
+: (Give the answer up to two decimal places.)
+Question Number : 47
+Correct : 2 Wrong : 0
+A 220 V DC series motor runs drawing a current of 30 A from the supply. Armature and field
+circuit resistances are 0.4 Q and 0.1 2, respectively. The load torque varies as the square of the
+speed. The flux in the motor may be taken as being proportional to the armature current. To reduce
+the speed of the motor by 5o%, the resistance in ohms that should be added in series with the
+armatureis
+. (Give the answer up to two decimal places.)
+Question Number : 48
+Correct : 2 Wrong : 0
+A three-phase, three winding //Y (1.1 kV/6.6 kV/400 V) transformer is energized from AC
+mains at the 1.1 kV side. It supplies 900 kVA load at 0.8 power factor lag from the 6.6 kV winding
+and 300 kVA load at 0.6 power factor lag from the 400 V winding. The RMS line current in ampere
+drawn by the 1.1 kV winding from the mains is
+: (Give the answer up to one decimal
+place.)
+=== PAGE 20 ===
+Question Number : 49
+Correct : 2 Wrong : 0
+A separately excited DC generator supplies 150 A to a 145 V DC grid. The generator is running at
+8o0 RPM. The armature resistance of the generator is 0.lQ. If the speed of the generator is
+increased to 1ooo RPM, the current in amperes supplied by the generator to the DC grid is
+: (Give the answer up to one decimal place.)
+Question Number : 50
+Correct : 2 Wrong : 0
+a unit step input is applied at time t = 0. The
+$+1
+value of the response of the system at t =l.5 sec (rounded off to three decimal places) is
+Question Number : 51
+Correct : 2 Wrong : 0
+Consider a causal and stable LTI system with rational transfer function H(z), whose corresponding
+Furthermore, H(1)= .
+impulse response begins at sn = 0.
+The poles of H(z)
+are
+=expO
+The value of g[8] equals
+. (Give the answer up to three decimal places.)
+=== PAGE 21 ===
+Question Number : 52
+Correct : 2 Wrong : 0
+The circuit shown in the figure uses matched transistors with a thermal voltage V- = 25 mV. The
+base currents of the transistors are negligible. The value of the resistance R in k Q that is required
+to provide 1 μA bias current for the differential amplifier block shown is
+:(Give the
+answer up to one decimal place.)
+12 V
+Differential
+Amplifier
+HA
+-12 V
+Question Number : 53
+Correct : 2 Wrong : 0
+The figure below shows an uncontrolled diode bridge rectifier supplied from a 220 V, 50 Hz, 1-
+phase ac source. The load draws a constant current I。 = 14 A. The conduction angle of the diode
+D, in degrees (rounded off to two decimal places) is
+D,太
+Ls = 10 mH
+220 V.
+Io = 14 A
+50Hz
+D4太
+D2
+=== PAGE 22 ===
+Question Number : 54
+Correct : 2 Wrong : 0
+The positive, negative, and zero sequence reactances of a wye-connected synchronous generator are
+0.2 pu, 0.2 pu, and o.1 pu, respectively. The generator is on open circuit with a terminal voltage of
+1 pu. The minimum value of the inductive reactance, in pu, required to be connected between
+neutral and ground so that the fault current does not exceed 3.75 pu if a single line to ground fault
+occursattheterminalsis
+(assume fault impedance to be zero). (Give the answer up to one
+decimal place.)
+Question Number : 55
+Correct : 2 Wrong : 0
+The figure shows the single line diagram of a power system with a double circuit transmission line
+The expression for electrical power is 1.5 sin , where  is the rotor angle. The system is operating
+at the stable equilibrium point with mechanical power equal to 1 pu. If one of the transmission line
+circuits is removed, the maximum value of 8, as the rotor swings, is 1.22l radian. If the expression
+for electrical power with one transmission line circuit removed is Pmax sin S, the value of Pmax , in
+puis
+. (Givethe answer uptothreedecimal places.)
+=== PAGE 23 ===
+Question Number : 56
+Correct : 1 Wrong : -0.33
+After Rajendra Chola returned from his voyage to Indonesia, he
+to visit the temple in
+Thanjavur.
+(A) was wishing
+(B) is wishing
+(C) wished
+(D) had wished
+Question Number : 57
+Correct : 1 Wrong : -0.33
+Research in the workplace reveals that people work for many reasons
+(B) beside money
+(C) money besides
+(A) money beside
+(D) besides money
+Question Number : 58
+Correct : 1 Wrong : -0.33
+Rahul. Murali. Srinivas and Arul are seated around a square table. Rahul is sitting to the left of
+Murali. Srinivas is sitting to the right of Arul. Which of the following pairs are seated opposite each
+other?
+(A) Rahul and Murali
+(B) Srinivas and Arul
+(C) Srinivas and Murali
+(D) Srinivas and Rahul
+Question Number : 59
+Correct : 1 Wrong : -0.33
+Find the smallest number y such that y × 162 is a perfect cube.
+(B) 27
+(C) 32
+(A) 24
+(D) 36
+Question Number : 60
+Correct : 1 Wrong : -0.33
+The probability that a k-digit number does NOT contain the digits 0, 5, or 9 is
+(A) 0.3k
+(B) 0.6k
+(C) 0.7k
+(D) 0.9k
+=== PAGE 24 ===
+Question Number : 61
+Correct : 2 Wrong : -0.66
+The hold of the nationalist imagination on our colonial past is such that anything inadequately on
+improperly nationalist is just not history.
+Which of the following statements best reflects the author's opinion?
+(A) Nationalists are highly imaginative
+(B) History is viewed through the filter of nationalism
+(C) Our colonial past never happened.
+(D) Nationalism has to be both adequately and properly imagined
+Question Number : 62
+Correct : 2 Wrong : -0.66
+Six people are seated around a circular table. There are at least two men and two women. There are
+at least three right-handed persons. Every woman has a left-handed person to her immediate right.
+None of the women are right-handed. The number of women at the table is
+(A) 2
+(B) 3
+(C) 4
+(D) Cannot be determined
+Question Number : 63
+Correct : 2 Wrong : -0.66
+(x+y)-{x-yl
+The expression
+is equal to
+(A) the maximum of x and 
+(B) the minimum of x and y
+(C) 1
+(D) none of the above
+Question Number : 64
+Correct : 2 Wrong : -0.66
+Arun, Gulab. Neel and Shweta must choose one shirt each from a pile of four shirts coloured red.
+pink, blue and white respectively. Arun dislikes the colour red and Shweta dislikes the colour
+white. Gulab and Neel like all the colours. In how many different ways can they choose the shirts
+so that no one has a shirt with a colour he or she dislikes?
+(A) 21
+(B) 18
+(C) 16
+(D) 14
+=== PAGE 25 ===
+Question Number : 65
+Correct : 2 Wrong : 0.66
+A contour line joins locations having the same height above the mean sea level. The following is a
+contour plot of a geographical region. Contour lines are shown at 25 m intervals in this plot. If in a
+flood, the water level rises to 525 m, which of the villages P, Q, R, S, T get submerged?
+425
+450
+550
+550
+500
+950
+500
+(A) P. Q
+(B) P, Q. T
+(C)R S. T
+(D) Q. R, S
+=== PAGE 26 ===
+Q. No.
+Type
+Section
+Key
+Marks
+1
+MCQ
+EE-1
+C
+1
+2
+MCQ
+EE-1
+D
+1
+3
+MCQ
+EE-1
+A
+1
+4
+MCQ
+EE-1
+A
+1
+5
+MCQ
+EE-1
+D
+1
+6
+MCQ
+EE-1
+D
+1
+7
+MCQ
+EE-1
+D
+1
+8
+MCQ
+EE-1
+C
+1
+9
+MCQ
+EE-1
+A
+1
+10
+MCQ
+EE-1
+B
+1
+11
+MCQ
+EE-1
+D
+1
+12
+MCQ
+EE-1
+A
+1
+13
+MCQ
+EE-1
+A
+1
+14
+MCQ
+EE-1
+B
+1
+15
+MCQ
+EE-1
+D
+1
+16
+NAT
+EE-1
+Mark to all
+1
+17
+NAT
+EE-1
+0.99 to 1.01
+1
+18
+NAT
+EE-1
+248 to 252
+1
+19
+NAT
+EE-1
+2.9 to 3.1
+1
+20
+NAT
+EE-1
+835 to 842
+1
+21
+NAT
+EE-1
+14 to 14
+1
+22
+NAT
+EE-1
+1.01 to 1.06
+1
+23
+NAT
+EE-1
+4 to 4.1
+1
+24
+NAT
+EE-1
+196 to 200
+1
+25
+NAT
+EE-1
+8.5 to 9.5
+1
+26
+MCQ
+EE-1
+B
+2
+27
+MCQ
+EE-1
+A
+2
+28
+MCQ
+EE-1
+B
+2
+29
+MCQ
+EE-1
+D
+2
+30
+MCQ
+EE-1
+B
+2
+31
+MCQ
+EE-1
+C
+2
+32
+MCQ
+EE-1
+A
+2
+33
+MCQ
+EE-1
+D
+2
+34
+MCQ
+EE-1
+D
+2
+35
+MCQ
+EE-1
+A
+2
+36
+MCQ
+EE-1
+D
+2
+
+=== PAGE 27 ===
+37
+MCQ
+EE-1
+B
+2
+38
+MCQ
+EE-1
+A
+2
+39
+MCQ
+EE-1
+B
+2
+40
+MCQ
+EE-1
+C
+2
+41
+MCQ
+EE-1
+A
+2
+42
+NAT
+EE-1
+10 to 10
+2
+43
+NAT
+EE-1
+3 to 3.1
+2
+44
+NAT
+EE-1
+0.65 to 0.75
+2
+45
+NAT
+EE-1
+145 to 155 
+2
+46
+NAT
+EE-1
+ 0.7 to 0.79
+2
+47
+NAT
+EE-1
+9.5 to 12
+2
+48
+NAT
+EE-1
+620 to 630
+2
+49
+NAT
+EE-1
+548 to 552
+2
+50
+NAT
+EE-1
+0.550 to 0.556
+2
+51
+NAT
+EE-1
+ 0.09 to 0.1
+2
+52
+NAT
+EE-1
+170 to 174
+2
+53
+NAT
+EE-1
+220 to 230
+2
+54
+NAT
+EE-1
+0.1 to 0.1
+2
+55
+NAT
+EE-1
+1.20 to 1.24
+2
+56
+MCQ
+GA
+C
+1
+57
+MCQ
+GA
+D
+1
+58
+MCQ
+GA
+C
+1
+59
+MCQ
+GA
+D
+1
+60
+MCQ
+GA
+C
+1
+61
+MCQ
+GA
+B
+2
+62
+MCQ
+GA
+A
+2
+63
+MCQ
+GA
+B
+2
+64
+MCQ
+GA
+D
+2
+65
+MCQ
+GA
+C
+2

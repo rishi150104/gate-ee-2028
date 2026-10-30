@@ -1,0 +1,302 @@
+[
+ {
+  "c": "Transformer tests, efficiency, regulation",
+  "years": 11,
+  "q": 81
+ },
+ {
+  "c": "Synchronous machine: excitation, power angle, infinite bus",
+  "years": 11,
+  "q": 69
+ },
+ {
+  "c": "Induction motor: slip, torque, equivalent circuit",
+  "years": 11,
+  "q": 54
+ },
+ {
+  "c": "Magnetic field / flux density (EMF)",
+  "years": 10,
+  "q": 49
+ },
+ {
+  "c": "Transmission line ABCD / SIL / Ferranti",
+  "years": 10,
+  "q": 48
+ },
+ {
+  "c": "LTI system properties (causal/BIBO/time-invariant)",
+  "years": 10,
+  "q": 47
+ },
+ {
+  "c": "DC machine: back emf, speed, torque",
+  "years": 10,
+  "q": 44
+ },
+ {
+  "c": "ODE (solution / initial value)",
+  "years": 10,
+  "q": 37
+ },
+ {
+  "c": "Y-bus / load flow",
+  "years": 10,
+  "q": 32
+ },
+ {
+  "c": "Fourier series / transform",
+  "years": 10,
+  "q": 30
+ },
+ {
+  "c": "Two-port parameters",
+  "years": 10,
+  "q": 28
+ },
+ {
+  "c": "Complex contour integral / residue",
+  "years": 10,
+  "q": 27
+ },
+ {
+  "c": "BJT biasing / small-signal",
+  "years": 10,
+  "q": 26
+ },
+ {
+  "c": "Diode circuits (clipper/clamper/rectifier)",
+  "years": 9,
+  "q": 59
+ },
+ {
+  "c": "Thyristor / SCR basics",
+  "years": 9,
+  "q": 36
+ },
+ {
+  "c": "Boolean / K-map / logic gates",
+  "years": 9,
+  "q": 34
+ },
+ {
+  "c": "Inverters / PWM",
+  "years": 9,
+  "q": 30
+ },
+ {
+  "c": "Electrostatics: charges, E-field, potential",
+  "years": 9,
+  "q": 28
+ },
+ {
+  "c": "Op-amp circuits",
+  "years": 9,
+  "q": 25
+ },
+ {
+  "c": "Buck / boost / buck-boost",
+  "years": 9,
+  "q": 24
+ },
+ {
+  "c": "Eigenvalues/eigenvectors",
+  "years": 9,
+  "q": 22
+ },
+ {
+  "c": "Bode / gain & phase margin",
+  "years": 9,
+  "q": 20
+ },
+ {
+  "c": "Per-unit system",
+  "years": 8,
+  "q": 49
+ },
+ {
+  "c": "Symmetrical faults / fault MVA",
+  "years": 8,
+  "q": 35
+ },
+ {
+  "c": "Sequence components",
+  "years": 8,
+  "q": 28
+ },
+ {
+  "c": "Thevenin / Norton / max power transfer",
+  "years": 8,
+  "q": 26
+ },
+ {
+  "c": "Flip-flops / counters",
+  "years": 8,
+  "q": 24
+ },
+ {
+  "c": "State space (controllability, STM)",
+  "years": 8,
+  "q": 22
+ },
+ {
+  "c": "Z-transform",
+  "years": 8,
+  "q": 21
+ },
+ {
+  "c": "Line/surface integral, div/curl/grad",
+  "years": 8,
+  "q": 18
+ },
+ {
+  "c": "Probability (discrete/conditional)",
+  "years": 7,
+  "q": 19
+ },
+ {
+  "c": "Switching transients (t=0)",
+  "years": 7,
+  "q": 16
+ },
+ {
+  "c": "Relays / circuit breakers",
+  "years": 7,
+  "q": 16
+ },
+ {
+  "c": "Drives (four-quadrant, braking)",
+  "years": 7,
+  "q": 16
+ },
+ {
+  "c": "MOSFET circuits",
+  "years": 7,
+  "q": 15
+ },
+ {
+  "c": "Economic dispatch / incremental cost",
+  "years": 7,
+  "q": 13
+ },
+ {
+  "c": "Controlled rectifiers (firing angle)",
+  "years": 6,
+  "q": 27
+ },
+ {
+  "c": "Maxima/minima & limits",
+  "years": 6,
+  "q": 21
+ },
+ {
+  "c": "Instruments (PMMC/MI/dynamometer)",
+  "years": 6,
+  "q": 20
+ },
+ {
+  "c": "Compensators / PID",
+  "years": 6,
+  "q": 18
+ },
+ {
+  "c": "Measurement errors",
+  "years": 6,
+  "q": 17
+ },
+ {
+  "c": "Random variable / mean / variance",
+  "years": 6,
+  "q": 15
+ },
+ {
+  "c": "Nyquist / polar plot",
+  "years": 6,
+  "q": 10
+ },
+ {
+  "c": "2nd-order response (zeta, overshoot, settling)",
+  "years": 6,
+  "q": 10
+ },
+ {
+  "c": "Wattmeter / 3-phase power measurement",
+  "years": 5,
+  "q": 17
+ },
+ {
+  "c": "Laplace / ROC",
+  "years": 5,
+  "q": 16
+ },
+ {
+  "c": "Sampling / Nyquist rate",
+  "years": 5,
+  "q": 14
+ },
+ {
+  "c": "Rank / system of linear equations",
+  "years": 5,
+  "q": 13
+ },
+ {
+  "c": "Swing equation / equal-area / inertia H",
+  "years": 5,
+  "q": 11
+ },
+ {
+  "c": "AC/DC bridges",
+  "years": 4,
+  "q": 13
+ },
+ {
+  "c": "Block diagram / signal flow graph",
+  "years": 4,
+  "q": 9
+ },
+ {
+  "c": "Steady-state error / system type",
+  "years": 4,
+  "q": 8
+ },
+ {
+  "c": "Root locus",
+  "years": 4,
+  "q": 8
+ },
+ {
+  "c": "Convolution",
+  "years": 3,
+  "q": 9
+ },
+ {
+  "c": "Routh-Hurwitz / range of K for stability",
+  "years": 2,
+  "q": 7
+ },
+ {
+  "c": "ADC / DAC",
+  "years": 2,
+  "q": 4
+ },
+ {
+  "c": "CRO / Lissajous",
+  "years": 1,
+  "q": 10
+ },
+ {
+  "c": "Microprocessor (8085)",
+  "years": 1,
+  "q": 8
+ },
+ {
+  "c": "CT / PT",
+  "years": 1,
+  "q": 4
+ },
+ {
+  "c": "Resonance / Q-factor / bandwidth",
+  "years": 1,
+  "q": 3
+ }
+]

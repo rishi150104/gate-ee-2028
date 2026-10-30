@@ -1,0 +1,7786 @@
+=== PAGE 1 ===
+SESSION
+=== PAGE 2 ===
+2013                                                                                                                           Question Booklet Code                                               
+ 
+EE-A 
+ 
+1/20
+EE : ELECTRICAL ENGINEERING 
+ 
+Duration: Three Hours 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+               Maximum Marks: 100 
+Read the following instructions carefully. 
+ 
+1. Do not open the seal of the Question Booklet until you are asked to do so by the invigilator. 
+2. Take out the Optical Response Sheet (ORS) from this Question Booklet without breaking the seal 
+and read the instructions printed on the ORS carefully. If you find that either: 
+a. 
+The Question Booklet Code printed at the right hand top corner of this page does not match with 
+the Question Booklet Code at the right hand top corner of the ORS or 
+b. 
+The Question Paper Code preceding the Registration number on the ORS is not EE, 
+            then exchange the booklet immediately with a new sealed Question Booklet.  
+3. On the right half hand side of the ORS, using ONLY a black ink ballpoint pen, (i) darken the 
+appropriate bubble under each digit of your registration number and (ii) write your registration number, 
+your name and name of the examination centre and put your signature at the specified location.  
+4. This Question Booklet contains 20 pages including blank pages for rough work. After you are 
+permitted to open the seal, check all pages and report discrepancies, if any, to the invigilator. 
+5. There are a total of 65 questions carrying 100 marks. All these questions are of objective type. Each 
+question has only one correct answer. Questions must be answered on the left hand side of the ORS 
+by darkening the appropriate bubble (marked A, B, C, D) using ONLY a black ink ballpoint pen 
+against the question number. For each question darken the bubble of the correct answer. More 
+than one answer bubbled against a question will be treated as an incorrect response. 
+6. Since bubbles darkened by the black ink ballpoint pen cannot be erased, candidates should darken the 
+bubbles in the ORS very carefully. 
+7. Questions Q.1 – Q.25 carry 1 mark each. Questions Q.26 – Q.55 carry 2 marks each. The 2 marks 
+questions include two pairs of common data questions and two pairs of linked answer questions. The 
+answer to the second question of the linked answer questions depends on the answer to the first 
+question of the pair. If the first question in the linked pair is wrongly answered or is not attempted, 
+then the answer to the second question in the pair will not be evaluated. 
+8. Questions Q.56 – Q.65 belong to General Aptitude (GA) section and carry a total of 15 marks. 
+Questions Q.56 – Q.60 carry 1 mark each, and questions Q.61 – Q.65 carry 2 marks each. 
+9. Questions not attempted will result in zero mark and wrong answers will result in NEGATIVE 
+marks.  For all 1 mark questions, ⅓ mark will be deducted for each wrong answer. For all 2 marks 
+questions, ⅔ mark will be deducted for each wrong answer.  However, in the case of the linked 
+answer question pair, there will be negative marks only for wrong answer to the first question and no 
+negative marks for wrong answer to the second question.  
+10. Calculator is allowed whereas charts, graph sheets or tables are NOT allowed in the examination hall. 
+11. Rough work can be done on the Question Booklet itself. Blank pages are provided at the end of the 
+Question Booklet for rough work. 
+12. Before the start of the examination, write your name and registration number in the space provided 
+below using a black ink ballpoint pen. 
+Name 
+ 
+ 
+Registration Number 
+EE 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+A
+
+=== PAGE 3 ===
+2013                                                                                                                                      ELECTRICAL ENGINEERING - EE                    
+ 
+EE-A 
+2/20
+Q.1 to Q.25 carry one mark each. 
+Q.1
+In the circuit shown below what is the output voltage (Vout) in Volts if a silicon transistor Q and an 
+ideal op-amp are used? 
+ 
+ 
+(A) 
+15  
+(B) 
+0.7  
+(C)  0.7   
+(D)  15  
+ 
+Q.2
+The transfer function 
+)
+(
+)
+(
+1
+2
+s
+V
+s
+V
+ of the circuit shown below is 
+(A) 
+1
+1
+5.0
++
++
+s
+s
+ 
+(B) 
+2
+6
+3
++
++
+s
+s
+ 
+(C) 
+1
+2
++
++
+s
+s
+ 
+(D) 
+2
+1
++
++
+s
+s
+ 
+ 
+Q.3
+Assuming zero initial condition, the response 
+)
+(t
+y
+ of the system given below to a unit step input 
+)
+(t
+u
+ is 
+ 
+(A) ( )
+u t 
+(B)  
+( )
+t u t 
+(C)  
+)
+(
+2
+2
+t
+u
+t
+ 
+(D) 
+( )
+t
+e
+u t
+−
+ 
+ 
+Q.4
+The impulse response of a system is 
+)
+(
+)
+(
+t
+u
+t
+t
+h
+=
+. For an input 
+,)1
+( −
+t
+u
+ the output is 
+(A) 
+)
+(
+2
+2
+t
+u
+t
+ 
+(B) 
+)1
+(
+2
+)1
+(
+−
+−
+t
+u
+t
+t
+  
+(C)  
+)1
+(
+2
+2)1
+(
+−
+−
+t
+u
+t
+ 
+(D)  
+)1
+(
+2
+1
+2
+−
+−
+t
+u
+t
+ 
+
+=== PAGE 4 ===
+2013                                                                                                                                      ELECTRICAL ENGINEERING - EE                    
+ 
+EE-A 
+3/20
+Q.5
+Which one of the following statements is NOT TRUE for a continuous time causal and stable 
+LTI system? 
+(A) All the poles of the system must lie on the left side of the  jω axis. 
+(B) Zeros of the system can lie anywhere  in the  s-plane. 
+(C) All the poles must lie within 
+1.
+s =
+ 
+(D) All the roots of the characteristic equation must be located on the left side of the jω axis. 
+ 
+Q.6
+Two systems with impulse responses 
+1( )
+h t and 
+2( )
+h t  are connected in cascade. Then the overall 
+impulse response of the cascaded system is given by 
+(A) product of 
+1( )
+h t and 
+2( )
+h t 
+(B) sum of  
+1( )
+h t and 
+2( )
+h t 
+(C) convolution of  
+1( )
+h t and 
+2( )
+h t 
+(D) subtraction of 
+2( )
+h t from 
+1( )
+h t 
+ 
+Q.7
+A source 
+( )
+cos100
+sv t
+V
+t
+π
+=
+ has an internal impedance of (4 + j3) Ω. If a purely resistive load  
+connected to this source has to extract the maximum power out of the source, its value in Ω should 
+be 
+(A) 3 
+(B) 4 
+(C)  5 
+(D) 7 
+ 
+Q.8
+A single-phase load is supplied by a single-phase voltage source. If the current flowing from the 
+load to the source is 
+0
+10
+150
+∠−
+A and if the voltage at the load terminals is 
+0
+100 60
+∠
+V, then the 
+(A)  load absorbs real power and delivers reactive power. 
+(B)  load absorbs real power and absorbs reactive power. 
+(C)  load delivers real power and delivers reactive power. 
+(D)  load delivers real power and absorbs reactive power. 
+ 
+Q.9
+A single-phase transformer has no-load loss of 64 W, as obtained from an open-circuit test. When a 
+short-circuit test is performed on it with 90% of the rated currents flowing in its both LV and HV 
+windings, the measured loss is 81 W. The transformer has maximum efficiency when operated at 
+(A)  50.0% of the rated current.
+(B)  64.0% of the rated current. 
+(C)  80.0% of the rated current. 
+(D)  88.8% of the rated current. 
+ 
+Q.10
+The flux density at a point in space is given by 
+4
+2
+8
+x
+ky
+=
++
++
+x
+y
+z
+B
+a
+a
+a Wb/m2. The value of 
+constant k must be equal to 
+(A) –2
+(B) –0.5
+(C)  +0.5
+(D)  +2
+ 
+Q.11
+A continuous random variable X has a probability density function 
+,
+)
+(
+x
+e
+x
+f
+−
+=
+∞
+<
+< x
+0
+. Then 
+}
+1
+{
+>
+X
+P
+ is 
+(A) 0.368 
+(B)  0.5 
+(C)  0.632 
+(D)  1.0 
+ 
+ 
+
+=== PAGE 5 ===
+2013                                                                                                                                      ELECTRICAL ENGINEERING - EE                    
+ 
+EE-A 
+4/20
+Q.12
+The curl of the gradient of the scalar field defined by 
+2
+2
+2
+2
+3
+4
+V
+x y
+y z
+z x
+=
++
++
+ is 
+(A) 4
+6
+8
+xy
+yz
+zx
++
++
+x
+y
+z
+a
+a
+a 
+(B) 4
+6
+8
++
++
+x
+y
+z
+a
+a
+a 
+(C) (
+)
+(
+)
+(
+)
+2
+2
+2
+4
+4
+2
+6
+3
+8
+xy
+z
+x
+yz
+y
+zx
++
++
++
++
++
+x
+y
+z
+a
+a
+a 
+(D) 0 
+ 
+Q.13
+In the feedback network shown below, if the feedback factor k is increased, then the  
+ 
+A0
+k
+vin
+vout
+v1+
++
++
++
++
+vf = kvout
+–
+–
+–
+–
+–
+ 
+(A) input impedance increases and output impedance decreases. 
+(B) input impedance increases and output impedance also increases. 
+(C) input impedance decreases and output impedance also decreases. 
+(D) input impedance decreases and output impedance increases. 
+ 
+Q.14
+The input impedance of the permanent magnet moving coil (PMMC) voltmeter is infinite. 
+Assuming that the diode shown in the figure below is ideal, the reading of the voltmeter in Volts is 
+(A) 4.46  
+(B)  3.15  
+(C)  2.23   
+(D)  0  
+ 
+
+=== PAGE 6 ===
+2013                                                                                                                                      ELECTRICAL ENGINEERING - EE                    
+ 
+EE-A 
+5/20
+Q.15
+The Bode plot of a transfer function 
+)
+(s
+G
+ is shown in the figure below.  
+ 
+Gain (dB)
+ 
+The gain 
+)
+)
+(
+log
+20
+(
+s
+G
+ is 32 dB and –8 dB at 1 rad/s and 10 rad/s respectively. The phase is 
+negative for all ω. Then 
+)
+(s
+G
+ is  
+(A) 
+s
+8.
+39
+ 
+(B) 
+2
+8.
+39
+s
+ 
+(C)  s
+32 
+ 
+(D)  
+2
+32
+s
+ 
+ 
+Q.16
+A bulb in a staircase has two switches, one switch being at the ground floor and the other one at the 
+first floor. The bulb can be turned ON and also can be turned OFF by any one of the switches 
+irrespective of the state of the other switch. The logic of switching of the bulb resembles 
+(A) an AND gate
+(B) an OR gate
+(C) an XOR gate  
+(D) a NAND gate  
+ 
+Q.17
+For a periodic signal 
+)
+4
+/
+500
+(
+6
+300
+10
+100
+30
+)
+(
+π
++
++
++
+=
+t
+sin
+t
+cos
+t
+sin
+t
+v
+, the fundamental 
+frequency in rad/s is 
+(A) 100 
+(B) 300 
+(C) 500  
+(D) 1500  
+ 
+Q.18
+A band-limited signal with a maximum frequency of 5 kHz is to be sampled. According to the 
+sampling theorem, the sampling frequency in kHz which is not valid is 
+(A) 5  
+(B) 12  
+(C) 15  
+(D)  20  
+ 
+Q.19
+Consider a delta connection of resistors and its equivalent star connection as shown below. If all 
+elements of the delta connection are scaled by a factor k, k > 0, the elements  of the corresponding 
+star equivalent will be scaled by a factor of 
+RB
+RC
+Rb
+Ra
+Rc
+RA
+(A) k2 
+(B) k 
+(C)  1/k 
+(D)  
+k 
+ 
+
+=== PAGE 7 ===
+2013                                                                                                                                      ELECTRICAL ENGINEERING - EE                    
+ 
+EE-A 
+6/20
+Q.20
+The angle δ in the swing equation of a synchronous generator is the
+(A) angle between stator voltage and current. 
+(B) angular displacement of the rotor with respect to the stator. 
+(C) angular displacement of the stator mmf with respect to a synchronously rotating axis.
+(D) angular displacement of an axis fixed to the rotor with respect to a synchronously rotating axis. 
+ 
+Q.21
+Leakage flux in an induction motor is 
+(A) flux that leaks through the machine 
+(B) flux that links both stator and rotor windings 
+(C) flux that links none of the windings 
+(D) flux that links the stator winding or the rotor winding but not both
+ 
+Q.22
+Three moving iron type voltmeters are connected as shown below. Voltmeter readings are 
+1
+2
+,
+and
+V V
+V , as indicated. The correct relation among the voltmeter readings is      
+ 
+(A) 
+1
+2
+2
+2
+V
+V
+V =
++
+ 
+(B) 
+1
+2
+V
+V
+V
+=
++
+ 
+(C)  
+1
+2
+V
+VV
+=
+ 
+(D)  
+2
+1
+V
+V
+V
+=
+−
+ 
+ 
+Q.23
+Square roots of i−, where 
+1
+i =
+−, are 
+(A) i, –i 
+(B) 
+3
+3
+cos(
+)
+sin(
+), cos(
+)
+sin(
+)
+4
+4
+4
+4
+i
+i
+π
+π
+π
+π
+−
++
+−
++
+ 
+(C) 
+3
+3
+cos(
+)
+sin(
+), cos(
+)
+sin(
+)
+4
+4
+4
+4
+i
+i
+π
+π
+π
+π
++
++
+ 
+(D) 
+3
+3
+3
+3
+cos(
+)
+sin(
+), cos(
+)
+sin(
+)
+4
+4
+4
+4
+i
+i
+π
+π
+π
+π
++
+−
+−
++
+ 
+ 
+Q.24
+Given a vector field 
+2
+2
+,
+y x
+yz
+x
+=
+−
+−
+x
+y
+z
+F
+a
+a
+a
+the line integral 
+d
+⋅
+∫F
+l evaluated along a segment 
+on the x-axis from 
+1
+x =
+ to 
+2
+x =
+ is 
+ 
+(A)  –2.33
+(B) 0
+(C) 2.33
+(D) 7
+ 
+Q.25
+The equation 
+
+
+
+
+=
+
+
+
+
+
+
+
+
+−
+−
+0
+0
+1
+1
+2
+2
+2
+1
+x
+x
+ has 
+(A) no solution 
+(B) only one solution 
+
+
+
+
+=
+
+
+
+
+0
+0
+2
+1
+x
+x
+ 
+(C) non-zero unique solution 
+(D) multiple solutions 
+ 
+
+=== PAGE 8 ===
+2013                                                                                                                                      ELECTRICAL ENGINEERING - EE                    
+ 
+EE-A 
+7/20
+Q.26 to Q.55 carry two marks each. 
+Q.26
+A strain gauge forms one arm of the bridge shown in the figure below and has a nominal resistance 
+without any load as Rs = 300 Ω. Other bridge resistances are R1 = R2 = R3 = 300 Ω. The maximum 
+permissible current through the strain gauge is 20 mA. During certain measurement when the 
+bridge is excited by maximum permissible voltage and the strain gauge resistance is increased by 
+1% over the nominal value, the output voltage V0 in mV is 
+ 
+ 
+Vi
+R1
+R2
+R3
+Rs
+V0
++
+‐
++
+‐
+ 
+(A) 56.02  
+(B) 40.83  
+(C)  29.85  
+(D)  10.02  
+ 
+Q.27
+In the circuit shown below, the knee current of the ideal Zener diode is 10 mA. To maintain 5 V 
+across RL, the minimum value of RL in Ω and the minimum power rating of the Zener diode in mW 
+respectively are 
+(A) 125 and 125  
+(B) 125 and 250 
+(C) 250 and 125 
+(D) 250 and 250 
+ 
+Q.28
+The open-loop transfer function of a dc motor is given as 
+s
+s
+V
+s
+a
+10
+1
+10
+)
+(
+)
+(
++
+=
+ω
+. When connected in 
+feedback as shown below, the approximate value of 
+a
+K that will reduce the time constant of the 
+closed loop system by one hundred times as compared to that of the  open-loop system is  
+ 
+Ka
+10
+1+10s
+Va(s)
+ω(s)
+R(s) +_
+(A) 1 
+(B) 5 
+(C) 10 
+(D) 100 
+
+=== PAGE 9 ===
+2013                                                                                                                                      ELECTRICAL ENGINEERING - EE                    
+ 
+EE-A 
+8/20
+ 
+Q.29
+In the circuit shown below, if the source voltage VS = 100∠53.13° V then the Thevenin’s equivalent 
+voltage in Volts as seen by the load resistance RL is 
+ 
+Ω
+VS
+j4 Ω
+j6 Ω
+5Ω
+5Ω
+5Ω
+5Ω
+3Ω
+3Ω
+3Ω
+3Ω
+RL=10 
+10VL1
+j40I2
+I2
+I1
+VL1
+(A) 100∠90°  
+(B) 800∠0°  
+(C) 800∠90°    
+(D) 100∠60°   
+ 
+Q.30
+Three capacitors C1, C2, and C3, whose values are 10µF, 5µF, and 2µF respectively, have 
+breakdown voltages of 10V, 5V, and 2V respectively. For the interconnection shown, the maximum 
+safe voltage in Volts that can be applied across the combination and the corresponding total charge 
+in µC stored in the effective capacitance across the terminals are respectively 
+C3
+C1
+C2
+(A) 2.8 and 36 
+(B) 7 and 119 
+(C) 2.8 and 32 
+(D) 7 and 80 
+ 
+Q.31
+A voltage 
+t
+ω
+sin
+1000
+ Volts is applied across YZ. Assuming ideal diodes, the voltage measured 
+across WX in Volts is  
+1kΩ
+_
++ 1kΩ
+W
+X
+Z
+Y
+(A) 
+t
+ω
+sin
+ 
+(B) 
+2
+/)
+sin
+(sin
+t
+t
+ω
+ω +
+ 
+(C) 
+2
+/)
+sin
+(sin
+t
+t
+ω
+ω −
+ 
+(D) 0 for all t 
+ 
+
+=== PAGE 10 ===
+2013                                                                                                                                      ELECTRICAL ENGINEERING - EE                    
+ 
+EE-A 
+9/20
+Q.32
+The separately excited dc motor in the figure below has a rated armature current of 20 A and a rated 
+armature voltage of 150 V. An ideal chopper switching at 5 kHz is used to control the armature 
+voltage.  If  La= 0.1 mH,   Ra= 1 Ω, neglecting armature reaction, the duty ratio of the chopper to 
+obtain 50% of the rated torque at the rated speed and the rated field current is 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+(A)  0.4 
+(B)  0.5 
+(C)  0.6 
+(D)  0.7 
+ 
+Q.33
+For a power system network with n nodes, Z33 of its bus impedance matrix is j0.5 per unit. The 
+voltage at node 3 is 1.3 ∠–10°  per unit.  If a capacitor having reactance of –j3.5 per unit is now 
+added to the network between node 3 and the reference node, the current drawn by the capacitor per 
+unit is   
+(A)  0.325 ∠–100° 
+(B)   0.325 ∠80°   
+(C)  0.371 ∠–100° 
+(D)  0.433 ∠80° 
+ 
+Q.34
+A dielectric slab with 500 mm × 500 mm cross-section is 0.4 m long. The slab is subjected to a uniform 
+electric field of 
+6
+8
+=
++
+x
+y
+E
+a
+a kV/mm. The relative permittivity of the dielectric material is equal to 
+2. The value of constant 
+12
+0 is 8.85 10
+ε
+−
+×
+F/m. The energy stored in the dielectric in Joules is  
+(A) 8.85 × 10–11  
+(B) 8.85 × 10–5  
+(C)  88.5  
+(D)  885 
+ 
+Q.35
+A matrix has eigenvalues –1 and –2. The corresponding eigenvectors are 
+
+
+
+
+−1
+1
+ and 
+
+
+
+
+−2
+1
+  
+respectively. The matrix is 
+(A) 
+
+
+
+
+−
+−
+2
+1
+1
+1
+ 
+(B) 
+
+
+
+
+−
+−
+4
+2
+2
+1
+ 
+(C)  
+
+
+
+
+−
+−
+2
+0
+0
+1
+ 
+(D)  
+
+
+
+
+−
+−
+3
+2
+1
+0
+ 
+ 
+Q.36
+2
+2
+4
+4
+z
+dz
+z
+−
++
+∫
+ evaluated anticlockwise around the circle 
+2
+z
+i
+−
+=
+, where
+1
+i =
+−, is 
+(A) 4π
+−
+ 
+(B)  0 
+(C)  2 π
++
+ 
+(D)  2
+2i
++
+ 
+ 
+La ,Ra
+200 V
+
+=== PAGE 11 ===
+2013                                                                                                                                      ELECTRICAL ENGINEERING - EE                    
+ 
+EE-A 
+10/20
+Q.37
+The clock frequency applied to the digital circuit shown in the figure below is 1 kHz. If the initial 
+state of  the output Q of the flip-flop is ‘0’, then the frequency of the output waveform Q in kHz is 
+ 
+ 
+(A) 0.25  
+ 
+(B) 0.5  
+ 
+(C) 1 
+ 
+ 
+(D) 2  
+ 
+Q.38
+In the circuit shown below, Q1 has negligible collector-to-emitter saturation voltage and the diode 
+drops negligible voltage across it under forward bias. If Vcc is +5 V, X and Y are digital signals 
+with 0 V as logic 0 and Vcc as logic 1, then the Boolean expression for Z is 
+(A) 
+Y
+X
+ 
+(B) 
+Y
+X
+ 
+(C) 
+Y
+X
+ 
+(D) XY 
+ 
+Q.39
+In the circuit shown below the op-amps are ideal. Then Vout  in Volts is 
+ 
+(A) 4  
+(B) 6  
+(C)  8  
+(D)  10  
+ 
+
+=== PAGE 12 ===
+2013                                                                                                                                      ELECTRICAL ENGINEERING - EE                    
+ 
+EE-A 
+11/20
+Q.40
+The signal flow graph for a system is given below. The transfer function 
+)
+(
+)
+(
+s
+U
+s
+Y
+ for this system is  
+(A) 
+2
+6
+5
+1
+2
++
++
++
+s
+s
+s
+ 
+(B) 
+2
+6
+1
+2
++
++
++
+s
+s
+s
+ 
+(C) 
+2
+4
+1
+2
++
++
++
+s
+s
+s
+ 
+(D) 
+2
+6
+5
+1
+2
++
++
+s
+s
+ 
+ 
+Q.41
+The impulse response of a continuous time system is given by ( )
+(
+1)
+(
+3)
+h t
+t
+t
+δ
+δ
+=
+−
++
+−
+. The value 
+of the step response at  t = 2  is 
+(A)  0 
+(B)  1 
+(C)  2   
+(D)  3   
+ 
+Q.42
+Two magnetically uncoupled inductive coils have Q factors q1 and q2 at the chosen operating 
+frequency. Their respective resistances are R1 and R2. When connected in series, their effective 
+Q factor at the same operating frequency is
+(A)  
+1
+1
+2
+2
+q R
+q R
++
+ 
+(B)  
+1
+1
+2
+2
+/
+/
+q
+R
+q
+R
++
+ 
+(C)  
+1
+1
+2
+2
+1
+2
+(
+) / ( 
+)
+q R
+q R
+R
+R
++
++
+ 
+(D)  
+1
+2
+2
+1
+q R
+q R
++
+ 
+ 
+Q.43
+ 
+ 
+ 
+ 
+The following arrangement consists of an ideal transformer and an attenuator which attenuates 
+by a factor of 0.8. An ac voltage
+1
+WX
+V
+= 100V is applied across WX to get an open circuit voltage 
+1
+YZ
+V
+ across YZ. Next, an ac voltage
+2
+YZ
+V
+= 100V is applied across YZ to get an open circuit 
+voltage
+2
+WX
+V
+across WX. Then, 
+1
+1
+/
+YZ
+WX
+V
+V
+, 
+2
+2
+/
+WX
+YZ
+V
+V
+   are respectively,  
+W
+X
+Y
+Z
+1:1.25
+(A) 125/100 and 80/100 
+(B) 100/100 and 80/100 
+(C) 100/100 and 100/100 
+(D) 80/100 and 80/100 
+ 
+
+=== PAGE 13 ===
+2013                                                                                                                                      ELECTRICAL ENGINEERING - EE                    
+ 
+EE-A 
+12/20
+Q.44
+Thyristor T in the figure below is initially off and is triggered with a single pulse of width 10 µs. It 
+is given that 
+(
+)
+H
+100 µ
+π
+=
+L
+ and 
+(
+)
+.
+F
+100 µ
+π
+=
+C
+ Assuming latching and holding currents of the 
+thyristor are both zero and the initial charge on C is zero, T conducts for  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+(A)  10 µs 
+(B)  50 µs 
+(C)  100 µs 
+(D)  200 µs 
+ 
+Q.45
+A 4-pole induction motor, supplied by a slightly unbalanced three-phase 50 Hz source, is rotating at 
+1440 rpm. The electrical frequency in Hz of the induced negative sequence current in the rotor is 
+(A) 100  
+(B) 98  
+(C) 52  
+(D) 48  
+ 
+Q.46
+A function 
+x
+x
+y
+10
+5
+2 +
+=
+ is defined over an open interval
+.)
+2
+,1(
+=
+x
+ At least at one point in this 
+interval, 
+dx
+dy  is exactly 
+(A)  20 
+(B)  25 
+(C)  30 
+(D)  35 
+ 
+Q.47
+When the Newton-Raphson method is applied to solve the equation
+( )
+3
+2
+1
+0,
+f x
+x
+x
+=
++
+−=
+ the 
+solution at the end of the first iteration with the initial guess value as 
+0
+1.2
+x =
+ is 
+(A)  –0.82 
+(B)  0.49 
+(C)  0.705  
+(D)  1.69 
+Common Data Questions 
+Common Data for Questions 48 and 49:   
+ 
+In the figure shown below, the chopper feeds a resistive load from a battery source.  MOSFET Q is 
+switched at 250 kHz, with a duty ratio of 0.4. All elements of the circuit are assumed to be ideal. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Q.48
+The average source current in Amps in steady-state is 
+ 
+(A)  3/2  
+(B) 5/3  
+(C) 5/2  
+(D) 15/4  
+ 
+Q.49
+The PEAK-TO-PEAK source current ripple in Amps is  
+ 
+(A)  0.96 
+(B)  0.144 
+(C)   0.192 
+(D)  0.288  
++
+‐
+15 V
+C
+T
+L
+100 µH
+12 V
+470 µF
+20 Ω
+Q
+
+=== PAGE 14 ===
+2013                                                                                                                                      ELECTRICAL ENGINEERING - EE                    
+ 
+EE-A 
+13/20
+Common Data for Questions 50 and 51:   
+ 
+The state variable formulation of a system is given as 
+u
+x
+x
+x
+x
+
+
+
+
++
+
+
+
+
+
+
+
+
+−
+−
+=
+
+
+
+
+1
+1
+1
+0
+0
+2
+2
+1
+2
+1
+&
+&
+,     
+0
+)
+0
+(
+,0
+)
+0
+(
+2
+1
+=
+=
+x
+x
+ and  
+[
+]
+
+
+
+
+=
+2
+1
+0
+1
+x
+x
+y
+ 
+Q.50
+The system is 
+ 
+(A) controllable but not observable  
+(B) not controllable but observable 
+(C) both controllable and observable
+(D) both not controllable and not observable
+ 
+Q.51
+The response 
+)
+(t
+y
+ to a unit step input is 
+(A) 
+t
+e 2
+2
+1
+2
+1
+−
+−
+  
+(B) 
+t
+t
+e
+e
+−
+−
+−
+−
+2
+1
+2
+1
+1
+2
+ 
+ 
+(C) 
+t
+t
+e
+e
+−
+−
+−
+2
+ 
+(D) 
+t
+e−
+−
+1
+ 
+Linked Answer Questions 
+Statement for Linked Answer Questions 52 and 53:   
+ 
+In the following network, the voltage magnitudes at all buses are equal to 1 p.u., the voltage phase angles 
+are very small, and the line resistances are negligible. All the line reactances are equal to j1 Ω. 
+ 
+ 
+Q.52
+The voltage phase angles in rad at buses 2 and 3 are 
+(A) 
+2
+3
+0.1,
+0.2
+θ
+θ
+= −
+= −
+ 
+(B) 
+2
+3
+0,
+0.1
+θ
+θ
+=
+= −
+ 
+(C) 
+2
+3
+0.1,
+0.1
+θ
+θ
+=
+=
+ 
+(D) 
+2
+3
+0.1,
+0.2
+θ
+θ
+=
+=
+ 
+ 
+Q.53
+If the base impedance and the line-to-line base voltage are 100 Ω and 100 kV, respectively, then the 
+real power in MW delivered by the generator connected at the slack bus is 
+(A) −10 
+(B) 0 
+(C) 10 
+(D) 20 
+ 
+P2=0.1 pu
+P3=0.2 pu
+Bus 1(slack)
+Bus 2
+Bus 3
+j1 Ω
+j1 Ω
+j1 Ω
+
+=== PAGE 15 ===
+2013                                                                                                                                      ELECTRICAL ENGINEERING - EE                    
+ 
+EE-A 
+14/20
+Statement for Linked Answer Questions 54 and 55:   
+ 
+The Voltage Source Inverter (VSI) shown in the figure below is switched to provide a 50 Hz, square-wave 
+ac output voltage (vo) across an R-L load. Reference polarity of vo and reference direction of the output 
+current io are indicated in the figure. It is given that 
+,
+3 Ω
+=
+R
+.
+mH
+55
+.9
+=
+L
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Q.54
+In the interval when 
+0
+0 <
+v
+ and 
+0
+0 >
+i
+the pair of devices which conducts the load current is 
+(A) Q1, Q2 
+(B) Q3, Q4 
+(C) D1, D2 
+(D) D3, D4 
+ 
+Q.55
+Appropriate transition i.e., Zero Voltage Switching (ZVS)/Zero Current Switching (ZCS) of the 
+IGBTs during turn-on/turn-off is 
+(A) ZVS during turn-off 
+(B) ZVS during turn-on 
+(C) ZCS during turn-off 
+(D) ZCS during turn-on 
+ 
+vo
+io
++‐
+Vdc
+Q1
+Q2
+Q3
+Q4
+D1
+D2
+D3
+D4
+R
+L
+
+=== PAGE 16 ===
+2013                                                                                                                                      ELECTRICAL ENGINEERING - EE                    
+ 
+EE-A 
+15/20
+General Aptitude (GA) Questions 
+Q.56 to Q.60 carry one mark each. 
+Q.56
+They were requested not to quarrel with others. 
+Which one of the following options is the closest in meaning to the word quarrel? 
+(A) make out
+(B) call out
+(C) dig out 
+(D) fall out 
+ 
+Q.57
+In the summer of 2012, in New Delhi, the mean temperature of Monday to Wednesday was 41°C 
+and of Tuesday to Thursday was 43°C. If the temperature on Thursday was 15% higher than that of 
+Monday, then the temperature in °C on Thursday was 
+(A) 40 
+(B) 43 
+(C) 46 
+(D) 49 
+ 
+Q.58
+Complete the sentence: 
+Dare _______________ mistakes. 
+(A) commit 
+(B) to commit 
+(C) committed  
+(D) committing  
+ 
+Q.59
+Choose the grammatically CORRECT sentence: 
+(A) Two and two add four. 
+(B) Two and two become four. 
+(C) Two and two are four. 
+(D) Two and two make four. 
+ 
+Q.60
+Statement: You can always give me a ring whenever you need. 
+Which one of the following is the best inference from the above statement? 
+(A) Because I have a nice caller tune. 
+(B) Because I have a better telephone facility.
+(C) Because a friend in need is a friend indeed. 
+(D) Because you need not pay towards the telephone bills when you give me a ring. 
+ 
+Q.61 to Q.65 carry two marks each. 
+Q.61
+What is the chance that a leap year, selected at random, will contain 53 Saturdays? 
+(A) 2/7 
+(B) 3/7 
+(C) 1/7  
+(D) 5/7  
+ 
+Q.62
+Statement: There were different streams of freedom movements in colonial India carried out by the 
+moderates, liberals, radicals, socialists, and so on. 
+Which one of the following is the best inference from the above statement? 
+(A) The emergence of nationalism in colonial India led to our Independence. 
+(B) Nationalism in India emerged in the context of colonialism. 
+(C) Nationalism in India is homogeneous. 
+(D) Nationalism in India is heterogeneous. 
+ 
+Q.63
+The set of values of p for which the roots of the equation 3x2+2x+p(p–1) = 0 are of opposite sign is
+(A) (–∞, 0) 
+(B) (0, 1) 
+(C) (1, ∞)   
+(D) (0, ∞)   
+ 
+
+=== PAGE 17 ===
+2013                                                                                                                                      ELECTRICAL ENGINEERING - EE                    
+ 
+EE-A 
+16/20
+Q.64
+A car travels 8 km in the first quarter of an hour, 6 km in the second quarter and 16 km in the third 
+quarter. The average speed of the car in km per hour over the entire journey is  
+(A) 30  
+(B) 36  
+(C) 40  
+(D) 24  
+ 
+Q.65
+Find the sum to n terms of the series 10+84+ 734 + ..... 
+(A) (
+)
+1
+10
+1
+9
+9
++
++
+n
+ 
+(B) (
+)
+1
+8
+1
+9
+9
++
+−
+n
+ 
+(C) (
+)
+n
+n
++
+−
+8
+1
+9
+9
+ 
+(D) (
+)
+2
+8
+1
+9
+9
+n
+n
++
+−
+ 
+ 
+ 
+ 
+END OF THE QUESTION PAPER 
+
+=== PAGE 18 ===
+SESSION
+=== PAGE 19 ===
+2013                                                                                                                           Question Booklet Code                                               
+ 
+EE-B 
+ 
+1/20
+EE : ELECTRICAL ENGINEERING 
+ 
+Duration: Three Hours 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+               Maximum Marks: 100 
+Read the following instructions carefully. 
+ 
+1. Do not open the seal of the Question Booklet until you are asked to do so by the invigilator. 
+2. Take out the Optical Response Sheet (ORS) from this Question Booklet without breaking the seal 
+and read the instructions printed on the ORS carefully. If you find that either: 
+a. 
+The Question Booklet Code printed at the right hand top corner of this page does not match with 
+the Question Booklet Code at the right hand top corner of the ORS or 
+b. 
+The Question Paper Code preceding the Registration number on the ORS is not EE, 
+            then exchange the booklet immediately with a new sealed Question Booklet.  
+3. On the right half hand side of the ORS, using ONLY a black ink ballpoint pen, (i) darken the 
+appropriate bubble under each digit of your registration number and (ii) write your registration number, 
+your name and name of the examination centre and put your signature at the specified location.  
+4. This Question Booklet contains 20 pages including blank pages for rough work. After you are 
+permitted to open the seal, check all pages and report discrepancies, if any, to the invigilator. 
+5. There are a total of 65 questions carrying 100 marks. All these questions are of objective type. Each 
+question has only one correct answer. Questions must be answered on the left hand side of the ORS 
+by darkening the appropriate bubble (marked A, B, C, D) using ONLY a black ink ballpoint pen 
+against the question number. For each question darken the bubble of the correct answer. More 
+than one answer bubbled against a question will be treated as an incorrect response. 
+6. Since bubbles darkened by the black ink ballpoint pen cannot be erased, candidates should darken the 
+bubbles in the ORS very carefully. 
+7. Questions Q.1 – Q.25 carry 1 mark each. Questions Q.26 – Q.55 carry 2 marks each. The 2 marks 
+questions include two pairs of common data questions and two pairs of linked answer questions. The 
+answer to the second question of the linked answer questions depends on the answer to the first 
+question of the pair. If the first question in the linked pair is wrongly answered or is not attempted, 
+then the answer to the second question in the pair will not be evaluated. 
+8. Questions Q.56 – Q.65 belong to General Aptitude (GA) section and carry a total of 15 marks. 
+Questions Q.56 – Q.60 carry 1 mark each, and questions Q.61 – Q.65 carry 2 marks each. 
+9. Questions not attempted will result in zero mark and wrong answers will result in NEGATIVE 
+marks.  For all 1 mark questions, ⅓ mark will be deducted for each wrong answer. For all 2 marks 
+questions, ⅔ mark will be deducted for each wrong answer.  However, in the case of the linked 
+answer question pair, there will be negative marks only for wrong answer to the first question and no 
+negative marks for wrong answer to the second question.  
+10. Calculator is allowed whereas charts, graph sheets or tables are NOT allowed in the examination hall. 
+11. Rough work can be done on the Question Booklet itself. Blank pages are provided at the end of the 
+Question Booklet for rough work. 
+12. Before the start of the examination, write your name and registration number in the space provided 
+below using a black ink ballpoint pen. 
+Name 
+ 
+ 
+Registration Number 
+EE 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+B
+
+=== PAGE 20 ===
+2013                                                                                                                                      ELECTRICAL ENGINEERING - EE                    
+ 
+EE-B 
+2/20
+Q.1 to Q.25 carry one mark each. 
+Q.1
+The input impedance of the permanent magnet moving coil (PMMC) voltmeter is infinite. 
+Assuming that the diode shown in the figure below is ideal, the reading of the voltmeter in Volts is 
+(A) 4.46  
+(B)  3.15  
+(C)  2.23   
+(D)  0  
+ 
+Q.2
+In the feedback network shown below, if the feedback factor k is increased, then the  
+ 
+A0
+k
+vin
+vout
+v1+
++
++
++
++
+vf = kvout
+–
+–
+–
+–
+–
+ 
+ 
+(A) input impedance increases and output impedance decreases. 
+(B) input impedance increases and output impedance also increases. 
+(C) input impedance decreases and output impedance also decreases. 
+(D) input impedance decreases and output impedance increases.
+ 
+
+=== PAGE 21 ===
+2013                                                                                                                                      ELECTRICAL ENGINEERING - EE                    
+ 
+EE-B 
+3/20
+Q.3
+The Bode plot of a transfer function 
+)
+(s
+G
+ is shown in the figure below.  
+ 
+Gain (dB)
+ 
+The gain 
+)
+)
+(
+log
+20
+(
+s
+G
+ is 32 dB and –8 dB at 1 rad/s and 10 rad/s respectively. The phase is 
+negative for all ω. Then 
+)
+(s
+G
+ is  
+(A) 
+s
+8.
+39
+ 
+(B) 
+2
+8.
+39
+s
+ 
+(C)  s
+32 
+ 
+(D)  
+2
+32
+s
+ 
+ 
+Q.4
+A bulb in a staircase has two switches, one switch being at the ground floor and the other one at the 
+first floor. The bulb can be turned ON and also can be turned OFF by any one of the switches 
+irrespective of the state of the other switch. The logic of switching of the bulb resembles 
+(A) an AND gate 
+(B) an OR gate 
+(C) an XOR gate   
+(D) a NAND gate   
+ 
+Q.5
+For a periodic signal 
+)
+4
+/
+500
+(
+6
+300
+10
+100
+30
+)
+(
+π
++
++
++
+=
+t
+sin
+t
+cos
+t
+sin
+t
+v
+, the fundamental 
+frequency in rad/s is 
+(A) 100
+(B) 300
+(C) 500 
+(D) 1500 
+Q.6
+A band-limited signal with a maximum frequency of 5 kHz is to be sampled. According to the 
+sampling theorem, the sampling frequency in kHz which is not valid is 
+(A) 5  
+(B) 12  
+(C) 15  
+(D)  20  
+ 
+Q.7
+Consider a delta connection of resistors and its equivalent star connection as shown below. If all 
+elements of the delta connection are scaled by a factor k, k > 0, the elements  of the corresponding 
+star equivalent will be scaled by a factor of 
+RB
+RC
+Rb
+Ra
+Rc
+RA
+(A) k2 
+(B) k 
+(C)  1/k 
+(D)  
+k 
+ 
+ 
+
+=== PAGE 22 ===
+2013                                                                                                                                      ELECTRICAL ENGINEERING - EE                    
+ 
+EE-B 
+4/20
+Q.8
+The angle δ in the swing equation of a synchronous generator is the
+(A) angle between stator voltage and current. 
+(B) angular displacement of the rotor with respect to the stator. 
+(C) angular displacement of the stator mmf with respect to a synchronously rotating axis.
+(D) angular displacement of an axis fixed to the rotor with respect to a synchronously rotating axis. 
+ 
+Q.9
+Leakage flux in an induction motor is 
+(A) flux that leaks through the machine 
+(B) flux that links both stator and rotor windings 
+(C) flux that links none of the windings 
+(D) flux that links the stator winding or the rotor winding but not both 
+ 
+Q.10
+Three moving iron type voltmeters are connected as shown below. Voltmeter readings are 
+1
+2
+,
+and
+V V
+V , as indicated. The correct relation among the voltmeter readings is      
+ 
+(A) 
+1
+2
+2
+2
+V
+V
+V =
++
+ 
+(B) 
+1
+2
+V
+V
+V
+=
++
+ 
+(C)  
+1
+2
+V
+VV
+=
+ 
+(D)  
+2
+1
+V
+V
+V
+=
+−
+ 
+ 
+Q.11
+Square roots of i−, where 
+1
+i =
+−, are 
+(A) i, –i
+(B) 
+3
+3
+cos(
+)
+sin(
+), cos(
+)
+sin(
+)
+4
+4
+4
+4
+i
+i
+π
+π
+π
+π
+−
++
+−
++
+ 
+(C) 
+3
+3
+cos(
+)
+sin(
+), cos(
+)
+sin(
+)
+4
+4
+4
+4
+i
+i
+π
+π
+π
+π
++
++
+ 
+(D) 
+3
+3
+3
+3
+cos(
+)
+sin(
+), cos(
+)
+sin(
+)
+4
+4
+4
+4
+i
+i
+π
+π
+π
+π
++
+−
+−
++
+ 
+ 
+Q.12
+The equation 
+
+
+
+
+=
+
+
+
+
+
+
+
+
+−
+−
+0
+0
+1
+1
+2
+2
+2
+1
+x
+x
+ has 
+(A) no solution 
+(B) only one solution 
+
+
+
+
+=
+
+
+
+
+0
+0
+2
+1
+x
+x
+ 
+(C) non-zero unique solution 
+(D) multiple solutions 
+ 
+Q.13
+Given a vector field 
+2
+2
+,
+y x
+yz
+x
+=
+−
+−
+x
+y
+z
+F
+a
+a
+a
+the line integral 
+d
+⋅
+∫F
+l evaluated along a segment 
+on the x-axis from 
+1
+x =
+ to 
+2
+x =
+ is 
+ 
+(A)  –2.33 
+(B) 0 
+(C) 2.33 
+(D) 7 
+ 
+
+=== PAGE 23 ===
+2013                                                                                                                                      ELECTRICAL ENGINEERING - EE                    
+ 
+EE-B 
+5/20
+Q.14
+In the circuit shown below what is the output voltage (Vout) in Volts if a silicon transistor Q and an 
+ideal op-amp are used? 
+ 
+(A) 
+15  
+(B) 
+0.7  
+(C)  0.7   
+(D)  15  
+ 
+Q.15
+The transfer function 
+)
+(
+)
+(
+1
+2
+s
+V
+s
+V
+ of the circuit shown below is 
+(A) 
+1
+1
+5.0
++
++
+s
+s
+ 
+(B) 
+2
+6
+3
++
++
+s
+s
+ 
+(C) 
+1
+2
++
++
+s
+s
+ 
+(D) 
+2
+1
++
++
+s
+s
+ 
+ 
+Q.16
+Assuming zero initial condition, the response 
+)
+(t
+y
+ of the system given below to a unit step input 
+)
+(t
+u
+ is 
+ 
+(A) ( )
+u t 
+(B)  
+( )
+t u t 
+(C)  
+)
+(
+2
+2
+t
+u
+t
+ 
+(D) 
+( )
+t
+e
+u t
+−
+ 
+Q.17
+The impulse response of a system is 
+)
+(
+)
+(
+t
+u
+t
+t
+h
+=
+. For an input 
+,)1
+( −
+t
+u
+ the output is 
+(A) 
+)
+(
+2
+2
+t
+u
+t
+ 
+(B) 
+)1
+(
+2
+)1
+(
+−
+−
+t
+u
+t
+t
+  
+(C)  
+)1
+(
+2
+2)1
+(
+−
+−
+t
+u
+t
+ 
+(D)  
+)1
+(
+2
+1
+2
+−
+−
+t
+u
+t
+ 
+ 
+
+=== PAGE 24 ===
+2013                                                                                                                                      ELECTRICAL ENGINEERING - EE                    
+ 
+EE-B 
+6/20
+Q.18
+Which one of the following statements is NOT TRUE for a continuous time causal and stable 
+LTI system?
+(A) All the poles of the system must lie on the left side of the  jω axis. 
+(B) Zeros of the system can lie anywhere  in the  s-plane.
+(C) All the poles must lie within 
+1.
+s =
+ 
+(D) All the roots of the characteristic equation must be located on the left side of the jω axis. 
+ 
+Q.19
+Two systems with impulse responses 
+1( )
+h t and 
+2( )
+h t  are connected in cascade. Then the overall 
+impulse response of the cascaded system is given by
+(A) product of 
+1( )
+h t and 
+2( )
+h t 
+(B) sum of  
+1( )
+h t and 
+2( )
+h t 
+(C) convolution of  
+1( )
+h t and 
+2( )
+h t 
+(D) subtraction of 
+2( )
+h t from 
+1( )
+h t 
+ 
+Q.20
+A source 
+( )
+cos100
+sv t
+V
+t
+π
+=
+ has an internal impedance of (4 + j3) Ω. If a purely resistive load  
+connected to this source has to extract the maximum power out of the source, its value in Ω should 
+be 
+(A) 3
+(B) 4
+(C)  5
+(D) 7
+ 
+Q.21
+A single-phase load is supplied by a single-phase voltage source. If the current flowing from the 
+load to the source is 
+0
+10
+150
+∠−
+A and if the voltage at the load terminals is 
+0
+100 60
+∠
+V, then the 
+(A)  load absorbs real power and delivers reactive power.
+(B)  load absorbs real power and absorbs reactive power.
+(C)  load delivers real power and delivers reactive power.
+(D)  load delivers real power and absorbs reactive power.
+ 
+Q.22
+A single-phase transformer has no-load loss of 64 W, as obtained from an open-circuit test. When a 
+short-circuit test is performed on it with 90% of the rated currents flowing in its both LV and HV 
+windings, the measured loss is 81 W. The transformer has maximum efficiency when operated at
+(A)  50.0% of the rated current.
+(B)  64.0% of the rated current.
+(C)  80.0% of the rated current.
+(D)  88.8% of the rated current.
+ 
+Q.23
+The flux density at a point in space is given by 
+4
+2
+8
+x
+ky
+=
++
++
+x
+y
+z
+B
+a
+a
+a Wb/m2. The value of 
+constant k must be equal to 
+(A) –2
+(B) –0.5
+(C)  +0.5
+(D)  +2
+ 
+Q.24
+A continuous random variable X has a probability density function 
+,
+)
+(
+x
+e
+x
+f
+−
+=
+∞
+<
+< x
+0
+. Then 
+}
+1
+{
+>
+X
+P
+ is 
+(A) 0.368 
+(B)  0.5 
+(C)  0.632 
+(D)  1.0
+ 
+Q.25
+The curl of the gradient of the scalar field defined by 
+2
+2
+2
+2
+3
+4
+V
+x y
+y z
+z x
+=
++
++
+ is 
+(A) 4
+6
+8
+xy
+yz
+zx
++
++
+x
+y
+z
+a
+a
+a 
+(B) 4
+6
+8
++
++
+x
+y
+z
+a
+a
+a 
+(C) (
+)
+(
+)
+(
+)
+2
+2
+2
+4
+4
+2
+6
+3
+8
+xy
+z
+x
+yz
+y
+zx
++
++
++
++
++
+x
+y
+z
+a
+a
+a 
+(D) 0 
+
+=== PAGE 25 ===
+2013                                                                                                                                      ELECTRICAL ENGINEERING - EE                    
+ 
+EE-B 
+7/20
+Q.26 to Q.55 carry two marks each. 
+ 
+Q.26
+The clock frequency applied to the digital circuit shown in the figure below is 1 kHz. If the initial 
+state of  the output Q of the flip-flop is ‘0’, then the frequency of the output waveform Q in kHz is 
+ 
+ 
+(A) 0.25  
+ 
+(B) 0.5  
+ 
+(C) 1 
+ 
+ 
+(D) 2  
+ 
+Q.27
+In the circuit shown below, Q1 has negligible collector-to-emitter saturation voltage and the diode 
+drops negligible voltage across it under forward bias. If Vcc is +5 V, X and Y are digital signals 
+with 0 V as logic 0 and Vcc as logic 1, then the Boolean expression for Z is 
+(A) 
+Y
+X
+ 
+(B) 
+Y
+X
+ 
+(C) 
+Y
+X
+ 
+(D) XY 
+ 
+Q.28
+In the circuit shown below the op-amps are ideal. Then Vout  in Volts is 
+ 
+(A) 4  
+(B) 6  
+(C)  8  
+(D)  10  
+ 
+
+=== PAGE 26 ===
+2013                                                                                                                                      ELECTRICAL ENGINEERING - EE                    
+ 
+EE-B 
+8/20
+Q.29
+The signal flow graph for a system is given below. The transfer function 
+)
+(
+)
+(
+s
+U
+s
+Y
+ for this system is  
+(A) 
+2
+6
+5
+1
+2
++
++
++
+s
+s
+s
+ 
+(B) 
+2
+6
+1
+2
++
++
++
+s
+s
+s
+ 
+(C) 
+2
+4
+1
+2
++
++
++
+s
+s
+s
+ 
+(D) 
+2
+6
+5
+1
+2
++
++
+s
+s
+ 
+ 
+Q.30
+The impulse response of a continuous time system is given by ( )
+(
+1)
+(
+3)
+h t
+t
+t
+δ
+δ
+=
+−
++
+−
+. The value 
+of the step response at  t = 2  is 
+(A)  0 
+(B)  1 
+(C)  2   
+(D)  3   
+ 
+Q.31
+Two magnetically uncoupled inductive coils have Q factors q1 and q2 at the chosen operating 
+frequency. Their respective resistances are R1 and R2. When connected in series, their effective 
+Q factor at the same operating frequency is 
+(A)  
+1
+1
+2
+2
+q R
+q R
++
+ 
+(B)  
+1
+1
+2
+2
+/
+/
+q
+R
+q
+R
++
+ 
+(C)  
+1
+1
+2
+2
+1
+2
+(
+) / ( 
+)
+q R
+q R
+R
+R
++
++
+ 
+(D)  
+1
+2
+2
+1
+q R
+q R
++
+ 
+ 
+Q.32
+ 
+ 
+ 
+ 
+The following arrangement consists of an ideal transformer and an attenuator which attenuates 
+by a factor of 0.8. An ac voltage
+1
+WX
+V
+= 100V is applied across WX to get an open circuit voltage 
+1
+YZ
+V
+ across YZ. Next, an ac voltage
+2
+YZ
+V
+= 100V is applied across YZ to get an open circuit 
+voltage
+2
+WX
+V
+across WX. Then, 
+1
+1
+/
+YZ
+WX
+V
+V
+, 
+2
+2
+/
+WX
+YZ
+V
+V
+   are respectively,  
+W
+X
+Y
+Z
+1:1.25
+(A) 125/100 and 80/100 
+(B) 100/100 and 80/100 
+(C) 100/100 and 100/100 
+(D) 80/100 and 80/100 
+ 
+
+=== PAGE 27 ===
+2013                                                                                                                                      ELECTRICAL ENGINEERING - EE                    
+ 
+EE-B 
+9/20
+Q.33
+Thyristor T in the figure below is initially off and is triggered with a single pulse of width 10 µs. It 
+is given that 
+(
+)
+H
+100 µ
+π
+=
+L
+ and 
+(
+)
+.
+F
+100 µ
+π
+=
+C
+ Assuming latching and holding currents of the 
+thyristor are both zero and the initial charge on C is zero, T conducts for  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+(A)  10 µs 
+(B)  50 µs 
+(C)  100 µs 
+(D)  200 µs 
+ 
+Q.34
+A 4-pole induction motor, supplied by a slightly unbalanced three-phase 50 Hz source, is rotating at 
+1440 rpm. The electrical frequency in Hz of the induced negative sequence current in the rotor is
+(A) 100  
+(B) 98  
+(C) 52  
+(D) 48  
+ 
+Q.35
+A function 
+x
+x
+y
+10
+5
+2 +
+=
+ is defined over an open interval
+.)
+2
+,1(
+=
+x
+ At least at one point in this 
+interval, 
+dx
+dy  is exactly 
+(A)  20 
+(B)  25 
+(C)  30 
+(D)  35 
+ 
+Q.36
+When the Newton-Raphson method is applied to solve the equation
+( )
+3
+2
+1
+0,
+f x
+x
+x
+=
++
+−=
+ the 
+solution at the end of the first iteration with the initial guess value as 
+0
+1.2
+x =
+ is 
+(A)  –0.82 
+(B)  0.49 
+(C)  0.705  
+(D)  1.69 
+ 
+Q.37
+A strain gauge forms one arm of the bridge shown in the figure below and has a nominal resistance 
+without any load as Rs = 300 Ω. Other bridge resistances are R1 = R2 = R3 = 300 Ω. The maximum 
+permissible current through the strain gauge is 20 mA. During certain measurement when the 
+bridge is excited by maximum permissible voltage and the strain gauge resistance is increased by 
+1% over the nominal value, the output voltage V0 in mV is 
+ 
+ 
+Vi
+R1
+R2
+R3
+Rs
+V0
++
+‐
++
+‐
+ 
+(A) 56.02  
+(B) 40.83  
+(C)  29.85  
+(D)  10.02  
+ 
++
+‐
+15 V
+C
+T
+L
+
+=== PAGE 28 ===
+2013                                                                                                                                      ELECTRICAL ENGINEERING - EE                    
+ 
+EE-B 
+10/20
+Q.38
+In the circuit shown below, the knee current of the ideal Zener diode is 10 mA. To maintain 5 V 
+across RL, the minimum value of RL in Ω and the minimum power rating of the Zener diode in mW 
+respectively are 
+(A) 125 and 125  
+(B) 125 and 250 
+(C) 250 and 125 
+(D) 250 and 250 
+ 
+Q.39
+The open-loop transfer function of a dc motor is given as 
+s
+s
+V
+s
+a
+10
+1
+10
+)
+(
+)
+(
++
+=
+ω
+. When connected in 
+feedback as shown below, the approximate value of 
+a
+K that will reduce the time constant of the 
+closed loop system by one hundred times as compared to that of the  open-loop system is  
+ 
+Ka
+10
+1+10s
+Va(s)
+ω(s)
+R(s) +_
+(A) 1 
+(B) 5 
+(C) 10 
+(D) 100 
+ 
+Q.40
+In the circuit shown below, if the source voltage VS = 100∠53.13° V then the Thevenin’s equivalent 
+voltage in Volts as seen by the load resistance RL is 
+ 
+Ω
+VS
+j4 Ω
+j6 Ω
+5Ω
+5Ω
+5Ω
+5Ω
+3Ω
+3Ω
+3Ω
+3Ω
+RL=10 
+10VL1
+j40I2
+I2
+I1
+VL1
+(A) 100∠90°
+(B) 800∠0°
+(C) 800∠90°  
+(D) 100∠60° 
+ 
+
+=== PAGE 29 ===
+2013                                                                                                                                      ELECTRICAL ENGINEERING - EE                    
+ 
+EE-B 
+11/20
+Q.41
+Three capacitors C1, C2, and C3, whose values are 10µF, 5µF, and 2µF respectively, have 
+breakdown voltages of 10V, 5V, and 2V respectively. For the interconnection shown, the maximum 
+safe voltage in Volts that can be applied across the combination and the corresponding total charge 
+in µC stored in the effective capacitance across the terminals are respectively 
+C3
+C1
+C2
+(A) 2.8 and 36 
+(B) 7 and 119 
+(C) 2.8 and 32 
+(D) 7 and 80 
+ 
+Q.42
+A voltage 
+t
+ω
+sin
+1000
+ Volts is applied across YZ. Assuming ideal diodes, the voltage measured 
+across WX in Volts is  
+1kΩ
+_
++ 1kΩ
+W
+X
+Z
+Y
+(A) 
+t
+ω
+sin
+ 
+(B) 
+2
+/)
+sin
+(sin
+t
+t
+ω
+ω +
+ 
+(C) 
+2
+/)
+sin
+(sin
+t
+t
+ω
+ω −
+ 
+(D) 0 for all t 
+ 
+Q.43
+The separately excited dc motor in the figure below has a rated armature current of 20 A and a rated 
+armature voltage of 150 V. An ideal chopper switching at 5 kHz is used to control the armature 
+voltage.  If  La= 0.1 mH,   Ra= 1 Ω, neglecting armature reaction, the duty ratio of the chopper to 
+obtain 50% of the rated torque at the rated speed and the rated field current is 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+(A)  0.4
+(B)  0.5
+(C)  0.6
+(D)  0.7
+ 
+Q.44
+For a power system network with n nodes, Z33 of its bus impedance matrix is j0.5 per unit. The 
+voltage at node 3 is 1.3 ∠–10°  per unit.  If a capacitor having reactance of –j3.5 per unit is now 
+added to the network between node 3 and the reference node, the current drawn by the capacitor per 
+unit is   
+(A)  0.325 ∠–100° 
+(B)   0.325 ∠80°   
+(C)  0.371 ∠–100° 
+(D)  0.433 ∠80° 
+ 
+La ,Ra
+200 V
+
+=== PAGE 30 ===
+2013                                                                                                                                      ELECTRICAL ENGINEERING - EE                    
+ 
+EE-B 
+12/20
+Q.45
+A dielectric slab with 500 mm × 500 mm cross-section is 0.4 m long. The slab is subjected to a uniform 
+electric field of 
+6
+8
+=
++
+x
+y
+E
+a
+a kV/mm. The relative permittivity of the dielectric material is equal to 
+2. The value of constant 
+12
+0 is 8.85 10
+ε
+−
+×
+F/m. The energy stored in the dielectric in Joules is  
+(A) 8.85 × 10–11  
+(B) 8.85 × 10–5  
+(C)  88.5  
+(D)  885 
+ 
+Q.46
+A matrix has eigenvalues –1 and –2. The corresponding eigenvectors are 
+
+
+
+
+−1
+1
+ and 
+
+
+
+
+−2
+1
+  
+respectively. The matrix is
+(A) 
+
+
+
+
+−
+−
+2
+1
+1
+1
+ 
+(B) 
+
+
+
+
+−
+−
+4
+2
+2
+1
+ 
+(C)  
+
+
+
+
+−
+−
+2
+0
+0
+1
+ 
+(D)  
+
+
+
+
+−
+−
+3
+2
+1
+0
+ 
+ 
+Q.47
+2
+2
+4
+4
+z
+dz
+z
+−
++
+∫
+ evaluated anticlockwise around the circle 
+2
+z
+i
+−
+=
+, where
+1
+i =
+−, is 
+(A) 4π
+−
+ 
+(B)  0 
+(C)  2 π
++
+ 
+(D)  2
+2i
++
+ 
+ 
+Common Data Questions 
+Common Data for Questions 48 and 49: 
+ 
+The state variable formulation of a system is given as 
+u
+x
+x
+x
+x
+
+
+
+
++
+
+
+
+
+
+
+
+
+−
+−
+=
+
+
+
+
+1
+1
+1
+0
+0
+2
+2
+1
+2
+1
+&
+&
+,     
+0
+)
+0
+(
+,0
+)
+0
+(
+2
+1
+=
+=
+x
+x
+ and  
+[
+]
+
+
+
+
+=
+2
+1
+0
+1
+x
+x
+y
+ 
+Q.48
+The system is 
+ 
+(A) controllable but not observable 
+(B) not controllable but observable 
+(C) both controllable and observable 
+(D) both not controllable and not observable 
+   
+Q.49
+The response 
+)
+(t
+y
+ to a unit step input is 
+(A) 
+t
+e 2
+2
+1
+2
+1
+−
+−
+  
+(B) 
+t
+t
+e
+e
+−
+−
+−
+−
+2
+1
+2
+1
+1
+2
+ 
+ 
+(C) 
+t
+t
+e
+e
+−
+−
+−
+2
+ 
+(D) 
+t
+e−
+−
+1
+ 
+ 
+
+=== PAGE 31 ===
+2013                                                                                                                                      ELECTRICAL ENGINEERING - EE                    
+ 
+EE-B 
+13/20
+Common Data for Questions 50 and 51:   
+ 
+In the figure shown below, the chopper feeds a resistive load from a battery source.  MOSFET Q is 
+switched at 250 kHz, with a duty ratio of 0.4. All elements of the circuit are assumed to be ideal. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Q.50
+The average source current in Amps in steady-state is 
+ 
+(A)  3/2  
+(B) 5/3  
+(C) 5/2  
+(D) 15/4  
+ 
+Q.51
+The PEAK-TO-PEAK source current ripple in Amps is  
+ 
+(A)  0.96
+(B)  0.144
+(C)   0.192
+(D)  0.288 
+Linked Answer Questions 
+Statement for Linked Answer Questions 52 and 53:   
+ 
+The Voltage Source Inverter (VSI) shown in the figure below is switched to provide a 50 Hz, square-wave 
+ac output voltage (vo) across an R-L load. Reference polarity of vo and reference direction of the output 
+current io are indicated in the figure. It is given that 
+,
+3 Ω
+=
+R
+.
+mH
+55
+.9
+=
+L
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Q.52
+In the interval when 
+0
+0 <
+v
+ and 
+0
+0 >
+i
+the pair of devices which conducts the load current is 
+(A) Q1, Q2 
+(B) Q3, Q4 
+(C) D1, D2 
+(D) D3, D4 
+ 
+Q.53
+Appropriate transition i.e., Zero Voltage Switching (ZVS)/Zero Current Switching (ZCS) of the 
+IGBTs during turn-on/turn-off is
+(A) ZVS during turn-off 
+(B) ZVS during turn-on 
+(C) ZCS during turn-off 
+(D) ZCS during turn-on 
+ 
+vo
+io
++‐
+Vdc
+Q1
+Q2
+Q3
+Q4
+D1
+D2
+D3
+D4
+R
+L
+100 µH
+12 V
+470 µF
+20 Ω
+Q
+
+=== PAGE 32 ===
+2013                                                                                                                                      ELECTRICAL ENGINEERING - EE                    
+ 
+EE-B 
+14/20
+Statement for Linked Answer Questions 54 and 55:   
+ 
+In the following network, the voltage magnitudes at all buses are equal to 1 p.u., the voltage phase angles 
+are very small, and the line resistances are negligible. All the line reactances are equal to j1 Ω. 
+ 
+ 
+Q.54
+The voltage phase angles in rad at buses 2 and 3 are 
+(A) 
+2
+3
+0.1,
+0.2
+θ
+θ
+= −
+= −
+ 
+(B) 
+2
+3
+0,
+0.1
+θ
+θ
+=
+= −
+ 
+(C) 
+2
+3
+0.1,
+0.1
+θ
+θ
+=
+=
+ 
+(D) 
+2
+3
+0.1,
+0.2
+θ
+θ
+=
+=
+ 
+Q.55
+If the base impedance and the line-to-line base voltage are 100 Ω and 100 kV, respectively, then the 
+real power in MW delivered by the generator connected at the slack bus is 
+(A) −10  
+(B) 0  
+(C) 10  
+(D) 20  
+ 
+P2=0.1 pu
+P3=0.2 pu
+Bus 1(slack)
+Bus 2
+Bus 3
+j1 Ω
+j1 Ω
+j1 Ω
+
+=== PAGE 33 ===
+2013                                                                                                                                      ELECTRICAL ENGINEERING - EE                    
+ 
+EE-B 
+15/20
+General Aptitude (GA) Questions 
+Q.56 to Q.60 carry one mark each. 
+Q.56
+Complete the sentence:
+Dare _______________ mistakes.
+(A) commit
+(B) to commit
+(C) committed 
+(D) committing 
+ 
+Q.57
+They were requested not to quarrel with others.
+Which one of the following options is the closest in meaning to the word quarrel?
+(A) make out
+(B) call out
+(C) dig out 
+(D) fall out 
+ 
+Q.58
+Statement: You can always give me a ring whenever you need.
+Which one of the following is the best inference from the above statement?
+(A) Because I have a nice caller tune.
+(B) Because I have a better telephone facility.
+(C) Because a friend in need is a friend indeed.
+(D) Because you need not pay towards the telephone bills when you give me a ring.
+ 
+Q.59
+In the summer of 2012, in New Delhi, the mean temperature of Monday to Wednesday was 41°C 
+and of Tuesday to Thursday was 43°C. If the temperature on Thursday was 15% higher than that of 
+Monday, then the temperature in °C on Thursday was
+(A) 40
+(B) 43
+(C) 46
+(D) 49
+ 
+Q.60
+Choose the grammatically CORRECT sentence: 
+(A) Two and two add four.
+(B) Two and two become four.
+(C) Two and two are four.
+(D) Two and two make four. 
+Q.61 to Q.65 carry two marks each. 
+Q.61
+The set of values of p for which the roots of the equation 3x2+2x+p(p–1) = 0 are of opposite sign is 
+(A) (–∞, 0) 
+(B) (0, 1) 
+(C) (1, ∞)   
+(D) (0, ∞)   
+ 
+Q.62
+What is the chance that a leap year, selected at random, will contain 53 Saturdays? 
+(A) 2/7
+(B) 3/7
+(C) 1/7 
+(D) 5/7 
+ 
+Q.63
+Find the sum to n terms of the series 10+84+ 734 + ..... 
+(A) (
+)
+1
+10
+1
+9
+9
++
++
+n
+ 
+(B) (
+)
+1
+8
+1
+9
+9
++
+−
+n
+ 
+(C) (
+)
+n
+n
++
+−
+8
+1
+9
+9
+ 
+(D) (
+)
+2
+8
+1
+9
+9
+n
+n
++
+−
+ 
+ 
+
+=== PAGE 34 ===
+2013                                                                                                                                      ELECTRICAL ENGINEERING - EE                    
+ 
+EE-B 
+16/20
+Q.64
+Statement: There were different streams of freedom movements in colonial India carried out by the 
+moderates, liberals, radicals, socialists, and so on. 
+Which one of the following is the best inference from the above statement? 
+(A) The emergence of nationalism in colonial India led to our Independence.
+(B) Nationalism in India emerged in the context of colonialism. 
+(C) Nationalism in India is homogeneous. 
+(D) Nationalism in India is heterogeneous. 
+ 
+Q.65
+A car travels 8 km in the first quarter of an hour, 6 km in the second quarter and 16 km in the third 
+quarter. The average speed of the car in km per hour over the entire journey is  
+(A) 30  
+(B) 36  
+(C) 40  
+(D) 24  
+ 
+ 
+ 
+ 
+END OF THE QUESTION PAPER 
+
+=== PAGE 35 ===
+J-3
+SESSION
+=== PAGE 36 ===
+2013                                                                                                                           Question Booklet Code                                               
+ 
+EE-C 
+ 
+1/20
+EE : ELECTRICAL ENGINEERING 
+ 
+Duration: Three Hours 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+               Maximum Marks: 100 
+Read the following instructions carefully. 
+ 
+1. Do not open the seal of the Question Booklet until you are asked to do so by the invigilator. 
+2. Take out the Optical Response Sheet (ORS) from this Question Booklet without breaking the seal 
+and read the instructions printed on the ORS carefully. If you find that either: 
+a. 
+The Question Booklet Code printed at the right hand top corner of this page does not match with 
+the Question Booklet Code at the right hand top corner of the ORS or 
+b. 
+The Question Paper Code preceding the Registration number on the ORS is not EE, 
+            then exchange the booklet immediately with a new sealed Question Booklet.  
+3. On the right half hand side of the ORS, using ONLY a black ink ballpoint pen, (i) darken the 
+appropriate bubble under each digit of your registration number and (ii) write your registration number, 
+your name and name of the examination centre and put your signature at the specified location.  
+4. This Question Booklet contains 20 pages including blank pages for rough work. After you are 
+permitted to open the seal, check all pages and report discrepancies, if any, to the invigilator. 
+5. There are a total of 65 questions carrying 100 marks. All these questions are of objective type. Each 
+question has only one correct answer. Questions must be answered on the left hand side of the ORS 
+by darkening the appropriate bubble (marked A, B, C, D) using ONLY a black ink ballpoint pen 
+against the question number. For each question darken the bubble of the correct answer. More 
+than one answer bubbled against a question will be treated as an incorrect response. 
+6. Since bubbles darkened by the black ink ballpoint pen cannot be erased, candidates should darken the 
+bubbles in the ORS very carefully. 
+7. Questions Q.1 – Q.25 carry 1 mark each. Questions Q.26 – Q.55 carry 2 marks each. The 2 marks 
+questions include two pairs of common data questions and two pairs of linked answer questions. The 
+answer to the second question of the linked answer questions depends on the answer to the first 
+question of the pair. If the first question in the linked pair is wrongly answered or is not attempted, 
+then the answer to the second question in the pair will not be evaluated. 
+8. Questions Q.56 – Q.65 belong to General Aptitude (GA) section and carry a total of 15 marks. 
+Questions Q.56 – Q.60 carry 1 mark each, and questions Q.61 – Q.65 carry 2 marks each. 
+9. Questions not attempted will result in zero mark and wrong answers will result in NEGATIVE 
+marks.  For all 1 mark questions, ⅓ mark will be deducted for each wrong answer. For all 2 marks 
+questions, ⅔ mark will be deducted for each wrong answer.  However, in the case of the linked 
+answer question pair, there will be negative marks only for wrong answer to the first question and no 
+negative marks for wrong answer to the second question.  
+10. Calculator is allowed whereas charts, graph sheets or tables are NOT allowed in the examination hall. 
+11. Rough work can be done on the Question Booklet itself. Blank pages are provided at the end of the 
+Question Booklet for rough work. 
+12. Before the start of the examination, write your name and registration number in the space provided 
+below using a black ink ballpoint pen. 
+Name 
+ 
+ 
+Registration Number 
+EE 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+C
+
+=== PAGE 37 ===
+2013                                                                                                                                      ELECTRICAL ENGINEERING - EE                    
+ 
+EE-C 
+2/20
+Q.1 to Q.25 carry one mark each. 
+Q.1
+The curl of the gradient of the scalar field defined by 
+2
+2
+2
+2
+3
+4
+V
+x y
+y z
+z x
+=
++
++
+ is 
+(A) 4
+6
+8
+xy
+yz
+zx
++
++
+x
+y
+z
+a
+a
+a 
+(B) 4
+6
+8
++
++
+x
+y
+z
+a
+a
+a 
+(C) (
+)
+(
+)
+(
+)
+2
+2
+2
+4
+4
+2
+6
+3
+8
+xy
+z
+x
+yz
+y
+zx
++
++
++
++
++
+x
+y
+z
+a
+a
+a 
+(D) 0 
+ 
+Q.2
+A continuous random variable X has a probability density function 
+,
+)
+(
+x
+e
+x
+f
+−
+=
+∞
+<
+< x
+0
+. Then 
+}
+1
+{
+>
+X
+P
+ is 
+(A) 0.368 
+(B)  0.5 
+(C)  0.632 
+(D)  1.0 
+ 
+Q.3
+The flux density at a point in space is given by 
+4
+2
+8
+x
+ky
+=
++
++
+x
+y
+z
+B
+a
+a
+a Wb/m2. The value of 
+constant k must be equal to 
+(A)  –2 
+(B)  –0.5 
+(C)  +0.5 
+(D)  +2 
+ 
+Q.4
+A single-phase transformer has no-load loss of 64 W, as obtained from an open-circuit test. When a 
+short-circuit test is performed on it with 90% of the rated currents flowing in its both LV and HV 
+windings, the measured loss is 81 W. The transformer has maximum efficiency when operated at
+(A)  50.0% of the rated current. 
+(B)  64.0% of the rated current.
+(C)  80.0% of the rated current.
+(D)  88.8% of the rated current. 
+ 
+Q.5
+A single-phase load is supplied by a single-phase voltage source. If the current flowing from the 
+load to the source is 
+0
+10
+150
+∠−
+A and if the voltage at the load terminals is 
+0
+100 60
+∠
+V, then the 
+(A)  load absorbs real power and delivers reactive power. 
+(B)  load absorbs real power and absorbs reactive power.
+(C)  load delivers real power and delivers reactive power.
+(D)  load delivers real power and absorbs reactive power. 
+ 
+Q.6
+A source 
+( )
+cos100
+sv t
+V
+t
+π
+=
+ has an internal impedance of (4 + j3) Ω. If a purely resistive load  
+connected to this source has to extract the maximum power out of the source, its value in Ω should 
+be 
+(A) 3 
+(B) 4 
+(C)  5 
+(D) 7 
+ 
+Q.7
+Two systems with impulse responses 
+1( )
+h t and 
+2( )
+h t  are connected in cascade. Then the overall 
+impulse response of the cascaded system is given by 
+(A) product of 
+1( )
+h t and 
+2( )
+h t 
+(B) sum of  
+1( )
+h t and 
+2( )
+h t 
+(C) convolution of  
+1( )
+h t and 
+2( )
+h t 
+(D) subtraction of 
+2( )
+h t from 
+1( )
+h t 
+
+=== PAGE 38 ===
+2013                                                                                                                                      ELECTRICAL ENGINEERING - EE                    
+ 
+EE-C 
+3/20
+ 
+Q.8
+Which one of the following statements is NOT TRUE for a continuous time causal and stable 
+LTI system? 
+(A) All the poles of the system must lie on the left side of the  jω axis. 
+(B) Zeros of the system can lie anywhere  in the  s-plane. 
+(C) All the poles must lie within 
+1.
+s =
+ 
+(D) All the roots of the characteristic equation must be located on the left side of the jω axis. 
+ 
+Q.9
+The impulse response of a system is 
+)
+(
+)
+(
+t
+u
+t
+t
+h
+=
+. For an input 
+,)1
+( −
+t
+u
+ the output is 
+(A) 
+)
+(
+2
+2
+t
+u
+t
+ 
+(B) 
+)1
+(
+2
+)1
+(
+−
+−
+t
+u
+t
+t
+  
+(C)  
+)1
+(
+2
+2)1
+(
+−
+−
+t
+u
+t
+ 
+(D)  
+)1
+(
+2
+1
+2
+−
+−
+t
+u
+t
+ 
+ 
+ 
+ 
+Q.10
+Assuming zero initial condition, the response 
+)
+(t
+y
+ of the system given below to a unit step input 
+)
+(t
+u
+ is 
+ 
+(A) ( )
+u t 
+(B)  
+( )
+t u t 
+(C)  
+)
+(
+2
+2
+t
+u
+t
+ 
+(D) 
+( )
+t
+e
+u t
+−
+ 
+ 
+Q.11
+The transfer function 
+)
+(
+)
+(
+1
+2
+s
+V
+s
+V
+ of the circuit shown below is 
+(A) 
+1
+1
+5.0
++
++
+s
+s
+ 
+(B) 
+2
+6
+3
++
++
+s
+s
+ 
+(C) 
+1
+2
++
++
+s
+s
+ 
+(D) 
+2
+1
++
++
+s
+s
+ 
+ 
+ 
+
+=== PAGE 39 ===
+2013                                                                                                                                      ELECTRICAL ENGINEERING - EE                    
+ 
+EE-C 
+4/20
+Q.12
+In the circuit shown below what is the output voltage (Vout) in Volts if a silicon transistor Q and an 
+ideal op-amp are used? 
+ 
+ 
+ 
+(A) 
+15  
+(B) 
+0.7  
+(C)  0.7   
+(D)  15  
+ 
+Q.13
+The equation 
+
+
+
+
+=
+
+
+
+
+
+
+
+
+−
+−
+0
+0
+1
+1
+2
+2
+2
+1
+x
+x
+ has 
+(A) no solution 
+(B) only one solution 
+
+
+
+
+=
+
+
+
+
+0
+0
+2
+1
+x
+x
+ 
+(C) non-zero unique solution 
+(D) multiple solutions
+ 
+ 
+Q.14
+Given a vector field 
+2
+2
+,
+y x
+yz
+x
+=
+−
+−
+x
+y
+z
+F
+a
+a
+a
+the line integral 
+d
+⋅
+∫F
+l evaluated along a segment 
+on the x-axis from 
+1
+x =
+ to 
+2
+x =
+ is 
+ 
+(A)  –2.33 
+(B) 0 
+(C) 2.33 
+(D) 7 
+ 
+Q.15
+Square roots of i−, where 
+1
+i =
+−, are 
+(A) i, –i 
+(B) 
+3
+3
+cos(
+)
+sin(
+), cos(
+)
+sin(
+)
+4
+4
+4
+4
+i
+i
+π
+π
+π
+π
+−
++
+−
++
+ 
+(C) 
+3
+3
+cos(
+)
+sin(
+), cos(
+)
+sin(
+)
+4
+4
+4
+4
+i
+i
+π
+π
+π
+π
++
++
+ 
+(D) 
+3
+3
+3
+3
+cos(
+)
+sin(
+), cos(
+)
+sin(
+)
+4
+4
+4
+4
+i
+i
+π
+π
+π
+π
++
+−
+−
++
+ 
+ 
+
+=== PAGE 40 ===
+2013                                                                                                                                      ELECTRICAL ENGINEERING - EE                    
+ 
+EE-C 
+5/20
+Q.16
+Three moving iron type voltmeters are connected as shown below. Voltmeter readings are 
+1
+2
+,
+and
+V V
+V , as indicated. The correct relation among the voltmeter readings is      
+ 
+(A) 
+1
+2
+2
+2
+V
+V
+V =
++
+ 
+(B) 
+1
+2
+V
+V
+V
+=
++
+ 
+(C)  
+1
+2
+V
+VV
+=
+ 
+(D)  
+2
+1
+V
+V
+V
+=
+−
+ 
+ 
+Q.17
+Leakage flux in an induction motor is 
+(A) flux that leaks through the machine 
+(B) flux that links both stator and rotor windings 
+(C) flux that links none of the windings 
+(D) flux that links the stator winding or the rotor winding but not both 
+ 
+Q.18
+The angle δ in the swing equation of a synchronous generator is the
+(A) angle between stator voltage and current. 
+(B) angular displacement of the rotor with respect to the stator. 
+(C) angular displacement of the stator mmf with respect to a synchronously rotating axis.
+(D) angular displacement of an axis fixed to the rotor with respect to a synchronously rotating axis. 
+ 
+Q.19
+Consider a delta connection of resistors and its equivalent star connection as shown below. If all 
+elements of the delta connection are scaled by a factor k, k > 0, the elements  of the corresponding 
+star equivalent will be scaled by a factor of 
+RB
+RC
+Rb
+Ra
+Rc
+RA
+(A) k2 
+(B) k 
+(C)  1/k 
+(D)  
+k 
+ 
+Q.20
+A band-limited signal with a maximum frequency of 5 kHz is to be sampled. According to the 
+sampling theorem, the sampling frequency in kHz which is not valid is 
+(A) 5  
+(B) 12  
+(C) 15  
+(D)  20  
+ 
+Q.21
+For a periodic signal 
+)
+4
+/
+500
+(
+6
+300
+10
+100
+30
+)
+(
+π
++
++
++
+=
+t
+sin
+t
+cos
+t
+sin
+t
+v
+, the fundamental 
+frequency in rad/s is 
+(A) 100 
+(B) 300 
+(C) 500  
+(D) 1500  
+ 
+Q.22
+A bulb in a staircase has two switches, one switch being at the ground floor and the other one at the 
+first floor. The bulb can be turned ON and also can be turned OFF by any one of the switches 
+irrespective of the state of the other switch. The logic of switching of the bulb resembles 
+(A) an AND gate 
+(B) an OR gate 
+(C) an XOR gate   
+(D) a NAND gate   
+ 
+
+=== PAGE 41 ===
+2013                                                                                                                                      ELECTRICAL ENGINEERING - EE                    
+ 
+EE-C 
+6/20
+Q.23
+The Bode plot of a transfer function 
+)
+(s
+G
+ is shown in the figure below.  
+ 
+ω  (rad/s)
+1
+10
+100
+20
+40
+32
+‐8
+0
+ 
+The gain 
+)
+)
+(
+log
+20
+(
+s
+G
+ is 32 dB and –8 dB at 1 rad/s and 10 rad/s respectively. The phase is 
+negative for all ω. Then 
+)
+(s
+G
+ is  
+(A) 
+s
+8.
+39
+ 
+(B) 
+2
+8.
+39
+s
+ 
+(C)  s
+32 
+ 
+(D)  
+2
+32
+s
+ 
+ 
+Q.24
+The input impedance of the permanent magnet moving coil (PMMC) voltmeter is infinite. 
+Assuming that the diode shown in the figure below is ideal, the reading of the voltmeter in Volts is 
+(A) 4.46  
+(B)  3.15  
+(C)  2.23   
+(D)  0  
+ 
+Q.25
+In the feedback network shown below, if the feedback factor k is increased, then the  
+ 
+(A) input impedance increases and output impedance decreases.
+(B) input impedance increases and output impedance also increases. 
+(C) input impedance decreases and output impedance also decreases. 
+(D) input impedance decreases and output impedance increases. 
+
+=== PAGE 42 ===
+2013                                                                                                                                      ELECTRICAL ENGINEERING - EE                    
+ 
+EE-C 
+7/20
+Q.26 to Q.55 carry two marks each. 
+ 
+Q.26
+A matrix has eigenvalues –1 and –2. The corresponding eigenvectors are 
+
+
+
+
+−1
+1
+ and 
+
+
+
+
+−2
+1
+  
+respectively. The matrix is 
+(A) 
+
+
+
+
+−
+−
+2
+1
+1
+1
+ 
+(B) 
+
+
+
+
+−
+−
+4
+2
+2
+1
+ 
+(C)  
+
+
+
+
+−
+−
+2
+0
+0
+1
+ 
+(D)  
+
+
+
+
+−
+−
+3
+2
+1
+0
+ 
+ 
+Q.27
+2
+2
+4
+4
+z
+dz
+z
+−
++
+∫
+ evaluated anticlockwise around the circle 
+2
+z
+i
+−
+=
+, where
+1
+i =
+−, is 
+(A) 4π
+−
+ 
+(B)  0 
+(C)  2
+π
++
+ 
+(D)  2
+2i
++
+ 
+ 
+Q.28
+A dielectric slab with 500 mm × 500 mm cross-section is 0.4 m long. The slab is subjected to a uniform 
+electric field of 
+6
+8
+=
++
+x
+y
+E
+a
+a kV/mm. The relative permittivity of the dielectric material is equal to 
+2. The value of constant 
+12
+0 is 8.85 10
+ε
+−
+×
+F/m. The energy stored in the dielectric in Joules is  
+(A) 8.85 × 10–11  
+(B) 8.85 × 10–5  
+(C)  88.5  
+(D)  885 
+ 
+Q.29
+For a power system network with n nodes, Z33 of its bus impedance matrix is j0.5 per unit. The 
+voltage at node 3 is 1.3 ∠–10°  per unit.  If a capacitor having reactance of –j3.5 per unit is now 
+added to the network between node 3 and the reference node, the current drawn by the capacitor per 
+unit is   
+(A)  0.325 ∠–100° 
+(B)   0.325 ∠80°   
+(C)  0.371 ∠–100° 
+(D)  0.433 ∠80° 
+ 
+Q.30
+The separately excited dc motor in the figure below has a rated armature current of 20 A and a rated 
+armature voltage of 150 V. An ideal chopper switching at 5 kHz is used to control the armature 
+voltage.  If  La= 0.1 mH,   Ra= 1 Ω, neglecting armature reaction, the duty ratio of the chopper to 
+obtain 50% of the rated torque at the rated speed and the rated field current is 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+(A)  0.4
+(B)  0.5
+(C)  0.6
+(D)  0.7
+ 
+La ,Ra
+200 V
+
+=== PAGE 43 ===
+2013                                                                                                                                      ELECTRICAL ENGINEERING - EE                    
+ 
+EE-C 
+8/20
+Q.31
+A voltage 
+t
+ω
+sin
+1000
+ Volts is applied across YZ. Assuming ideal diodes, the voltage measured 
+across WX in Volts is  
+1kΩ
+_
++ 1kΩ
+W
+X
+Z
+Y
+(A) 
+t
+ω
+sin
+ 
+(B) 
+2
+/)
+sin
+(sin
+t
+t
+ω
+ω +
+ 
+(C) 
+2
+/)
+sin
+(sin
+t
+t
+ω
+ω −
+ 
+(D) 0 for all t 
+ 
+Q.32
+Three capacitors C1, C2, and C3, whose values are 10µF, 5µF, and 2µF respectively, have 
+breakdown voltages of 10V, 5V, and 2V respectively. For the interconnection shown, the maximum 
+safe voltage in Volts that can be applied across the combination and the corresponding total charge 
+in µC stored in the effective capacitance across the terminals are respectively 
+C3
+C1
+C2
+(A) 2.8 and 36 
+(B) 7 and 119 
+(C) 2.8 and 32 
+(D) 7 and 80 
+ 
+Q.33
+In the circuit shown below, if the source voltage VS = 100∠53.13° V then the Thevenin’s equivalent 
+voltage in Volts as seen by the load resistance RL is 
+ 
+Ω
+VS
+j4 Ω
+j6 Ω
+5Ω
+5Ω
+5Ω
+5Ω
+3Ω
+3Ω
+3Ω
+3Ω
+RL=10 
+10VL1
+j40I2
+I2
+I1
+VL1
+(A) 100∠90°  
+(B) 800∠0°  
+(C) 800∠90°    
+(D) 100∠60°   
+ 
+
+=== PAGE 44 ===
+2013                                                                                                                                      ELECTRICAL ENGINEERING - EE                    
+ 
+EE-C 
+9/20
+Q.34
+The open-loop transfer function of a dc motor is given as 
+s
+s
+V
+s
+a
+10
+1
+10
+)
+(
+)
+(
++
+=
+ω
+. When connected in 
+feedback as shown below, the approximate value of 
+a
+K that will reduce the time constant of the 
+closed loop system by one hundred times as compared to that of the  open-loop system is  
+ 
+Ka
+10
+1+10s
+Va(s)
+ω(s)
+R(s) +_
+(A) 1 
+(B) 5 
+(C) 10 
+(D) 100 
+ 
+Q.35
+In the circuit shown below, the knee current of the ideal Zener diode is 10 mA. To maintain 5 V 
+across RL, the minimum value of RL in Ω and the minimum power rating of the Zener diode in mW 
+respectively are 
+(A) 125 and 125  
+(B) 125 and 250 
+(C) 250 and 125 
+(D) 250 and 250 
+ 
+Q.36
+A strain gauge forms one arm of the bridge shown in the figure below and has a nominal resistance 
+without any load as Rs = 300 Ω. Other bridge resistances are R1 = R2 = R3 = 300 Ω. The maximum 
+permissible current through the strain gauge is 20 mA. During certain measurement when the 
+bridge is excited by maximum permissible voltage and the strain gauge resistance is increased by 
+1% over the nominal value, the output voltage V0 in mV is 
+ 
+ 
+Vi
+R1
+R2
+R3
+Rs
+V0
++
+‐
++
+‐
+ 
+(A) 56.02  
+(B) 40.83  
+(C)  29.85  
+(D)  10.02  
+ 
+
+=== PAGE 45 ===
+2013                                                                                                                                      ELECTRICAL ENGINEERING - EE                    
+ 
+EE-C 
+10/20
+Q.37
+When the Newton-Raphson method is applied to solve the equation
+( )
+3
+2
+1
+0,
+f x
+x
+x
+=
++
+−=
+ the 
+solution at the end of the first iteration with the initial guess value as 
+0
+1.2
+x =
+ is 
+(A)  –0.82 
+(B)  0.49 
+(C)  0.705  
+(D)  1.69 
+ 
+Q.38
+A function 
+x
+x
+y
+10
+5
+2 +
+=
+ is defined over an open interval
+.)
+2
+,1(
+=
+x
+ At least at one point in this 
+interval, 
+dx
+dy  is exactly 
+(A)  20
+(B)  25
+(C)  30
+(D)  35
+ 
+Q.39
+A 4-pole induction motor, supplied by a slightly unbalanced three-phase 50 Hz source, is rotating at 
+1440 rpm. The electrical frequency in Hz of the induced negative sequence current in the rotor is 
+(A) 100  
+(B) 98  
+(C) 52  
+(D) 48  
+ 
+Q.40
+Thyristor T in the figure below is initially off and is triggered with a single pulse of width 10 µs. It 
+is given that 
+(
+)
+H
+100 µ
+π
+=
+L
+ and 
+(
+)
+.
+F
+100 µ
+π
+=
+C
+ Assuming latching and holding currents of the 
+thyristor are both zero and the initial charge on C is zero, T conducts for  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+(A)  10 µs 
+(B)  50 µs 
+(C)  100 µs 
+(D)  200 µs 
+ 
+Q.41
+ 
+ 
+ 
+ 
+The following arrangement consists of an ideal transformer and an attenuator which attenuates 
+by a factor of 0.8. An ac voltage
+1
+WX
+V
+= 100V is applied across WX to get an open circuit voltage 
+1
+YZ
+V
+ across YZ. Next, an ac voltage
+2
+YZ
+V
+= 100V is applied across YZ to get an open circuit 
+voltage
+2
+WX
+V
+across WX. Then, 
+1
+1
+/
+YZ
+WX
+V
+V
+, 
+2
+2
+/
+WX
+YZ
+V
+V
+   are respectively,  
+W
+X
+Y
+Z
+1:1.25
+(A) 125/100 and 80/100 
+(B) 100/100 and 80/100 
+(C) 100/100 and 100/100 
+(D) 80/100 and 80/100 
+ 
+Q.42
+Two magnetically uncoupled inductive coils have Q factors q1 and q2 at the chosen operating 
+frequency. Their respective resistances are R1 and R2. When connected in series, their effective 
+Q factor at the same operating frequency is 
+(A)  
+1
+1
+2
+2
+q R
+q R
++
+ 
+(B)  
+1
+1
+2
+2
+/
+/
+q
+R
+q
+R
++
+ 
+(C)  
+1
+1
+2
+2
+1
+2
+(
+) / ( 
+)
+q R
+q R
+R
+R
++
++
+ 
+(D)  
+1
+2
+2
+1
+q R
+q R
++
+ 
+ 
++
+‐
+15 V
+C
+T
+L
+
+=== PAGE 46 ===
+2013                                                                                                                                      ELECTRICAL ENGINEERING - EE                    
+ 
+EE-C 
+11/20
+Q.43
+The impulse response of a continuous time system is given by ( )
+(
+1)
+(
+3)
+h t
+t
+t
+δ
+δ
+=
+−
++
+−
+. The value 
+of the step response at  t = 2  is 
+(A)  0 
+(B)  1 
+(C)  2   
+(D)  3   
+ 
+Q.44
+The signal flow graph for a system is given below. The transfer function 
+)
+(
+)
+(
+s
+U
+s
+Y
+ for this system is  
+(A) 
+2
+6
+5
+1
+2
++
++
++
+s
+s
+s
+ 
+(B) 
+2
+6
+1
+2
++
++
++
+s
+s
+s
+ 
+(C) 
+2
+4
+1
+2
++
++
++
+s
+s
+s
+ 
+(D) 
+2
+6
+5
+1
+2
++
++
+s
+s
+ 
+ 
+Q.45
+In the circuit shown below the op-amps are ideal. Then Vout  in Volts is 
+ 
+(A) 4 
+(B) 6 
+(C)  8 
+(D)  10 
+ 
+
+=== PAGE 47 ===
+2013                                                                                                                                      ELECTRICAL ENGINEERING - EE                    
+ 
+EE-C 
+12/20
+Q.46
+The clock frequency applied to the digital circuit shown in the figure below is 1 kHz. If the initial 
+state of  the output Q of the flip-flop is ‘0’, then the frequency of the output waveform Q in kHz is 
+ 
+ 
+(A) 0.25  
+ 
+(B) 0.5  
+ 
+(C) 1 
+ 
+ 
+(D) 2  
+ 
+Q.47
+In the circuit shown below, Q1 has negligible collector-to-emitter saturation voltage and the diode 
+drops negligible voltage across it under forward bias. If Vcc is +5 V, X and Y are digital signals 
+with 0 V as logic 0 and Vcc as logic 1, then the Boolean expression for Z is 
+(A) 
+Y
+X
+ 
+(B) 
+Y
+X
+ 
+(C) 
+Y
+X
+ 
+(D) XY 
+Common Data Questions 
+Common Data for Questions 48 and 49:   
+ 
+In the figure shown below, the chopper feeds a resistive load from a battery source.  MOSFET Q is 
+switched at 250 kHz, with a duty ratio of 0.4. All elements of the circuit are assumed to be ideal. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Q.48
+The PEAK-TO-PEAK source current ripple in Amps is  
+ 
+(A)  0.96 
+(B)  0.144 
+(C)   0.192 
+(D)  0.288  
+ 
+Q.49
+The average source current in Amps in steady-state is 
+ 
+(A)  3/2  
+(B) 5/3  
+(C) 5/2  
+(D) 15/4  
+100 µH
+12 V
+470 µF
+20 Ω
+Q
+
+=== PAGE 48 ===
+2013                                                                                                                                      ELECTRICAL ENGINEERING - EE                    
+ 
+EE-C 
+13/20
+Common Data for Questions 50 and 51:   
+ 
+The state variable formulation of a system is given as 
+u
+x
+x
+x
+x
+
+
+
+
++
+
+
+
+
+
+
+
+
+−
+−
+=
+
+
+
+
+1
+1
+1
+0
+0
+2
+2
+1
+2
+1
+&
+&
+,     
+0
+)
+0
+(
+,0
+)
+0
+(
+2
+1
+=
+=
+x
+x
+ and  
+[
+]
+
+
+
+
+=
+2
+1
+0
+1
+x
+x
+y
+ 
+Q.50
+The response 
+)
+(t
+y
+ to a unit step input is 
+(A) 
+t
+e 2
+2
+1
+2
+1
+−
+−
+  
+(B) 
+t
+t
+e
+e
+−
+−
+−
+−
+2
+1
+2
+1
+1
+2
+ 
+(C) 
+t
+t
+e
+e
+−
+−
+−
+2
+ 
+(D) 
+t
+e−
+−
+1
+ 
+ 
+Q.51
+The system is 
+ 
+(A) controllable but not observable  
+(B) not controllable but observable 
+(C) both controllable and observable
+(D) both not controllable and not observable
+ 
+Linked Answer Questions 
+Statement for Linked Answer Questions 52 and 53:   
+ 
+The Voltage Source Inverter (VSI) shown in the figure below is switched to provide a 50 Hz, square-wave 
+ac output voltage (vo) across an R-L load. Reference polarity of vo and reference direction of the output 
+current io are indicated in the figure. It is given that 
+,
+3 Ω
+=
+R
+.
+mH
+55
+.9
+=
+L
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Q.52
+In the interval when 
+0
+0 <
+v
+ and 
+0
+0 >
+i
+the pair of devices which conducts the load current is 
+(A) Q1, Q2 
+(B) Q3, Q4 
+(C) D1, D2 
+(D) D3, D4 
+ 
+Q.53
+Appropriate transition i.e., Zero Voltage Switching (ZVS)/Zero Current Switching (ZCS) of the 
+IGBTs during turn-on/turn-off is 
+(A) ZVS during turn-off 
+(B) ZVS during turn-on 
+(C) ZCS during turn-off 
+(D) ZCS during turn-on 
+ 
+vo
+io
++‐
+Vdc
+Q1
+Q2
+Q3
+Q4
+D1
+D2
+D3
+D4
+R
+L
+
+=== PAGE 49 ===
+2013                                                                                                                                      ELECTRICAL ENGINEERING - EE                    
+ 
+EE-C 
+14/20
+Statement for Linked Answer Questions 54 and 55:   
+ 
+In the following network, the voltage magnitudes at all buses are equal to 1 p.u., the voltage phase angles 
+are very small, and the line resistances are negligible. All the line reactances are equal to j1 Ω. 
+ 
+ 
+Q.54
+The voltage phase angles in rad at buses 2 and 3 are 
+(A) 
+2
+3
+0.1,
+0.2
+θ
+θ
+= −
+= −
+ 
+(B) 
+2
+3
+0,
+0.1
+θ
+θ
+=
+= −
+ 
+(C) 
+2
+3
+0.1,
+0.1
+θ
+θ
+=
+=
+ 
+(D) 
+2
+3
+0.1,
+0.2
+θ
+θ
+=
+=
+ 
+ 
+Q.55
+If the base impedance and the line-to-line base voltage are 100 Ω and 100 kV, respectively, then the 
+real power in MW delivered by the generator connected at the slack bus is 
+(A) −10  
+(B) 0  
+(C) 10  
+(D) 20  
+ 
+P2=0.1 pu
+P3=0.2 pu
+Bus 1(slack)
+Bus 2
+Bus 3
+j1 Ω
+j1 Ω
+j1 Ω
+
+=== PAGE 50 ===
+2013                                                                                                                                      ELECTRICAL ENGINEERING - EE                    
+ 
+EE-C 
+15/20
+General Aptitude (GA) Questions 
+Q.56 to Q.60 carry one mark each. 
+Q.56
+Statement: You can always give me a ring whenever you need. 
+Which one of the following is the best inference from the above statement? 
+(A) Because I have a nice caller tune. 
+(B) Because I have a better telephone facility. 
+(C) Because a friend in need is a friend indeed. 
+(D) Because you need not pay towards the telephone bills when you give me a ring. 
+ 
+Q.57
+Complete the sentence: 
+Dare _______________ mistakes.
+(A) commit 
+(B) to commit 
+(C) committed  
+(D) committing  
+ 
+Q.58
+Choose the grammatically CORRECT sentence: 
+(A) Two and two add four. 
+(B) Two and two become four. 
+(C) Two and two are four. 
+(D) Two and two make four.
+ 
+Q.59
+They were requested not to quarrel with others. 
+Which one of the following options is the closest in meaning to the word quarrel? 
+(A) make out 
+(B) call out 
+(C) dig out  
+(D) fall out  
+ 
+Q.60
+In the summer of 2012, in New Delhi, the mean temperature of Monday to Wednesday was 41°C 
+and of Tuesday to Thursday was 43°C. If the temperature on Thursday was 15% higher than that of 
+Monday, then the temperature in °C on Thursday was 
+(A) 40 
+(B) 43 
+(C) 46 
+(D) 49 
+Q.61 to Q.65 carry two marks each. 
+Q.61
+Find the sum to n terms of the series 10+84+ 734 + ..... 
+(A) (
+)
+1
+10
+1
+9
+9
++
++
+n
+ 
+(B) (
+)
+1
+8
+1
+9
+9
++
+−
+n
+ 
+(C) (
+)
+n
+n
++
+−
+8
+1
+9
+9
+ 
+(D) (
+)
+2
+8
+1
+9
+9
+n
+n
++
+−
+ 
+ 
+Q.62
+The set of values of p for which the roots of the equation 3x2+2x+p(p–1) = 0 are of opposite sign is 
+(A) (–∞, 0)
+(B) (0, 1)
+(C) (1, ∞)  
+(D) (0, ∞)  
+ 
+
+=== PAGE 51 ===
+2013                                                                                                                                      ELECTRICAL ENGINEERING - EE                    
+ 
+EE-C 
+16/20
+Q.63
+A car travels 8 km in the first quarter of an hour, 6 km in the second quarter and 16 km in the third 
+quarter. The average speed of the car in km per hour over the entire journey is  
+(A) 30  
+(B) 36  
+(C) 40  
+(D) 24  
+ 
+Q.64
+What is the chance that a leap year, selected at random, will contain 53 Saturdays? 
+(A) 2/7 
+(B) 3/7 
+(C) 1/7  
+(D) 5/7  
+ 
+Q.65
+Statement: There were different streams of freedom movements in colonial India carried out by the 
+moderates, liberals, radicals, socialists, and so on. 
+Which one of the following is the best inference from the above statement? 
+(A) The emergence of nationalism in colonial India led to our Independence.
+(B) Nationalism in India emerged in the context of colonialism. 
+(C) Nationalism in India is homogeneous. 
+(D) Nationalism in India is heterogeneous. 
+ 
+ 
+ 
+END OF THE QUESTION PAPER 
+
+=== PAGE 52 ===
+SESSION
+-4
+=== PAGE 53 ===
+2013                                                                                                                           Question Booklet Code                                               
+ 
+EE-D 
+ 
+1/20
+EE : ELECTRICAL ENGINEERING 
+ 
+Duration: Three Hours 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+               Maximum Marks: 100 
+Read the following instructions carefully. 
+ 
+1. Do not open the seal of the Question Booklet until you are asked to do so by the invigilator. 
+2. Take out the Optical Response Sheet (ORS) from this Question Booklet without breaking the seal 
+and read the instructions printed on the ORS carefully. If you find that either: 
+a. 
+The Question Booklet Code printed at the right hand top corner of this page does not match with 
+the Question Booklet Code at the right hand top corner of the ORS or 
+b. 
+The Question Paper Code preceding the Registration number on the ORS is not EE, 
+            then exchange the booklet immediately with a new sealed Question Booklet.  
+3. On the right half hand side of the ORS, using ONLY a black ink ballpoint pen, (i) darken the 
+appropriate bubble under each digit of your registration number and (ii) write your registration number, 
+your name and name of the examination centre and put your signature at the specified location.  
+4. This Question Booklet contains 20 pages including blank pages for rough work. After you are 
+permitted to open the seal, check all pages and report discrepancies, if any, to the invigilator. 
+5. There are a total of 65 questions carrying 100 marks. All these questions are of objective type. Each 
+question has only one correct answer. Questions must be answered on the left hand side of the ORS 
+by darkening the appropriate bubble (marked A, B, C, D) using ONLY a black ink ballpoint pen 
+against the question number. For each question darken the bubble of the correct answer. More 
+than one answer bubbled against a question will be treated as an incorrect response. 
+6. Since bubbles darkened by the black ink ballpoint pen cannot be erased, candidates should darken the 
+bubbles in the ORS very carefully. 
+7. Questions Q.1 – Q.25 carry 1 mark each. Questions Q.26 – Q.55 carry 2 marks each. The 2 marks 
+questions include two pairs of common data questions and two pairs of linked answer questions. The 
+answer to the second question of the linked answer questions depends on the answer to the first 
+question of the pair. If the first question in the linked pair is wrongly answered or is not attempted, 
+then the answer to the second question in the pair will not be evaluated. 
+8. Questions Q.56 – Q.65 belong to General Aptitude (GA) section and carry a total of 15 marks. 
+Questions Q.56 – Q.60 carry 1 mark each, and questions Q.61 – Q.65 carry 2 marks each. 
+9. Questions not attempted will result in zero mark and wrong answers will result in NEGATIVE 
+marks.  For all 1 mark questions, ⅓ mark will be deducted for each wrong answer. For all 2 marks 
+questions, ⅔ mark will be deducted for each wrong answer.  However, in the case of the linked 
+answer question pair, there will be negative marks only for wrong answer to the first question and no 
+negative marks for wrong answer to the second question.  
+10. Calculator is allowed whereas charts, graph sheets or tables are NOT allowed in the examination hall. 
+11. Rough work can be done on the Question Booklet itself. Blank pages are provided at the end of the 
+Question Booklet for rough work. 
+12. Before the start of the examination, write your name and registration number in the space provided 
+below using a black ink ballpoint pen. 
+Name 
+ 
+ 
+Registration Number 
+EE 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+D
+
+=== PAGE 54 ===
+2013                                                                                                                                      ELECTRICAL ENGINEERING - EE                    
+ 
+EE-D 
+2/20
+Q.1 to Q.25 carry one mark each. 
+Q.1
+Given a vector field 
+2
+2
+,
+y x
+yz
+x
+=
+−
+−
+x
+y
+z
+F
+a
+a
+a
+the line integral 
+d
+⋅
+∫F
+l evaluated along a segment 
+on the x-axis from 
+1
+x =
+ to 
+2
+x =
+ is 
+ 
+(A)  –2.33
+(B) 0
+(C) 2.33
+(D) 7
+ 
+Q.2
+The equation 
+
+
+
+
+=
+
+
+
+
+
+
+
+
+−
+−
+0
+0
+1
+1
+2
+2
+2
+1
+x
+x
+ has 
+(A) no solution 
+(B) only one solution 
+
+
+
+
+=
+
+
+
+
+0
+0
+2
+1
+x
+x
+ 
+(C) non-zero unique solution 
+(D) multiple solutions
+ 
+Q.3
+Square roots of i−, where 
+1
+i =
+−, are 
+(A) i, –i
+(B) 
+3
+3
+cos(
+)
+sin(
+), cos(
+)
+sin(
+)
+4
+4
+4
+4
+i
+i
+π
+π
+π
+π
+−
++
+−
++
+ 
+(C) 
+3
+3
+cos(
+)
+sin(
+), cos(
+)
+sin(
+)
+4
+4
+4
+4
+i
+i
+π
+π
+π
+π
++
++
+ 
+(D) 
+3
+3
+3
+3
+cos(
+)
+sin(
+), cos(
+)
+sin(
+)
+4
+4
+4
+4
+i
+i
+π
+π
+π
+π
++
+−
+−
++
+ 
+ 
+Q.4
+Three moving iron type voltmeters are connected as shown below. Voltmeter readings are 
+1
+2
+,
+and
+V V
+V , as indicated. The correct relation among the voltmeter readings is      
+ 
+(A) 
+1
+2
+2
+2
+V
+V
+V =
++
+ 
+(B) 
+1
+2
+V
+V
+V
+=
++
+ 
+(C)  
+1
+2
+V
+VV
+=
+ 
+(D)  
+2
+1
+V
+V
+V
+=
+−
+ 
+ 
+Q.5
+Leakage flux in an induction motor is 
+(A) flux that leaks through the machine 
+(B) flux that links both stator and rotor windings
+(C) flux that links none of the windings 
+(D) flux that links the stator winding or the rotor winding but not both 
+ 
+Q.6
+The angle δ in the swing equation of a synchronous generator is the 
+(A) angle between stator voltage and current. 
+(B) angular displacement of the rotor with respect to the stator. 
+(C) angular displacement of the stator mmf with respect to a synchronously rotating axis.  
+(D) angular displacement of an axis fixed to the rotor with respect to a synchronously rotating axis. 
+
+=== PAGE 55 ===
+2013                                                                                                                                      ELECTRICAL ENGINEERING - EE                    
+ 
+EE-D 
+3/20
+ 
+Q.7
+Consider a delta connection of resistors and its equivalent star connection as shown below. If all 
+elements of the delta connection are scaled by a factor k, k > 0, the elements  of the corresponding 
+star equivalent will be scaled by a factor of 
+RB
+RC
+Rb
+Ra
+Rc
+RA
+(A) k2 
+(B) k 
+(C)  1/k 
+(D)  
+k 
+ 
+Q.8
+A band-limited signal with a maximum frequency of 5 kHz is to be sampled. According to the 
+sampling theorem, the sampling frequency in kHz which is not valid is
+(A) 5  
+(B) 12  
+(C) 15  
+(D)  20  
+ 
+Q.9
+For a periodic signal 
+)
+4
+/
+500
+(
+6
+300
+10
+100
+30
+)
+(
+π
++
++
++
+=
+t
+sin
+t
+cos
+t
+sin
+t
+v
+, the fundamental 
+frequency in rad/s is 
+(A) 100
+(B) 300
+(C) 500 
+(D) 1500 
+ 
+Q.10
+A bulb in a staircase has two switches, one switch being at the ground floor and the other one at the 
+first floor. The bulb can be turned ON and also can be turned OFF by any one of the switches 
+irrespective of the state of the other switch. The logic of switching of the bulb resembles 
+(A) an AND gate 
+(B) an OR gate 
+(C) an XOR gate   
+(D) a NAND gate   
+ 
+Q.11
+The Bode plot of a transfer function 
+)
+(s
+G
+ is shown in the figure below.  
+ 
+Gain (dB)
+ 
+The gain 
+)
+)
+(
+log
+20
+(
+s
+G
+ is 32 dB and –8 dB at 1 rad/s and 10 rad/s respectively. The phase is 
+negative for all ω. Then 
+)
+(s
+G
+ is  
+(A) 
+s
+8.
+39
+ 
+(B) 
+2
+8.
+39
+s
+ 
+(C)  s
+32 
+ 
+(D)  
+2
+32
+s
+ 
+ 
+
+=== PAGE 56 ===
+2013                                                                                                                                      ELECTRICAL ENGINEERING - EE                    
+ 
+EE-D 
+4/20
+Q.12
+In the feedback network shown below, if the feedback factor k is increased, then the  
+ 
+A0
+k
+vin
+vout
+v1+
++
++
++
++
+vf = kvout
+–
+–
+–
+–
+–
+ 
+(A) input impedance increases and output impedance decreases. 
+(B) input impedance increases and output impedance also increases. 
+(C) input impedance decreases and output impedance also decreases. 
+(D) input impedance decreases and output impedance increases. 
+ 
+Q.13
+The input impedance of the permanent magnet moving coil (PMMC) voltmeter is infinite. 
+Assuming that the diode shown in the figure below is ideal, the reading of the voltmeter in Volts is 
+(A) 4.46  
+(B)  3.15  
+(C)  2.23   
+(D)  0  
+ 
+Q.14
+The curl of the gradient of the scalar field defined by 
+2
+2
+2
+2
+3
+4
+V
+x y
+y z
+z x
+=
++
++
+ is 
+(A) 4
+6
+8
+xy
+yz
+zx
++
++
+x
+y
+z
+a
+a
+a 
+(B) 4
+6
+8
++
++
+x
+y
+z
+a
+a
+a 
+(C) (
+)
+(
+)
+(
+)
+2
+2
+2
+4
+4
+2
+6
+3
+8
+xy
+z
+x
+yz
+y
+zx
++
++
++
++
++
+x
+y
+z
+a
+a
+a 
+(D) 0 
+ 
+Q.15
+A continuous random variable X has a probability density function 
+,
+)
+(
+x
+e
+x
+f
+−
+=
+∞
+<
+< x
+0
+. Then 
+}
+1
+{
+>
+X
+P
+ is 
+(A) 0.368 
+(B)  0.5 
+(C)  0.632 
+(D)  1.0 
+ 
+Q.16
+The flux density at a point in space is given by 
+4
+2
+8
+x
+ky
+=
++
++
+x
+y
+z
+B
+a
+a
+a Wb/m2. The value of 
+constant k must be equal to 
+(A) –2
+(B) –0.5
+(C)  +0.5
+(D)  +2
+
+=== PAGE 57 ===
+2013                                                                                                                                      ELECTRICAL ENGINEERING - EE                    
+ 
+EE-D 
+5/20
+Q.17
+A single-phase transformer has no-load loss of 64 W, as obtained from an open-circuit test. When a 
+short-circuit test is performed on it with 90% of the rated currents flowing in its both LV and HV 
+windings, the measured loss is 81 W. The transformer has maximum efficiency when operated at 
+(A)  50.0% of the rated current.
+(B)  64.0% of the rated current. 
+(C)  80.0% of the rated current. 
+(D)  88.8% of the rated current. 
+ 
+ 
+Q.18
+A single-phase load is supplied by a single-phase voltage source. If the current flowing from the 
+load to the source is 
+0
+10
+150
+∠−
+A and if the voltage at the load terminals is 
+0
+100 60
+∠
+V, then the 
+(A)  load absorbs real power and delivers reactive power. 
+(B)  load absorbs real power and absorbs reactive power. 
+(C)  load delivers real power and delivers reactive power. 
+(D)  load delivers real power and absorbs reactive power. 
+ 
+ 
+Q.19
+A source 
+( )
+cos100
+sv t
+V
+t
+π
+=
+ has an internal impedance of (4 + j3) Ω. If a purely resistive load  
+connected to this source has to extract the maximum power out of the source, its value in Ω should 
+be 
+(A) 3
+(B) 4
+(C)  5
+(D) 7
+ 
+ 
+Q.20
+Two systems with impulse responses 
+1( )
+h t and 
+2( )
+h t  are connected in cascade. Then the overall 
+impulse response of the cascaded system is given by 
+(A) product of 
+1( )
+h t and 
+2( )
+h t 
+(B) sum of  
+1( )
+h t and 
+2( )
+h t 
+(C) convolution of  
+1( )
+h t and 
+2( )
+h t 
+(D) subtraction of 
+2( )
+h t from 
+1( )
+h t 
+ 
+ 
+Q.21
+Which one of the following statements is NOT TRUE for a continuous time causal and stable 
+LTI system?
+(A) All the poles of the system must lie on the left side of the  jω axis. 
+(B) Zeros of the system can lie anywhere  in the  s-plane. 
+(C) All the poles must lie within 
+1.
+s =
+ 
+(D) All the roots of the characteristic equation must be located on the left side of the jω axis. 
+ 
+ 
+Q.22
+The impulse response of a system is 
+)
+(
+)
+(
+t
+u
+t
+t
+h
+=
+. For an input 
+,)1
+( −
+t
+u
+ the output is 
+(A) 
+)
+(
+2
+2
+t
+u
+t
+ 
+(B) 
+)1
+(
+2
+)1
+(
+−
+−
+t
+u
+t
+t
+  
+(C)  
+)1
+(
+2
+2)1
+(
+−
+−
+t
+u
+t
+ 
+(D)  
+)1
+(
+2
+1
+2
+−
+−
+t
+u
+t
+ 
+ 
+
+=== PAGE 58 ===
+2013                                                                                                                                      ELECTRICAL ENGINEERING - EE                    
+ 
+EE-D 
+6/20
+Q.23
+Assuming zero initial condition, the response 
+)
+(t
+y
+ of the system given below to a unit step input 
+)
+(t
+u
+ is 
+ 
+(A) ( )
+u t 
+(B)  
+( )
+t u t 
+(C)  
+)
+(
+2
+2
+t
+u
+t
+ 
+(D) 
+( )
+t
+e
+u t
+−
+ 
+ 
+ 
+Q.24
+The transfer function 
+)
+(
+)
+(
+1
+2
+s
+V
+s
+V
+ of the circuit shown below is 
+(A) 
+1
+1
+5.0
++
++
+s
+s
+ 
+(B) 
+2
+6
+3
++
++
+s
+s
+ 
+(C) 
+1
+2
++
++
+s
+s
+ 
+(D) 
+2
+1
++
++
+s
+s
+ 
+ 
+ 
+Q.25
+In the circuit shown below what is the output voltage (Vout) in Volts if a silicon transistor Q and an 
+ideal op-amp are used? 
+ 
+ 
+ 
+(A) 
+15  
+(B) 
+0.7  
+(C)  0.7   
+(D)  15  
+ 
+ 
+
+=== PAGE 59 ===
+2013                                                                                                                                      ELECTRICAL ENGINEERING - EE                    
+ 
+EE-D 
+7/20
+Q.26 to Q.55 carry two marks each. 
+ 
+Q.26
+When the Newton-Raphson method is applied to solve the equation
+( )
+3
+2
+1
+0,
+f x
+x
+x
+=
++
+−=
+ the 
+solution at the end of the first iteration with the initial guess value as 
+0
+1.2
+x =
+ is 
+(A)  –0.82 
+(B)  0.49 
+(C)  0.705  
+(D)  1.69 
+ 
+Q.27
+A function 
+x
+x
+y
+10
+5
+2 +
+=
+ is defined over an open interval
+.)
+2
+,1(
+=
+x
+ At least at one point in this 
+interval, dx
+dy  is exactly 
+(A)  20 
+(B)  25 
+(C)  30 
+(D)  35 
+ 
+Q.28
+A 4-pole induction motor, supplied by a slightly unbalanced three-phase 50 Hz source, is rotating at 
+1440 rpm. The electrical frequency in Hz of the induced negative sequence current in the rotor is 
+(A) 100  
+(B) 98  
+(C) 52  
+(D) 48  
+ 
+Q.29
+Thyristor T in the figure below is initially off and is triggered with a single pulse of width 10 µs. It 
+is given that 
+(
+)
+H
+100 µ
+π
+=
+L
+ and 
+(
+)
+.
+F
+100 µ
+π
+=
+C
+ Assuming latching and holding currents of the 
+thyristor are both zero and the initial charge on C is zero, T conducts for  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+(A)  10 µs 
+(B)  50 µs 
+(C)  100 µs 
+(D)  200 µs 
+ 
+Q.30
+ 
+ 
+ 
+ 
+The following arrangement consists of an ideal transformer and an attenuator which attenuates 
+by a factor of 0.8. An ac voltage
+1
+WX
+V
+= 100V is applied across WX to get an open circuit voltage 
+1
+YZ
+V
+ across YZ. Next, an ac voltage
+2
+YZ
+V
+= 100V is applied across YZ to get an open circuit 
+voltage
+2
+WX
+V
+across WX. Then, 
+1
+1
+/
+YZ
+WX
+V
+V
+, 
+2
+2
+/
+WX
+YZ
+V
+V
+   are respectively,  
+W
+X
+Y
+Z
+1:1.25
+(A) 125/100 and 80/100 
+(B) 100/100 and 80/100 
+(C) 100/100 and 100/100 
+(D) 80/100 and 80/100 
+ 
+ 
+Q.31
+Two magnetically uncoupled inductive coils have Q factors q1 and q2 at the chosen operating 
+frequency. Their respective resistances are R1 and R2. When connected in series, their effective 
+Q factor at the same operating frequency is 
+(A)  
+1
+1
+2
+2
+q R
+q R
++
+ 
+(B)  
+1
+1
+2
+2
+/
+/
+q
+R
+q
+R
++
+ 
+(C)  
+1
+1
+2
+2
+1
+2
+(
+) / ( 
+)
+q R
+q R
+R
+R
++
++
+ 
+(D)  
+1
+2
+2
+1
+q R
+q R
++
+ 
++
+-
+15 V
+C
+T
+L
+
+=== PAGE 60 ===
+2013                                                                                                                                      ELECTRICAL ENGINEERING - EE                    
+ 
+EE-D 
+8/20
+Q.32
+The impulse response of a continuous time system is given by ( )
+(
+1)
+(
+3)
+h t
+t
+t
+δ
+δ
+=
+−
++
+−
+. The value 
+of the step response at  t = 2  is 
+(A)  0 
+(B)  1 
+(C)  2   
+(D)  3   
+ 
+Q.33
+The signal flow graph for a system is given below. The transfer function 
+)
+(
+)
+(
+s
+U
+s
+Y
+ for this system is  
+(A) 
+2
+6
+5
+1
+2
++
++
++
+s
+s
+s
+ 
+(B) 
+2
+6
+1
+2
++
++
++
+s
+s
+s
+ 
+(C) 
+2
+4
+1
+2
++
++
++
+s
+s
+s
+ 
+(D) 
+2
+6
+5
+1
+2
++
++
+s
+s
+ 
+ 
+Q.34
+In the circuit shown below the op-amps are ideal. Then Vout  in Volts is 
+ 
+(A) 4 
+(B) 6 
+(C)  8 
+(D)  10 
+
+=== PAGE 61 ===
+2013                                                                                                                                      ELECTRICAL ENGINEERING - EE                    
+ 
+EE-D 
+9/20
+Q.35
+In the circuit shown below, Q1 has negligible collector-to-emitter saturation voltage and the diode 
+drops negligible voltage across it under forward bias. If Vcc is +5 V, X and Y are digital signals 
+with 0 V as logic 0 and Vcc as logic 1, then the Boolean expression for Z is 
+(A) 
+Y
+X
+ 
+(B) 
+Y
+X
+ 
+(C) 
+Y
+X
+ 
+(D) XY 
+ 
+Q.36
+The clock frequency applied to the digital circuit shown in the figure below is 1 kHz. If the initial 
+state of  the output Q of the flip-flop is ‘0’, then the frequency of the output waveform Q in kHz is 
+ 
+ 
+(A) 0.25  
+ 
+(B) 0.5  
+ 
+(C) 1 
+ 
+ 
+(D) 2  
+ 
+Q.37
+2
+2
+4
+4
+z
+dz
+z
+−
++
+∫
+ evaluated anticlockwise around the circle 
+2
+z
+i
+−
+=
+, where
+1
+i =
+−, is 
+(A) 4π
+−
+ 
+(B)  0 
+(C)  2 π
++
+ 
+(D)  2
+2i
++
+ 
+ 
+Q.38
+A matrix has eigenvalues –1 and –2. The corresponding eigenvectors are 
+
+
+
+
+−1
+1
+ and 
+
+
+
+
+−2
+1
+  
+respectively. The matrix is
+(A) 
+
+
+
+
+−
+−
+2
+1
+1
+1
+ 
+(B) 
+
+
+
+
+−
+−
+4
+2
+2
+1
+ 
+(C)  
+
+
+
+
+−
+−
+2
+0
+0
+1
+ 
+(D)  
+
+
+
+
+−
+−
+3
+2
+1
+0
+ 
+ 
+Q.39
+A dielectric slab with 500 mm × 500 mm cross-section is 0.4 m long. The slab is subjected to a uniform 
+electric field of 
+6
+8
+=
++
+x
+y
+E
+a
+a kV/mm. The relative permittivity of the dielectric material is equal to 
+2. The value of constant 
+12
+0 is 8.85 10
+ε
+−
+×
+F/m. The energy stored in the dielectric in Joules is  
+(A) 8.85 × 10–11  
+(B) 8.85 × 10–5  
+(C)  88.5  
+(D)  885 
+ 
+
+=== PAGE 62 ===
+2013                                                                                                                                      ELECTRICAL ENGINEERING - EE                    
+ 
+EE-D 
+10/20
+Q.40
+For a power system network with n nodes, Z33 of its bus impedance matrix is j0.5 per unit. The 
+voltage at node 3 is 1.3 ∠–10°  per unit.  If a capacitor having reactance of –j3.5 per unit is now 
+added to the network between node 3 and the reference node, the current drawn by the capacitor per 
+unit is   
+(A)  0.325 ∠–100° 
+(B)   0.325 ∠80°   
+(C)  0.371 ∠–100° 
+(D)  0.433 ∠80° 
+ 
+Q.41
+The separately excited dc motor in the figure below has a rated armature current of 20 A and a rated 
+armature voltage of 150 V. An ideal chopper switching at 5 kHz is used to control the armature 
+voltage.  If  La= 0.1 mH,   Ra= 1 Ω, neglecting armature reaction, the duty ratio of the chopper to 
+obtain 50% of the rated torque at the rated speed and the rated field current is 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+(A)  0.4 
+(B)  0.5 
+(C)  0.6 
+(D)  0.7 
+ 
+Q.42
+A voltage 
+t
+ω
+sin
+1000
+ Volts is applied across YZ. Assuming ideal diodes, the voltage measured 
+across WX in Volts is  
+1kΩ
+_
++ 1kΩ
+W
+X
+Z
+Y
+(A) 
+t
+ω
+sin
+ 
+(B) 
+2
+/)
+sin
+(sin
+t
+t
+ω
+ω +
+ 
+(C) 
+2
+/)
+sin
+(sin
+t
+t
+ω
+ω −
+ 
+(D) 0 for all t 
+ 
+Q.43
+Three capacitors C1, C2, and C3, whose values are 10µF, 5µF, and 2µF respectively, have 
+breakdown voltages of 10V, 5V, and 2V respectively. For the interconnection shown, the maximum 
+safe voltage in Volts that can be applied across the combination and the corresponding total charge 
+in µC stored in the effective capacitance across the terminals are respectively 
+C3
+C1
+C2
+(A) 2.8 and 36 
+(B) 7 and 119 
+(C) 2.8 and 32 
+(D) 7 and 80 
+ 
+La ,Ra
+200 V
+
+=== PAGE 63 ===
+2013                                                                                                                                      ELECTRICAL ENGINEERING - EE                    
+ 
+EE-D 
+11/20
+Q.44
+In the circuit shown below, if the source voltage VS = 100∠53.13° V then the Thevenin’s equivalent 
+voltage in Volts as seen by the load resistance RL is 
+ 
+Ω
+VS
+j4 Ω
+j6 Ω
+5Ω
+5Ω
+5Ω
+5Ω
+3Ω
+3Ω
+3Ω
+3Ω
+RL=10 
+10VL1
+j40I2
+I2
+I1
+VL1
+(A) 100∠90°  
+(B) 800∠0°  
+(C) 800∠90°    
+(D) 100∠60°   
+ 
+Q.45
+The open-loop transfer function of a dc motor is given as 
+s
+s
+V
+s
+a
+10
+1
+10
+)
+(
+)
+(
++
+=
+ω
+. When connected in 
+feedback as shown below, the approximate value of 
+a
+K that will reduce the time constant of the 
+closed loop system by one hundred times as compared to that of the  open-loop system is  
+ 
+Ka
+10
+1+10s
+Va(s)
+ω(s)
+R(s) +_
+(A) 1 
+(B) 5 
+(C) 10 
+(D) 100 
+ 
+Q.46
+In the circuit shown below, the knee current of the ideal Zener diode is 10 mA. To maintain 5 V 
+across RL, the minimum value of RL in Ω and the minimum power rating of the Zener diode in mW 
+respectively are 
+(A) 125 and 125  
+(B) 125 and 250 
+(C) 250 and 125 
+(D) 250 and 250 
+ 
+
+=== PAGE 64 ===
+2013                                                                                                                                      ELECTRICAL ENGINEERING - EE                    
+ 
+EE-D 
+12/20
+Q.47
+A strain gauge forms one arm of the bridge shown in the figure below and has a nominal resistance 
+without any load as Rs = 300 Ω. Other bridge resistances are R1 = R2 = R3 = 300 Ω. The maximum 
+permissible current through the strain gauge is 20 mA. During certain measurement when the 
+bridge is excited by maximum permissible voltage and the strain gauge resistance is increased by 
+1% over the nominal value, the output voltage V0 in mV is 
+ 
+ 
+Vi
+R1
+R2
+R3
+Rs
+V0
++
+-
++
+-
+ 
+(A) 56.02  
+(B) 40.83  
+(C)  29.85  
+(D)  10.02  
+ 
+Common Data Questions 
+Common Data for Questions 48 and 49:   
+The state variable formulation of a system is given as 
+u
+x
+x
+x
+x
+
+
+
+
++
+
+
+
+
+
+
+
+
+−
+−
+=
+
+
+
+
+1
+1
+1
+0
+0
+2
+2
+1
+2
+1
+&
+&
+,     
+0
+)
+0
+(
+,0
+)
+0
+(
+2
+1
+=
+=
+x
+x
+ and  
+[
+]
+
+
+
+
+=
+2
+1
+0
+1
+x
+x
+y
+ 
+ 
+Q.48
+The response 
+)
+(t
+y
+ to a unit step input is 
+(A) 
+t
+e 2
+2
+1
+2
+1
+−
+−
+  
+(B) 
+t
+t
+e
+e
+−
+−
+−
+−
+2
+1
+2
+1
+1
+2
+ 
+ 
+(C) 
+t
+t
+e
+e
+−
+−
+−
+2
+ 
+(D) 
+t
+e−
+−
+1
+ 
+ 
+Q.49
+The system is 
+ 
+(A) controllable but not observable  
+(B) not controllable but observable 
+(C) both controllable and observable 
+(D) both not controllable and not observable
+ 
+
+=== PAGE 65 ===
+2013                                                                                                                                      ELECTRICAL ENGINEERING - EE                    
+ 
+EE-D 
+13/20
+Common Data for Questions 50 and 51:   
+ 
+In the figure shown below, the chopper feeds a resistive load from a battery source.  MOSFET Q is 
+switched at 250 kHz, with a duty ratio of 0.4. All elements of the circuit are assumed to be ideal. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Q.50
+The PEAK-TO-PEAK source current ripple in Amps is  
+ 
+(A)  0.96 
+(B)  0.144 
+(C)   0.192 
+(D)  0.288  
+ 
+Q.51
+The average source current in Amps in steady-state is 
+ 
+(A)  3/2
+(B) 5/3
+(C) 5/2
+(D) 15/4 
+Linked Answer Questions 
+Statement for Linked Answer Questions 52 and 53:   
+ 
+In the following network, the voltage magnitudes at all buses are equal to 1 p.u., the voltage phase angles 
+are very small, and the line resistances are negligible. All the line reactances are equal to j1 Ω. 
+ 
+ 
+Q.52
+The voltage phase angles in rad at buses 2 and 3 are 
+(A) 
+2
+3
+0.1,
+0.2
+θ
+θ
+= −
+= −
+ 
+(B) 
+2
+3
+0,
+0.1
+θ
+θ
+=
+= −
+ 
+(C) 
+2
+3
+0.1,
+0.1
+θ
+θ
+=
+=
+ 
+(D) 
+2
+3
+0.1,
+0.2
+θ
+θ
+=
+=
+ 
+ 
+Q.53
+If the base impedance and the line-to-line base voltage are 100 Ω and 100 kV, respectively, then the 
+real power in MW delivered by the generator connected at the slack bus is 
+(A) −10  
+(B) 0  
+(C) 10  
+(D) 20  
+ 
+P2=0.1 pu
+P3=0.2 pu
+Bus 1(slack)
+Bus 2
+Bus 3
+j1 Ω
+j1 Ω
+j1 Ω
+100 µH
+12 V
+470 µF
+20 Ω
+Q
+
+=== PAGE 66 ===
+2013                                                                                                                                      ELECTRICAL ENGINEERING - EE                    
+ 
+EE-D 
+14/20
+Statement for Linked Answer Questions 54 and 55:   
+ 
+The Voltage Source Inverter (VSI) shown in the figure below is switched to provide a 50 Hz, square-wave 
+ac output voltage (vo) across an R-L load. Reference polarity of vo and reference direction of the output 
+current io are indicated in the figure. It is given that 
+,
+3 Ω
+=
+R
+.
+mH
+55
+.9
+=
+L
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Q.54
+In the interval when 
+0
+0 <
+v
+ and 
+0
+0 >
+i
+the pair of devices which conducts the load current is 
+(A) Q1, Q2 
+(B) Q3, Q4 
+(C) D1, D2 
+(D) D3, D4 
+ 
+Q.55
+Appropriate transition i.e., Zero Voltage Switching (ZVS)/Zero Current Switching (ZCS) of the 
+IGBTs during turn-on/turn-off is 
+(A) ZVS during turn-off 
+(B) ZVS during turn-on 
+(C) ZCS during turn-off 
+(D) ZCS during turn-on 
+ 
+vo
+io
++-
+Vdc
+Q1
+Q2
+Q3
+Q4
+D1
+D2
+D3
+D4
+R
+L
+
+=== PAGE 67 ===
+2013                                                                                                                                      ELECTRICAL ENGINEERING - EE                    
+ 
+EE-D 
+15/20
+General Aptitude (GA) Questions 
+Q.56 to Q.60 carry one mark each. 
+Q.56
+Choose the grammatically CORRECT sentence: 
+(A) Two and two add four. 
+(B) Two and two become four.
+(C) Two and two are four. 
+(D) Two and two make four. 
+ 
+Q.57
+Statement: You can always give me a ring whenever you need. 
+Which one of the following is the best inference from the above statement?
+(A) Because I have a nice caller tune. 
+(B) Because I have a better telephone facility. 
+(C) Because a friend in need is a friend indeed. 
+(D) Because you need not pay towards the telephone bills when you give me a ring.
+ 
+Q.58
+In the summer of 2012, in New Delhi, the mean temperature of Monday to Wednesday was 41°C 
+and of Tuesday to Thursday was 43°C. If the temperature on Thursday was 15% higher than that of 
+Monday, then the temperature in °C on Thursday was 
+(A) 40 
+(B) 43 
+(C) 46 
+(D) 49 
+  
+Q.59
+Complete the sentence: 
+Dare _______________ mistakes. 
+(A) commit
+(B) to commit
+(C) committed 
+(D) committing 
+ 
+Q.60
+They were requested not to quarrel with others. 
+Which one of the following options is the closest in meaning to the word quarrel? 
+(A) make out 
+(B) call out 
+(C) dig out  
+(D) fall out  
+ 
+ 
+Q.61 to Q.65 carry two marks each. 
+ 
+Q.61
+A car travels 8 km in the first quarter of an hour, 6 km in the second quarter and 16 km in the third 
+quarter. The average speed of the car in km per hour over the entire journey is  
+(A) 30 
+(B) 36 
+(C) 40 
+(D) 24 
+ 
+Q.62
+Find the sum to n terms of the series 10+84+ 734 + ..... 
+(A) (
+)
+1
+10
+1
+9
+9
++
++
+n
+ 
+(B) (
+)
+1
+8
+1
+9
+9
++
+−
+n
+ 
+(C) (
+)
+n
+n
++
+−
+8
+1
+9
+9
+ 
+(D) (
+)
+2
+8
+1
+9
+9
+n
+n
++
+−
+ 
+
+=== PAGE 68 ===
+2013                                                                                                                                      ELECTRICAL ENGINEERING - EE                    
+ 
+EE-D 
+16/20
+ 
+Q.63
+Statement: There were different streams of freedom movements in colonial India carried out by the 
+moderates, liberals, radicals, socialists, and so on. 
+Which one of the following is the best inference from the above statement? 
+(A) The emergence of nationalism in colonial India led to our Independence. 
+(B) Nationalism in India emerged in the context of colonialism.
+(C) Nationalism in India is homogeneous. 
+(D) Nationalism in India is heterogeneous. 
+ 
+Q.64
+The set of values of p for which the roots of the equation 3x2+2x+p(p–1) = 0 are of opposite sign is 
+(A) (–∞, 0) 
+(B) (0, 1) 
+(C) (1, ∞)   
+(D) (0, ∞)   
+ 
+Q.65
+What is the chance that a leap year, selected at random, will contain 53 Saturdays? 
+(A) 2/7
+(B) 3/7
+(C) 1/7 
+(D) 5/7 
+ 
+ 
+ 
+ 
+END OF THE QUESTION PAPER 

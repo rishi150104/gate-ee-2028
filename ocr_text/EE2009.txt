@@ -1,0 +1,919 @@
+=== PAGE 1 ===
+2009
+EE
+EE:ELECTRICALENGINEERING
+Duration: Three Hours
+MaximumMarks:100
+Read the following instructions carefully
+1.This question paper contains 24 printed pages including pages for rough work.Please check all pages and
+reportdiscrepancy,if any.
+2.Write your registration number, your name and name of the examination centre at the specified locations
+ontherighthalfof theOpticalResponseSheet(ORS).
+3.Using HB pencil, darken the appropriate bubble under each digit of your registration number and the
+letters corresponding to your paper code.
+4.All questionsinthispaperareof objectivetype
+5.Questions must be answered on Optical Response Sheet (ORS)by darkeningthe appropriate bubble
+(marked A,B, C,D)usingHB pencil against the question number on thelefthand side of the ORS.Each
+question has only one correct answer.In case you wish to change an answer, erase the old answer
+completely. More than one answer bubbled against a question will be treated as an incorrect response.
+6. There are a total of 60 questions carrying 100 marks. Questions 1 through 20 are 1-mark questions
+questions 21 through 60 are 2-mark questions.
+7.Questions51 through 56(3pairs)are common data questions andquestion pairs(57,58)and (59,60)are
+linked answer questions.The answer to the second question of the above 2pairs depends on the answer
+to the first question of the pair. If the first question in the linked pair is wrongly answered or is
+un-attempted, then the answer to the second question in the pair will not be evaluated.
+8.Un-attempted questions will carry zero marks.
+Wrong answers will carry NEGATIVEmarks.ForQ.1 toQ.20,/mark will bededucted for each wrong
+answer.For Q.21 to Q.56,% mark will be deducted for each wrong answer.The question pairs
+(Q.57,Q.58),and(Q.59,Q.60)arequestionswithlinked answers.Therewillbenegativemarksonlyfor
+wronganswerto thefirst questionof thelinked answerquestionpair i.e.forQ.57and Q.59,/markwill
+be deducted for each wrong answer.There is nonegative marking for Q.58 and Q.60.
+10.Calculator (without data connectivity)is allowed in the examination hall.
+1l. Charts, graph sheets or tables are NOT allowed in the examination hall.
+12. Rough work can be done on the question paper itself. Additionally, blank pages are given at the end of
+thequestion paper for rough work.
+EE
+1/24
+=== PAGE 2 ===
+2009
+EE
+Q.1-Q.20carryonemarkeach.
+Q.1
+The pressure coil of a dynamometer type wattmeter is
+(A)highlyinductive
+(B)highlyresistive
+(C)purelyresistive
+(D)purelyinductive
+Q.2
+The measurement system shown in the figure uses three sub-systems in cascade whose gains are
+specifiedasGr,G,and
+Therelative small errors associatedwith eachrespective subsystem
+G3
+G,G, and G areEj,&,andE3.Theerrorassociatedwiththeoutput is:
+G2
+Input
+output
+8182
+(B)
+(C)8+82-83
+(D)8+82+83
+83
+83
+Q.3
+The following circuit has a source voltage Vs as shown in the graph.The current through the circuit is
+alsoshown.
+M10k
+15
+1.5
+10
+Vs (volts)
+Current (mA)
+0.5
+0.5
+10
+200
+300
+100
+400
+1.55
+100
+200
+300
+400
+Time (ms)
+Time (ms)
+Theelement connected between a and b could be
+(A)a-
+(B) a
+(C)a
+(D)
+EE
+2/24
+=== PAGE 3 ===
+2009
+EE
+Q.4
+The two inputs of a CRO are fed with two stationary periodic signals. In the X-Y mode, the screen
+shows a figure which changes from ellipse to circle and back to ellipse with its major axis changing
+orientation slowlyand repeatedly.Thefollowing inference can be madefrom this.
+(A) The signals are not sinusoidal
+(B)The amplitudes of the signals are very close but not equal
+(C)The signals are sinusoidal with theirfrequencies very close butnot equal
+(D)Thereis aconstantbut small phasedifferencebetweenthe signals
+Q.5
+The increasing order of speed of data access for the following devices is
+(i)CacheMemory (ii)CDROM(iii)DynamicRAM(iv)ProcessorRegisters(v)MagneticTape
+(A)(v), (ii), (iii), (iv), (i)
+(B) (v), (ii), (ii),(i), (iv)
+(C)(ii),(),(iii),(iv),(v)
+(D)(v),(ii),(i),(iii)，(iv)
+Q.6
+A field excitation of 20 A in a certain alternator results in an armature current of 400A in short circuit
+and a terminal voltage of 2000 V on open circuit.Themagnitude of the internal voltage drop within the
+machineataloadcurrentof 200Ais
+(A) 1 V
+(B) 10 V
+(C) 100 V
+(D)1000V
+Q.7
+The current through the 2kQ resistance in thecircuit shown is
+1ko
+C1kQ
+2ko
+1ko
+6V
+(A)0mA
+(B) 1 mA
+(C)2mA
+(D) 6 mA
+Q.8
+Out of the following plant categories
+(i)Nuclear (ii)Run-of-river (ii)Pump Storage(iv)Diesel
+thebaseload power plants are
+(A) (i)and (ii)
+(B)(ii)and (iii)
+(C)(i), (ii)and (iv)
+(D) (i), (iii)and (iv)
+Q.9
+For a fixed value ofcomplexpower flow in a transmission line having a sending end voltage V,the
+realpowerlosswillbeproportional to
+(A) V
+24/1 (0)
+(B) V2
+(D) 1/V
+EE
+3/24
+=== PAGE 4 ===
+2009
+EE
+Q.10
+How many 200W/220V incandescent lamps connected in series would consume the sarne total power
+asasingle100W/220Vincandescentlamp?
+(A)notpossible
+(B) 4
+(C) 3
+(D) 2
+Q.11
+A Linear Time Invariant system with an impulse response h(t)produces output y(t)when input
+x(t)is applied.When the input x(t-t)is applied to a system with impulse response h(t-t), the
+outputwill be
+(A) y(0)
+(B) y(2(t -T))
+(C) y(t-t)
+(D) y(t-2t)
+Q.12
+Thenature of feedback intheopamp circuit shownis
++6V
+2kQ
+Vout
+6V
+Vin
+(A)Current-Currentfeedback
+(B)Voltage-Voltagefeedback
+(C)Current-Voltagefeedback
+(D)Voltage-Currentfeedback
+Q：13
+The complete set of only thoseLogic Gates designated as Universal Gates is
+(A)NOT,ORandANDGates
+(B)XNOR,NOR and NANDGates
+(C)NORandNANDGates
+(D)XOR,NORandNANDGates
+Q.14
+The singlephase,5oHz,ironcore transformerin thecircuit has boththe
+vertical arms of cross sectional area 2Ocm? and both the horizontal arms of
+cross sectional area 1Ocm?.If the two windings shown were wound instead
+on oppositehorizontal arms,themutualinductance will
+(A)double
+(B)remainsame
+(C)behalved
+(D)becomeonequarter
+EE
+4/24
+=== PAGE 5 ===
+2009
+EE
+Q.15
+A 3-phase squirrel cage induction motor supplied from a
+balanced 3-phase source drives a mechanical load.The
+torque-speedcharacteristics of the motor(solid curve)and
+of the load (dotted curve) are shown.Ofthe two
+equilibrium points A and B,which of the following
+options correctly describes the stability of AandB?
+1.0
+yne
+(A)Ais stableBisunstable
+(B)AisunstableBis stable
+(C)Bothare stable
+(D)Bothareunstable
+Q.16
+An SCR is consideredto be a semi-controlled devicebecause
+(A)it canbeturned OFF but not ON with agatepulse
+(B) it conducts only during one half-cycle of an alternating current wave
+(C)it canbeturnedONbut not OFF with a gatepulse
+(D)it canbe turned ON only during one half-cycle of an alternating voltage wave
+Q.17
+The polar plot of an open loop stable system is shown below.The closed loop system is
+Imaginary
+-1.42
+Real
+0=0
+(A)always stable
+(B)marginallystable
+(C)unstablewithonepoleontheRHs-plane
+(D)unstablewithtwopolesontheRHs-plane
+EE
+5/24
+=== PAGE 6 ===
+2009
+EE
+Q.18
+The first two rows of Routh's tabulation of a third order equation are as follows
+Thismeans thereare
+(A)tworoots ats=±j andonerootinrighthalf s-plane
+(B)tworootsats=±j2andonerootinlefthalf s-plane
+(C)tworoots ats=±j2andonerootinrighthalf s-plane
+(D)two roots at s =±j and one root in left half s-plane
+Q.19
+The asymptotic approximation of the log-magnitude
+80dB
+-40dB/dec
+-60 dB/dec
+vs frequency plot of a system containing only real
+poles and zeros is shown.Its transfer function is
+torad/s
+25
+10
+25
+10(s+5)
+(A)
+s(s+2)(s+25)
+1000(s+5)
+(B)
+s2(s +2)(s +25)
+100(s + 5)
+s(s+2)(s+25)
+80(s+5)
+(D)
+s2(s + 2)(s +25)
+Q.20
+eigenvalues are
+(A) -30 and-5
+(B)-37 and-1
+(C) -7 and 5
+(D)17.5and-2
+EE
+6/24
+=== PAGE 7 ===
+2009
+EE
+Q.21to Q.60carry two markseach.
+Q.21
+The following circuithas R=10k,C=1OμFTheinput
+voltage is a sinusoid at50Hzwith an rms value of10V.Under
+ideal conditions, the current is from the source is
+10k2
+Vs=10Vrms,50Hz
+OPAMP
+10k
+10μF
+(A)10元mAleadingby900
+(B)20元mAleadingby90°
+(C)10mA leadingby900
+(D)10元mAlaggingby900
+Q.22
+In the figure shown,all elements usedare ideal.
+S1
+For time t<O, Si remained closed and S2 open.
+At t=O,Si is opened and S2is closed.If the
+voltage Ve2across the capacitor C2 at t=0 is
+3V
+1F
+2F
+C1
+thevoltageacross
+zero,
+thecapacitor
+combination at t=O+ will be
+(A) 1 V
+(B) 2 V
+(C) 1.5 V
+(D) 3 V
+Q.23
+Transformer and emitter follower can both be used for impedance matching at the output of an audio
+amplifier.The basic relationship between theinput power Pin and output power Pout in both the cases is
+for both transformer andemitterfollower
+out
+>P
+for both transformer andemitter follower
+out
+<P
+for transformer and Pi, =Pout for emitter follower
+out
+(D) Pin
+=P..
+for transformerand Pin<Pour for emitterfollower
+out
+EE
+7/24
+=== PAGE 8 ===
+2009
+EE
+Q.24
+Theequivalent capacitance of the input loop of the
+circuit shown is
+1k2
+1k
+1k
+4911
+input
+—100uF
+loop
+=100μF
+(C) 200 μF
+(B) 100 μF
+(A)2μF
+(D) 4 μF
+Q.25
+In an 8085 microprocessor, the contents of the Accumulator, after the following instructions are
+executedwillbecome
+XRAA
+ydnibnalATO(A)
+MVIBFOH
+SUBB
+(C) FO H
+(B) OF H
+(A)01 H
+(D) 10 H
+Q.26
+For the Y-bus matrix of a 4-bus system given in per unit, the buses having shunt elements are
+2.5
+-5
+-10
+2.5
+BUS
+2.5
+2.5
+-9
+-8
+(B) 2 and 3
+(C)1and2
+(A)3 and 4
+(D) 1, 2 and 4
+Q.27
+The unit-step response of aunity feedback
+system with openlooptransferfunction
+0.75
+G(s)=K/(s+1)(s+2))isshown inthefigure.
+response
+The value of K is
+0.5
+0.25
+time(s)
+(B) 2
+(C) 4
+(A) 0.5
+(D) 6
+Q.28
+The open loop transfer function of a unity feedback system is given by G(s)=(e-0.ls)/s.The gain
+marginof this systemis
+(C) 21.33 dB
+(B) 17.67 dB
+(A) 11.95dB
+(D)23.9dB
+EE
+8/24
+=== PAGE 9 ===
+2009
+EE
+Q.29
+Match the items in List-I with the items in List-II and select the correct answer using the codes given
+below the lists.
+List I
+List II
+To
+Use
+a.improvepowerfacton
+1. shunt reactor
+b.reduce the current ripples
+2. shunt capacitor
+c.increasethepowerflowinline
+3.series capacitor
+d. reduce the Ferranti effect
+4.series reactor
+(A)a-2,b-3,c->4,d-1
+(B)a-2,b4,c3,d-1
+(C)a4b3,c-1,d2
+(D)a->4,b-1,c3,d2
+Q.30
+Match the items in List-I with the items in List-II and select the correct answer using the codes given
+below the lists.
+ListI
+List II
+Typeof transmission line
+Typeofdistancerelaypreferred
+a. Short Line
+1.Ohm Relay
+b.Medium Line
+2.ReactanceRelay
+c. Long Line
+3. Mho Relay
+(A)a-2,b-1,c-3
+(B)a-3b2c-1
+(C)a-1,b-2,c3
+(D)a-1,b3,c-2
+Q.31
+Threegenerators are feeding aload of 100MW.Thedetails of thegenerators are
+Rating(MW)Efficiency(%)Regulation(p.u.)on 100MVAbase
+Generator-1
+100
+20
+0.02
+Generator-2
+100
+30
+0.04
+100
+Generator-3
+40
+0.03
+In theevent of increased load power demand,whichof thefollowingwill happen?
+(A)All thegeneratorswill shareequal power
+(B)Generator-3will sharemorepowercompared toGenerator-1
+(C) Generator-1 will share more power compared to Generator-2
+(D) Generator-2 will share more power compared to Generator-3
+EE
+9/24
+=== PAGE 10 ===
+EE
+2009
+Q.32
+A500 MW,21kV,50 Hz,3-phase,2-pole synchronous generator having a ratedp.f.=0.9,hasa
+momentof inertia of 27.5×10*kg-m.The inertia constant (H)willbe
+(C) 4.88 s
+(B) 2.71 s
+(D)5.42s
+(A) 2.44 s
+Q.33
+f(x,y) is a continuous function defined over (x,y) [o,1]x[o,1]. Given the two constraints, x > y?
+andy>x,thevolumeunderf (x,y)is
+fff(x,y)dxdy
+[ff(x,y)dxdy
+(B)
+(A)
+y=0x=y2
+y=x2 x=y2
+y=Vxx=
+y=l=
+TJ f(x,y)dxdy
+(D)
+[/f(x,y)dxdy
+(C)
+y=0X=0
+y=0x=0
+Q.34
+Assumefor simplicity that Npeople,all born in April (amonth of 30 days),are collected in a room.
+Consider the event of at least two people in the room being born on the same date of the month, even if
+in different years, e.g.1980 and 1985.What is the smallest N so that the probability of this event
+exceeds0.5?
+(C) 15
+(B) 7
+(D) 16
+(A) 20
+Q.35Acascade of3Linear Time Invariant systems is causal and unstable.From this,we conclude that
+(A)each system in the cascade is individually causal and unstable
+(B)at least one system is unstable and at least one system is causal
+(C) at least one system is causal and all systems are unstable
+(D)the majority are unstable and the majority are causal
+Q.36
+aregivenbya-2=2-jl;a-=0.5+j0.2;ao=j2;a =0.5-j0.2;az=2+ jl;and
+ax=O; for|k>2.Which of thefollowing is true?
+(A)x(t) has finite energy because only finitely many coefficients are non-zero
+(B)x(t)has zero average value because it is periodic
+(C)Theimaginarypartofx(t)isconstant
+(D)Thereal part ofx(t)iseven
+10/24
+EE
+=== PAGE 11 ===
+2009
+EE
+The z-transform of a signal x[n] is given by 4z-+3z-+2-6z+2z.Itis applied to a system, with
+Q.37
+a transfer function H(z)= 3z--2.Let the output be y(n).Which of the following is true?
+(A)y(n)is non causal withfinitesupport
+(B)y(n)is causal with infinite support
+(C)y(n)=0;n|>3
+(D) Re[Y(z)]z=ej0o = -Re[Y(z)]z=e-j0 ; Im[Y(z)]z=ejo = Im[Y(z)]
+Q.38Acubicpolynomialwithreal coefficients
+(A)canpossiblyhave no extrema and no zero crossings
+(B) may have up to three extrema and upto 2 zero crossings
+(C) cannot have more than two extrema and more than three zero crossings
+(D)will always havean equal numberofextremaand zerocrossings
+Q.39
+Let x?-117 =0.The iterative steps for the solution using Newton-Raphson's method is given by
+117
+117
+(B)Xk+1=Xk
+(C)Xk+1=Xk
+117
+(D) Xk+1
+Q.40
+F(x,y)= (+ xy)ax+ (y2+ xy)ay.It's lineintegral over the straight line from
+(x,y)=(0,2)to (x,y)=(2,0)evaluatesto
+(C) 8
+(A) -8
+(B) 4
+(D) 0
+EE
+11/24
+=== PAGE 12 ===
+2009
+EE
+Q.41
+An ideal opamp circuit and its input waveform are shown in the figures.Theoutput waveform of this
+circuit will be
+1k
+6V
+Ving
+out
+t4
+t6
+2k
+-3V
+t2
+t3
+(A)
+(B)
+t3
+t6
+(C)
+(D)
+t6
+t2
+14
+t2
+t4
+t6
+Q.42
+A 220V,50Hz,single-phaseinduction motor has
+the followingconnection diagram and winding
+M1
+orientations shown. MM'is the axis of themain
+stator winding (M,M2)andAA' is that of the
+m=0.1Q
+auxiliary winding (A,A2).Directions of the
+Lm=0.1元H
+M2
+winding axes indicate direction of flux when
+ra=10
+La=101元H
+currents in the windings are in the directions
+shown.Parameters of each winding are indicated.
+A2
+Whenswitch Sisclosed,themotor
+220V
+Rotor
+50HZ
+(A)rotatesclockwise
+(B)rotatesanticlockwise
+(C)does not rotate
+(D)rotates momentarily and comes to a halt
+12/24
+EE
+=== PAGE 13 ===
+2009
+EE
+Q.43
+The circuit shows an ideal diode connected
+to a pure inductor and is connected to a
+purely sinusoidal 50Hz voltage source.
+ML=（0.1/元）H
+Underideal conditionsthecurrent
+Vs=10sin100元t
+waveform through the inductor will look
+like
+(A)
+(B)
+1.5
+1.5
+current
+current
+0.5
+0.5
+20
+30
+40
+20
+30
+40
+50
+10
+50
+time(ms)
+time(ms)
+(C)
+(D)
+1.5
+1.5
+current
+current
+0.5
+0.5
+30
+20
+40
+50
+30
+40
+10
+20
+10
+50
+time(ms)
+time(ms)
+Q.44
+The Current Source Inverter shown in figure
+is operated by alternately turning on thyristor
+0.1 uF
+pairs(Ti,T2)and (T3,T4).If theload ispurely
+resistive, the theoretical maximum output
+D1
+D3
+frequencyobtainablewillbe
+10A
+102
+D4
+0.1μF
+(A) 125kHz
+(B)250kHz
+(D)
+(C)500kHz
+50kHz
+13/24
+EE
+=== PAGE 14 ===
+2009
+EE
+Q.45
+In the chopper circuit shown, the main thyristor (Tm)is
+operated at a duty ratio of 0.8 which is much larger the
+L1
+commutation interval. If the maximum allowable
+100V
+reapplieddv/dt on Tm is 50 V/μs,what shouldbethe
+LO
+C1
+theoreticalminimum value of C ? Assume current
+ripple through Lo tobenegligible.
+(A) 0.2 μF
+(B)0.02μF
+(C) 2 μF
+(D) 20 μF
+Q.46
+Match the switch arrangements on the top row to the steady-state V-I characteristics on the lower row.
+The steady state operating points are shown by large black dots.
+(A)
+()
+()
+(IM)
+Vs
+Vs
+Vs
+B-IV,
+C-I,
+C-III,
+D-IV
+B-II,
+(B) A-II,
+(A) A-I,
+D-I
+C-II,
+D-II
+C-I,
+(D) A-IV, B-III,
+(C) A-IV, B-II,
+D-1
+Q.47
+For the circuit shown, find out the current flowing through the 22
+V=4V
+5A
+resistance.Alsoidentifythechanges tobemadeto doublethe
+22
+currentthroughthe2Qresistance.
+(A)(5A;PutVs=20V)
+(B)(2A;PutVs=8V)
+(C) (5A; Put Is = 10A)
+(D)(7A;PutIs=12A)
+EE
+14/24
+=== PAGE 15 ===
+2009
+EE
+Q.48
+The figure shows a three-phase delta
+Z2=
+(100+j0)
+connectedload suppliedfrom a 400V,
+50Hz,3-phasebalanced source.The
+3.Phase
+pressure coil (PC) and current coil (CC)
+Balanced
+ofa wattmeter are connected totheload
+Supply
+as shown,withthecoil polarities suitably
+selected to ensure a positive deflection.
+400Volts
+50 HZ.
+The wattmeter reading will be
+PC
+(A) 0
+(B)1600Watt
+(C)800Watt
+(D)400Watt
+Q.49
+An average-reading digital multimeter reads 1oV when fed with a triangular wave, symmetric aboutthe
+time-axis.Forthesameinputanrms-readingmeterwill read
+(A) 20/ V3
+(C) 20V3
+(B) 10/ N3
+(D) 10/3
+Q.50
+Figure shows the extendedview ofa 2pole dc
+machine with 10 armature conductors.Normal
+brush positions are shown by A and B,placed at
+theinterpolar axis.If the brushes are now
+shifted, in the direction of rotation, to A'and B'
+as shown, the voltage waveformVA' will
+resemble
+rotationatspeedorad/sec
+(A)
+(B)
+VAB
+ot
+0.4元
+0.2元
+0.2元
+0.8元
+10.4元
+0.6元
+0.6元
+10.8元
+(C)
+(D)
+VA"B"
+ot
+ot
+0.4元
+0.2元
+0.6元
+10.8元
+0.2元
+10.4元
+0.6元
+10.8元
+1元
+EE
+15/24
+=== PAGE 16 ===
+EE
+2009
+Common Data Questions
+CommonDatafor Questions51and52:
+000
+000
+S1
+$2
+The star-deltatransformer shown above is excited onthe star sidewith abalanced,4-wire,3-phase,
+sinusoidal voltage supply ofrated magnitude.The transformer is underno load condition,
+Q.51
+WithbothSland S2open,thecorefluxwaveformwill be
+(A)a sinusoid at fundamental frequency
+(B)flat-topped with third harmonic
+(C)peakywith third-harmonic
+(D)noneofthese
+Q.52
+With S2closedand Slopen, thecurrentwaveform inthedelta windingwill be
+(A)a sinusoid at fundamental frequency
+(B)flat-toppedwiththirdharmonic
+(C)onlythird-harmonic
+(D)noneofthese
+Common Datafor Questions 53and54:
+The circuit diagram shows a two-winding,lossless transformer with no leakage flux,excited from a current
+source, i(t),whose waveform is also shown.The transformer has a magnetizing inductanceof 400/ mH.
+1:1
+10A
+(t)
+302
+20ms
+5ms
+25ms
+15ms
+10ms
+30ms
+10A
+Q.53The peak voltage across Aand B,with S open is
+(A)400/元V
+(B) 800 V
+(D)800/元V
+(C)4000/元V
+16/24
+EE
+=== PAGE 17 ===
+2009
+EE
+Q.54
+Ifthe waveform of i(t) is changed to i(t)=10sin(100πt)A, the peak voltage across A and B with S
+closed is
+(A) 400 V
+(B)240V
+(D) 160 V
+(C)320 V
+CommonDataforQuestions55and56:
+A systemis described bythefollowing stateand outputequations
+dx (0)
+= -3x (t)+x (t)+ 2u (t)
+dx: (0)
+-2x (t)+u(t)
+dt
+y(0)=x (1)
+whereu(t)istheinputandy(t)istheoutput
+Q.55
+Thesystemtransfer function is
+$+2
+2s+5
+$+3
+25-5
+(A)
+(B)
+(C)
+(D)
+s?+5s-6
+s2+5s+6
++5s+6
+3? +5s-6
+Q.56
+The state-transitionmatrixoftheabove systemis
+(A)
+-21
+3t
+-3t
+AoTais-icobn
+(B)
+-21
+alioohmA
+-3t
+(C)
+2t
+(D)
+-2
+EE
+17/24
+=== PAGE 18 ===
+EE
+2009
+LinkedAnswer Questions
+StatementforLinkedAnswerQuestions57and58:
+Coil2
+Coil1
+The figure above shows coils 1 and 2, with dot markings as shown,having 4000 and 6000 turns
+respectively.Both the coils have a rated current of 25 A.Coil 1 is excited with single phase, 400 V, 50 Hz
+supply.
+Q.57
+The coils are to be connected to obtain a single phase,400/1000 V, auto-transformer to drive a
+load of 1OkVA. Which of the options given should be exercised to realize the required
+auto-transformer?
+(A)ConnectAandD;CommonB
+(B)ConnectBandD;CommonC
+(C)ConnectAandC;CommonB
+(D)ConnectAandC;CommonD
+Q.58
+IntheautotransformerobtainedinQuestion57,thecurrentineachcoil is
+(A)Coil-1is25AandCoil-2is10A
+(B)Coil-1is10AandCoil-2is25A
+(C)Coil-1is10AandCoil-2is15A
+(D)Coil-1is15AandCoil-2is10A
+18/24
+EE
+=== PAGE 19 ===
+2009
+EE
+StatementforLinkedAnswerQuestions59and60:
+2kQ
+3VAB
+OA
+2kQ
+OB
+Q.59
+For the circuit given above, the Thevenin's resistance across the terminals A and B is
+(A) 0.5 kQ
+(B)0.2k2
+(C) 1 k2
+(D)0.11k2
+Q.60
+For the circuit given above, the Thevenin's voltage across the terminals A and B is
+(A) 1.25 V
+(B) 0.25 V
+(C) 1 V
+(D) 0.5 V
+ENDOFTHEOUESTIONPAPER
+EE
+19/24

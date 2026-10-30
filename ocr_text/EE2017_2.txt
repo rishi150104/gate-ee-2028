@@ -1,0 +1,1025 @@
+=== PAGE 1 ===
+Graduate Aptitude Test in Engineering 2017
+Question Paper Name:
+Electrical Engineering 11th Feb 2017 session 2
+Subject Name:
+Electrical Engineering
+Duration:
+180
+Total Marks:
+100
+Organizing
+ Institute:
+Indian Institute of Technology Roorkee
+=== PAGE 2 ===
+Question Number : 1
+Correct : 1 Wrong : -0.33
+An urn contains 5 red balls and 5 black balls. In the first draw, one ball is picked at random and
+discarded without noticing its colour. The probability to get a red ball in the second draw is
+5-9
+(C)
+(A)
+(B)
+(D)
+12
+Question Number : 2
+Correct : 1 Wrong : -0.33
+Consider a solid sphere of radius 5 cm made of a perfect electric conductor. If one million electrons
+are added to this sphere, these electrons will be distributed
+(A) uniformly over the entire volume of the sphere
+(B) uniformly over the outer surface of the sphere
+(C) concentrated around the centre of the sphere
+(D)alonga straight linepassingthroughthecentreof thesphere
+Question Number : 3
+Correct : 1 Wrong : -0.33
+The figures show diagramatic representations of vector fields X, Y, and Z, respectively. Which one
+ofthefollowing choices is true?
+(A) V.X = 0, V×Y± 0 V×Z= 0
+(B)V. X + 0 V× = 0. V×z± 0
+(C)V.X+ 0, V×+ 0. V×z± 0
+(D).X = 0, V× = 0, V×z = 0
+=== PAGE 3 ===
+Question Number : 4
+Correct : 1 Wrong : -0.33
+The pole-zero plots of three discrete-time systems P, Q and R on the z-plane are shown below.
+Im(z)
+R I Im(2)
+Im(2)
+2 poles
+*0.5
+Re(z)
+Re(z)
+Re(z)
+-0.5
+Unit
+Unit
+Unit
+Circle
+Circle
+Circle
+Which one of the following is TRUE about the frequency selectivity of these systems?
+(A) All three are high-pass filters.
+(B) All three are band-pass filters
+(C) All three are low-pass filters
+(D) P is a low-pass filter, Q is a band-pass filter and R is a high-pass filter.
+Question Number : 5
+Correct : 1 Wrong : -0.33
+If a synchronous motor is running at a leading power factor, its excitation induced voltage (E) is
+(A) equal to terminal voltage Vt
+(B) higher than the terminal voltage V
+(C) less than terminal voltage Vt
+(D)dependentuponsupplyvoltageVt
+Question Number : 6
+Correct : 1 Wrong : -0.33
+When a unit ramp input is applied to the unity feedback system having closed loop transfer function
+c(s)
+Ks+b
+(a > 0, b > 0, K > O), the steady state error will be
+R(s)
+.1+SD +s
+Y+D
+a-K
+(B)
+(A) 0
+(C)
+(D)
+=== PAGE 4 ===
+Question Number : 7
+Correct : 1 Wrong : -0.33
+The transfer function C(s) of a compensator is given below.
+100
+c(s) :
+(1 +s) (1 +10)
+The frequency range in which the phase (lead) introduced by the compensator reaches the
+maximumis
+(B)1 < <10
+A)0.1<0<1
+(C) 10 < @ < 100
+(D) Φ > 100
+Question Number : 8
+Correct : 1 Wrong : -0.33
+Two resistors with nominal resistance values R, and R, have additive uncertainties △R, and △R,
+respectively. When these resistances are connected in parallel, the standard deviation of the error in
+the equivalent resistance R is
+AR
+AR
+(A)
+(B)
+AR +
+AR
+(C) 
+(D)
+Question Number : 9
+Correct : 1 Wrong : -0.33
+A stationary closed Lissajous pattern on an oscilloscope has 3 horizontal tangencies and 2 vertical
+tangencies for a horizontal input with frequency 3 kHz. The frequency of the vertical input is
+(B) 2 kHz
+(C) 3 kHz
+(A) 1.5 kHz
+(D) 4.5 kHz
+=== PAGE 5 ===
+Question Number : 10
+Correct : 1 Wrong : -0.33
+For a 3-input logic circuit shown below, the output Z can be expressed as
+(A) Q+ R
+(B) PQ+R
+Y+ ()
+(D) P+O+R
+Question Number : 11
+Correct : 1 Wrong : -0.33
+A phase-controlled, single-phase, full-bridge converter is supplying a highly inductive DC load.
+The converter is fed from a 230 V, 50 Hz, AC(source. The fundamental frequency in Hz of the
+voltage ripple on the DC side is
+(A) 25
+(B) 50
+(C) 100
+(D) 300
+Question Number : 12
+Correct : 1 Wrong : -0.33
+In the circuit shown, the diodes are ideal, the inductance is small, and Io + O. Which one of the
+following statements is true?
+D, 
+(A) D, conducts for greater than 18o° and D, conducts for greater than 180°
+(B) D2 conducts for more than 18o° and Di conducts for 180°.
+(C) Di conducts for 180°and D2 conducts for 180°.
+(D) Di conducts for more than 180° and D2 conducts for 180°
+=== PAGE 6 ===
+Question Number : 13
+Correct : 1 Wrong : -0.33
+A three-phase voltage source inverter with ideal devices operating in 18o° conduction mode is
+feeding a balanced star-connected resistive load. The DC voltage input is Vac. The peak of the
+fundamental component of the phase voltage is
+2V dc
+3V ac
+V dc
+4V dc
+(B)
+(C)
+(A)
+(D)
+Question Number : 14
+Correct : 1 Wrong : -0.33
+A 3-phase, 4-pole, 400 V, 50 Hz squirrel-cage induction motor is operating at a slip of 0.02. The
+speed of the rotor flux in mechanical rad/sec, sensed by a stationary observer, is closest to
+(A) 1500
+(B) 1470
+(C) 157
+(D) 154
+Question Number : 15
+Correct : 1 Wrong : -0.33
+The figure shows the per-phase representation of a phase-shifting transformer connected between
+buses 1 and 2, where α is a complex number with non-zero real and imaginary parts.
+Ideal
+transformer
+Bus 1
+1:α
+Bus 2
+For the given circuit, Ypus and Zpus are bus admittance matrix and bus impedance matrix,
+respectively, each of size 2 x 2. Which one of the following statements is tiue?
+(A)Both Ybus and Zbus aresymmetric
+(B)Ybus issymmetricand Zbus isunsymmetric
+(C) Ybus is unsymmetric and Zbus is
+(D) Both Ybus and Zbus are unsymmetric
+symmetric
+=== PAGE 7 ===
+Question Number : 16
+Correct : 1 Wrong : 0
+The figure below shows the circuit diagram of a controlled rectifier supplied from a 230 V, 50 Hz.
+1-phase voltage source and a 10:1 ideal transformer. Assume that all devices are ideal. The firing
+angles of the thyristors Ti and I2 are 90° and 270°, respectively.
+10:1
+D, 太
+230 V,
+50Hz
+D2太
+TheRMS valueof the current throughdiode D, in amperes is
+Question Number : 17
+Correct : 1 Wrong : 0
+Assume that in a traffic junction, the cycle of the traffic signal lights is 2 minutes of green (vehicle
+does not stop) and 3 minutes of red (vehicle stops). Consider that the arrival time of vehicles at the
+junction isuniformly distributed over5minutecycle.The expected waiting time(in minutes)for
+the vehicle at the junction is
+Question Number : 18
+Correct : 1 Wrong : 0
+Consider a function f(x,y,z) given by
+f(x,y,z) = (x2 + y2 - 2z²)(y2 + z2)
+The partial derivative of this function with respect to x at the point,x = 2. y = 1 and z = 3 is
+=== PAGE 8 ===
+Question Number : 19
+Correct : 1 Wrong : 0
+Let x and y be integers satisfying the following equations
+2x2 + y2 = 34
+x + 2y = 11
+The value of (x + y) is
+Question Number : 20
+Correct : 1 Wrong : 0
+Let y? - 2y+ 1 = x and Vx +y = 5. The value of x + Vy equals
+(Give the
+answer up to three decimal places)
+Question Number : 21
+Correct : 1 Wrong : 0
+For the given 2-port network, the value of transfer impedance z2 in ohms is
+22
+42
+22
+22
+=== PAGE 9 ===
+Question Number : 22
+Correct : 1 Wrong : 0
+The initial charge in the I F capacitor present in the circuit shown is zero. The energy in joules
+transferred from the DC source until steady state condition is reached equals
+: (Give the
+answer up to one decimal place.)
+1F
+5 2
+52
+10 V
+52
+52
+Question Number : 23
+Correct : 1 Wrong : 0
+The mean square value of the given periodic waveform f (t) is
+f(t)
+- 0.3
+-1.3
+-3.3
+0.7
+2.7
+3.7
+4.7
+=== PAGE 10 ===
+Question Number : 24
+Correct : 1 Wrong : 0
+The nominal- circuit of a transmission line is shown in the figure
+Impedance Z = 100z80° 2 and reactance X = 3300 2. The magnitude of the characteristic
+impedance of the transmission line, in 2, is
+. (Give the answer up to one decimal
+place.)
+Question Number : 25
+Correct : 1 Wrong : 0
+In a load flow problem solved by Newton-Raphson method with polar coordinates, the size of the
+Jacobian is 100 X 100. If there are 20 PV buses in addition to PQ buses and a slack bus, the total
+number of buses in the system is
+Question Number : 26
+Correct : 2 Wrong : -0.66
+x≤1
+(-x,
+(1-x, x≤0
+Let g(x) =
+and f(x) :
+(x + 1,
+x≥1
+(x2.
+x>0
+Consider the composition of f and g, i.e., (f  g)(x) = f (g(x). The number of discontinuities in
+(f  g)(x) present in the interval (-oo, O) is:
+(B) 1
+(A) 0
+(C) 2
+(D) 4
+Question Number : 27
+Correct : 2 Wrong : -0.66
+The value of the contour integral in the complex-plane
+-2z+3
+z3
+dz
+z-2
+along the contour z = 3, taken counter-clockwise is
+(B) 0
+(C) 14元i
+(A) -18元i
+(D) 48元i
+=== PAGE 11 ===
+Question Number : 28
+Correct : 2 Wrong : -0.66
+Theeigenvalues ofthematrixgivenbeloware
+-3
+-41
+(A) (0,-1,-3)
+(C) (0, 2, 3)
+(B) (0, -2, -3)
+(D) (0, 1, 3)
+Question Number : 29
+Correct : 2 Wrong : -0.66
+For the balanced Y-Y connected 3-phase circuit shown in the figure below, the line-line voltage is
+208 V rms and the total power absorbed by the load is 432 W at a power factor of 0.6 leading.
+an
+Vbn
+Theapproximatevalueof theimpedanceZis
+(A) 33 Z -53.1° Q
+(B) 60 Z53.1° Q
+(C) 60 Z -53.1° Q
+(D) 180 Z - 53.1° Q
+=== PAGE 12 ===
+Question Number : 30
+Correct : 2 Wrong : -0.66
+In the circuit shown below, the value of capacitor C required for maximum power to be transferred
+to the load is
+Rs = 0.5 2
+5 mH
+v(t)=10 sin(100t)
+12
+Load
+(B) 1 μF
+(C) 1 mF
+(A) 1 nF
+(D) 10 mF
+Question Number : 31
+Correct : 2 Wrong : -0.66
+The output y(t) of the following system is to be sampled, so as to reconstruct it from its samples
+uniquely. The required minimum sampling rate is
+X(0)
+-1000元
+1000元
+sin(1500元t)
+y(t)
+h(t)=
+元t
+x(t)→ X(o)
+cos(1000元t)
+(C) 2000 samples/s
+(A) 1000 samples/s
+(B)1500samples/s
+(D) 3000 samples/s
+=== PAGE 13 ===
+Question Number : 32
+Correct : 2 Wrong : -0.66
+A cascade system having the impulse responses h,(n) = (l, -l) and h,(n) = (l, 1) is shown in the
+figure below, where symbol ↑ denotes the time origin.
+hi (n)
+h2 (n)
+y(n)
+y(n) = {1, 2, 1, -1, - 2, -1) is
+(A) x(n) = (1, 2, 1, 1)
+(B) x(n) = (l, 1, 2, 2)
+(C) x(n) = (1, 1, 1, 1)
+(D) x(n) = (1. 2,2, 1)
+Question Number : 33
+Correct : 2 Wrong : -0.66
+A 220 V, 10 kW, 900 rpm separately excited DC motor has an armature resistance R. = 0.022.
+When the motor operates at rated speed and with rated terminal voltage, the electromagnetic torque
+developed by the motor is 7o Nm. Neglecting the rotational losses of the machine, the current
+drawn by the motor from the 220 V supply is
+(A) 34.2 A
+(B) 30 A
+(C) 22 A
+(D) 4.84 A
+Question Number : 34
+Correct : 2 Wrong : -0.66
+The root locus of the feedback control system having the characteristic equation
+s? + 6Ks + 2s +5 = 0 where K > 0, enters into the real axis at
+(A) s =-1
+(B) S= -V5
+(C) S =-5
+(D) S = V5
+=== PAGE 14 ===
+Question Number : 35
+Correct : 2 Wrong : -0.66
+The range of K for which all the roots of the equation s3 + 3s? + 2s + K = 0 are in the left half
+of the complex s-plane is
+(A) 0< K<6
+(B) 0 <K<16
+(C) 6 < K< 36
+(D) 6 < K< 16
+Question Number : 36
+Correct : 2 Wrong : -0.66
+Which of the following systems has maximum peak overshoot due to a unit step input?
+100
+100
+(A)
+(B)
+2+10s+100
+2+15s+100
+100
+100
+(C)
+s2+5s+100
+s2+20s+100
+Question Number : 37
+Correct : 2 Wrong : -0.66
+For the circuit shown in the figure below, it is given that Vce
+and VBe = O.7 V when the B-E junction is forward biased.
+Vcc = 10 V
+4R
+RB
+β= 29
+Forthis circuit. the value of
+is
+(A) 43
+(B) 92
+(C) 121
+(D) 129
+=== PAGE 15 ===
+Question Number : 38
+Correct : 2 Wrong : -0.66
+For the circuit shown below, assumethattheOPAMP is ideal.
+Vo
+2R
+2R
+WhichoneofthefollowingisTRUE?
+(A) V = Vs
+(B)v。 = 1.5 vs
+(C) V = 2.5 vs
+(D)V。 = 5 Vs
+=== PAGE 16 ===
+Question Number : 39
+Correct : 2 Wrong : -0.66
+The figure below shows a half-bridge voltage source inverter supplying an RL-load with
+0.3
+R=40Qand L=
+H . The desired fundamental frequency of the load voltage is 50 Hz. The
+switch control signals of the converter are generated using sinusoidal pulse width modulation with
+modulation index, M = 0.6 . At 50 Hz, the RL-load draws an active power of 1.44 kW. The value
+of DCsourcevoltageVpcinvoltsis
+VDC
+300V2
+(A)
+(B)
+500
+5002
+(C)
+(D) 1000V2
+Question Number : 40
+Correct : 2 Wrong : -0.66
+A person decides to toss a fair coin repeatedly until he gets a head. He will make at most 3 tosses.
+Let the random variable Y denote the number of heads. The value of var[Y, where var( denotes
+the variance, equals
+7-8
+49
+105
+(A)
+(B)
+64
+(C)
+64
+(D)
+64
+=== PAGE 17 ===
+Question Number : 41
+Correct : 2 Wrong : -0.66
+For the network given in figure below, the Thevenin's voltage Vah is
+102
+102
+6A
+102
+16 V
+(C) 0.5 V
+(B) - 0.5 V
+(A) -1.5 V
+(D) 1.5 V
+Question Number : 42
+Correct : 2 Wrong : 0
+A 120 V DC shunt motor takes 2 A at no load. It takes 7 A on full load while running at 1200 rpm
+The armature resistance is 0.8 2, and the shunt field resistance is 240 2. The no load speed, in rpm.
+is
+Question Number : 43
+Correct : 2 Wrong : 0
+A star-connected 12.5kW208 V (line), 3-phase, 60 Hz squirrel cage induction motor has
+following equivalent circuit parameters per phase referred to the stator: R,=0.32, R,=0.32.
+X,=0.412, X,=0.41Q. Neglect shunt branch in the equivalent circuit. The starting current (in
+Ampere) for this motor when connected to an 8o V (line), 2o Hz, 3-phase AC source is
+Question Number : 44
+Correct : 2 Wrong : 0
+A 25 kVA, 4oo V, -connected, 3-phase, cylindrical rotor synchronous generator requires a field
+current of 5 A to maintain the rated armature current under short-circuit condition. For the same
+field current, the open-circuit voltage is 36o V. Neglecting the armature resistance and magnetic
+saturation, its voltage regulation (in % with respect to terminal voltage), when the generator
+delivers the rated load at 0.8 pf leading, at rated terminal voltage is
+=== PAGE 18 ===
+Question Number : 45
+Correct : 2 Wrong : 0
+If the primary line voltage rating is 3.3 kV (Y side) of a 25 kVA, Y- transformer (the per
+phase turns ratio is 5:1), then the line current rating of the secondary side (in Ampere) is
+Question Number : 46
+Correct : 2 Wrong : 0
+Consider the system described by the following state space representation
+x()7
+x(t)
+u(t)
+x(t)]
+0-2
+ILx(t)
+t(0)
+y(t)
+x(0)
+x(0)
+If u(t) is a unit step input and
+the value of output y(t) at t = 1 sec (rounded off
+[x(0)
+to three decimal places) is
+Question Number : 47
+Correct : 2 Wrong : 0
+A 1o / digit timer counter possesses a base clock of frequency 1oo MHz. When measuring a
+particular input, the reading obtained is the same in: (i) Frequency mode of operation with a gating
+time of one second and (ii) Period mode of operation (in the x 1o ns scale). The frequency of the
+unknown input (reading obtained) in Hz is
+Question Number : 48
+Correct : 2 Wrong : 0
+In the circuit shown in the figure, the diode used is ideal. The input power factor is
+ (Give
+the answer up to two decimal places.)
+100sin(100元t)V
+102
+=== PAGE 19 ===
+Question Number : 49
+Correct : 2 Wrong : 0
+For the synchronous sequential circuit shown below, the output Z is zero for the initial conditions
+QAQBQc= Q^Q:Q = 100 .
+CLR
+CLR
+CLR
+QA
+QB
+Clock
+Qc
+[MSB]
+Q'b
+[MSB]
+SET
+SET
+CLR
+CLR
+CLR
+The minimum number of clock cycles after which the output Z would again become zero is
+=== PAGE 20 ===
+Question Number : 50
+Correct : 2 Wrong : 0
+In the circuit shown all elements are ideal and the switch S is operated at 10 kHz and 60% duty
+ratio. The capacitor is large enough so that the ripple across it is negligible and at steady state
+acquires a voltage as shown. The peak current in amperes drawn from the 5o V DC source is
+: (Give the answer up to one decimal place.)
+75 V
+0.6 mH
+50V-
+Question Number : 51
+Correct : 2 Wrong : 0
+Consider an overhead transmission line with 3-phase, 5o Hz balanced system with conductors
+located at the vertices of an equilateral triangle of length Dab = Dbe = Dea = lm as shown in figure
+below. The resistances of the conductors are neglected. The geometric mean radius (GMR) of each
+conductor is O.ol m. Neglecting the effect of ground, the magnitude of positive sequence reactance
+in Q/km (rounded off to three decimal places)is
+Dca
+Dbc
+Dab
+Question Number : 52
+Correct : 2 Wrong : 0
+A 3-phase, 50 Hz generator supplies power of 3MW at 17.32 kV to a balanced 3-phase inductive
+load through an overhead line. The per phase line resistance and reactance are 0.252 and 3.9252
+respectively. If the voltage at the generator terminal is 17.87 kV, the power factor of the load is
+=== PAGE 21 ===
+Question Number : 53
+Correct : 2 Wrong : 0
+Two generating units rated 300 MW and 400 MW have governor speed regulation of 6% and 4%
+respectively from no load to full load. Both the generating units are operating in parallel to share a
+load of 6o0 MW. Assuming free governor action, the load shared by the larger unit is
+MW.
+Question Number : 54
+Correct : 2 Wrong : 0
+A 3-phase, 2-pole, 50 Hz, synchronous generator has a rating of 250 MVA, 0.8 pf lagging. The
+kinetic energy of the machine at synchronous speed is 1ooo MJ. The machine is running steadily at
+synchronous speed and delivering 6o MwW power at a power angle of Io electrical degrees. If the
+load is suddenly removed, assuming the acceleration is constant for lo cycles, the value of the
+powerangleafter5cycles is
+electrical degrees.
+Question Number : 55
+Correct : 2 Wrong : 0
+A thin soap bubble of radius R = 1 cm. and thickness a = 3.3 μum (a < R), is at a potential of 1 V
+with respect to a reference point at infinity. The bubble bursts and becomes a single spherical drop
+of soap (assuming all the soap is contained in the drop) of radius r. The volume of the soap in the
+thin bubble is 4πR?a and that of the drop is =rr3. The potential in volts, of the resulting single
+spherical drop with respect to the same reference point at infinity is
+. (Give the
+answer up to two decimal places.)
+Bursts
+Soap drop
+ofradius'r
+Soap Bubble
+=== PAGE 22 ===
+Question Number : 56
+Correct : 1 Wrong : -0.33
+Choose the option with words that are not synonyms.
+(A) aversion. dislike
+(B) luminous. radiant
+(C) plunder. loot
+(D) yielding, resistant
+Question Number : 57
+Correct : 1 Wrong : -0.33
+Saturn is
+to be seen on a clear night with the naked eye.
+(B) bright enough
+(A) enough bright
+(C) as enough bright
+(D) bright as enough
+Question Number : 58
+Correct : 1 Wrong : -0.33
+There are five buildings called V. W, X. Y and Z in a row (not necessarily in that order). V is to the
+West of W. Z is to the East of X and the West of V. W is to the West of Y. Which is the building in
+the middle?
+(A) V
+(c) 
+(B) W
+(D) Y
+Question Number : 59
+Correct : 1 Wrong : -0.33
+A test has twenty questions worth 1o0 marks in total. There are two types of questions. Multiple
+choice questions are worth 3 marks each and essay questions are worth 1l marks each. How many
+multiple choice questions does the exam have?
+(C) 18
+(A) 12
+(B) 15
+(D) 19
+=== PAGE 23 ===
+Question Number : 60
+Correct : 1 Wrong : -0.33
+There are 3 red socks. 4 green socks and 3 blue socks. You choose 2 socks. The probability that
+they are of the same colour is
+(B) 7/30
+(C) 1/4
+(A) 1/5
+(D) 4/15
+Question Number : 61
+Correct : 2 Wrong : - 0.66
+"We lived in a culture that denied any merit to literary works, considering them important only
+when they were handmaidens to something seemingly more urgent - namely ideology. This was a
+country where all gestures, even the most private, were interpreted in political terms."
+The author's belief that ideology is not as important as literature is revealed by the word:
+(B) ‘seemingly"
+(A) “culture'
+(C) “urgent
+(D)‘political'
+Question Number : 62
+Correct : 2 Wrong : -0.66
+There are three boxes. One contains apples, another contains oranges and the last one contains both
+apples and oranges. All three are known to be incorrectly labelled. If you are permitted to open just
+one box and then pull out and inspect only one fruit, which box would you open to determine the
+contents of all three boxes?
+(A) The box labelled 'Apples
+(B) The box labelled ‘Apples and Oranges
+(C) The box labelled 'Oranges
+(D) Cannot be determined
+Question Number : 63
+Correct : 2 Wrong : -0.66
+X is a 30 digit number starting with the digit 4 followed by the digit 7. Then the number X will
+have
+(B) 91 digits
+(C) 92 digits
+(A) 90 digits
+(D) 93 digits
+Question Number : 64
+Correct : 2 Wrong : -0.66
+The number of roots of ex + 0.5x2 - 2 = 0 in the range [-5, 5] is
+(A) 0
+(B) 1
+(C) 2
+(D) 3
+=== PAGE 24 ===
+Question Number : 65
+Correct : 2 Wrong : -0.66
+An air pressure contour line joins locations in a region having the same atmospheric pressure. The
+following is an air pressure contour plot of a geographical region. Contour lines are shown at 0.05
+bar intervals in this plot.
+0.65
+0.7
+0.95
+0.9
+0.75
+2km
+If the possibility of a thunderstorm is given by how fast air pressure rises or drops over a region.
+which of the following regions is most likely to have a thunderstorm?
+(A) P
+(B) Q
+CR
+(D) S
+=== PAGE 25 ===
+Q. No.
+Type
+Section
+Key
+Marks
+1
+MCQ
+EE-2
+A
+1
+2
+MCQ
+EE-2
+B
+1
+3
+MCQ
+EE-2
+C
+1
+4
+MCQ
+EE-2
+B
+1
+5
+MCQ
+EE-2
+B
+1
+6
+MCQ
+EE-2
+D
+1
+7
+MCQ
+EE-2
+A
+1
+8
+MCQ
+EE-2
+A
+1
+9
+MCQ
+EE-2
+D
+1
+10
+MCQ
+EE-2
+C
+1
+11
+MCQ
+EE-2
+C
+1
+12
+MCQ
+EE-2
+A
+1
+13
+MCQ
+EE-2
+B
+1
+14
+MCQ
+EE-2
+C
+1
+15
+MCQ
+EE-2
+D
+1
+16
+NAT
+EE-2
+0 to 0
+1
+17
+NAT
+EE-2
+0.9 to 0.9
+1
+18
+NAT
+EE-2
+40 to 40
+1
+19
+NAT
+EE-2
+7 to 7
+1
+20
+NAT
+EE-2
+5.7 to 5.8
+1
+21
+NAT
+EE-2
+3 to 3
+1
+22
+NAT
+EE-2
+99 to 101
+1
+23
+NAT
+EE-2
+6 to 6
+1
+24
+NAT
+EE-2
+404 to 409
+1
+25
+NAT
+EE-2
+61 to 61
+1
+26
+MCQ
+EE-2
+A
+2
+27
+MCQ
+EE-2
+C
+2
+28
+MCQ
+EE-2
+A
+2
+29
+MCQ
+EE-2
+C
+2
+30
+MCQ
+EE-2
+D
+2
+31
+MCQ
+EE-2
+B
+2
+32
+MCQ
+EE-2
+D
+2
+33
+MCQ
+EE-2
+B
+2
+34
+MCQ
+EE-2
+B
+2
+35
+MCQ
+EE-2
+A
+2
+36
+MCQ
+EE-2
+C
+2
+
+=== PAGE 26 ===
+37
+MCQ
+EE-2
+D
+2
+38
+MCQ
+EE-2
+C
+2
+39
+MCQ
+EE-2
+C
+2
+40
+MCQ
+EE-2
+C
+2
+41
+MCQ
+EE-2
+A
+2
+42
+NAT
+EE-2
+1235 to 1250
+2
+43
+NAT
+EE-2
+69 to 71
+2
+44
+NAT
+EE-2
+ -15 to -14 
+2
+45
+NAT
+EE-2
+37 to 39
+2
+46
+NAT
+EE-2
+1.280 to 1.287
+2
+47
+NAT
+EE-2
+10000 to 10000
+2
+48
+NAT
+EE-2
+0.70 to 0.71
+2
+49
+NAT
+EE-2
+6 to 6
+2
+50
+NAT
+EE-2
+39 to 41
+2
+51
+NAT
+EE-2
+0.271 to 0.301
+2
+52
+NAT
+EE-2
+0.75 to 0.85
+2
+53
+NAT
+EE-2
+395 to 405
+2
+54
+NAT
+EE-2
+12.5 to 12.9
+2
+55
+NAT
+EE-2
+9.50 to 10.50
+2
+56
+MCQ
+GA
+D
+1
+57
+MCQ
+GA
+B
+1
+58
+MCQ
+GA
+A
+1
+59
+MCQ
+GA
+B
+1
+60
+MCQ
+GA
+D
+1
+61
+MCQ
+GA
+B
+2
+62
+MCQ
+GA
+B
+2
+63
+MCQ
+GA
+A
+2
+64
+MCQ
+GA
+C
+2
+65
+MCQ
+GA
+C
+2

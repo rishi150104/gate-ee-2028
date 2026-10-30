@@ -1,0 +1,764 @@
+=== PAGE 1 ===
+EE : ELECTRICAL ENGINEERING
+rfi: "T'hrce Huuts
+Read the following instructions carefully.
+I. This queslion paper contains 24 pages including blank pages for rough work. Please check all pages
+and repon discrepancy. if any.
+2. write yout registration number. your natnc and name of the examination centre at the specified
+locations on the right half of the Optical Respxyise Sheel (ORS).
+3. Using HB peticil, darket the uppropriale hubhle under cach digit of your Tcgistration rumker and the
+Iellcrs comesponding to your paper code.
+4.All qucstions in this paper are of objecive type.
+5.
+Questions must be answered on the ORs by darkening the appropriate bubble (marked A, B. C. D)
+using I[B pencil against the yuestion numhcr on the left hand side of the ORs. For each question
+darken the bubble of the corrcct answer. In case you wish to change an answer. erase the ald
+answer completely. More than one answer bubbled against a question will be trcated as an incorrect
+rusponst.
+6.
+T'here are a total of 65 questions carrying l0 marks.
+SEAL
+7.
+Questions Q. I - Q.25 will cay I-mark each. and questions Q.26 - Q.55 will camy 2-marks each.
+8.
+Questions Q.48 - Q-51 (2 pairs) are comnon data qucstions and question pairs (Q.52. Q.53) and
+(Q.54, Q.55y arc linked answet questions. The tnswer to the serond question of ihe linked atiswer
+questions depends on the answer to thc first queslion of the pair. If the first question in the linked pair
+is wunigly answered or is un-atiempted, thcn the answer to the second question in the pair will not be
+cvaluated.
+9.(
+Questions Q.56 - Q.65 belong to General Aptitude (GA). Questions Q.56 - Q.60 will carry 1-mark
+cuch, and questions Q.6l - Q.65 will carry 2-marks cach. The GA questions will hegin on u fresh
+puge starting fron page 18.
+In. Un-alteinpted questions will carry zero marks.
+I!, Wrong answers will camy NEGAT'lvE marks. For Q.I - Q.2S and Q.56 - Q.60, % mark will be
+duducted for each wrong answer. For Q.26 - Q.51 und Q.61 - Q.65,  mark will be deducted for each
+wrong answer. The question pairs (Q.52, Q.53), and (Q.54, Q.55) are questions with linked answers.
+There will be negative marks only for wrong atiswer to the first question of the linked answer qucstion
+puir i.c. for Q.52 and Q.54.  mark will bc deducicd for each wrong answer. There is no negative
+marking for Q.53 and Q.55.
+I2. Calculalor t withoul data connectisitv) is allowed in the examination hali.
+I3. ('urls, gruph sheels or lables ate NoT allwed in the exaininalion hall.
+I4. Roughi work can be done on the qucestion puper itself. Additionally, blank pages ar providcd ut tht
+nd of tle question paper for rough work.
+Ir24
+=== PAGE 2 ===
+2010
+Q.1 - Q.25 carry one mark each
+Q:1
+The valut of the quantity P, where p =
+I xe'ttr, is equal to
+(B) 1
+(A)0
+(D) 1/ e
+Q.2
+Divergence of the three-dimensional radial vcclor field F is
+(A) 3
+(B) 1/r
+(C)i+j+k
+(D) 3(i + j +k)
+Q.3
+The period of the signal x(t) = 8sin
+0.871 +
+(B) 0.81 s
+(C) 1.25 s
+(A)0.4T s
+(D) 2.5 s
+Q.4
+The system represented by the input-output relationship y(t) = I x(r)dt, ! > 0 is
+(A) Lineir and causal
+(B) Linear but not causal
+(C) Causal but not linear
+(D) Neither linear nor causal
+Q.5
+Thc switch in the circuit has been closed for a long lime. Ir is opened at t = U. At t = Ot, the current
+through the 1 μF capacitor is
+12
+t=0
+(A)0A
+(B) 1A
+(C) 1.25 A
+(D) 5 A
+Q.6
+The second harmonic component of the pcrixlic wuvefarm given in the figure has an amplitude of
+Tf2
+(B) 1
+(A)0
+(C) 2/元
+(D) V5
+Q.7
+As shown in the figure, a ls2 resistance is connected acioss a source that has a load line
+v+i = 100. The current through the resistance is
+Souree
+(G) 100A
+(A) 25A
+(B) 50A
+(D) 200 A
+EE
+=== PAGE 3 ===
+2010
+EE
+Q.8
+A wattneter is connected as shown in the figure. The watimeter reads
+Curenl coil
+Potential coil
+Wattmeter
+(A) Zero always
+(B) Total power consumed by Z, and Z2
+(C) Power consumed by Z,
+(D) Pawer consumed by Z:
+Q.9
+An amrneter has a current range of Q - 5 A, and its internal tesistance is 0.2 S2. In order to change
+the range to 0 - 25 A, we need to add a resistance of
+(B) 1. 2 in series with the meler.
+(C) 0.04 S2 in parallel with the meter.
+(D) 0.5  in parailel with the meter.
+Q.10
+As shown in the figure, a negative feedback syslem has ar armplifier of gain 100 with
+± 10% tolerance in the forward path, and an altcrtuator af value 9/100 in the feedback path. The
+overall system gain is approximalely:
+100 ±10%
+%00
+(A) 10±1%
+(C) 10±5%
+(B) 10±2%
+(D) 10±10%
+Q.11
+For the system
+value is
+(B)2 5
+(A) 1 s
+(C) 4s
+(D) 8s
+3724
+=== PAGE 4 ===
+2010
+EE
+Q.12
+If thc tiecttical circuit of figure (b) is an eyuivaleni of the coupled tank system of figure ta), then
+h2
+(a) Coupled tank
+(b) Electrical equivalerl
+(A) A. B ure resistances and C, D capacitances
+(B) A.Carc resistances and B,D capacilances
+(C) A. B are cupaeitances and C, D rcsistances
+(D) A, C alc capacitances and B, D resislances
+Q:13
+A singlc-phase lransformer has a tums ratio of I:2, and is connecled lo a purely resistive laad as
+shown in the figure. ''he magnetizing curren! drawn is 1 A. and the secondary currcnl is I A. [f core
+1:2
+(A) 1.41 A
+(B)2 A
+() 2.24 A
+(D) 3 A
+Q.14
+Power is tratisferred from system A lo systein B by an HvDC link as shown in the figure. If the
+vplugus Vas and V'co are as indicaled in the figure. and I >D. then
+Power Flow
+AC
+AC
+System B
+Syslem A
+Rectitier
+(A) Vat <0. Vr, <0.Var >VrD
+(B) Var >0. Ve >0. V,<Vem
+(t) Vu. >0.Vn, >01r >Veb
+0>A0<"A (<I)
+FF
+=== PAGE 5 ===
+Q.15
+A balanced three-phnise voltage is applicd t a star-connecled induclion molor, thc phase to neutrai
+voltage beirtg V . The slalor resistance. rolar resistance Felerted lo the stalor. slator leakage
+feactance, tolor leakage rtaetaticc refeud te the stator, and the magnetizing reacluncc ate denoted
+by r, . r.. r,. - -, and X., respeclively. The magnitude of thc starting curent of the molor is
+given by:
+(A)
+(3)
+(r.+r)+(x, +x,)*
+*+(x +X.))
+(C)
+(13)
+W(r, +r)*+(X. +x.)
+*+(x.+x)
+Q.16
+Consider a step voltage wave of magtilude 1 pu truvelling along a lossless transmission line that
+terminates in a reactar. The volage magnitude across the rcactor it the instant the travelling wave
+reaches the reactor is
+Aeactor
+(B) / pu
+(C) 2pu
+(A) -1 pu
+(D) 3 pu
+Q.17
+Consider 1wo buses connected by in impedance pf (0+j5) $2. The bus I voliage is 100 30" V. and
+bus 2 voltagc is 100 Z0" v. The real and reaclive rxower supplied by bus I, respectively. are
+(A) 1000 W. 268 VAr
+(B) -1tHX W. -134 VAr
+(C) 276.9 W. -56.7 VAr
+([) -276.9 W, 56.7 VAr
+Q.18
+A three-phase. 33 kV oil circuil hreaker is raled I203 A, 2(k00 MVA. 3 s. The symmetrical breaking
+currcnt is
+(A) 1200 A
+(B) 36(K) A
+(C) 35 kA
+(D) 104.8 kA
+Q.19
+Consider a stalor winding of an allernaor with un internal high-resistance ground fault. The
+currenls urder the fault condition are us shown in the figure. 'The winding is protected using a
+differential current schett with cuitcnt transforncrs of ratio 4oors A as shown. The current
+throughlheoperalitigcwil is
+CT ratio 400r6
+CT ratio 400/5
+(220 + j0) A
+(250 + j0) A
+Operating coit
+(A) 0.[875 A
+110.2.4
+(') 1.375 A
+(D) () kA
+EE
+524
+=== PAGE 6 ===
+20 10
+EE
+Q.20
+The zero-sequence circuit of the three phast lransforrmer shown in the figure is
+(A)
+(B)
+(C)
+(D)
+Q.21
+Given that ihe op-armp is ideal, the outpur vollage Yo is
+2R
++10V
+-10V
+(B) 6 V
+(C) 7.5 V
+(A) 4 V
+(D) 12.12 V
+Q.22
+Assuming that the diodes in the given circuit are ideal, the vollage V, is
+10k2
+10ks2
+10V
+15V
+Y.
+t0ks2
+(B) 5V
+(()7.5 V
+(A) +
+(D) 12. 12 V
+624
+=== PAGE 7 ===
+EE
+Q.23
+The power electronic cotiverter sliow in the figure has a single-pole double-throw switch. The pole
+P of the switch is connected alternately to throws A and B. The converter shown is a
+VoUT
+(A) step-down chopper (buck converter)
+(B) half-wave rectifier
+(C) step-up chopper (boost converler)
+(D) full-wave rectifier
+Q:24
+Figure shows a cornposite switch consisting of a power lransistor (BJT) in series with a diode.
+Assuming that the transislor switch and the diode are ideal, the I-v characterislic of the composite
+switch is
+(A)
+(B)
+(C)
+(D)
+Q.25
+The fully controlled thyrislor converter in the figure is fed from a single-phase source. When the
+firing angle is 0°, the dc outpul volagc of the converter is 30 V. What will be the oulput volage
+fora firing angle ofo',assuming continuous conduclion?
+(A) 150 V
+(B) 210 V
+(C) 3(H) V
+(D) 100r 
+EE
+724
+=== PAGE 8 ===
+2010
+Q.26 - Q.55 carry two marks each
+sin!
+Q.26
+At f = o, the function f(t)
+has
+(A)a minimum
+(B) a discontinuity
+(C) a point of inflection
+(D) a maximum
+Q.27
+A box contains 4 white bails and 3 red balls. [n succession, two balls are fandomly selected and
+removed from the box. Given that the ftrs1 reroved ball is white, the probability that the secord
+rermoved ball is red is
+(B) 3/7
+(A) 1/3
+(C) 1/2
+(D) 4/7
+Q.28
+An eigcnvcctor of P=
+is
+(B) [1 2 1]T
+(A) [-1 1 }T
+(C) (1 -1 2]T
+(D) (2 1 -1)T
+dx
+Q.29
+For the differential equation
++8x = 0 with initial conditicns x(0) = 1 atd
+=0.
+the solution is
+(A) x(r)= 2e- --2
+(B) x() = 2e- -e-4
+(C) x(r) = -e- +2e-
+(D) x(r) =@- + 2e-
+Q.30
+For the set of equations
+ + 2x + x + 4x = 2
+3x +6x + 3x + 12xs =6
+the following statement is true:
+(AI Only the trivial salution X, = X, = X, = X, = O exiss.
+(B) There are no solutions.
+(G) A unique non-trivial solution exists.
+(D) Multiple non-lrivial solutiors exist.
+Q.31
+x(t) is a pasitive rectangular pulse from + = -1 to t = +l with unit height as shown in the figure. The
+value of F [X(o)] da [ where X(a) isthe Fourier transform of x(t)J is
+x(0)
+-1
+(A) 2
+(C) 4
+(B) 2
+(D) 4
+824
+=== PAGE 9 ===
+2010
+EE
+Q.32
+Given the finile length inpul xlnl and the cortespxonding finile length output y[nj of an LTI system
+as shown helow. the impulse responsc hinl sf the 5yslett is
+x[n] = [1. -1]
+y[n] = [1, 0, 0, 0, -1]
+(A)
+(B)
+h[n] = {1, 0, 0, 1]
+h[n] = (1, 0. 1]
+(C)
+(D)
+h[m] = [1. 1. 1, 1]
+h[n] = {1. 1, 1] 
+Q.33
+If the 12 s resislor draws a currenl of 1 A as shown in the figure, the value af resistance R is
+122
+2A
+6V
+(A) 4 2
+(B)&
+(C) 8α
+(D) 18 2
+Q.34
+(c, d). respectively. It has an irmpedance malrix Z with paraneters denoted by zr . A I 2 ncsistor is
+conztected in series with the network at port I as shown in the figure. The impedance matrix of the
+modified two-port zetwork (shown as a dashed box) is
+312
+(B)
+Z2 +1
+2. +1
+(C)
+(D)
++1
+9r24
+=== PAGE 10 ===
+2010
+EE
+Q.35
+The Maxwell's bridge shown in the figure is at balance, The parameters of the inductive coil are
+R+ jtut.
+R,
+j/(uC,)
+(A) R=R,R,/R、 L=C,R,R
+(B) L= R,R,/R, R= C,R,R,
+(C) R= R/R,R, L= I/(C,R,R,)
+(D) L = R/R,R, R =/(C,R,R.)
+Q.36
+The frequency response of Gt.s) = 1/[.st.s +. I(s + 2)] plolted in the complex G( jco) piane (for
+(A)
+(B)
+()
+(D)
+Irm
+3/4
+Re
+Re
+1-0 1
+-1/6
+-1/6
+Q.37
+The system x = Ax + Bu with A :
+(A) stable and controllible
+(B) stable butuncontrollablc
+(C) unstable but controllable
+(D) unstable and uncortrollable
+Q.38
+The characteristie equllion of 1 closed-loop system is str + 1t + 3)+k(s + 2) = 0, k > 0. Which
+of the following slatetrents is true?
+(A) Its roots are always real
+(B) [t cannot have a breakuway point in thc rangc --[ < Re[s]  0
+(C) Two af its tools lend to infinity along the asymptstcs Re[s] =: -]
+(D) It may have complex roots in the right half plane
+EE
+=== PAGE 11 ===
+EE
+Q.39
+A 5o Hz synchronous generalor is initially connccted 1o a long lossless transmission line which is
+open circuited al the recciving end. With ihe field vollage held conslanl, the generalor is
+disconnected from the transmnission line. which of thw following may be said about ihe steady slale
+termiral vollage and field curtent of the gcneralor?
+Long Transmission Line
+rec eiving end
+(A) The magnilude of terminal oltage decreasts. and the field curren does nol change.
+(B) The magnitude of terminal vollage increascs, and the field current does nol change.
+(t') The magnitude of terininal vollage increases, and the field current increases.
+(D)) The magnitude of terminal voltage docs not change, and the field currenl decreases.
+Q.41
+A separalely excited dc machine is coupled lo a 50 Hz. three-phase. 4-pole induction machine as
+shown in the figure. The dc muchine is cncrgized first and the machines rotalc al l600 rpnt
+Subsequenily the induction imachine is also connected to a 50 Hz, three-phasc source. the phase
+sequence being consislcn1 with the dircclion of rolation. ln sleady state.
+DC machine
+nduclion machine
+4 polg, 50 Hz
+So Hz. bakeancad
+1hree-phase supply
+(A) both machines act as gencralors
+(B) the de machinc acls as a generator, and thx induclion machine acts as a molor
+(t) ihe dc machine acis as a mctar. and the inducion machine acls as a generalor
+(D) both machines act as molors
+Q.41
+A balanced star-cannected and purely resislive lad is connected at the secendary of a star-della
+transfomver as shown in the figure. The line-te-line voltagc rating af the ransformer is 1 l0 V / 220 y.
+Neglecling the non-idealities of the lransforrmer, the impedance 'Z' of ihe equivalen1 star-connecled
+Ioad, refeted to the prirmary side of the transformcr, is:
+110/ 220V
+t5!+ 8'0)(.)
+(A)(3 + j0) SI
+(B) (0.8 - j 0.5) 2
+(D) (I +j0)2
+FiF:
+11/24
+=== PAGE 12 ===
+FE
+Q.42
+Consider a tlree-phase. St Hz., II k disirihution systeni. Each uf the conduclors is suspended by
+m itisululor string haiving iwo identical purcelain insulators. The self capacitarce of the insulalor is
+S tines thc shunt capacitance belween the link and the groued, as showr in the figure. The votage
+leross the to insulators are
+5C
+conductor
+(A)el = 3.74 kV.±2= 2.6l kV
+(B) el = 3.46 kV. t2 = 2.89 kV
+(C) c1 = 6.)kV. c2 = 4.23 kV
+(D) el = 5.5 kV.2 = 5.5 kV
+Q.43
+Consider  three-core. three-phasc, So Hz. Il kv cable whase conductors are denoled as R. Y and
+B in the figure. The inier-phase capacilance (C1) bciwccn each pair of conductors is 0.2 μF and the
+capicitance betwten each line conduclor and the sheath is t.4 μF. Thc per-phase charging curtent is
+C1
+C2
+Quter Sheath
+(A) 2.0A
+(B) 2.4 A
+(6G) 2.7 A
+(D) 3.5 A
+12/24
+=== PAGE 13 ===
+Q.44
+Far the power syslem shown in the ligure helw. the specilicalions ot' ilie coinponents are the
+folkowing:
+J: 25 kV,1MIMVA,X=9.
+G2:25kV.1MIMVA,X=9
+T1:25kV/2201kV.MVA.X=12%:
+T2: 220kV125kV. MVA.X=12%.
+I.ine1 : 22(I kV, X=15) olms
+Line 1
+G2
+Bus 1
+Bus 2
+(Chcose 2s kV as thc bisu yollage al the generllor G1. and 200) MVA as the MYA base. The
+impedance diagram is
+j0.42
+j0.27
+j0.27
+j0.18
+1.18
+(A)
+J0 27
+jo.62
+j0 27
+jQ.18
+5j0.18
+(8)
+jQ.27
+j0.42
+j0.27
+j0.2
+j0.21
+(G)
+jo.3
+j0.42
+j0.3
+jo.21
+JO.21
+G2
+13/24
+=== PAGE 14 ===
+2010
+Q.45
+I'he transistor circuit shown uses a silicon transistor with Vsr: = U.7 V, I,  Igand a dc curreal
+gain of ito. The value of Vu is
++10 V
+10 k52
+50 2
+Vo
+100 2
+(B)5 V
+(C) 6.3 V
+(A) 4.65 V
+(D) 7.23 V
+Q.46
+The TTL circuit shown in the figure is fed with the waveform X talso showa). All gales have equal
+propagalion delay of I0 ns. I'he oulput Y of the circuit is
+100 ris
+(A)
+(B)
+(C)
+(D)
+14
+=== PAGE 15 ===
+2010
+EE
+Q.47
+When a "CALL Addr' insiruction is txccuted. the (PU carries out the following sequential
+operations internally:
+Nore!
+(R!menscoenafregishrR
+PC ems Progrm Cune
+Sp Heans Stck Poimer
+(A)
+(SP) incremented
+(PC) - Addr
+((SP)←(PC)
+(B)
+(PC)<← Addtr
+((SP)←(PC)
+(P) incremenled
+(C)
+(PC)←Addr
+(SP) incremenled
+((SP))<(PC)
+(D)
+((SP)←(PC)
+(SP) incremented
+(PC)← Addr
+Common Data Questions
+Common Data for Questions 48 and 49:
+A separately excited Dc: motor runs at 15thi tprn undcr no-loud with 200 V applied to the amature. The
+field voltage is maintained al ils rated value. The speed of'the miotor, whett it delivers a torque of 5 Nm, is
+I400 rpm as shown in the figure. The rotational losses and armature reaction are neglectcd.
+spegd (rpm)
+1500
+1400
+torque (Nm)
+Q.48
+The armature resistance of the motor is.
+[B) 3.4 2
+(A) 22
+(t.) 4.4 $2
+(D) 7.7 
+Q.49
+For the molor lo deliver a torque of 2.5 Nim l I 4xi rpm. the arinuture voltage to be applied is
+(B) 193.3 V
+(A) 125.5 V
+(D) 241.7 V
+15/24
+=== PAGE 16 ===
+Common Data for Questions So and Sl:
+Giren f'rand gtt)as shown below:
+9()
+Q.50
+g(rcan be expressed as
+(A) (r) = F(21 -3)
+(B) g(r) =
+( (0)=(2-)
+(D) g(r) =
+Q.51
+The Laplace Iransform of gtt)is
+Linked Answer Questions
+Stalement for Linked Answer Queslions 52 and 53:
+The following Kamaugh map rcprescnts a function f .
+00
+01
+11
+Q.52
+A minimized form of the funclican f'is
+(A) f= XY +YZ
+(B) F = X +YZ
+() F- X+Y
+(D) F = XP +Y
+=== PAGE 17 ===
+EE
+Q.53
+Which of the following circuits is a realiztion of the above funetion F ?
+(A)
+(13)
+(C)
+(D)
+Statement for 1.inked Answer Questions S4 and 55:
+The L-C circuil shown in the figure has an inductunce L = I mH and u capucitare C = lo μF.
+100 V
+Q.54
+The initial current through thc inductor is zero. while the initial capacilor voltage is l0o V. The
+switch is closed at f = , The curtent iihrough the circuit is:
+(A) 5cOS(5×10)A
+(B) 5sin(10*T) A
+(C) 10c0s(5×10r)A
+(1)) 10sin(10*A
+Q.55
+The L-C circ uit of Q54 is uscd to cominulite a thyristot. which is initially carying a eurretal of 5 A
+as shown in the figurt below. The values and inilial conditions of l. and t: ure the same as in Qs4.
+Thc switch is closed at 1 = o. Ef the forward drop is negligible. the lime taken for the device to tum
+off is
+:100 V
+100 V
+5A
+20 2
+(3) 156 4s
+(A) 52 μs
+(t') 312 μs
+(D) 26 μs
++.!
+=== PAGE 18 ===
+2010
+EE
+General Aptitude (GA) Questions
+Q.56 - Q.60 carry one mark each.
+Q.56
+25 persons are in a room. 15 of them play hockey. 17 of them play football and 10 of them play
+both hockey and fooxball. Then thc number of persons playing neither hockey nor football is:
+(A)2
+(B) 17
+(C) 13
+(D) 3
+Q.57
+Choose the most uppropriale word front rhe roprions given below fo complete the following
+semtence:
+[f we manage to
+our nstural resources, we would leave s beiter planet for
+our children.
+(A) uphold
+(B) restrain
+(C) cherish
+(D) ronserve
+Q.58
+The quetrion helow consists of a pair of relared words foliowed by four pairs af words. Selecl she
+pair that best expresses the relasion in the originad pair.
+Unemployed : Worker
+(A) fallow : land
+(B) unaware : sleeper
+(C) wit : jester
+(D) renovated : house
+Q.59
+Which of rhe foffowing oprians is the closest in meaning so the word below:
+Circuitous
+(A) cychic
+(B) indirect
+(C) confusing
+(D) crooked
+Q.60
+Choose the niosf appropriate word frotn rhte pprions given below to camplete the fotiowing
+senrence:
+His rather casual remarks on politics
+his lack of seriousness sbout the subject.
+(A) masked
+(B) belied
+(C) betrayed
+(D) suppressed
+Q.61 - Q.65 carry two marks each.
+Q.61
+Hari (H), Gita (G), Erfan (l) and Saira (S) are siblings (i.c. brothers and sisters). All were born on
+I" January. The age difference belween any 1wo successive siblings (that is bom one afier another)
+is less than 3 years. Given the following facts:
+i.
+Hari's age + Gita's age > irfan's age + Saira's age.
+ii.
+The age differerice between Gita and Saira is I year. However, Gita is not the
+oldest and Saira is nol the youngesl.
+ii.
+There are no lwins.
+In what order were they born (oldest firsl)?
+(A) HSIG
+(B) SGHI
+(C) [GSH
+(D) IHSG
+EE
+18/24
+=== PAGE 19 ===
+2014h
+Q.62
+5 skilled workers can build a wall in 2 dluys; 8 semi-skilled workers can build a wall in 25 days:
+1 unskilled workers can build a wall in 30 days. If a team has 2 skilled, 6 semi-skilled and
+S unskilled workers. how lcng will it take to build the wall?
+(C) 16 days
+(B) 18 days
+(A) 20 days
+(D) 15 days
+Q.63
+Modern warfare has chaaged fron large scale clashes of armies to suppression of civilian
+populatiores. Chemical agenls that do their work silently appear to be suited to such warfare;
+and regretfully, there exist peopke in military establishments who think that chemical agents
+are useful tools for their cause.
+Which of she following stalemenis best stims up the meaning of the above pdssage:
+(A) Moderm warfare has resuled in civil strife.
+(B) Chemical agents are useful in rrodem warfare.
+(C) Use of chemical agenls in warfare would be undesirabje.
+(D) People in military establishments like to use chemical agents in war.
+Q.64
+Given digits 2. 2. 3, 3. 3. 4, 4, 4, 4 how many distinct 4 digit numbers greater than 3000 can be
+formed?
+(C) 52
+(B) 51
+(A) 50
+(D) 54
+Q.65
+If 137 + 276 = 435 ow much is 731 + 672?
+(C) 1623
+(B) 1403
+(A) 534
+(D) 1513
+END OF THE QUESTION PAPER
+[924
+EE
+=== PAGE 20 ===
+Space for Rough Work
+2rk24
+=== PAGE 21 ===
+Space for Rough Work
+21124
+EE
+=== PAGE 22 ===
+201
+FE
+Space for Rough Work
+22/24
+=== PAGE 23 ===
+20111
+FE
+Space for Rough Work
+EE
+=== PAGE 24 ===
+2010
+EE
+Space for Rough Work
+SFAI

@@ -1,0 +1,1077 @@
+=== PAGE 1 ===
+2007
+EE:ElectricalEngineering
+Duration:ThreeHours
+MaximumMarks:150
+Read the following instructions carefully
+1.This question paper contains 85 objective type questions.Q.1 to Q.20 carry one mark
+each andQ.21 toQ.85 carry twomarks each.
+2.Attempt all the questions
+3. Questions must be answered on Objective Response Sheet (ORS)by darkening the
+appropriatebubble(marked A,B,C, D)using HB pencil against the question number on
+the left handsideof the ORS. Each question has only one correct answer.In case you
+wishto changeananswer,erase theold answer completely.
+4.Wrong answers will carry NEGATIVE marks.InQ.1 to Q.20,0.25markwillbe
+deductedforeachwronganswer.InQ.21toQ.76,Q.78,Q.80,Q.82and inQ.84,0.5
+mark will be deducted for each wrong answer. However, there is no negative marking in
+Q.77,Q.79,Q.81,Q.83and inQ.85.Morethanoneanswerbubbled againsta question
+will be taken as an incorrect response.Unattempted questions will not carry any marks
+5. Write your registration number, your name and name of theexamination centre at the
+specified locations on the right half of the ORS.
+6. Using HB pencil, darken the appropriate bubble under each digit of your registration
+number andtheletters corresponding toyourpapercode.
+7.-Calculator is allowed in the examination hall.
+8.Charts, graph sheets or tables are NOT allowed in the examination hall.
+9. Rough work can be done on the question paper itself. Additionally blank pages are given
+at the end of the question paper for rough work.
+10. This question paper contains 32 printed pages including pages for rough work.Please
+check all pages and report, if there is anydiscrepancy.
+EE1/32
+S/121FO0d/06-EE-1A
+=== PAGE 2 ===
+Q.1-Q.20carryonemarkeach.
+Q.1
+The common emitterforward current gain of the transistor shown is r =100.
++10V
+270k
+1k
+Thetransistorisoperatingin
+(A)Saturation region
+(B)Cutoffregion
+(C)Reverseactiveregion
+(D)Forwardactiveregion
+Q.2
+The three-terminal linear voltage regulator is connected to a 10 Q load resistor as
+shown in the figure.If Vin is 1o V, what is the power dissipated in the transistor?
++10Vo
+1k2
+Vin
+RL=10Q
+6.6V
+Zener diode
+(A)0.6 W
+(B) 2.4 W
+(C) 4.2 W
+(D) 5.4W
+EE2/32
+S/121Fo0d/06-EE-1B
+=== PAGE 3 ===
+Q.3
+Consider the transformer connections in a part of a power system shown in the figure.
+The nature of transformer connections and phase shifts are indicated for all but one
+transformer.
+Which of the following connections,and the corresponding phase shift e,should be
+used forthe transformer between A and B?
+-30°
+15kV
+30°
+400kV
+220kV
+Autotransformer
+(A)Star-Star(0=0°)
+(B)Star-Delta(0=-30°)
+(C)Delta-Star(0=30°)
+(D)Star-Zigzag (0=30)
+Q.4
+The incremental cost curvesin Rs/MWhr fortwo generators supplyinga common
+load of 70o MW are shown in thefigures.The maximum and minimum generation
+limits are also indicated.The optimum generation schedule is:
+IncrementalCostRs/MWhr
+Incremental CostRs/MWhr
+800
+600
+650
+450
+200MW
+450MW
+150MW
+400MW
+GENERATORA
+GENERATORB
+(A)GeneratorA:400MW,GeneratorB:300MW
+(B)GeneratorA:350MW,GeneratorB:350MW
+(C)GeneratorA:450MW,GeneratorB:250MW
+(D)GeneratorA:425MW,GeneratorB:275MW
+EE3/32
+=== PAGE 4 ===
+Q.5
+Two regional systems, each having several synchronous generators and loads are
+interconnected by an ac line and a HVDC link as shown in the figure. Which of the
+following statements is true in the steady state:
+Pde
+HVDClink
+Region1
+Region 2
+AC line
+Pac
+(A)Both regions need not have the same frequency
+(B)Thetotal powerflowbetween the regions (Pac+Pde)can be changedby
+controlling theHVDC converters alone
+(C)Thepower sharingbetween the ac line and the HVDC link can be changed by
+controlling theHVDC converters alone.
+(D)ThedirectionofpowerflowintheHVDC link(Pde)cannotbereversed
+Q.6
+Considera bundled conductor of an overhead line, consisting of
+three identical sub-conductors placed at the corners of an
+equilateral triangle as shown in the figure. If we neglect the
+charges on the other phase conductors and ground,and assume
+that spacing between sub-conductors is much larger than their
+radius,themaximum electric field intensity is experienced at
+(A)PointX
+(B) Point Y
+(C)PcintZ
+(D)PointW
+EE4/32
+=== PAGE 5 ===
+Q.7
+The circuit shown in the figure is
+OAD
+(A)a voltage source with voltage
+RIIR
+rllR
+(B)a voltage source with voltage
+rlR
+(C)acurrentsourcewithcurrent
+R+R
+(D)a current source with current
+R+R
+Q.8
+The system shown in the figure is
+5-1
+S+2
+(A)stable
+(B)unstable
+(C)conditionally stable
+(D)stablefor inputui,butunstableforinputu2
+Q.9
+Let a signala, sin(t+)be applied to a stable linear time-invariant system.Let the
+corresponding steady state output be represented as a,F(o,t+,).Then which of the
+following statements is true?
+(A)F is not necessarily a"sine"or"cosine"function but must be periodic with
+(B)Fmustbe a"sine"or"cosine"function with a, =a,
+(C)Fmustbea“sine"functionwith ,=の,andΦ=
+(D)Fmust bea"sine"or"cosine"function witho,=@,
+EE5/32
+=== PAGE 6 ===
+Q:10
+The frequency spectrum ofa signal is shown in the
+figure.If this signal is ideally sampled at intervals
+lU(jo)I
+of 1ms,then the frequency spectrum of the
+sampled signal will be
+1kHz
+(A)
+U'jo)]
+(B)
+(C)
+(D)
+Q.11
+Divergence of the vector field
+V(xyz)=-(xcosxy+y)i+(ycosxy)j+(sinz+x+y/)kis
+(A) 2z COS 22
+(B)sinxy+2zcosz
+(C)xsinxy-cosz
+(D)noneofthese
+Q.12
+x-[x X2 ...xn] is an n-tuple nonzero vector. The nxn matrix V=xxT
+(A)hasrankzero
+(B)hasrank1
+(C) is orthogonal
+(D)hasrankn
+Q.13
+A single-phase fully controlled thyristor bridge ac-dc converter is operating at a firing
+angle of 25°and an overlap angle of 10°with constant dc output current of 20A.The
+fundamental powerfactor (displacement factor) at input acmains is
+(A)0.78
+(B)0.827
+(C) 0.866
+(D) 0.9
+EE6/32
+=== PAGE 7 ===
+Q.14A three-phase,fully-controlled thyristor bridge converter is used as line commutated
+invertertofeed 50kWpowerat420Vdctoa three-phase,415V(line),50Hzac
+mains.Consider dc link current to be constant.The rms current of the thyristor is
+(A)119.05A
+(B)79.37A
+(C) 68.73 A
+(D)39.68 A
+Q.15
+In a transformer,zero voltage regulation at full load is
+(A)notpossible
+(B)possibleatunitypowerfactorload
+(C)possibleat leadingpowerfactorload
+(D)possibleatlaggingpowerfactorload
+Q.16
+The dc motor, which can provide zero speed regulation at full load without any
+controller,is
+(A)series
+(B)shunt
+(C)cumulativecompound
+(D)differentialcompound
+Q.17
+The probes of a non-
+isolated,two-channel
+oscilloscope
+are
+Ch,
+clipped to points A,B
+and C in the circuit of
+the adjacent figure. Vin
+GND
+is a square wave of a
+12
+suitable low frequency.
+Thedisplay on Chand
+Ch2 are as shown on
+the right. Then the
+"Signal"and"Ground"
+probes Si,Gi and S2,
+G2of Ch and Ch2 respectively are connected to points:
+(A)A,B,C,A
+(B)A,B,C,B
+(C) C,B,A,B
+(D) B,A,B,C
+Q.18
+A single phase full-wave half-controlled bridge converter feeds an inductive load.
+The two SCRs in the converter are connected to a common DC bus.The converter
+has to have a freewheeling diode
+(A)because the converter inherently does not providefor free-wheeling
+(B)because the converter does not providefor free-wheeling for high values of
+triggering angles
+(C) or else the free-wheeling action of the converter will cause shorting of the AC
+supply
+(D)or else if a gate pulse to one of the SCRs ismissed, it will subsequently cause a
+highloadcurrentintheother SCR
+EE7/32
+=== PAGE 8 ===
+Q.19
+The electromagnetic torque Te of a drive, and its connected load torque T are as
+shown below.Out of the operatingpoints A,B,CandD,the stable ones are
+Speed
+Speed
+Speed
+Speed+
+(A)A,C,D
+(B) B, C
+(C) A, D
+(D) B,C,D
+Q.20
+"Six MOSFETs connected in a bridge configuration (having no other power device)
+MUST be operated as a Voltage Source Inverter (VSI)".This statement is
+(A)True,becausebeingmajority carierdevices,MOSFETs arevoltagedriven
+(B)True,becauseMOSFETshaveinherentlyanti-paralleldiodes
+(C)False,becauseit canbe operated both as Current Source Inverter (CSI)ora VSI
+(D)False,becauseMOSFETs can beoperated as excellent constant current sources in
+thesaturation region
+Q.21toQ.75carrytwomarks each.
+Q.21
+The input signal Vin shown in the figure is
++10V
+a1kHz square wavevoltage that
+alternates between +7V and-7V with a
+50%duty cycle.Both transistors have the
+same current gain, which is large.The
+circuit delivers power to the load resistor
+RL.What is the efficiency of this circuit
+Vin
+for the given input? Choose the closest
+answer.
+≤RL=10Q
+-10V
+(C) 63%
+(A) 46%
+(B) 55%
+(D) 92%
+EE8/32
+=== PAGE 9 ===
+Q.22
+A,B,C and Dare input bits,and Yis the output bit in the XORgate circuit of the
+figure below.Which ofthefollowing statements about the sum Sof A,B,C,Dand Y
+iscorrect?
+XOR
+XOR
+XOR
+(A)Sisalwayseitherzeroorodd
+(B)Sisalwayseitherzerooreven
+(C)S=I only ifthesumof A,B,CandD iseven
+(D)S=l onlyif thesumofA,B,CandDisodd
+Q.23
+dx
+The differential equation
+is discretised using Euler's numerical integration
+method with atime step△T>0.What is themaximumpermissible value of T to
+ensure stability of the solution of the corresponding discrete time equation?
+(A) 1
+(B) T/2
+(C) T
+(D)2T
+Q.24
+The switch S in the circuit of the figure is initially closed. It is opened at time t =O.
+You may neglect the Zener diode forward voltage drops. What is the behaviour of
+Vourfort>o?
++10V
++10V
+I k2
+UT
+5.0V
+10k2
+0.01
+-10V
+5.0V
+100k2
+-10V
+(A)Itmakes a transition from-5Vto+5Vat t=12.98μs
+(B)Itmakesa transition from-5Vto+5Vatt=2.57μs
+(C)Itmakesatransitionfrom+5Vto-5Vatt=12.98μs
+(D)Itmakesatransitionfrom+5Vto-5Vatt=2.57μs
+EE9/32
+S/121F00d/06-EE-2A
+=== PAGE 10 ===
+Q.25
+A solid sphere made of insulating material has a radius R and has a total charge Q
+distributed uniformly in its volume. What is the magnitude of the electric field
+intensity,E,atadistancer(O<r<R)insidethesphere?
+Or
+(A)
+(B)
+(C)
+4元8R3
+4元8R
+4元80
+4元80
+Q.26
+The figure below shows a three phase self-commutated voltage source converter
+connected to a power system. The converter's dc bus capacitor is marked as C in the
+figure.The circuit is initially operating in steady state with =O and the capacitor dc
+voltage is equal to Vdco.You may neglect all losses and harmonics. What action
+should be taken to increase the capacitor dc voltage slowly to a new steady state
+value?
+Three phase
+voltagesource
+converter
+(A)Makepositive andmaintain itatapositivevalue
+(B)Make positive and return it to its original value
+(C)Makenegative and maintain it at a negativevalue
+(D)Makenegativeandreturn ittoits original value
+Q.27
+Thetotal reactance and total susceptance of a lossless overhead EHV line,operating
+at 50Hz,are givenby0.045puand1.2purespectively.If thevelocityof wave
+propagation is3x10km/s,then theapproximate lengthofthe line is
+(A)122km
+(B)172km
+(C)222km
+(D)272km
+EE10/32
+S/121.F00d/06-EE-2B
+=== PAGE 11 ===
+Q.28
+Consider the protection system shown in the figure below. The circuit breakers,
+numbered from 1 to 7 are of identical type.A single line to ground fault with zero
+fault impedance occurs at the midpoint of the line (at point F), but circuit breaker 4
+failsto operate ("stuck breaker"). If the relays are coordinated correctly,a valid
+sequenceofcircuitbreakeroperations is
+Transmission
+Line
+Bus C
+Stuck breaker
+Bus A
+Transmission
+Line
+Bus B
+(A)1,2.6,7,3,5
+(B) 1, 2, 5, 6, 7,3
+(C) 5, 6, 7,3, 1, 2
+(D) 5, 1,2,3, 6, 7
+Q.29
+A three phase balanced star connected voltage source with frequency  rad/s is
+connected to a star connected balanced load which is purely inductive. The
+instantaneous line currents and phase to neutral voltages are denoted by (ia,ib.ic)and
+(Van,VbnVen)respectively,and their rms values aredenoted by Vand L.
+IfR-van
+,thenthemagnitudeofRis
+V3
+(A) 3VI
+(B) VI
+(C) 0.7VI
+(D) 0
+EE11/32
+=== PAGE 12 ===
+Q.30
+Consider a synchronous generator connected to an infinite bus by two identical
+parallel transmission lines.The transient reactance x'of the generator is O.1 pu and
+the mechanical power input to it is constant at 1.0 pu. Due to some previous
+disturbance, the rotor angle () is undergoing an undamped oscillation, with the
+maximum value of &t) equal to 130°One of the parallel lines trips due to relay
+maloperation at an instant when &)=130°as shown in the figure.The maximum
+value of the per unit line reactance,x, such that the system does not lose synchronism
+subsequenttothistrippingis
+Onelinetrips
+1.0/0
+130°
+x=0.1pu
+1.0/8
+(A) 0.87
+(B) 0.74
+(C)0.67
+(D) 0.54
+Q.31
+Suppose we define a sequence transformation between"a-b-c"and“p-n-o"variables
+as follows:
+2元
+=k
+whereα=e
+andkisaconstant.
+0.5
+Now,ifitisgiventhat:
+0.5
+and
+=Z
+then,
+2.0
+F1.0
+0.5
+0.757
+1.0
+0.5
+0.57
+(A) Z=
+0.75
+1.0
+0.5
+(B) Z=
+0.5
+1.0
+0.5
+0.5
+0.75
+1.0
+0.5
+0.5
+1.0
+1.0
+0.75
+0.5
+1.0
+0.5
+-0.57
+(C) Z =3k2
+0.5
+1.0
+0.75
+(D) Z
+1.0
+0.5
+0.75
+0.5
+1.0
+-0.5
+-0.5
+1.0
+EE12/32
+=== PAGE 13 ===
+Q.32
+Consider the two power systems shown in figure A below, which are initially not
+interconnected, and are operating in steady state at the same frequency. Separate
+loadflow solutions are computed individually for the two systems,corresponding to
+this scenario. The bus voltage phasors so obtained are indicated on figure A.
+These two isolated systems are now interconnected by a short transmission line as
+showninfigureB,anditisfoundthatP=P2=Q=Q2=0.
+1020
+$70
+1.020
+1.02/0*
+1.02/0
+1.025
+FigureA
+PI. Q
+P2, Q2
+Figure B
+The bus voltage phase angular difference between generator bus X and generator bus
+Yaftertheinterconnectionis
+(A) 100
+(B) 250
+(C) -300
+(D)300
+Q.33
+TheoctalequivalentoftheHEXnumberAB.CDis
+(A)253.314
+(B)253.632
+(C)526.314
+(D)526.632
+Q.34
+If x=ReGio),andy=Im G(jo)then for@→O+,theNyquistplotfor
+(A)x=0
+(B)x=-3/4
+(C)x=y-1/6
+(D) x=N
+EE13/32
+=== PAGE 14 ===
+Q.35
+The system 900/
+frequency becomes same as its uncompensated phase-crossover frequency and
+provides a 45°phase margin. To achieve this, one may use
+(A)a lag compensator that provides an attenuation of 20 dB and a phase lag of 45°at
+thefrequencyof 33rad/s
+(B)a lead compensatorthatprovides an amplificationof 20dB and aphase leadof
+45°at thefrequencyof3rad/s
+(C)a lag-lead compensator that provides an amplification of 20 dB and a phase lag
+of 45°at the frequency of 3rad/s.
+(D)a lag-lead compensator that provides an attenuation of 20 dB and phase lead of
+45atthefrequencyof3rad/s
+Q.36
+Consider the discrete-time system shown in the figure where the impulse response of
+G(z) isg(0)=0.g(1)=g(2)=1.g(3)=g(4)=..=0.
+G(z)
+This system is stablefor range of values of K
+(A) [-1, 1/2]
+(B) [-1,1]
+(C)[-1/2. 1]
+(D) [-1/2,2]
+Q.37
+A signal x(t)isgivenby
+1.-T/4<1≤3T/4
+X(0)=3-13T/4<1≤7T/4
+-X(I+T)
+Which among thefollowing gives the fundamental Fourierterm of x(t)?
+(B)
+(A)
+COSO
+COS
+2T
+(C)
+sin
+(D)
+2T
+Q.38
+If the loop gain K of a negative feedback system having a loop transfer function
+K(s+3)
+(A)Thefrequencyof thisoscillation mustbe
+rad/s
+(B)Thefrequencyof this oscillationmustbemustbe4rad/s
+(C)Thefrequency of this oscillationmustbemustbe 4or
+rad/s
+(D)suchaKdoesnotexist
+EE14/32
+=== PAGE 15 ===
+Q.39
+Thesystem shown in figurebelow
+1/s
+can be reduced to the form
+with
+(A) X=cos+c, Y= (s* +aos+a)"
+Z=bos+b,
+Z=bos+b
+(C) X=c+co, Y=(bs+bo)
+Z=1
+(s"+as+a)"
+(D)X=CS+Co,Y-
+Z=bs+bo
++as+a)
+Q.40
+dz
+Thevalueof
+where Cis thecontour|z-il2=1 is
+(1+2)
+(A)2元i
+(B) 元
+(C)
+tan-z
+(D)元itanz
+EE15/32
+=== PAGE 16 ===
+Q.41
+A single-phase voltage source inverter is controlled in a single pulse-width modulated
+mode with a pulse width of 15o°in each half cycle.Total harmonic distortion is
+definedas THD=V
+xl00,where V,is the rms value of thefundamental
+component of the output voltage. The THD of output ac voltage waveform is
+(A)65.65%
+(B)48.42%
+(C)31.83%
+(D)30.49%
+Q.42
+A voltage source inverter is used to control the speed ofa three-phase, 50 Hz, squirrel
+cage induction motor. Its slip for rated torque is 4%. The flux is maintained at rated
+value.If the stator resistance and rotational losses are neglected, then the frequency of
+the impressed voltage to obtain twice the rated torque at starting should be
+(A) 10 Hz
+(B) 5 Hz
+(C) 4 Hz
+(D) 2 Hz
+Q.43
+A three-phase,440V,50 Hz ac mains fed thyristor bridge is feeding a 440 Vdc,15
+k W,1500 rpm separately excited dc motor with a ripple free continuous current in the
+dc link under all operating conditions.Neglecting the losses,the power factor ofthe
+acmains at halftherated speed, is
+(A)0.354
+(B)0.372
+(C)0.90
+(D) 0.955
+Q.44
+A single-phase,230V,50Hzacmainsfed stepdown transformer(4:1)is supplying
+power to a half-wave uncontrolled ac-dc converter used for charging a battery (12 V
+dc)with the series current limiting resistor being 19.04 2.The charging current is
+(A)2.43A
+(B) 1.65 A
+(C) 1.22A
+(D)1.0A
+Q.45
+A three-phase synchronous motor connected to ac mains is running at full load and
+unity power factor.If its shaft load is reduced by half, with field current held
+constant, its newpower factor will be
+(A) unity
+(B) leading
+(C) lagging
+(D)dependent on machine parameters
+Q.46
+A100kVA,415V(line),star-connected synchronousmachinegeneratesratedopen
+circuit voltage of 415 V at a field current of 15 A.The short circuit armature current
+at a field current of 10 A is equal to the rated armature current.The per unit saturated
+synchronous reactanceis
+(A) 1.731
+(B) 1.5
+(C) 0.666
+(D)0.577
+Q.47
+A three-phase,three-stack,variablereluctance step motorhas 20 poles on each rotor
+and statorstack.Thestepangleofthis stepmotoris
+(A) 30
+(B) 60
+(C) 90
+(D) 18°
+EE16/32
+=== PAGE 17 ===
+Q.48
+A single-phase 50kVA,250V/500V twowinding transformerhas an efficiency of
+95% at full load,unity power factor.If it is reconfigured as a 500V/750V
+autotransformer,its efficiency at its new rated load at unity power factor will be
+(A)95.752%
+(B)97.851%
+(C)98.276%
+(D)99.241%
+Q.49
+A230V(Phase),50 Hz,three-phase,4-wire systemhas a phase sequenceABC.A
+unity power-factor load of 4kw is connected between phaseA and neutral N.It is
+desired to achieve zero neutral current through the use of a pure inductor and a pure
+capacitor in the other two phases.The value of inductor and capacitor is
+(A)72.95mHinphaseCand139.02μFinphaseB
+(B)72.95mHinphaseBand139.02μFinphaseC
+(C)42.12mHinphaseCand240.79μFinphaseB
+(D)42.12mHinphaseBand240.79μFinphaseC
+Q.50
+The state equation for the current I, shown in the network shown below in terms of
+the voltage Vand the independent source V,is given by
+30
+0.2H
+52
+0.2Vx
+0.5H
+d,
+-1.4V.-3.751
+dl,
+(A)
+1.4V.-3.751
+(B)
+(C)
+-1.4V+3.751,+
+(D)
+-1.4V+3.751
+dt
+dt
+Q.51
+If u(),r(t) denote the unit step and unit ramp functions respectively and u(t)*r(0)
+their convolution,then the function u(t+1)*r(t-2)is given by
+(A)(1/2)(t-1)(t-2)
+(B) (1/2)(t-1)(t-2)
+(C) (1/2)(t-1)u(t-1)
+(D)noneoftheabove
+Q.52
+The integral
+sin(t-t)costdtequals
+2元
+(A)sintcost
+(B) 0
+(C)(1/2)cost
+(D)(1/2)sint
+EE17/32
+=== PAGE 18 ===
+Q.53
+X(z) =1 -3z, Y(z) =1 +2zare Z-transforms of two signals x[n], y[n] respectively.
+A linear time invariant system has the impulse response h[n] defined by these two
+signals as
+h[n] =x[n-1]*y[n]
+where * denotes discrete time convolution. Then the output of the system for the input
+8[n-1]
+(A) has Z-transformz'x(z)Y(2)
+(B)equals8[n-2]-38[n-3]+28[n-4]-68[n-5]
+(C)hasZ-transform1-3z+2z2-6z3
+(D) does not satisfy any of the above three.
+Q.54
+A loaded dice has following probability distribution of occurrences
+Dice value
+Probability
+1/4
+1/8
+1/8
+1/8
+1/8
+1/4
+If three identical dice as the above are thrown,the probability of occurrence of values
+1,5 and 6 on the three diceis
+(A)sameasthatofoccurrenceof3,4,5
+(B)sameasthatofoccurrenceof1,2,5
+(C)1/128
+(D)5/8
+Q.55
+Let x and y be two vectors in a 3 dimensional space and <x,y> denote their dot
+product. Then the determinant
+<x,X>
+<x,y>
+det
+<y,y>
+(A)iszerowhenxandyarelinearlyindependent
+(B)ispositivewhenxandyare linearlyindependent
+(C)is non-zero forall non-zero xandy
+(D)is zero only when either xoryis zero
+Q.56
+The linear operation L(x) is defined by the cross product L(x)=bxx,where
+b=[0 1 0] and x=[x x2 x:] are three dimensional vectors.The 3x3 matrix M of this
+operation satisfies
+L(x) =M
+Then the eigenvalues of M are
+(A)0, +1, -1
+(B) 1, -1. 1
+(C) , -i. 1
+(D)i-i,0
+EE18/32
+=== PAGE 19 ===
+Q.57
+In the figure, transformer T,has two secondaries,all three windings having the same
+number of turns and with polarities as indicated.One secondary is shorted by a
+10 QresistorR,and the otherby a15μF capacitor.The switch SW is opened (t=0)
+when the capacitor is charged to 5 V with the left plate as positive. At t = O+ the
+voltageV,andcurrent Irare
+25V
+(A)-25V,0.0A
+(B)verylargevoltage,verylargecurrent
+(C) 5.0 V, 0.5 A
+(D)-5.0V,-0.5A
+Q.58
+IC 555 in the adjacent figure is configured as an astable
+multivibrator.It is enabled to oscillate att=Oby applyinga
+high input to pin 4.The pin description is:1 and 8-supply;
+10K
+2-trigger, 4-reset; 6-threshold; 7-discharge.The waveform
+appearing acrossthe capacitor starting fromt=o,as
+observedonastorageCROis
+IC555
+10K
+26
+(B)
+(D)
+EE19/32
+=== PAGE 20 ===
+Q.59
+In the circuit of adjacent figure the diode connects the ac
+source to a pure inductance L.
+Pure
+AC
+The diode conducts for
+(A) 900
+(B) 1800
+(C)2700
+(D) 360°
+Q.60
+The circuit in thefigureisa current
+commutated dc-dc chopper where,Thm is the
+Thm
+main SCR and ThAUx is the auxiliarySCR.The
+load current isconstant at10 A.Thm is ON.
+ThAux is triggered at t = 0.Thm is turned OFF
+between
+230V
+10mF25.28μH
+(A)0μs<t≤25μs
+(B)25μs<1≤50μs
+(C)50μs<t≤75μs
+(D)75μs<t≤100μs
+Q.61
+In the circuit shown in figure switch SW,is
+SW2R2100
+initially CLOSED and SW2 is OPEN. The
+inductor L carries a current of 10 Aand the
+capacitor is charged to 10 Vwith polarities as
+10
+indicated.SW2is initiallyCLOSED att =0-
+emps
+10Q
+10 V
+and SWi is OPENED att=0.The current
+through C and the voltage across L att=O+
+is
+(A)55A,4.5 V
+(B)5.5A,45V
+(C)45A,5.5V
+(D) 4.5 A, 55 V
+EE20/32
+=== PAGE 21 ===
+Q.62
+The R-L-C series circuit shown is supplied from a variable
+frequency voltage source.The admittance-locus of the R-L-
+Cnetwork at terminals AB for increasing frequency o is
+(A)
+(B)
+Im
+Im
+Re
+Re
+(C)
+(D)
+Im
+Re
+Re
+EE21/32
+=== PAGE 22 ===
+Q.63
+In the figure given below all phasors are with reference to the potential at point "O".
+The locus of voltage phasorVyx as R is varied from zero to infinity is shown by
+2 V
+LocusofVyx
+Locusofi
+YX
+2V
+(A)
+(B)
+2V
+LocusofVyx
+LocusofVyx
+2V
+(C)
+(D)
+Q.64
+A 3 V dc supply with an internal resistance of 22supplies a passive non-linear
+resistance characterized by the relationVnz=IN.The power dissipated in the non-
+linearresistanceis
+(A) 1.0 W
+(B) 1.5 W
+(C) 2.5 W
+(D) 3.0 W
+EE22/32
+=== PAGE 23 ===
+Q.65
+Consider thefeedback control system shown below which is subjected to a unit step
+input.Thesystem is stable and has thefollowingparameterskp=4,k =10,@=500
+and5=0.7.
+The steady state value of z is
+(A)1
+(B) 0.25
+(C) 0.1
+(D) 0
+Q.66
+A three-phase squirrel cage induction motor has a starting torque of 150% and a
+maximum torqueof 300% with respect to rated torque at rated voltage and rated
+frequency.Neglect the stator resistance and rotational losses.The value of slip for
+maximum torqueis
+(A) 13.48%
+(B)16.24%
+(C)18.92%
+(D)26.79%
+Q.67
+The matrix A given below is the node incidence matrix of a network. The columns
+correspond to branches of the network whilethe rows correspond to nodes.Let
+V-[v v2 ...v6]' denote the vector of branch voltages while I-[i i2 ...i6] that of branch
+currents. The vector E-[er e2 es e4]' denotes the vector of node voltages relative to
+acommonground.
+A-
+-1
+Which of the following statements is true?
+(A)Theequations
+V-V2+V=0,V+V-V=0
+are KVL equations for the network for some loops
+(B)Theequations
+V-V-V=0,V+V-V=0
+areKVLequations forthenetworkforsomeloops
+(C)E-AV
+(D)AV-=0areKVLequationsforthenetwork
+EE23/32
+=== PAGE 24 ===
+Q.68
+An isolated 50 Hz synchronous generator is rated at 15 MW which is also the
+maximum continuous power limit of its prime mover.It is equipped with a speed
+governor with 5% droop. Initially,the generator is feeding three loads of 4 MW each
+at 50 Hz.One of these loads is programmed to trip permanently if the frequency falls
+below 48 Hz.If an additional load of 3.5 MW is connected then the frequency will
+settledownto
+(C)50.083Hz
+(D)50.583Hz
+(A)49.417Hz
+(B)49.917Hz
+Q.69
+Which one of the following statements regarding the INT (interrupt) and the BRQ
+(busrequest)pinsinaCPUistrue?
+(A)The BRQ pin is sampled after every instruction cycle,but the INT is sampled
+after every machine cycle
+(B)BothINTandBRQ aresampledaftereverymachinecycle
+(C)TheINT pin is sampled after every instruction cycle,but theBRQ is sampled
+after every machine cycle
+(D)BothINT andBRQ are sampledaftereveryinstructioncycle
+Q.70
+A bridge circuit is shown in the figurebelow.Which one of the sequences given
+below is most suitable for balancing the bridge?
+R3
+jx
+R4
+(A)FirstadjustR4,andthenadjustR)
+(B)FirstadjustR2,and then adjustR3
+(D) First adjust R4,andthen adjustR2
+(C)FirstadjustR2,and then adjustR4
+EE 24/32
+=== PAGE 25 ===
+Common Data Questions
+CommonDataforQuestions71,72,73:
+A three phase squirrel cage induction motor has a starting current of seven times the full load
+current and full load slip of 5%.
+Q.71
+If an autotransformer is used for reduced voltage starting to provide 1.5 per unit
+starting torque,the autotransformer ratio(%)shouldbe
+(A)57.77%
+(B) 72.56%
+(C) 78.25%
+(D) 81.33%
+Q.72
+If a star-delta starter is used to start this induction motor, the per unit starting torque
+will be
+(A)0.607
+(B)0.816
+(C) 1.225
+(D) 1.616
+Q.73
+If a starting torque of o.5 per unit is required then the per unit starting current should
+be
+(A) 4.65
+(B)3.75
+(C) 3.16
+(D) 2.13
+Common Data for Questions 74,75:
+A l:l Pulse Transformer (PT)is used to trigger the
+1.00
+SCR intheadjacentfigure.TheSCRisrated at1.5kV,
+250Awithli=250mA,lH=150mA,andIGmax=150
+10V
+PT
+mA,IGmin = 100 mA.The SCR is connected to an
+inductive load, whereL =150 mH in series with a
+small resistance and the supply voltage is 200V dc.The
++200V
+forward drops of all transistors/diodesand gate-cathode
+junction during ON state are 1.0V.
+Q.74
+The resistance R should be
+(A)4.7 k
+(B)470Q
+(C)47 2
+(D)4.72
+Q.75
+The minimum approximate volt-second rating of the pulse transformer suitable for
+triggering the SCR should be:(volt-second rating is the maximum of product of the
+voltage and the width of the pulse that may be applied)
+(A)2000μV-s
+(B) 200 μV-s
+(C) 20 μV-s
+(D) 2.0 μV-s
+EE25/32
+=== PAGE 26 ===
+LinkedAnswer Questions:Q.76 to Q.85carry twomarks each.
+Statementfor LinkedAnswer Questions 76&77:
+An inductor designed with 400 turns coil wound on an iron core of 16 cm?cross sectional area
+andwith a cut of an air gap length of 1 mm.The coil is connected to a230 V,50 Hz ac
+supply.Neglect coil resistance, coreloss,iron reluctance and leakage inductance.(μo=
+4元×10-7H/m)
+Q.76
+The current in the inductoris
+(C)4.56A
+(D) 2.28 A
+(A) 18.08A
+(B) 9.04 A
+Q.77
+The average force on the core to reduce the air gap will be
+(C)3332.47N
+(D)6664.84 N
+(B)
+1666.22 N
+(A)832.29N
+StatementforLinkedAnswerQuestions78&79:
+Cayley-Hamilton Theorem states that a square matrix satisfies its own characteristic equation.
+Consider a matrix
+-3
+Q.78
+A satisfies therelation
+(B)A+2A+2=0
+(A)A+3I+2A=0
+(D) exp(A) = 0
+(C)（A+D(A+2D=0
+Q.79
+A'equals
+(B)309A+104I
+(A)511A+510I
+(D) exp(9 A)
+(C)154A+155I
+StatementforLinkedAnswer Questions 80&81:
+R=102
+L=1mH
+Consider the R-L-C circuit shown in figure.
+C=10μF十e0
+Q.80
+For a step-input e,the overshoot in the output eowill be
+(B) 5%
+(A)O,sincethesystem is not under-damped
+(D) 48%
+(C) 16%
+Q.81
+If the above step response is to be observed on a non-storage CRO, then it would be
+best to have the e, as a
+(B)squarewaveoffrequency50Hz
+(A)stepfunction
+(D)squarewaveof frequency2.0kHz
+(C)squarewaveoffrequency300Hz
+EE26/32
+=== PAGE 27 ===
+StatementforLinkedAnswerQuestions82&83:
+The associated figure shows the two types of rotate right instructions R, R2 available in a
+microprocessor where Reg is a 8-bit register and C is the carry bit.The rotate left instructions
+Ll and L2 are similar except that C now links the most significant bit of Reg instead of the
+leastsignificantone.
+RI:
+Reg
+R2:
+Reg
+Q.82
+SupposeReg contains the2's complementnumber11010110.Ifthis numberis
+divided by 2 the answer should be
+(A)01101011
+(B)10010101
+(C)11101001
+(D) 11101011
+Q.83
+Such a division can be correctly performed by the following set of operations
+(A)L2,R2,R1
+(B) L2,R1,R2
+(C) R2,L1,R1
+(D) R1,L2,R2
+StatementforLinkedAnswerQuestions 84&85:
+Q.84
+A signal is processed by a causal filter with transfer function G(s).For a distortion
+freeoutputsignalwaveform,G(s)must
+(A)providezerophaseshiftforallfrequency
+(B)provide constant phase shift for allfrequency
+(C)provide linear phase shift that is proportional tofrequency
+(D)provide a phase shift that is inverselyproportional tofrequency
+Q.85
+G(z)=αz-+βz-3is a low-pass digital filter with a phase characteristics same as
+that of the above question if
+(A)α=β
+(B) α=-β
+(C) α=β(/3)
+(D) α =β-(1/3)
+ENDOFTHEQUESTIONPAPER
+EE27/32

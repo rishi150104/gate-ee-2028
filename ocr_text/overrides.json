@@ -1,0 +1,1032 @@
+{
+"2007#3": [
+"Electrical Machines",
+"Transformers"
+],
+"2007#19": [
+"Power Electronics",
+"Electric Drives"
+],
+"2007#20": [
+"Power Electronics",
+"Inverters & AC Controllers"
+],
+"2007#21": [
+"Analog Electronics"
+],
+"2007#27": [
+"Power Systems",
+"Transmission Lines & Parameters"
+],
+"2007#39": [
+"Control Systems",
+"Block Diagram, SFG & Transfer Function"
+],
+"2007#50": [
+"Electric Circuits"
+],
+"2007#65": [
+"Control Systems"
+],
+"2007#78": [
+"Engineering Mathematics",
+"Linear Algebra"
+],
+"2007#83": [
+"Digital Electronics",
+"Number Systems, ADC/DAC & Microprocessor"
+],
+"2008#5": [
+"Engineering Mathematics",
+"Linear Algebra"
+],
+"2008#17": [
+"Power Electronics",
+"Inverters & AC Controllers"
+],
+"2008#18": [
+"Power Electronics",
+"Inverters & AC Controllers"
+],
+"2008#20": [
+"Electrical & Electronic Measurements",
+"Power & Energy Measurement"
+],
+"2008#28": [
+"Signals & Systems",
+"Signal Basics & LTI Systems"
+],
+"2008#46": [
+"Analog Electronics",
+"Op-Amp Circuits"
+],
+"2008#52": [
+"Power Systems",
+"Stability, Economic Dispatch & Control"
+],
+"2008#57": [
+"Power Electronics",
+"Electric Drives"
+],
+"2008#58": [
+"Power Electronics",
+"Electric Drives"
+],
+"2008#69": [
+"Electrical & Electronic Measurements",
+"Errors, CRO & Digital Instruments"
+],
+"2008#78": [
+"Control Systems",
+"Block Diagram, SFG & Transfer Function"
+],
+"2009#4": [
+"Electrical & Electronic Measurements",
+"Errors, CRO & Digital Instruments"
+],
+"2009#10": [
+"Electric Circuits",
+"Network Theorems & DC"
+],
+"2009#14": [
+"Electrical Machines",
+"Transformers"
+],
+"2009#31": [
+"Power Systems",
+"Stability, Economic Dispatch & Control"
+],
+"2009#32": [
+"Power Systems",
+"Stability, Economic Dispatch & Control"
+],
+"2009#34": [
+"Engineering Mathematics",
+"Probability & Statistics"
+],
+"2009#40": [
+"Engineering Mathematics",
+"Vector Calculus"
+],
+"2009#50": [
+"Electrical Machines",
+"DC Machines"
+],
+"2009#52": [
+"Electrical Machines",
+"Transformers"
+],
+"2009#54": [
+"Electric Circuits"
+],
+"2009#55": [
+"Control Systems"
+],
+"2010#1": [
+"Engineering Mathematics",
+"Calculus"
+],
+"2010#7": [
+"Electric Circuits",
+"Network Theorems & DC"
+],
+"2010#12": [
+"Control Systems",
+"Block Diagram, SFG & Transfer Function"
+],
+"2010#14": [
+"Power Systems",
+"Transmission Lines & Parameters"
+],
+"2010#15": [
+"Electrical Machines",
+"Induction Machines"
+],
+"2010#18": [
+"Power Systems",
+"Protection & Switchgear"
+],
+"2010#21": [
+"Analog Electronics",
+"Op-Amp Circuits"
+],
+"2010#23": [
+"Power Electronics",
+"DC-DC Converters (Choppers)"
+],
+"2010#36": [
+"Control Systems",
+"Frequency Response (Bode/Nyquist/Polar)"
+],
+"2010#39": [
+"Electrical Machines",
+"Synchronous Machines"
+],
+"2010#41": [
+"Electrical Machines"
+],
+"2010#50": [
+"Signals & Systems",
+"Signal Basics & LTI Systems"
+],
+"2011#12": [
+"Analog Electronics",
+"Op-Amp Circuits"
+],
+"2011#14": [
+"Engineering Mathematics",
+"Complex Variables"
+],
+"2011#16": [
+"Electric Circuits",
+"Network Theorems & DC"
+],
+"2011#22": [
+"Electrical & Electronic Measurements",
+"Bridges"
+],
+"2011#23": [
+"Electrical & Electronic Measurements",
+"Errors, CRO & Digital Instruments"
+],
+"2011#30": [
+"Engineering Mathematics",
+"Probability & Statistics"
+],
+"2011#38": [
+"Engineering Mathematics",
+"Linear Algebra"
+],
+"2011#53": [
+"Power Systems",
+"Faults & Symmetrical Components"
+],
+"2012#2": [
+"Engineering Mathematics",
+"Calculus"
+],
+"2012#11": [
+"Electric Circuits",
+"AC Steady State & Resonance"
+],
+"2012#18": [
+"Analog Electronics",
+"Diode Circuits"
+],
+"2012#26": [
+"Engineering Mathematics",
+"Linear Algebra"
+],
+"2012#28": [
+"Electric Circuits",
+"Network Theorems & DC"
+],
+"2012#29": [
+"Analog Electronics",
+"BJT & MOSFET (Biasing, Small-Signal)"
+],
+"2012#38": [
+"Engineering Mathematics",
+"Vector Calculus"
+],
+"2012#41": [
+"Control Systems",
+"State Space"
+],
+"2012#43": [
+"Control Systems",
+"Stability: Routh & Root Locus"
+],
+"2012#51": [
+"Electric Circuits",
+"Two-Port Networks"
+],
+"2013#8": [
+"Electric Circuits",
+"AC Steady State & Resonance"
+],
+"2013#25": [
+"Engineering Mathematics",
+"Linear Algebra"
+],
+"2013#31": [
+"Analog Electronics",
+"Diode Circuits"
+],
+"2013#37": [
+"Digital Electronics",
+"Sequential Circuits"
+],
+"2013#40": [
+"Control Systems",
+"Block Diagram, SFG & Transfer Function"
+],
+"2013#42": [
+"Electric Circuits",
+"AC Steady State & Resonance"
+],
+"2013#47": [
+"Engineering Mathematics",
+"Numerical Methods"
+],
+"2013#48": [
+"Power Electronics",
+"DC-DC Converters (Choppers)"
+],
+"2013#49": [
+"Power Electronics",
+"DC-DC Converters (Choppers)"
+],
+"2013#51": [
+"Control Systems",
+"Time Response & Steady-State Error"
+],
+"2014-S1#24": [
+"Power Electronics",
+"Phase-Controlled Rectifiers"
+],
+"2014-S1#30": [
+"Electric Circuits",
+"Network Theorems & DC"
+],
+"2014-S1#41": [
+"Power Systems",
+"Per-Unit, Ybus & Load Flow"
+],
+"2014-S1#51": [
+"Analog Electronics",
+"Op-Amp Circuits"
+],
+"2014-S1#53": [
+"Power Electronics",
+"Phase-Controlled Rectifiers"
+],
+"2014-S1#55": [
+"Power Electronics",
+"Inverters & AC Controllers"
+],
+"2014-S2#13": [
+"Electrical Machines",
+"Induction Machines"
+],
+"2014-S2#15": [
+"Power Systems",
+"Per-Unit, Ybus & Load Flow"
+],
+"2014-S2#16": [
+"Power Systems",
+"Transmission Lines & Parameters"
+],
+"2014-S2#33": [
+"Control Systems",
+"State Space"
+],
+"2014-S2#36": [
+"Electrical Machines",
+"DC Machines"
+],
+"2014-S2#38": [
+"Electrical Machines",
+"Synchronous Machines"
+],
+"2014-S2#42": [
+"Power Systems",
+"Transmission Lines & Parameters"
+],
+"2014-S2#55": [
+"Power Electronics",
+"Power Devices"
+],
+"2014-S3#2": [
+"Engineering Mathematics",
+"Calculus"
+],
+"2014-S3#4": [
+"Engineering Mathematics",
+"Probability & Statistics"
+],
+"2014-S3#17": [
+"Control Systems",
+"Block Diagram, SFG & Transfer Function"
+],
+"2014-S3#20": [
+"Electrical & Electronic Measurements",
+"Errors, CRO & Digital Instruments"
+],
+"2014-S3#25": [
+"Power Electronics",
+"Electric Drives"
+],
+"2014-S3#27": [
+"Engineering Mathematics",
+"Probability & Statistics"
+],
+"2014-S3#32": [
+"Electric Circuits",
+"AC Steady State & Resonance"
+],
+"2014-S3#39": [
+"Electric Circuits",
+"AC Steady State & Resonance"
+],
+"2014-S3#44": [
+"Control Systems",
+"Block Diagram, SFG & Transfer Function"
+],
+"2014-S3#45": [
+"Control Systems",
+"State Space"
+],
+"2014-S3#50": [
+"Analog Electronics",
+"Op-Amp Circuits"
+],
+"2014-S3#53": [
+"Power Electronics",
+"Phase-Controlled Rectifiers"
+],
+"2014-S3#55": [
+"Power Electronics",
+"Inverters & AC Controllers"
+],
+"2016-S1#5": [
+"Engineering Mathematics",
+"Complex Variables"
+],
+"2016-S1#6": [
+"Signals & Systems",
+"Fourier Series & Transform"
+],
+"2016-S1#7": [
+"Control Systems",
+"Frequency Response (Bode/Nyquist/Polar)"
+],
+"2016-S1#13": [
+"Electromagnetic Fields",
+"Electrostatics"
+],
+"2016-S1#23": [
+"Power Electronics",
+"Power Devices"
+],
+"2016-S1#24": [
+"Electrical Machines",
+"DC Machines"
+],
+"2016-S1#27": [
+"Engineering Mathematics",
+"Calculus"
+],
+"2016-S1#28": [
+"Engineering Mathematics",
+"Linear Algebra"
+],
+"2016-S1#38": [
+"Electromagnetic Fields",
+"Electrostatics"
+],
+"2016-S1#45": [
+"Power Electronics",
+"Power Devices"
+],
+"2016-S2#5": [
+"Signals & Systems",
+"Fourier Series & Transform"
+],
+"2016-S2#17": [
+"Power Systems",
+"Faults & Symmetrical Components"
+],
+"2016-S2#21": [
+"Control Systems",
+"Compensators & Controllers"
+],
+"2016-S2#32": [
+"Engineering Mathematics",
+"Linear Algebra"
+],
+"2016-S2#43": [
+"Electrical Machines",
+"Induction Machines"
+],
+"2016-S2#46": [
+"Power Electronics",
+"Inverters & AC Controllers"
+],
+"2016-S2#49": [
+"Control Systems",
+"State Space"
+],
+"2016-S2#55": [
+"Electromagnetic Fields",
+"Maxwell's Equations & Waves"
+],
+"2018#3": [
+"Power Electronics",
+"Phase-Controlled Rectifiers"
+],
+"2018#10": [
+"Electromagnetic Fields",
+"Electrostatics"
+],
+"2018#13": [
+"Engineering Mathematics",
+"Complex Variables"
+],
+"2018#14": [
+"Digital Electronics",
+"Boolean Algebra & Logic Gates"
+],
+"2018#23": [
+"Power Electronics",
+"Phase-Controlled Rectifiers"
+],
+"2018#36": [
+"Digital Electronics",
+"Sequential Circuits"
+],
+"2018#53": [
+"Power Electronics",
+"DC-DC Converters (Choppers)"
+],
+"2019#17": [
+"Analog Electronics",
+"Amplifiers, Feedback & Oscillators"
+],
+"2019#22": [
+"Power Systems",
+"Faults & Symmetrical Components"
+],
+"2019#23": [
+"Electrical & Electronic Measurements",
+"Instrument Transformers"
+],
+"2019#27": [
+"Engineering Mathematics",
+"Complex Variables"
+],
+"2019#39": [
+"Engineering Mathematics",
+"Vector Calculus"
+],
+"2019#40": [
+"Engineering Mathematics",
+"Probability & Statistics"
+],
+"2019#52": [
+"Power Systems",
+"Protection & Switchgear"
+],
+"2021#28": [
+"Engineering Mathematics",
+"Complex Variables"
+],
+"2021#36": [
+"Power Systems",
+"Faults & Symmetrical Components"
+],
+"2021#51": [
+"Electric Circuits",
+"Transients (RL/RC/RLC)"
+],
+"2021#53": [
+"Power Electronics",
+"DC-DC Converters (Choppers)"
+],
+"2022#25": [
+"Analog Electronics",
+"Diode Circuits"
+],
+"2022#41": [
+"Engineering Mathematics",
+"Calculus"
+],
+"2022#42": [
+"Engineering Mathematics",
+"Linear Algebra"
+],
+"2022#53": [
+"Electromagnetic Fields",
+"Electrostatics"
+],
+"2022#57": [
+"Power Systems",
+"Stability, Economic Dispatch & Control"
+],
+"2022#60": [
+"Power Electronics",
+"Inverters & AC Controllers"
+],
+"2023#11": [
+"Engineering Mathematics",
+"Linear Algebra"
+],
+"2023#23": [
+"Power Electronics",
+"DC-DC Converters (Choppers)"
+],
+"2023#35": [
+"Engineering Mathematics",
+"Probability & Statistics"
+],
+"2023#39": [
+"Electrical & Electronic Measurements",
+"Power & Energy Measurement"
+],
+"2023#55": [
+"Power Electronics",
+"Power Devices"
+],
+"2023#65": [
+"Engineering Mathematics",
+"Vector Calculus"
+],
+"2024#22": [
+"Control Systems",
+"Time Response & Steady-State Error"
+],
+"2024#36": [
+"Engineering Mathematics",
+"Vector Calculus"
+],
+"2024#46": [
+"Power Systems",
+"Faults & Symmetrical Components"
+],
+"2024#47": [
+"Power Systems",
+"Stability, Economic Dispatch & Control"
+],
+"2024#50": [
+"Electrical & Electronic Measurements",
+"Power & Energy Measurement"
+],
+"2024#64": [
+"Power Electronics",
+"DC-DC Converters (Choppers)"
+],
+"2024#65": [
+"Power Electronics",
+"Electric Drives"
+],
+"2025#18": [
+"Electric Circuits",
+"Network Theorems & DC"
+],
+"2025#26": [
+"Power Electronics",
+"Electric Drives"
+],
+"2025#51": [
+"Engineering Mathematics",
+"Vector Calculus"
+],
+"2025#55": [
+"Engineering Mathematics",
+"Complex Variables"
+],
+"2025#60": [
+"Power Electronics",
+"DC-DC Converters (Choppers)"
+],
+"2025#63": [
+"Electric Circuits",
+"AC Steady State & Resonance"
+],
+"2025#65": [
+"Control Systems",
+"Compensators & Controllers"
+],
+"2026#14": [
+"Engineering Mathematics",
+"Differential Equations"
+],
+"2026#28": [
+"Power Electronics",
+"Power Devices"
+],
+"2026#34": [
+"Power Electronics",
+"Phase-Controlled Rectifiers"
+],
+"2026#39": [
+"Power Systems",
+"Protection & Switchgear"
+],
+"2026#40": [
+"Power Systems",
+"Protection & Switchgear"
+],
+"2026#43": [
+"Electric Circuits",
+"Transients (RL/RC/RLC)"
+],
+"2026#49": [
+"Engineering Mathematics",
+"Linear Algebra"
+],
+"2026#50": [
+"Engineering Mathematics",
+"Differential Equations"
+],
+"2026#51": [
+"Electromagnetic Fields",
+"Maxwell's Equations & Waves"
+],
+"2026#53": [
+"Control Systems",
+"State Space"
+],
+"2026#61": [
+"Power Electronics",
+"Phase-Controlled Rectifiers"
+],
+"2026#64": [
+"Engineering Mathematics",
+"Probability & Statistics"
+],
+"2026#65": [
+"Engineering Mathematics",
+"Calculus"
+],
+"2015-S1#18": [
+"Power Electronics",
+"DC-DC Converters (Choppers)"
+],
+"2015-S1#19": [
+"Signals & Systems",
+"Signal Basics & LTI Systems"
+],
+"2015-S1#26": [
+"Power Systems",
+"Transmission Lines & Parameters"
+],
+"2015-S1#30": [
+"Electric Circuits",
+"AC Steady State & Resonance"
+],
+"2015-S1#32": [
+"Electric Circuits",
+"Magnetically Coupled Circuits"
+],
+"2015-S1#38": [
+"Signals & Systems",
+"Fourier Series & Transform"
+],
+"2015-S1#44": [
+"Power Electronics",
+"Inverters & AC Controllers"
+],
+"2015-S1#48": [
+"Digital Electronics",
+"Boolean Algebra & Logic Gates"
+],
+"2015-S1#64": [
+"Control Systems",
+"Block Diagram, SFG & Transfer Function"
+],
+"2015-S2#17": [
+"Electrical & Electronic Measurements",
+"Instrument Transformers"
+],
+"2015-S2#24": [
+"Signals & Systems",
+"Fourier Series & Transform"
+],
+"2015-S2#26": [
+"Power Systems",
+"Stability, Economic Dispatch & Control"
+],
+"2015-S2#30": [
+"Electric Circuits",
+"Magnetically Coupled Circuits"
+],
+"2015-S2#31": [
+"Electrical Machines",
+"DC Machines"
+],
+"2015-S2#36": [
+"Engineering Mathematics",
+"Calculus"
+],
+"2015-S2#38": [
+"Engineering Mathematics",
+"Differential Equations"
+],
+"2015-S2#41": [
+"Power Electronics",
+"DC-DC Converters (Choppers)"
+],
+"2015-S2#42": [
+"Power Electronics",
+"DC-DC Converters (Choppers)"
+],
+"2015-S2#43": [
+"Power Electronics",
+"Phase-Controlled Rectifiers"
+],
+"2015-S2#45": [
+"Signals & Systems",
+"Z-Transform"
+],
+"2015-S2#52": [
+"Power Systems",
+"Protection & Switchgear"
+],
+"2015-S2#61": [
+"Electrical Machines",
+"Transformers"
+],
+"2015-S2#62": [
+"Engineering Mathematics",
+"Numerical Methods"
+],
+"2015-S2#63": [
+"Control Systems",
+"Time Response & Steady-State Error"
+],
+"2017_1#11": [
+"Control Systems",
+"Stability: Routh & Root Locus"
+],
+"2017_1#12": [
+"Electrical & Electronic Measurements",
+"Errors, CRO & Digital Instruments"
+],
+"2017_1#15": [
+"Power Electronics",
+"Power Devices"
+],
+"2017_1#17": [
+"Engineering Mathematics",
+"Calculus"
+],
+"2017_1#22": [
+"Control Systems",
+"Frequency Response (Bode/Nyquist/Polar)"
+],
+"2017_1#24": [
+"Power Electronics",
+"Inverters & AC Controllers"
+],
+"2017_1#25": [
+"Power Electronics",
+"Inverters & AC Controllers"
+],
+"2017_1#28": [
+"Engineering Mathematics",
+"Complex Variables"
+],
+"2017_1#32": [
+"Control Systems",
+"Block Diagram, SFG & Transfer Function"
+],
+"2017_1#38": [
+"Power Electronics",
+"DC-DC Converters (Choppers)"
+],
+"2017_1#39": [
+"Electric Circuits",
+"AC Steady State & Resonance"
+],
+"2017_1#42": [
+"Engineering Mathematics",
+"Numerical Methods"
+],
+"2017_1#48": [
+"Electrical Machines",
+"Transformers"
+],
+"2017_1#51": [
+"Signals & Systems",
+"Z-Transform"
+],
+"2017_1#53": [
+"Power Electronics",
+"Phase-Controlled Rectifiers"
+],
+"2017_2#12": [
+"Power Electronics",
+"Phase-Controlled Rectifiers"
+],
+"2017_2#16": [
+"Power Electronics",
+"Phase-Controlled Rectifiers"
+],
+"2017_2#18": [
+"Engineering Mathematics",
+"Calculus"
+],
+"2017_2#19": [
+"Engineering Mathematics",
+"Calculus"
+],
+"2017_2#20": [
+"Engineering Mathematics",
+"Calculus"
+],
+"2017_2#26": [
+"Engineering Mathematics",
+"Calculus"
+],
+"2017_2#27": [
+"Engineering Mathematics",
+"Complex Variables"
+],
+"2017_2#36": [
+"Control Systems",
+"Time Response & Steady-State Error"
+],
+"2017_2#38": [
+"Analog Electronics",
+"Op-Amp Circuits"
+],
+"2017_2#43": [
+"Electrical Machines",
+"Induction Machines"
+],
+"2017_2#46": [
+"Control Systems",
+"State Space"
+],
+"2017_2#47": [
+"Electrical & Electronic Measurements",
+"Errors, CRO & Digital Instruments"
+],
+"2020#2": [
+"Engineering Mathematics",
+"Calculus"
+],
+"2020#5": [
+"Engineering Mathematics",
+"Complex Variables"
+],
+"2020#11": [
+"Power Electronics",
+"Phase-Controlled Rectifiers"
+],
+"2020#12": [
+"Power Electronics",
+"Inverters & AC Controllers"
+],
+"2020#13": [
+"Control Systems",
+"Block Diagram, SFG & Transfer Function"
+],
+"2020#16": [
+"Engineering Mathematics",
+"Differential Equations"
+],
+"2020#19": [
+"Electric Circuits",
+"Network Theorems & DC"
+],
+"2020#20": [
+"Power Electronics",
+"Power Devices"
+],
+"2020#23": [
+"Power Systems",
+"Stability, Economic Dispatch & Control"
+],
+"2020#29": [
+"Power Systems",
+"Per-Unit, Ybus & Load Flow"
+],
+"2020#30": [
+"Analog Electronics",
+"Diode Circuits"
+],
+"2020#31": [
+"Analog Electronics",
+"Diode Circuits"
+],
+"2020#32": [
+"Electric Circuits",
+"Network Theorems & DC"
+],
+"2020#38": [
+"Signals & Systems",
+"Laplace Transform"
+],
+"2020#44": [
+"Engineering Mathematics",
+"Vector Calculus"
+],
+"2020#48": [
+"Electrical Machines",
+"Transformers"
+],
+"2020#49": [
+"Power Systems",
+"Faults & Symmetrical Components"
+],
+"2020#52": [
+"Analog Electronics",
+"Diode Circuits"
+],
+"2020#53": [
+"Electrical & Electronic Measurements",
+"Errors, CRO & Digital Instruments"
+],
+"2020#55": [
+"Electromagnetic Fields",
+"Magnetostatics & Inductance"
+],
+"2017_1#2": [
+"Engineering Mathematics",
+"Complex Variables"
+],
+"2017_1#3": [
+"Signals & Systems",
+"Signal Basics & LTI Systems"
+],
+"2017_1#5": [
+"Electromagnetic Fields",
+"Electrostatics"
+],
+"2017_1#6": [
+"Signals & Systems",
+"Fourier Series & Transform"
+],
+"2017_1#9": [
+"Electric Circuits",
+"AC Steady State & Resonance"
+],
+"2017_2#3": [
+"Engineering Mathematics",
+"Vector Calculus"
+],
+"2017_2#8": [
+"Electrical & Electronic Measurements",
+"Errors, CRO & Digital Instruments"
+],
+"2017_2#9": [
+"Electrical & Electronic Measurements",
+"Errors, CRO & Digital Instruments"
+],
+"2017_2#10": [
+"Digital Electronics",
+"Boolean Algebra & Logic Gates"
+],
+"2025#47": [
+"Power Electronics",
+"Power Devices"
+],
+"2008#63": [
+"Power Electronics",
+"DC-DC Converters (Choppers)"
+],
+"2010#28": [
+"Engineering Mathematics",
+"Linear Algebra"
+],
+"2008#83": [
+"Electrical Machines",
+"DC Machines"
+],
+"2026#54": [
+"Power Systems",
+"Transmission Lines & Parameters"
+]
+}

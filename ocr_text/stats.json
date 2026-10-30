@@ -1,0 +1,1039 @@
+{
+ "years": [
+  2007,
+  2008,
+  2009,
+  2010,
+  2011,
+  2012,
+  2013,
+  2014,
+  2015,
+  2016,
+  2017,
+  2018,
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2025,
+  2026
+ ],
+ "subject_by_year": {
+  "Electric Circuits": [
+   18.1,
+   12.2,
+   23.2,
+   14.6,
+   10.0,
+   21.0,
+   13.0,
+   9.3,
+   11.5,
+   16.0,
+   13.0,
+   13.0,
+   11.0,
+   8.0,
+   10.0,
+   7.0,
+   13.0,
+   6.0,
+   10.0,
+   16.0
+  ],
+  "General Aptitude": [
+   0,
+   0,
+   0,
+   15.6,
+   15.0,
+   15.0,
+   15.0,
+   15.0,
+   15.0,
+   15.0,
+   15.0,
+   15.0,
+   15.0,
+   15.0,
+   15.0,
+   15.0,
+   15.0,
+   15.0,
+   15.0,
+   15.0
+  ],
+  "Engineering Mathematics": [
+   10.1,
+   10.9,
+   11.1,
+   12.5,
+   12.0,
+   13.0,
+   11.0,
+   10.0,
+   11.5,
+   14.0,
+   12.0,
+   10.0,
+   14.0,
+   10.0,
+   11.0,
+   11.0,
+   13.0,
+   12.0,
+   14.0,
+   16.0
+  ],
+  "Electrical Machines": [
+   18.1,
+   15.0,
+   13.1,
+   11.5,
+   12.0,
+   7.0,
+   7.0,
+   11.3,
+   11.5,
+   10.5,
+   14.0,
+   13.0,
+   12.0,
+   13.0,
+   11.0,
+   12.0,
+   10.0,
+   8.0,
+   7.0,
+   11.0
+  ],
+  "Signals & Systems": [
+   10.1,
+   12.9,
+   9.1,
+   12.5,
+   7.0,
+   11.0,
+   8.0,
+   8.7,
+   7.5,
+   8.0,
+   9.5,
+   7.0,
+   7.0,
+   11.0,
+   8.0,
+   11.0,
+   15.0,
+   11.0,
+   11.0,
+   6.0
+  ],
+  "Power Systems": [
+   10.1,
+   12.9,
+   12.1,
+   12.5,
+   13.0,
+   7.0,
+   4.0,
+   9.7,
+   8.0,
+   8.0,
+   6.5,
+   8.0,
+   10.0,
+   9.0,
+   9.0,
+   8.0,
+   8.0,
+   10.0,
+   7.0,
+   10.0
+  ],
+  "Control Systems": [
+   9.4,
+   10.9,
+   9.1,
+   8.3,
+   7.0,
+   10.0,
+   9.0,
+   7.0,
+   9.5,
+   7.0,
+   9.0,
+   6.0,
+   7.0,
+   8.0,
+   8.0,
+   6.0,
+   5.0,
+   9.0,
+   8.0,
+   6.0
+  ],
+  "Power Electronics": [
+   8.7,
+   12.2,
+   7.1,
+   2.1,
+   7.0,
+   2.0,
+   8.0,
+   5.7,
+   6.5,
+   7.5,
+   6.0,
+   7.0,
+   10.0,
+   6.0,
+   6.0,
+   9.0,
+   3.0,
+   11.0,
+   9.0,
+   4.0
+  ],
+  "Analog Electronics": [
+   5.4,
+   4.8,
+   4.0,
+   4.2,
+   5.0,
+   3.0,
+   11.0,
+   8.0,
+   4.5,
+   4.0,
+   4.5,
+   10.0,
+   6.0,
+   8.0,
+   13.0,
+   10.0,
+   6.0,
+   8.0,
+   8.0,
+   4.0
+  ],
+  "Digital Electronics": [
+   8.1,
+   4.8,
+   4.0,
+   2.1,
+   5.0,
+   6.0,
+   7.0,
+   6.0,
+   6.0,
+   4.0,
+   4.0,
+   5.0,
+   4.0,
+   3.0,
+   3.0,
+   4.0,
+   6.0,
+   3.0,
+   2.0,
+   4.0
+  ],
+  "Electrical & Electronic Measurements": [
+   0.7,
+   2.0,
+   7.1,
+   4.2,
+   5.0,
+   5.0,
+   4.0,
+   6.0,
+   4.5,
+   2.5,
+   4.0,
+   3.0,
+   3.0,
+   3.0,
+   1.0,
+   2.0,
+   2.0,
+   3.0,
+   6.0,
+   2.0
+  ],
+  "Electromagnetic Fields": [
+   1.3,
+   1.4,
+   0,
+   0,
+   2.0,
+   0,
+   3.0,
+   3.3,
+   4.0,
+   3.5,
+   2.5,
+   3.0,
+   1.0,
+   6.0,
+   5.0,
+   5.0,
+   4.0,
+   4.0,
+   3.0,
+   6.0
+  ]
+ },
+ "subject_summary": [
+  {
+   "s": "Electric Circuits",
+   "all": 12.8,
+   "recent": 11.2,
+   "old": 14.8,
+   "mn": 6.0,
+   "mx": 16.0,
+   "sd": 3.2,
+   "last3": 10.7
+  },
+  {
+   "s": "General Aptitude",
+   "all": 12.8,
+   "recent": 15.0,
+   "old": 10.1,
+   "mn": 15.0,
+   "mx": 15.0,
+   "sd": 0.0,
+   "last3": 15.0
+  },
+  {
+   "s": "Engineering Mathematics",
+   "all": 12.0,
+   "recent": 12.5,
+   "old": 11.3,
+   "mn": 10.0,
+   "mx": 16.0,
+   "sd": 1.8,
+   "last3": 14.0
+  },
+  {
+   "s": "Electrical Machines",
+   "all": 11.4,
+   "recent": 11.0,
+   "old": 11.8,
+   "mn": 7.0,
+   "mx": 14.0,
+   "sd": 2.0,
+   "last3": 8.7
+  },
+  {
+   "s": "Signals & Systems",
+   "all": 9.6,
+   "recent": 9.5,
+   "old": 9.6,
+   "mn": 6.0,
+   "mx": 15.0,
+   "sd": 2.5,
+   "last3": 9.3
+  },
+  {
+   "s": "Power Systems",
+   "all": 9.1,
+   "recent": 8.5,
+   "old": 9.9,
+   "mn": 6.5,
+   "mx": 10.0,
+   "sd": 1.1,
+   "last3": 9.0
+  },
+  {
+   "s": "Control Systems",
+   "all": 8.0,
+   "recent": 7.2,
+   "old": 8.9,
+   "mn": 5.0,
+   "mx": 9.0,
+   "sd": 1.3,
+   "last3": 7.7
+  },
+  {
+   "s": "Power Electronics",
+   "all": 6.9,
+   "recent": 7.1,
+   "old": 6.6,
+   "mn": 3.0,
+   "mx": 11.0,
+   "sd": 2.4,
+   "last3": 8.0
+  },
+  {
+   "s": "Analog Electronics",
+   "all": 6.6,
+   "recent": 7.4,
+   "old": 5.5,
+   "mn": 4.0,
+   "mx": 13.0,
+   "sd": 2.7,
+   "last3": 6.7
+  },
+  {
+   "s": "Digital Electronics",
+   "all": 4.5,
+   "recent": 3.8,
+   "old": 5.4,
+   "mn": 2.0,
+   "mx": 6.0,
+   "sd": 1.0,
+   "last3": 3.0
+  },
+  {
+   "s": "Electrical & Electronic Measurements",
+   "all": 3.5,
+   "recent": 2.9,
+   "old": 4.3,
+   "mn": 1.0,
+   "mx": 6.0,
+   "sd": 1.2,
+   "last3": 3.7
+  },
+  {
+   "s": "Electromagnetic Fields",
+   "all": 2.9,
+   "recent": 3.9,
+   "old": 1.7,
+   "mn": 1.0,
+   "mx": 6.0,
+   "sd": 1.5,
+   "last3": 4.3
+  }
+ ],
+ "topics": [
+  {
+   "s": "Signals & Systems",
+   "t": "Signal Basics & LTI Systems",
+   "recent": 6.95,
+   "all": 6.8,
+   "q_all": 108,
+   "q_rec": 56,
+   "freq": "11/11"
+  },
+  {
+   "s": "Electric Circuits",
+   "t": "Network Theorems & DC",
+   "recent": 5.95,
+   "all": 7.74,
+   "q_all": 122,
+   "q_rec": 54,
+   "freq": "11/11"
+  },
+  {
+   "s": "Engineering Mathematics",
+   "t": "Calculus",
+   "recent": 3.82,
+   "all": 3.47,
+   "q_all": 58,
+   "q_rec": 33,
+   "freq": "11/11"
+  },
+  {
+   "s": "Analog Electronics",
+   "t": "BJT & MOSFET (Biasing, Small-Signal)",
+   "recent": 3.64,
+   "all": 3.0,
+   "q_all": 52,
+   "q_rec": 31,
+   "freq": "11/11"
+  },
+  {
+   "s": "Electrical Machines",
+   "t": "Transformers",
+   "recent": 3.32,
+   "all": 3.44,
+   "q_all": 55,
+   "q_rec": 25,
+   "freq": "11/11"
+  },
+  {
+   "s": "Engineering Mathematics",
+   "t": "Linear Algebra",
+   "recent": 3.05,
+   "all": 2.96,
+   "q_all": 48,
+   "q_rec": 27,
+   "freq": "11/11"
+  },
+  {
+   "s": "Electrical Machines",
+   "t": "Induction Machines",
+   "recent": 2.82,
+   "all": 3.31,
+   "q_all": 55,
+   "q_rec": 25,
+   "freq": "11/11"
+  },
+  {
+   "s": "Electromagnetic Fields",
+   "t": "Electrostatics",
+   "recent": 2.73,
+   "all": 2.06,
+   "q_all": 33,
+   "q_rec": 21,
+   "freq": "11/11"
+  },
+  {
+   "s": "Power Systems",
+   "t": "Per-Unit, Ybus & Load Flow",
+   "recent": 2.64,
+   "all": 2.6,
+   "q_all": 43,
+   "q_rec": 24,
+   "freq": "9/11"
+  },
+  {
+   "s": "Control Systems",
+   "t": "Block Diagram, SFG & Transfer Function",
+   "recent": 2.59,
+   "all": 3.17,
+   "q_all": 49,
+   "q_rec": 22,
+   "freq": "11/11"
+  },
+  {
+   "s": "Electrical Machines",
+   "t": "Synchronous Machines",
+   "recent": 2.5,
+   "all": 1.98,
+   "q_all": 33,
+   "q_rec": 22,
+   "freq": "11/11"
+  },
+  {
+   "s": "Electric Circuits",
+   "t": "Transients (RL/RC/RLC)",
+   "recent": 2.09,
+   "all": 1.86,
+   "q_all": 29,
+   "q_rec": 15,
+   "freq": "10/11"
+  },
+  {
+   "s": "Power Electronics",
+   "t": "DC-DC Converters (Choppers)",
+   "recent": 2.09,
+   "all": 1.76,
+   "q_all": 25,
+   "q_rec": 15,
+   "freq": "9/11"
+  },
+  {
+   "s": "Digital Electronics",
+   "t": "Boolean Algebra & Logic Gates",
+   "recent": 2.0,
+   "all": 1.85,
+   "q_all": 31,
+   "q_rec": 17,
+   "freq": "8/11"
+  },
+  {
+   "s": "Power Systems",
+   "t": "Faults & Symmetrical Components",
+   "recent": 2.0,
+   "all": 2.21,
+   "q_all": 36,
+   "q_rec": 16,
+   "freq": "10/11"
+  },
+  {
+   "s": "Electrical Machines",
+   "t": "DC Machines",
+   "recent": 1.95,
+   "all": 2.31,
+   "q_all": 36,
+   "q_rec": 15,
+   "freq": "9/11"
+  },
+  {
+   "s": "Engineering Mathematics",
+   "t": "Probability & Statistics",
+   "recent": 1.86,
+   "all": 1.89,
+   "q_all": 31,
+   "q_rec": 15,
+   "freq": "9/11"
+  },
+  {
+   "s": "Signals & Systems",
+   "t": "Fourier Series & Transform",
+   "recent": 1.77,
+   "all": 1.88,
+   "q_all": 35,
+   "q_rec": 18,
+   "freq": "9/11"
+  },
+  {
+   "s": "Power Electronics",
+   "t": "Phase-Controlled Rectifiers",
+   "recent": 1.68,
+   "all": 1.9,
+   "q_all": 34,
+   "q_rec": 16,
+   "freq": "8/11"
+  },
+  {
+   "s": "Power Systems",
+   "t": "Transmission Lines & Parameters",
+   "recent": 1.64,
+   "all": 2.08,
+   "q_all": 37,
+   "q_rec": 16,
+   "freq": "9/11"
+  },
+  {
+   "s": "Analog Electronics",
+   "t": "Diode Circuits",
+   "recent": 1.59,
+   "all": 1.5,
+   "q_all": 22,
+   "q_rec": 12,
+   "freq": "7/11"
+  },
+  {
+   "s": "Power Electronics",
+   "t": "Inverters & AC Controllers",
+   "recent": 1.55,
+   "all": 1.35,
+   "q_all": 23,
+   "q_rec": 13,
+   "freq": "8/11"
+  },
+  {
+   "s": "Power Electronics",
+   "t": "Power Devices",
+   "recent": 1.55,
+   "all": 1.54,
+   "q_all": 24,
+   "q_rec": 14,
+   "freq": "9/11"
+  },
+  {
+   "s": "Power Systems",
+   "t": "Stability, Economic Dispatch & Control",
+   "recent": 1.45,
+   "all": 1.62,
+   "q_all": 26,
+   "q_rec": 11,
+   "freq": "7/11"
+  },
+  {
+   "s": "Engineering Mathematics",
+   "t": "Complex Variables",
+   "recent": 1.41,
+   "all": 0.99,
+   "q_all": 18,
+   "q_rec": 13,
+   "freq": "9/11"
+  },
+  {
+   "s": "Analog Electronics",
+   "t": "Op-Amp Circuits",
+   "recent": 1.36,
+   "all": 1.48,
+   "q_all": 25,
+   "q_rec": 10,
+   "freq": "6/11"
+  },
+  {
+   "s": "Engineering Mathematics",
+   "t": "Differential Equations",
+   "recent": 1.18,
+   "all": 1.19,
+   "q_all": 21,
+   "q_rec": 11,
+   "freq": "8/11"
+  },
+  {
+   "s": "Electric Circuits",
+   "t": "Three-Phase Circuits",
+   "recent": 1.18,
+   "all": 0.83,
+   "q_all": 15,
+   "q_rec": 11,
+   "freq": "6/11"
+  },
+  {
+   "s": "Digital Electronics",
+   "t": "Sequential Circuits",
+   "recent": 1.18,
+   "all": 1.5,
+   "q_all": 25,
+   "q_rec": 10,
+   "freq": "7/11"
+  },
+  {
+   "s": "Control Systems",
+   "t": "Stability: Routh & Root Locus",
+   "recent": 1.14,
+   "all": 1.06,
+   "q_all": 18,
+   "q_rec": 9,
+   "freq": "5/11"
+  },
+  {
+   "s": "Electrical & Electronic Measurements",
+   "t": "Instruments (PMMC/MI/Dynamometer)",
+   "recent": 1.09,
+   "all": 1.51,
+   "q_all": 31,
+   "q_rec": 9,
+   "freq": "7/11"
+  },
+  {
+   "s": "Electric Circuits",
+   "t": "Two-Port Networks",
+   "recent": 1.09,
+   "all": 1.05,
+   "q_all": 14,
+   "q_rec": 9,
+   "freq": "6/11"
+  },
+  {
+   "s": "Control Systems",
+   "t": "Frequency Response (Bode/Nyquist/Polar)",
+   "recent": 1.0,
+   "all": 1.06,
+   "q_all": 19,
+   "q_rec": 9,
+   "freq": "6/11"
+  },
+  {
+   "s": "Engineering Mathematics",
+   "t": "Vector Calculus",
+   "recent": 0.95,
+   "all": 0.9,
+   "q_all": 13,
+   "q_rec": 6,
+   "freq": "6/11"
+  },
+  {
+   "s": "Control Systems",
+   "t": "State Space",
+   "recent": 0.91,
+   "all": 1.08,
+   "q_all": 17,
+   "q_rec": 7,
+   "freq": "5/11"
+  },
+  {
+   "s": "Control Systems",
+   "t": "Time Response & Steady-State Error",
+   "recent": 0.91,
+   "all": 0.84,
+   "q_all": 13,
+   "q_rec": 8,
+   "freq": "7/11"
+  },
+  {
+   "s": "Electromagnetic Fields",
+   "t": "Magnetostatics & Inductance",
+   "recent": 0.91,
+   "all": 0.69,
+   "q_all": 14,
+   "q_rec": 8,
+   "freq": "6/11"
+  },
+  {
+   "s": "Analog Electronics",
+   "t": "Amplifiers, Feedback & Oscillators",
+   "recent": 0.82,
+   "all": 0.59,
+   "q_all": 8,
+   "q_rec": 5,
+   "freq": "4/11"
+  },
+  {
+   "s": "Power Systems",
+   "t": "Protection & Switchgear",
+   "recent": 0.77,
+   "all": 0.63,
+   "q_all": 10,
+   "q_rec": 6,
+   "freq": "5/11"
+  },
+  {
+   "s": "Electric Circuits",
+   "t": "AC Steady State & Resonance",
+   "recent": 0.68,
+   "all": 1.15,
+   "q_all": 20,
+   "q_rec": 7,
+   "freq": "5/11"
+  },
+  {
+   "s": "Digital Electronics",
+   "t": "Number Systems, ADC/DAC & Microprocessor",
+   "recent": 0.64,
+   "all": 1.12,
+   "q_all": 17,
+   "q_rec": 4,
+   "freq": "3/11"
+  },
+  {
+   "s": "Control Systems",
+   "t": "Compensators & Controllers",
+   "recent": 0.64,
+   "all": 0.75,
+   "q_all": 10,
+   "q_rec": 5,
+   "freq": "5/11"
+  },
+  {
+   "s": "Electrical & Electronic Measurements",
+   "t": "Errors, CRO & Digital Instruments",
+   "recent": 0.59,
+   "all": 0.69,
+   "q_all": 15,
+   "q_rec": 8,
+   "freq": "4/11"
+  },
+  {
+   "s": "Signals & Systems",
+   "t": "Laplace Transform",
+   "recent": 0.59,
+   "all": 0.67,
+   "q_all": 12,
+   "q_rec": 6,
+   "freq": "4/11"
+  },
+  {
+   "s": "Electrical & Electronic Measurements",
+   "t": "Bridges",
+   "recent": 0.55,
+   "all": 0.7,
+   "q_all": 11,
+   "q_rec": 4,
+   "freq": "4/11"
+  },
+  {
+   "s": "Electrical Machines",
+   "t": "Electromechanical Energy Conversion & Special",
+   "recent": 0.45,
+   "all": 0.35,
+   "q_all": 5,
+   "q_rec": 3,
+   "freq": "3/11"
+  },
+  {
+   "s": "Electrical & Electronic Measurements",
+   "t": "Power & Energy Measurement",
+   "recent": 0.45,
+   "all": 0.46,
+   "q_all": 7,
+   "q_rec": 3,
+   "freq": "3/11"
+  },
+  {
+   "s": "Power Electronics",
+   "t": "Electric Drives",
+   "recent": 0.27,
+   "all": 0.34,
+   "q_all": 6,
+   "q_rec": 2,
+   "freq": "2/11"
+  },
+  {
+   "s": "Electromagnetic Fields",
+   "t": "Maxwell's Equations & Waves",
+   "recent": 0.27,
+   "all": 0.15,
+   "q_all": 2,
+   "q_rec": 2,
+   "freq": "2/11"
+  },
+  {
+   "s": "Engineering Mathematics",
+   "t": "Numerical Methods",
+   "recent": 0.18,
+   "all": 0.55,
+   "q_all": 8,
+   "q_rec": 2,
+   "freq": "2/11"
+  },
+  {
+   "s": "Electric Circuits",
+   "t": "Magnetically Coupled Circuits",
+   "recent": 0.18,
+   "all": 0.17,
+   "q_all": 4,
+   "q_rec": 1,
+   "freq": "1/11"
+  },
+  {
+   "s": "Electrical & Electronic Measurements",
+   "t": "Instrument Transformers",
+   "recent": 0.18,
+   "all": 0.12,
+   "q_all": 3,
+   "q_rec": 2,
+   "freq": "2/11"
+  },
+  {
+   "s": "Signals & Systems",
+   "t": "Sampling",
+   "recent": 0.09,
+   "all": 0.12,
+   "q_all": 3,
+   "q_rec": 1,
+   "freq": "1/11"
+  },
+  {
+   "s": "Signals & Systems",
+   "t": "Z-Transform",
+   "recent": 0.09,
+   "all": 0.1,
+   "q_all": 2,
+   "q_rec": 1,
+   "freq": "1/11"
+  },
+  {
+   "s": "Digital Electronics",
+   "t": "Combinational Circuits",
+   "recent": 0,
+   "all": 0.07,
+   "q_all": 2,
+   "q_rec": 0,
+   "freq": "0/11"
+  }
+ ],
+ "onetwo": {
+  "General Aptitude": [
+   5.0,
+   5.0
+  ],
+  "Engineering Mathematics": [
+   3.9,
+   4.3
+  ],
+  "Signals & Systems": [
+   3.1,
+   3.2
+  ],
+  "Control Systems": [
+   2.0,
+   2.6
+  ],
+  "Electric Circuits": [
+   3.2,
+   4.0
+  ],
+  "Electrical & Electronic Measurements": [
+   1.0,
+   0.9
+  ],
+  "Digital Electronics": [
+   0.9,
+   1.5
+  ],
+  "Analog Electronics": [
+   2.1,
+   2.6
+  ],
+  "Electromagnetic Fields": [
+   0.9,
+   1.5
+  ],
+  "Electrical Machines": [
+   2.7,
+   4.2
+  ],
+  "Power Systems": [
+   3.0,
+   2.8
+  ],
+  "Power Electronics": [
+   2.1,
+   2.5
+  ]
+ },
+ "qtype": {
+  "2016": {
+   "MCQ": 38,
+   "NAT": 27
+  },
+  "2017": {
+   "MCQ": 39,
+   "NAT": 26
+  },
+  "2018": {
+   "MCQ": 40,
+   "NAT": 25
+  },
+  "2019": {
+   "MCQ": 37,
+   "NAT": 28
+  },
+  "2020": {
+   "MCQ": 43,
+   "NAT": 22
+  },
+  "2021": {
+   "MCQ": 33,
+   "NAT": 32
+  },
+  "2022": {
+   "MCQ": 43,
+   "NAT": 22
+  },
+  "2023": {
+   "MCQ": 37,
+   "NAT": 28
+  },
+  "2024": {
+   "MCQ": 35,
+   "MSQ": 7,
+   "NAT": 23
+  },
+  "2025": {
+   "MCQ": 45,
+   "MSQ": 2,
+   "NAT": 18
+  },
+  "2026": {
+   "MCQ": 47,
+   "MSQ": 5,
+   "NAT": 13
+  }
+ },
+ "counts": {
+  "questions": 1653,
+  "sets": 25,
+  "per_set": {
+   "2007": 84,
+   "2008": 83,
+   "2009": 59,
+   "2010": 62,
+   "2011": 65,
+   "2012": 65,
+   "2013": 65,
+   "2014-S2": 65,
+   "2014-S3": 65,
+   "2014-S1": 65,
+   "2015-S1": 65,
+   "2015-S2": 65,
+   "2016-S2": 65,
+   "2016-S1": 65,
+   "2017_2": 65,
+   "2017_1": 65,
+   "2018": 65,
+   "2019": 65,
+   "2020": 65,
+   "2021": 65,
+   "2022": 65,
+   "2023": 65,
+   "2024": 65,
+   "2025": 65,
+   "2026": 65
+  }
+ }
+}

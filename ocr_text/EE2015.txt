@@ -1,0 +1,1676 @@
+=== PAGE 1 ===
+SESSION
+=== PAGE 2 ===
+Graduate Aptitude Test in Engineering
+Notations :
+1.Options showm in green color and with
+icon are correct.
+2.Options shown in red color and with
+icon are incorrect.
+Question Paper Name:
+EE: ELECTRICAL ENGINEERING 7th Feb Shift1
+Number of Questions:
+65
+Total Marks:
+100.0
+Wrong answer for MCQ will result in negative marks, (-1/3) for 1 mark Questions and (-2/3) for 2 marks Questions.
+General Aptitude
+Number of Questions:
+10
+Section Marks:
+15.0
+Q.1 to Q.5 carry 1 mark each & Q.6 to Q.10 carry 2 marks each.
+Question Number : 1 Question Type : MCQ
+Didn't you buy
+when you went shopping?
+(A) any paper
+(B) much paper
+(C) no paper
+(D) a few paper
+Options :
+3.
+4.
+Question Number : 2 Question Type : MCQ
+Which of the following options is the closest in meaning to the sentence below?
+She enjoyed herself immensely at the party.
+(A) She had a terible time at the party
+(B) She had a horrible time at the party
+(C) She had a terrific time at the party
+(D) She had a terrifying time at the party
+Options :
+4.
+Question Number : 3 Question Type : MCQ
+=== PAGE 3 ===
+Whichoneofthefollowing combinations is incorrect?
+(A)Acquiescence-Submission
+(B)Wheedle-Roundabout
+(C) Flippancy - Lightness
+(D)Profligate-Extravagant
+Options :
+1.
+Question Number : 4 Question Type : MCQ
+Based on the given statements, select the most appropriate option to solve the given question.
+If two floors in a certain building are 9 feet apart, how many steps are there in a set of stairs that
+extends from the first floor to the second floor of the building?
+Statements:
+Each stepis 3/4foot high
+Each step is 1 foot wide.
+(A):
+Statement I alone is sufficient, but statement I alone is not sufficient.
+(B) Statement II alone is sufficient, but statement I alone is not sufficient.
+(C)Bothstatements together are sufficient, but neitherstatement aloneis sufficient.
+(D)StatementIandItogetherarenotsufficient.
+Options :
+Question Number : 5 Question Type : MCQ
+Given Set A = (2, 3, 4, 5) and Set B = (11, 12, 13, 14, 15), two numbers are randomly selected,
+one from each set. What is the probability that the sum of the two numbers equals 16?
+(A) 0.20
+(B) 0.25
+(C) 0.30
+(D) 0.33
+Options :
+Question Number : 6 Question Type : MCQ
+=== PAGE 4 ===
+Select the alternative meaning of the underlined part of the sentence.
+The chain snatchers took to their heels when the police party arrived
+(A) took shelter in a thick jungle
+(B) open indiscriminate fire
+(C) took to flight
+(D) unconditionally surrendered
+Options :
+1.
+3.
+4.
+Question Number : 7 Question Type : MCQ
+The given statement is followed by some courses of action. Assuming the statement to be true,
+decidethe correct option.
+Statement:
+There has been a significant drop in the water level in the lakes supplying water to the city.
+Courseofaction:
+The water supply authority should impose a partial cut in supply to tackle the situation.
+()
+The government should appeal to all the residents through mass media for minimal use of
+water.
+(I) The goverment should ban the water supply in lower areas.
+(A)
+Statements I and II follow.
+(B) 
+Statements I and IlI follow.
+(C) Statements II and II follow.
+(D) All statements follow.
+Options :
+Question Number : 8 Question Type : NAT
+=== PAGE 5 ===
+The pie chart below has the breakup ofthe number of students from different departments in an
+engineering college for the year 2012. The proportion of male to female students in each
+department is 5:4. There are 40 males in Electrical Engineering. What is the difference between the
+numbers of female students in the Civil department and the female students in the Mechanical
+department?
+Electrical
+20%
+Computer
+Science
+Mechanical
+40%
+10%
+Civil
+30%
+Correct Answer :
+32
+Question Number : 9 Question Type : MCQ
+The probabilities that a student passes in Mathematics, Physics and Chemistry are m p, and c
+respectively. Of these subjects, the student has 75% chance of passing in at least one, a 50% chance
+of passing in at least two and a 40% chance of passing in exactly two. Following relations are
+drawn in m p, c:
+p + m + c= 27/20
+p +m + c = 13/20
+(p)x(m)×(c) = 1/10
+(A) Onlyrelation Iis true.
+(B)OnlyrelationI is true.
+(C) Relations I and II are true.
+(D)RelationsI and I aretrue.
+Options :
+3.
+Question Number : 10 Question Type : MCQ
+=== PAGE 6 ===
+The number of students in a class who have answered correctly, wrongly, or not attempted each
+question in an exam, are listed in the table below. The marks for each question are also listed. There
+isnonegativeorpartialmarking
+Answered
+Answered
+Not
+Q No.
+Marks
+Correctly
+Wrongly
+Attempted
+21
+17
+15
+27
+29
+23
+18
+12
+What is the average of the marks obtained by the class in the examination?
+(A) 2.290
+(B) 2.970
+(C) 6.795
+(D) 8.795
+Options :
+4.
+Electrical Engineering
+Number of Questions:
+55
+Section Marks:
+85.0
+Q.11 to Q.35 carry 1 mark each & Q.36 to Q.65 carry 2 marks each.
+Question Number : 11 Question Type : NAT
+A random variable X has probability density function f (x) as given below:
+for 0<x<1
+f() = [a + bx
+otherwise
+If the expected value E[X] = 2/3, then Pr[X < 0.5] is
+Correct Answer:
+0.25
+Question Number : 12 Question Type : MCQ
+=== PAGE 7 ===
+If a continuous function f (x) does not have a root in the interval [a, b], then which one of the
+following statements is TRUE?
+(A) f(a) : f(b) = 0
+(B) f(a) :f(b) < 0
+(C) f(a) : f(b) > 0
+(D) f(a) /f(b) ≤ 0
+Options :
+4.
+Question Number : 13 Question Type : NAT
+If the sum of the diagonal elements of a 2 × 2 matrix is -6, then the maximum possible value of
+determinant of the matrix is
+Correct Answer :
+Question Number : 14 Question Type : MCQ
+Consider a function f =
+-r , where r is the distance from the origin and r is the unit vector in
+the radial direction. The divergence of this function over a sphere of radius R, which includes the
+origin, is
+(A) 0
+(B) 2元
+(C) 4
+(D) R
+Options :
+1.
+Question Number : 15 Question Type : MCQ
+=== PAGE 8 ===
+When the Wheatstone bridge shown in the figure is used to find the value of resistor Rx, the
+galvanometer G indicates zero current when R, = 50 , R2 = 65 Q and R3 = 100 2. If R3 is
+known with ±5% tolerance on its nominal value of 1oo , what is the range of Rx in Ohms?
+R2
+R3
+(A)[123.50,136.50]
+(B) [125.89,134.12]
+(C)[117.00,143.00]
+(D)[120.25,139.75]
+Options :
+Question Number : 16 Question Type : NAT
+A (0-50 A) moving coil ammeter has a voltage drop of o.1 V across its terminals at full scale
+deflection. The external shunt resistance (in milliohms)needed to extend its range to (O-5oo A)is
+Correct Answer :
+0.22 to 0.23
+Question Number : 17 Question Type : MCQ
+Of the four characteristics given below, which are the major requirements for an instrumentation
+amplifier?
+P.
+High common mode rejection ratio
+Q.
+High input impedance
+R. 
+ High linearity
+S.
+High output impedance
+(A) P, Q and R only
+(B) P and R only
+(C) P, Q and S only
+(D) Q, R and S only
+=== PAGE 9 ===
+Options :
+Question Number : 18 Question Type : NAT
+In the following chopper, the duty ratio of switch S is 0.4. If the inductor and capacitor are
+charging current (in Ampere) of the 5 V battery, under steady-state, is
+3 Q
+20V
+5 V
+Correct Answer :
+Question Number : 19 Question Type : NAT
+A moving average function is given by y(t) =  f-- u(t)dt. If the input u is a sinusoidal signal
+of frequency  Hz, then in steady state, the output y will lag u (in degree) by
+Correct Answer :
+90
+Question Number : 20 Question Type : MCQ
+=== PAGE 10 ===
+The impulse response g(t) of a system, G, is as shown in Figure (a). What is the maximum value
+attained by the impulse response of two cascaded blocks of G as shown in Figure (b)?
+g(t)
+ol
+(a)
+(b)
+3-4
+213
+4-5
+(D) 1
+(A)
+(B)
+(C)
+Options :
+Question Number : 21 Question Type : NAT
+Consider a one-turn rectangular loop of wire placed in a uniform magnetic field as shown in the
+figure. The plane of the loop is perpendicular to the field lines. The resistance of the loop is 0.42,
+and its inductance is negligible. The magnetic flux density (in Tesla) is a function of time, and is
+given by B(t) = 0.25 sin wt, where  = 2π × 50 radian/second. The power absorbed (in Watt) by
+the loop from the magnetic field is
+10cm
+5cm
+Correct Answer :
+0.17 to 0.2
+Question Number : 22 Question Type : MCQ
+=== PAGE 11 ===
+A steady current I is flowing in the -x direction through each of two infinitely long wires at
+y = ±, as shown in the figure. The permeability of the medium is μo. The B-field at (O,L,o) is
+y=-L/2
+y=L/2
+Current=l
+Current=l
+4μol
+4μol
+(C) 0
+(B) +
+(A)
+(D)
+3元
+4元L
+Options :
+Question Number : 23 Question Type : MCQ
+Consider the circuit shown in the figure. In this circuit R=1 kQ2, and C-l μF. The input voltage is
+sinusoidal with a frequency of 5o Hz, represented as a phasor with magnitude V, and phase angle 0
+radian as shown in the figure. The output voltage is represented as a phasor with magnitude Vo and
+phase angle d radian. What is the value of the output phase angle  (in radian) relative to the phase
+angle of the input voltage?
+v;=V;/0 
+V。=Vo/s
+(C) " /2
+(D) -"/2
+(A) 0
+(B) π
+Options :
+Question Number : 24 Question Type : NAT
+=== PAGE 12 ===
+In the given circuit, the silicon transistor has β = 75 and a collector voltage Vc = 9 V. Then the
+ratioofRandRcis
+15 V
+Rc
+RB
+Correct Answer :
+100 to 110
+Question Number : 25 Question Type : MCQ
+In the 4 x 1 multiplexer, the output F is given by F = A @ B. Find the required input ‘ls l2lilo'.
+Io
+I 4 × 1
+MUX
+12
+13
+So
+(A) 1010
+(B) 0110
+(C) 1000
+(D) 1110
+Options :
+Question Number : 26 Question Type : MCQ
+=== PAGE 13 ===
+Consider a HVDC link which uses thyristor based line-commutated converters as shown in the
+figure. For a power flow of 75o MW from System 1 to System 2, the voltages at the two ends, and
+the current, are given by: Vi = 500 kV, V2 = 485 kV and I = 1.5 kA. If the direction of power
+flow is to be reversed (that is, from System 2 to System 1) without changing the electrical
+connections, then which one ofthefollowing combinations is feasible?
+System 1
+System 2
+V2
+(A) Vi = -500 kV, Vz = -485 kV and I = 1.5 kA
+(B) Vi = -485 kV, Vz = -500 kV and I = 1.5 kA
+(C) Vi = 500 kV, Vz = 485 kV and I = -1.5 kA
+(D) Vi = -500 kV, Vz = -485 kV and I = -1.5 kA
+Options :
+1.
+3.
+Question Number : 27 Question Type : MCQ
+Baseloadpowerplantsare
+P: wind farms.
+Q: run-of-river plants.
+R: nuclear power plants.
+S: diesel power plants.
+(A) P, Q and S only
+(B) P, R and S only
+(C) P, Q and R only
+(D) Q and R only
+Options :
+2.
+Question Number : 28 Question Type : MCQ
+=== PAGE 14 ===
+Thevoltagesdeveloped acrossthe3and2resistorsshown in thefigureare6Vand 2V
+respectively, with the polarity as marked. What is the power (in Watt) delivered by the 5 V voltage
+source?
+NetworkN1
+NetworkN2
++2V -
+5V
+(A) 5
+(B) 7
+(C) 10
+(D) 14
+Options :
+3.
+4.
+Question Number : 29 Question Type : NAT
+For the given circuit, the Thevenin equivalent is to be determined. The Thevenin voltage, Vrh (in
+Volt),seenfromterminalABis
+20i
+12
+22
++2V 12
+Correct Answer :
+3.3 to 3.4
+Question Number : 30 Question Type : MCQ
+=== PAGE 15 ===
+An inductoris connected in parallel witha capacitoras showninthefigure
+As the frequency of current i is increased, the impedance (Z) of the network varies as
+(A)
+(B)
+Inductive
+Inductive
+Capacitive
+Capacitive
+(C)
+(D)
+Inductive
+Capacitive
+Inductive
+>f
+Capacitive
+Options :
+1.
+Question Number : 31 Question Type : MCQ
+A separately excited DC generator has an armature resistance of 0.12 and negligible armature
+inductance. At rated field cuirent and rated rotor speed, its open-circuit voltage is 2oo V.
+When this generator is operated at half the rated speed, with half the rated field current, an un-
+charged 1ooo μF capacitor is suddenly connected across the armature terminals. Assume that the
+speed remains unchanged during the transient. At what time (in microsecond) after the capacitor is
+connected will the voltage across it reach 25 V?
+(A) 62.25
+(B) 69.3
+(C) 73.25
+(D) 77.3
+Options :
+Question Number : 32 Question Type : MCQ
+=== PAGE 16 ===
+The self inductance of the primary winding of a single phase, 50 Hz, transformer is 800 mH, and
+that of the secondary winding is 6oo mH. The mutual inductance between these two windings is
+480 mH. The secondary winding of this transformer is short circuited and the primary winding is
+connected to a 5o Hz, single phase, sinusoidal voltage source. The current flowing in both the
+windings is less than their respective rated currents. The resistance of both windings can be
+neglected. In this condition, what is the effective inductance (in mH) seen by the source?
+(B) 440
+(C) 200
+(A) 416
+(D) 920
+Options :
+4.
+Question Number : 33 Question Type : MCQ
+The primary mmf is least affected by the secondary terminal conditions in a
+(A) power transformer.
+(B) potential transformer.
+(C) current transformer.
+(D) distribution transformer.
+Options :
+Question Number : 34 Question Type : MCQ
+A Bode magnitude plot for the transfer function G(s) of a plant is shown in the figure. Which one
+of the following transfer functions best describes the plant?
+20 log |G(j2元f)
+20
+-20-
+0.1
+10
+1 k
+100
+10k
+100k
+f (Hz)
+1000(s+10)
+10(s+10)
+$+1000
+$+1000
+(A)
+(C)
+(B)
+(D)
+10s(s+10)
+10(s+10)
+s+1000
+s(s+1000)
+Options :
+1.筝A
+2. B
+=== PAGE 17 ===
+Question Number : 35 Question Type : MCQ
+For the signal-flow graph shown in the figure, which one of the following expressions is equal to
+Y(S)
+the transfer function
+X2(s)/x1(s)=0
+Xi(s)
+X2(s)
+G1
+G2
+Y(s)
+G2
+G2
+(A)
+(B)
+(C)
+1+G1(1+G2)
+1+G2(1+G1)
+(D)
+1+G1G2
+1+GG2
+Options :
+1.
+3.
+Question Number : 36 Question Type : MCQ
+-3
+-2
+Themaximumvalueof"a"suchthatthematrix
+-1
+has three linearly independent
+-2/
+realeigenvectorsis
+1+2V3
+(A)
+(B)
+(C)
+(D)
+1+V3
+33
+33
+3V3
+Options :
+1.
+Question Number : 37 Question Type : NAT
+A solution of the ordinary differential equation
++ 6y = 0 is such that y(O) = 2 and
+dt2
+dt
+1-3e
+The value of -
+y(1) = :
+(0) is
+dt
+=== PAGE 18 ===
+Correct Answer :
+-3
+Question Number : 38 Question Type : MCQ
+The signum function is given by
+;x±0
+[x]
+sgn(x) =
+0; x = 0
+The Fourier series expansion of sgn(cos(t)) has
+(A) only sine terms with all harmonics.
+(B) only cosine terms with all harmonics.
+(C) only sine terms with even numbered harmonics.
+(D) only cosine terms with odd numbered harmonics.
+Options :
+Question Number : 39 Question Type : MCQ
+Two players, A and B, alternately keep rolling a fair dice. The person to get a six first wins the
+game. Given that player A starts the game, the probability that A wins the game is
+(C) 7/13
+(B) 1/2
+(A) 5/11
+(D) 6/11
+Options :
+Question Number : 40 Question Type : MCQ
+An unbalanced DC Wheatstone bridge is shown in the figure. At what value of p will the
+magnitude of V be maximum?
+PR
+R(1+x)
+Vo
+(B) (1 + x)
+(C) 1/ / (1 + x)
+(A) /(1 + x)
+(D) /(1 - x)
+=== PAGE 19 ===
+Options :
+Question Number : 41 Question Type : NAT
+The circuit shown is meant to supply a resistive load R, from two separate DC voltage sources. The
+switches S1 and S2 are controlled so that only one of them is ON at any instant. S1 is turned on for
+0.2 ms and S2 is turned on for 0.3 ms in a 0.5 ms switching cycle time period. Assuming
+continuous conduction of the inductor current and negligible ripple on the capacitor voltage, the
+output voltage Vo (in Volt) across R, is
+$1
+10V
+5V
+RL
+Correct Answer :
+Question Number : 42 Question Type : MCQ
+A self commutating switch SW, operated at duty cycle  is used to control the load voltage as
+shown in the figure
+000
+Vae
+RL
+Under steady state operating conditions, the average voltage across the inductor and the capacitor
+respectively, are
+(A) Vi = 0 and Vc
+(B)
+and
+1-8
+1-8
+(C) Vi = 0 and Vc
+(D) VL
+and V
+de
+1-
+1-8
+de
+Options :
+2.
+=== PAGE 20 ===
+3.
+Question Number : 43 Question Type : NAT
+The single-phase full-bridge voltage source inverter (VSI), shown in figure, has an output
+frequency of 5o Hz. It uses unipolar pulse width modulation with switching frequency of 5o kHz
+and modulation index of 0.7. For Vin = 100 V DC, L = 9.55 mH, C = 63.66 μF, and R = 5 2,
+the amplitude of the fundamental component in the output voltage V。 (in Volt) under steady-state is
+Full-bridge
+VR
+VSI
+Correct Answer :
+60 to 64
+Question Number : 44 Question Type : NAT
+A 3-phase 50 Hz square wave (6-step) VSI feeds a 3-phase, 4 pole induction motor. The VSI line
+voltage has a dominant st harmonic component. If the operating slip of the motor with respect to
+fundamental component voltage is 0.04, the slip of the motor with respect to 5t haimonic
+component of voltageis
+Correct Answer :
+1.16 to 1.22
+Question Number : 45 Question Type : MCQ
+Consider a discrete time signal given by
+x[n] = (-0.25)" u[n] + (0.5)" u[-n - 1]
+The region of convergence of its Z-transform would be
+(A) the region inside the circle of radius 0.5 and centered at origin
+(B) the region outside the circle of radius 0.25 and centered at origin
+(C) the annular region between the two circles, both centered at origin and having radii 0.25 and o.5
+(D) the entire Z plane.
+Options :
+2.
+4.
+=== PAGE 21 ===
+Question Number : 46 Question Type : NAT
+A parallel plate capacitor is partially filled with glass of dielectric constant 4.0 as shown below. The
+dielectric strengths of air and glass are 30kV/cm and 300kV/cm, respectively.The maximum
+voltage (in kilovolts), which can be applied across the capacitor without any breakdown, is
+Air, ,= 1.0
+5mm
+10mm
+Gs40
+Correct Answer :
+17 to 20
+Question Number : 47 Question Type : NAT
+The figure shows a digital circuit constructed using negative edge triggered J-K flip flops. Assume
+astartingstateofQ2QiQo=000.ThisstateQ2QiQo=000willrepeatafter
+number of cycles
+of theclock CLK.
+Q2
+Clock
+Clock
+Clock
+CLK -
+Ko
+K2
+Correct Answer:
+Question Number : 48 Question Type : MCQ
+f(A,B,C,D)=M(0,1,3,4,5,7,9,11,12,13,14,15) is a maxterm representation of a Boolean
+function f (A, B, C, D) where A is the MSB and D is the LSB. The equivalent minimized
+representation of this function is
+(A) (A + C + D)(A + B + D)
+(B) ACD +ABD
+(C) ACD +ABCD + ABCD
+(D) (B + C + D)(A + B + C + D)(A + B + C + D)
+Options :
+4.
+=== PAGE 22 ===
+Question Number : 49 Question Type : MCQ
+The op-amp shown in the figure has a finite gain A = 1000 and an infinite input resistance. A step-
+voltage V, = 1 mV is applied at the input at time t = 0 as shown. Assuming that the operational
+amplifier is not saturated, the time constant (in millisecond) of the output voltage Vo is
+1μF
+1kQ
+A=1000
+1mV
+t=0s
+(A) 1001
+(B) 101
+(C) 11
+(D) 1
+Options :
+3.
+4.
+Question Number : 50 Question Type : MCQ
+equivalent output. The reference voltage is +5 V. The output of the ADC, at the end of 3rd clock
+pulse after the start of conversion, is
+(A) 10100000
+(B) 10000000
+(C)0000 0001
+(D) 0000 0011
+Options :
+Question Number : 51 Question Type : NAT
+Consider the economic dispatch problem for a power plant having two generating units. The fuel
+costs in Rs/MWh along with the generation limits for the two units are given below:
+Ci(P)= 0.01P +30Pi +10 ;100MW≤ Pi ≤150 MW
+C2(P2) = 0.05P2 + 10P2 + 10 ; 1
+100MW≤P2≤180MW
+The incremental cost (in Rs/MWh) of thepowerplant when it supplies 2oo MW is
+=== PAGE 23 ===
+Correct Answer :
+Question Number : 52 Question Type : MCQ
+Determine the correctness or otherwise of the following Assertion [a] and the Reason [r]
+Assertion: Fast decoupled load flow method gives approximate load flow solution because it uses
+severalassumptions.
+Reason: Accuracy depends on the power mismatch vector tolerance.
+(A) Both [a] and [r] are true and [r] is the correct reason for [a]
+(B) Both [a] and [] are true but [r] is not the coirect reason for [a]
+(C) Both [a] and [r] are false.
+(D) [a] is false and [r] is true.
+Options :
+Question Number : 53 Question Type : NAT
+A 5o Hz generating unit has H-constant of 2 MJ/MVA. The machine is initially operating in steady
+state at synchronous speed, and producing 1 pu of real power. The initial value of the rotor angle 
+is 5', when a bolted three phase to ground short circuit fault occurs at the terminal of the generator.
+Assuming the input mechanical power to remain at 1 pu, the value of  in degrees, o.02 second after
+the fault is
+Correct Answer :
+5.7 to 6.1
+Question Number : 54 Question Type : MCQ
+=== PAGE 24 ===
+A sustained three-phase fault occurs in the power system shown in the figure. The current and
+voltage phasors during the fault (on a common reference), after the natural transients have died
+down,are alsoshown.Whereisthefaultlocated?
+Transmission Line
+TransmissionLine
+12
+14
+14
+(A) Location P
+(B) Location Q
+(C) Location R
+(D) Location S
+Options :
+3.
+Question Number : 55 Question Type : NAT
+The circuit shown in the figurehas two sources connected in series. The instantaneous voltage of
+the AC source (in Volt) is given by v(t) = 12 sin t . If the circuit is in steady state, then the rms
+value of the current (in Ampere) flowing in the circuit is
+v(t)@
+1 H
+8 V
+Correct Answer :
+9.9 to 10.1
+Question Number : 56 Question Type : NAT
+In a linear two-port network, when 1o V is applied to Port 1, a current of 4 A flows through Port 2
+when it is short-circuited. When 5 V is applied to Port 1, a current of 1.25 A flows through a 1 
+resistance connected across Port 2. When 3 V is applied to Port 1, the current (in Ampere) through a
+2resistanceconnectedacrossPort2is
+=== PAGE 25 ===
+Correct Answer:
+0.4 to 0.6
+Question Number : 57 Question Type : NAT
+In the given circuit, the parameter k is positive, and the power dissipated in the 2 Q resistor is
+12.5W.Thevalueofkis
+20
+50
+≤100
+4V
+5A
+Correct Answer :
+0.48 to 0.52
+Question Number : 58 Question Type : NAT
+A separately excited DC motor runs at 1ooo rpm on no load when its armature terminals are
+connected to a 2ooV DC source and the rated voltage is applied to the field winding. The armature
+resistance of this motor is 1 Q. The no-load armature current is negligible. With the motor
+developing its full load torque, the armature voltage is set so that the rotor speed is 5oo rpm When
+the load torque is reduced to 50% of the full load value under the same armature voltage conditions,
+the speed rises to 520 rpm Neglecting the rotational losses, the full load armature current (in
+Ampere) is
+Correct Answer:
+Question Number : 59 Question Type : NAT
+ADCmotor hasthefollowingspecifications:10hp,37.5A,230V;flux/pole=0.01Wb,number
+of poles = 4, number of conductors = 666, number of parallel paths = 2. Armature resistance =
+0.267 2.The armature reaction is negligible and rotational losses are 600 W.The motor operates
+from a 230 V DC supply. If the motor runs at 1000 rpm, the output torque produced (in Nm) is
+Correct Answer :
+57 to 58
+Question Number : 60 Question Type : NAT
+=== PAGE 26 ===
+A 200/400 V, 50 Hz, two-winding transformer is rated at 20 kVA. Its windings are connected as an
+auto-transformer of rating 200/600 V. A resistive load of 12  is connected to the high voltage
+(6oo V) side of the auto-transformer. The value of equivalent load resistance (in Ohm) as seen from
+lowvoltagesideis
+Correct Answer :
+1.3 to 1.4
+Question Number : 61 Question Type : NAT
+Two single-phase transformers Ti and T2 each rated at 500 kVA are operated in parallel. Percentage
+impedances of Ti and T2 are (1 + j6) and (0.8 + j4.8), respectively. To share a load of 1000 kVA at
+0.8 lagging power factor, the contribution of T (in kVA) is
+Correct Answer :
+554 to 556
+Question Number : 62 Question Type : MCQ
+In the signal flow diagram given in the figure, uy and uz are possible inputs whereas yiand y2 are
+possible outputs. When would the SISO system derived from this diagram be controllable and
+observable?
+x1
+1/s
+-2
+x2
+1/s
+y2
+(A) When u,is the only input and yi is the only output
+(B) When u is the only input and yi is the only output.
+(C) When u is the only input and y2 is the only output.
+(D) When u2 is the only input and y2 is the only output.
+Options :
+2.
+=== PAGE 27 ===
+3.
+Question Number : 63 Question Type : MCQ
+The transfer function of a second order real system with a perfectly flat magnitude response of
+unity has a pole at (2 - j3). List all the poles and zeroes.
+(A) Poles at (2 ± j3), no zeroes.
+(B) Poles at (±2 -j3), onezero at origin.
+(C) Poles at (2 - j3), (-2 + j3), zeroes at (-2 - j3), (2 + j3)
+(D) Poles at (2 ± j3), zeroes at (-2 ± j3).
+Options :
+Question Number : 64 Question Type : MCQ
+Y(s)
+Findthetransferfunction
+of the system given below.
+X(s)
+G1
+X(s)
+Y(s)
+Y(s)
+G2
+G1
+G1
+(B)
+-HG]
+1-HG2
+1+HG1
+1+HG2
+G1+G2
+G1+G2
+(C)
+1+H(Gi+G2)
+(D)
+1-H(G1+G2)
+Options :
+Question Number : 65 Question Type : MCQ
+=== PAGE 28 ===
+The open loop poles of a third order unity feedback system are at 0, -1, -2. Let the frequency
+corresponding to the point where the root locus of the system transits to unstable region be K. Now
+suppose we introduce a zero in the open loop transfer function at -3, while keeping all the earlier
+open loop poles intact. Which one of the following is TRUE about the point where the root locus of
+the modified system transits to unstable region?
+(A) It corresponds to a frequency greater than K
+(B) It corresponds to a frequency less than K
+(C) It corresponds to a frequency K
+(D) Root locus of modified system never transits to unstable region
+Options :
+1.
+=== PAGE 29 ===
+SESSION
+=== PAGE 30 ===
+Graduate Aptitude Test in Engineering
+Notations :
+1.Options showm in green color and with
+icon are correct.
+2.Options shown in red color and with
+icon are incorrect.
+Question Paper Name:
+EE: ELECTRICAL ENGINEERING 7th Feb Shift2
+Number of Questions:
+65
+Total Marks:
+100.0
+Wrong answer for McQ will result in negative marks, (-1/3) for 1 mark Questions and (-2/3) for 2 marks Questions.
+General Aptitude
+Number of Questions:
+10
+Section Marks:
+15.0
+Q.1 to Q.5 carry 1 mark each & Q.6 to Q.10 carry 2 marks each
+Question Number : 1 Question Type : MCQ
+We
+our friend's birthdayand we
+howto
+makeituptohim
+(A) completely forgot --- don't just know
+(B) forgot completely --- don't just know
+(C) completely forgot --- just don't know
+(D) forgot completely --- just don't know
+Options :
+Question Number : 2 Question Type : MCQ
+Choosethestatementwhereunderlinedwordisusedcorrectly
+(A) The industrialist had a personnel jet.
+(B) I write my experience in mypersonnel diary.
+(C) All personnel are being given the day off.
+(D) Being religious is a personnel aspect.
+Options :
+1.
+4.
+=== PAGE 31 ===
+Question Number : 3 Question Type : MCQ
+A generic term that includes various items of clothing such as a skirt, a pair of trousers and a shirt is
+(B) textile
+(C) fibre
+(A) fabric
+(D) apparel
+Options :
+3.
+Question Number : 4 Question Type : MCQ
+Based on the given statements, select the most appropriate option to solve the given question.
+What will be the total weight of 10 poles each of same weight?
+Statements:
+() One fourth of the weight of a pole is 5 Kg.
+(ID) The total weight of these poles is 160 kg more than the total weight of two poles.
+(A)S
+StatementI alone is not sufficient.
+(B) Statement II alone is not sufficient.
+(C) Either I or I alone is sufficient.
+(D)Both statements I and II together are not sufficient.
+Options :
+1.
+3.
+Question Number : 5 Question Type : MCQ
+Consider a function f(x) = 1-x on -1 ≤ x ≤1. The value of x at which the function attains a
+maximum and themaximum value ofthe function are:
+(A) 0, -1
+(B) -1, 0
+(C) 0, 1
+(D) -1, 2
+Options :
+4.
+Question Number : 6 Question Type : MCQ
+Out of the following four sentences, select the most suitable sentence with respect to grammar and
+usage.
+(A) Since the report lacked needed information, it was of no use to them.
+(B) The report was useless to them because there were no needed information in it.
+(C) Since the report did not contain the needed information, it was not real useful to them
+(D)Since the report lacked needed information, it would not had been useful to them
+Options :
+=== PAGE 32 ===
+3.
+Question Number : 7 Question Type : MCQ
+In a triangle PQR, PS is the angle bisector ofZQPR and ZQPS =60°What is thelength ofPS?
+(q+r)
+(A
+qr
+(B)
+qr
+(q+r)
+(C)
+/(q2 + r2)
+(q+r)?
+(D)
+Options :
+1.
+4.
+Question Number : 8 Question Type :NAT
+If p, q, r, s are distinct integers such that:
+f (p, q, r, s) = max (p, q, r, s)
+g (p, q, r, s) =min (p, q, r, s)
+h (p, q, r, s) =remainder of (p × q) / (r × s) if (p ×q)>(r × s) or remainder of (r × s) / (p × q) if
+(r ×s)>(p ×q)
+Also a function fgh (p, q, r, s)= f (p, q, r, s) × g (p, q, r, s) × h (p, q, r, s)
+Also the same operations are valid with two variable functions of the form f (p, q)
+What is the value of fg (h (2,5,7,3), 4,6,8)?
+Correct Answers :
+Question Number : 9 Question Type : MCQ
+=== PAGE 33 ===
+If the list of letters, P, R, S, T, U is an arithmetic sequence, which of the following are also in
+arithmetic sequence?
+2P,2R 2S, 2T. 2U
+P-3, R-3, S-3, T-3, U-3
+III.
+P?, R², S, T?, U?
+(A)
+Ionly
+(B)
+I and I
+(C)
+I and III
+(D)
+I and II
+Options :
+1.
+Question Number : 10 Question Type : MCQ
+Four branches of a company are located at M, N, O, and P. M is north ofN at a distance of 4 km, P
+is south ofO at a distance of 2 km: N is southeast of O by 1 km What is the distance between M
+and P in km?
+(A) 5.34
+(C) 28.5
+(B) 6.74
+(D) 45.49
+Options :
+Electrical Engineering
+Number of Questions:
+55
+Section Marks:
+85.0
+Q.11 to Q.35 carry 1 mark each & Q.36 to Q.65 carry 2 marks each
+Question Number : 11 Question Type : MCQ
+Given f(z) = g(z) + h(z), where f, g, h are complex valued functions of a complex variable z.
+Which one of the following statements is TRUE?
+(A) If f(z) is differentiable at zo, then g(z) and h(z) are also differentiable at zo-
+(B) If g(z) and h(z) are differentiable at zo, then f(z) is also differentiable at zo-
+(C) If f(z) is continuous at zo, then it is differentiable at Zo.
+(D) If f(z) is differentiable at zo, then so are its real and imaginary parts.
+Options :
+1.
+4.
+=== PAGE 34 ===
+Question Number : 12 Question Type : MCQ
+We have a set of 3 linear equations in 3 unknowns. ‘X = Y' means X and Y are equivalent
+statements and 'X ± Y' means X and Y are not equivalent statements.
+P: There is a unique solution.
+Q: The equations are linearly independent.
+R: All eigenvalues of the coefficient matrix are nonzero.
+S: The determinant of the coefficient matrix is nonzero.
+Which one of the following is TRUE?
+(A)P=Q=R=S
+(B)P三RQ三S
+(C)P=Q丰R三S
+(D) P 丰 Q 丰 R 丰 S
+Options :
+4.
+Question Number : 13 Question Type : MCQ
+Match the following.
+P. Stokes's Theorem
+1. ff D. ds = Q
+Q. Gauss's Theorem
+2.  f(z)dz = 0
+R. Divergence Theorem
+3. JJ(V. A)dv = p A. ds
+S. Cauchy's Integral Theorem
+4. JJ(V × A). ds = g A. dl
+(A)
+(B)
+(C)
+(D)
+P-2
+P-4
+P-4
+P-3
+Q-1
+Q-1
+Q-3
+Q-4
+R-4
+R-3
+R-1
+R-2
+S-3
+S-2
+S-2
+S-1
+Options :
+1.
+3.
+Question Number : 14 Question Type : MCQ
+The Laplace transform of f(t) = 2 /t/π is s-3/2. The Laplace transform of g(t) = /1/πt is
+(A) 3s-5/2 /2
+(B) s-1/2
+(C) s1/2
+(D) s3/2
+Options :
+1.
+2.
+=== PAGE 35 ===
+Question Number : 15 Question Type : MCQ
+Match the following.
+Instrument Type
+Used for
+P. Permanent magnet moving coil
+1. DC Only
+Q.Moving iron connected through current transformer
+2. ACOnly
+R. Rectifier
+3. AC and DC
+S. Electrodynamometer
+(A)
+(B)
+(C)
+(D)
+P-1
+P-1
+P-1
+P-3
+Q-2
+Q-3
+Q-2
+Q-1
+R-1
+R-3
+R-1
+R-2
+S-3
+S-2
+S-3
+S-1
+Options :
+2.
+Question Number : 16 Question Type : MCQ
+A 3-phase balanced load which has a power factor of o.707 is connected to a balanced supply. The
+power consumed by the load is 5 kW. The power is measured by the two-wattmeter method. The
+readings of the two wattmeters are
+(A)3.94 kWand 1.06kW
+(B)2.50kWand2.50kW
+(C) 5.00 kW and 0.00kW
+(D) 2.96 kW and 2.04kW
+Options :
+2.
+Question Number : 17 Question Type : NAT
+=== PAGE 36 ===
+A capacitive voltage divider is used to measure the bus voltage Vbus in a high-voltage 50 Hz AC
+system as shown in the figure. The measurement capacitors Ci and C2 have tolerances of +10% on
+their nominal capacitance values. If the bus voltage Vbus is 1oo kV rms, the maximum rms output
+voltage Vout (in kV), considering the capacitor tolerances, is
+C1 1μF ±10%
+bus
+C2  9μF ± 10%
+out
+Correct Answer :
+11.75 to 12.25
+Question Number : 18 Question Type : MCQ
+voltage across R (in Volts) under steady-state is nearest to
+Vin
+RM
+(A) 100
+(C) 200
+(B) 31.8
+(D) 63.6
+Options :
+Question Number : 19 Question Type : MCQ
+Two semi-infinite dielectric regions are separated by a plane boundary at y = o. The dielectric
+constants of region 1 (y < 0) and region 2 (y > 0) are 2 and 5, respectively. Region 1 has uniform
+electric field E = 3ax + 4a, + 2az, where ax, ay, and a, are unit vectors along the x, y and z
+axes, respectively. The electric field in region 2 is
+(A) 3ax + 1.6a, +2a,
+(B) 1.2ax+ 4a,+ 2a,
+(C) 1.2ax + 4a, + 0.8a,
+(D)3ax+10a,+0.8a,
+Options :
+=== PAGE 37 ===
+2.
+3.
+Question Number : 20 Question Type : NAT
+A circular turn of radius 1 m revolves at 60 rpm about its diameter aligned with the x-axis as shown
+in the figure. The value of μo is 4π × 10-7 in SI unit. If a uniform magnetic field intensity H =
+107 2A/m is applied, then the peak value of the induced voltage, Vtum ( in Volts), is
+Correct Answer :
+246 to 250
+Question Number : 21 Question Type : NAT
+The operational amplifier shown in the figure is ideal. The input voltage (in Volt) is
+V; = 2 sin(2πt × 2000t). The amplitude of the output voltage V。 (in Volt) is
+0.1 μF
+1kQ
+1kQ
+Vig
+Correct Answer:
+1.1 to 1.4
+Question Number : 22 Question Type : NAT
+=== PAGE 38 ===
+In the following circuit, the transistor is in active mode and Vc = 2 V. To get Vc = 4 V, we replace
+Rc with Rc. Then the ratio Rc/Rc is
++10 V
+≥Rc
+RB
+Correct Answer:
+0.74 to 0.76
+Question Number : 23 Question Type : MCQ
+Considerthefollowing Sum of Products expression, F
+F=ABC+ ABC + ABC + ABC + ABC
+The equivalent Product of Sums expression is
+(A) F = (A +B+ C)(A+ B + C) (A+ B + C)
+F = (A+ B+C)(A+B+C)(A + B+C)
+(C) F = (A + B + C)(A + B + C) (A + B + C)
+(D) F = (A + B + C)(A + B + C) (A + B + C)
+Options :
+Question Number : 24 Question Type : MCQ
+=== PAGE 39 ===
+Thefilters F1 and F2having characteristics as shown in Figures (a)and (b)are connected as shown
+in Figure (c)
+F1
+F2
+Vo/V;
+Vo/V;
+Vo
+f2
+(a)
+(b)
+R/2
+F1
+V:
+Vo
+F2
+0-Vsat
+(c)
+The cut-off frequencies of F1 and F2 are fi and f2 respectively. If fi <f2 , the resultant circuit
+exhibitsthecharacteristicofa
+(A) Band-pass filter
+(B) Band-stop filter
+(C) All pass filter
+(D) High-Q filter
+Options :
+1.
+3.
+4.
+Question Number : 25 Question Type : MCQ
+When a bipolar junction transistor is operating in the saturation mode, which one of the following
+statements is TRUE about the state of its collector-base (CB) and the base-emitter (BE) junctions?
+(A) The CB junction is forward biased and the BE junction is reverse biased.
+(B) The CB junction is reverse biased and the BE junction is forward biased.
+C)BoththeCBandBEjunctionsareforwardbiased
+(D)BoththeCBandBEjunctionsarereversebiased.
+Options :
+4.
+Question Number : 26 Question Type : MCQ
+=== PAGE 40 ===
+The synchronous generator shown in the figure is supplying active power to an infinite bus via two
+short, lossless transmission lines, and is initially in steady state. The mechanical power input to the
+generator and the voltage magnitude E are constant. If one line is tripped at time t, by opening the
+circuit breakers at the two ends (although there is no fault), then it is seen that the generator
+undergoes a stable transient. Which one of the following waveforms of the rotor angle d shows the
+transientcorrectly?
+Synchronousgenerator
+Line 1
+Xs
+InfiniteBus
+Line 2
+(A)
+(B)
+8=0
+time
+8=0-
+time
+(C)
+(D)
+t1
+8=0-
+time
+8=0-
+time
+Options :
+=== PAGE 41 ===
+Question Number : 27 Question Type : MCQ
+A 3-bus power system network consists of 3 transmission lines. The bus admittance matrix of the
+uncompensated systemis
+j3
+T-j6
+j4
+-j7
+j3
+j5
+pu.
+j4
+j5
+-j8]
+columnelement (inpu)ofthebus admittancematrix aftercompensationis
+(A) -j7.0
+(B) -j8.5
+(C)-j7.5
+(D) -j9.0
+Options :
+1.
+3.
+Question Number : 28 Question Type : MCQ
+A series RL circuit is excited at t = o by closing a switch as shown in the figure. Assuming zero
+d2i
+initial conditions, the value of
+at t = 0* is
+dt2
+(C)
+-RV
+(A)
+(B)
+(D)
+Options :
+Question Number : 29 Question Type : NAT
+The current i (in Ampere) in the 2  resistor of the given network is
+5 V
+1 Q
+=== PAGE 42 ===
+Correct Answer :
+Question Number : 30 Question Type : MCQ
+Find the transformer ratios a and b such that the impedance (Zin) is resistive and equals 2.5 
+whenthenetwork is excited with a sine wavevoltage of angular frequency of 5o00rad/s.
+C=10 uF
+L=1 mH
+≥R=2.5Q
+318
+1:b
+1:a
+(A) a = 0.5, b = 2.0
+(B) a = 2.0, b = 0.5
+(C) a = 1.0, b = 1.0
+(D) α = 4.0, b = 0.5
+Options :
+1.
+3.
+Question Number : 31 Question Type : NAT
+A shunt-connected DC motor operates at its rated terminal voltage. Its no-load speed is 2o0
+radian/second. At its rated torque of 5oo Nm, its speed is 180 radian/second.The motor is used to
+directly drive a load whose load torque T, depends on its rotational speed ar (in radian/second),
+such that T, = 2.78 × ar. Neglecting rotational losses, the steady-state speed (in radian/second) of
+the motor, when it drives this load, is
+Correct Answer :
+177 to 183
+Question Number : 32 Question Type : NAT
+The figure shows the per-phase equivalent circuit of a two-pole three-phase induction motor
+operating at 50 Hz. The air-gap" voltage, Vg across the magnetizing inductance, is 210 V rms, and
+the slip, s, is 0.05. The torque (in Nm) produced by the motor is
+0.04Q
+j0.22 Q
+jo.22 Q
+0.05
+j6.28 Q
+=== PAGE 43 ===
+Correct Answer :
+400 to 403
+Question Number : 33 Question Type : MCQ
+A 4-pole, separately excited, wave wound DC machine with negligible armature resistance is rated
+for 230 V and 5kW at a speed of 1200 rpm. If the same armature coils are reconnected to form a
+lap winding, what is the rated voltage (in volts) and power (inkW) respectively at 12o0 rpm of the
+reconnected machine if the field circuit is left unchanged?
+(B) 115 and 5
+(C) 115 and 2.5
+(A) 230 and 5
+(D) 230 and 2.5
+Options :
+3.
+4.
+Question Number : 34 Question Type : NAT
+An open loop control system results in a response of e-2t (sin 5t + cos 5t) for a unit impulse
+input. The DC gain of the control system is
+Correct Answer :
+0.23 to 0.25
+Question Number : 35 Question Type : MCQ
+=== PAGE 44 ===
+Nyquist plots of two functions Gi(s) and G2(s) are shown in figure.
+00
+Im个
+Imtt
+W=00
+G2(s)-
+W=0
+Gi(s)
+Re
+Re
+Nyquist plot of the product of Gi(s) and G2(s) is
+(A)
+(B)
+Im个
+Im个
+W=0
+Re
+Re
+(C)
+(D)
+Im个
+Im
+00
+Re
+Re
+Options :
+1.
+Question Number : 36 Question Type : NAT
+The volume enclosed by the surface f(x, y) = e* over the triangle bounded by the lines x = y; x =
+O; y = 1 in the xy plane is
+Correct Answer :
+0.70 to 0.76
+Question Number : 37 Question Type : MCQ
+=== PAGE 45 ===
+Two coins R and S are tossed. The 4 joint events Hr Hs, T Ts, Hr Ts, Tr Hs have probabilities 0.28,
+0.18, 0.30, 0.24, respectively, where H represents head and T represents tail. Which one of the
+following is TRUE?
+(A) The coin tosses are independent.
+(B) R is fair, S is not.
+(C) S is fair, R is not.
+(D) The coin tosses are dependent
+Options :
+Question Number : 38 Question Type : NAT
+di
+A differential equation
+- 0.2i = 0 is applicable over -10 < t < 10. If i(4) = 10, then i(-5) is
+Correct Answer :
+1.6 to 1.7
+Question Number : 39 Question Type : MCQ
+Consider a signal defined by
+(ej10t
+for Itl ≤ 1
+x(t) =
+for [tl > 1
+Its Fourier Transform is
+2 sin (@-10)
+(A)
+(B) 2 ej10 sin(α-10)
+-10
+w-10
+2sin0
+(C)
+(D) ej10w 2 sin 
+-10
+Options :
+Question Number : 40 Question Type : NAT
+=== PAGE 46 ===
+The coils of a wattmeter have resistances 0.01 Q and 10oo 2; their inductances may be neglected.
+The wattmeter is connected as shown in the figure, to measure the power consumed by a load,
+which draws 25 A at power factor 0.8. The voltage across the load terminals is 30 V. The
+percentage error on the wattmeter reading is
+Load
+Correct Answer :
+0.14 to 0.16
+Question Number : 41 Question Type : NAT
+A buck converter feeding a variable resistive load is shown in the figure. The switching frequency
+of the switch S is 100 kHz and the duty ratio is 0.6. The output voltage Vo is 36 V. Assume that all
+the components are ideal, and that the output voltage is ripple-free. The value of R (in Ohm) that
+will maketheinductor current (iL)justcontinuous is
+5 mH
+60 V +
+36 V
+Vo
+Correct Answer :
+2480 to 2520
+Question Number : 42 Question Type : NAT
+Fortheswitching converter shown inthefollowingfigure,assume steady-stateoperation.Also
+assume that the components are ideal, the inductor current is always positive and continuous and
+switching period is T,. If the voltage V is as shown, the duty cycle of the switch S is
+Vo
+15 V
+-45V
+=== PAGE 47 ===
+Correct Answer :
+0.75
+Question Number : 43 Question Type : NAT
+In the given rectifier, the delay angle of the thyristor Ti measured from the positive going zero
+crossing of V, is 30°. If the input voltage V, is 100 sin(100πt) V, the average voltage across R (in
+Volt) under steady-state is
+Vo
+D4
+Correct Answer:
+61 to 62
+Question Number : 44 Question Type : MCQ
+For linear time invariant systems, that are Bounded Input Bounded Output stable, which one of the
+following statements is TRUE?
+(A) The impulse response will be integrable, but may not be absolutely integrable
+(C) The unit step response will be absolutely integrable.
+(D) The unit step response will be bounded.
+Options :
+3.
+Question Number : 45 Question Type : MCQ
+The z-Transform of a sequence x[n] is given as X(z) = 2z + 4 - 4/z + 3/z2. If y[n] is the first
+difference of x[n], then Y(z) is given by
+(A)
+2z + 2 - 8/z + 7/z2 - 3/z3
+(B) -2z + 2 - 6/z +1/z2 - 3/z3
+(C) -2z - 2 +8/z - 7/z² + 3/z3
+(D) 4z - 2 - 8/z - 1/z2 + 3/z3
+Options :
+2. ¥B
+=== PAGE 48 ===
+3.
+Question Number : 46 Question Type : MCQ
+Two semi-infinite conducting sheets are placed at right angles to each other as shown in the figure
+A point charge of +Q is placed at a distance of d from both sheets. The net force on the charge is
++Q
+(A) 0
+(B) -1 i-j
+(C) -i-j
+1-2V2
+1-2V2
+(D)
+8V2
+8V2
+Options :
+2.
+Question Number : 47 Question Type : MCQ
+In the following sequential circuit, the initial state (before the first clock pulse) of the circuit is
+QiQ。 = 00. The state (Qi Q.), immediately after the 333rd clock pulse is
+Qo
+K1
+Q1
+Ko
+CLK?
+(B) 01
+(C) 10
+(A) 00
+(D) 11
+Options :
+1.
+Question Number : 48 Question Type : MCQ
+=== PAGE 49 ===
+A Boolean function f(A, B, C, D) = II(1,5,12,15) is to be implemented using an 8 × 1 multiplexer
+(A is MSB). The inputs ABC are connected to the select inputs S2 Si So of the multiplexer
+respectively.
+1234567
+f(A,B,C,D)
+S, S So
+TTT
+ABC
+Which one of the following options gives the correct inputs to pins 0,1,2,3,4,5,6,7 in order?
+(A) D, 0, D, 0, 0, 0,D, D
+(B) D, 1,D,1, 1, 1, D, D
+(C) D, 1,D, 1, 1, 1, D, D
+(D) D, 0, D, 0, 0, 0, D,D
+Options :
+1.
+Question Number : 49 Question Type : MCQ
+The saturation voltage of the ideal op-amp shown below is ±1o V. The output voltage Vo of the
+following circuit inthe steady-stateis
+1k
++10V
+0.25μF
+10 V
+(A)squarewaveofperiod0.55ms.
+(B)triangularwaveofperiod0.55ms.
+(C)squarewaveofperiod0.25ms.
+(D)triangularwaveofperiod0.25ms
+Options :
+Question Number : 50 Question Type : NAT
+=== PAGE 50 ===
+The incremental costs (in Rupees/MWh) of operating two generating units are functions of their
+respective powers Pi and P2 in MW, and are given by
+dC
+dP
+dC2
+0.24P2+40
+dP2
+where
+20MW≤Pi≤150MW
+20MW≤P2≤150MW.
+For a certain load demand, Pi and P2 have been chosen such that dC/dPi = 76 Rs/MWh
+and dC2/dP2 = 68.8 Rs/MWh. If the generations are rescheduled to minimize the total cost, then
+P2 is
+Correct Answer:
+135 to 137
+Question Number : 51 Question Type : NAT
+A composite conductor consists of three conductors of radius Reach.The conductors are arranged
+as shown below. The geometric mean radius (GMR) (in cm) of the composite conductor is kR. The
+value of k is
+3R
+.09
+Correct Answer:
+1.85 to 1.95
+Question Number : 52 Question Type : MCQ
+=== PAGE 51 ===
+A 3-phase transformer rated for 33 kV/11 kV is connected in delta/star as shown in figure. The
+current transformers (CTs)on low and high voltage sides have a ratio of 500/5.Find the currents
+iy and i2, if the fault current is 300 A as shown in figure.
+300A
+(A) ii = 1/V3 A, i2 = 0 A
+(B) ii = 0 A, iz = 0 A
+(C) ii = 0 A, i2 = 1/V3 A
+(D) i = 1/V3 A,i2 = 1/V3 A
+Options :
+Question Number : 53 Question Type : MCQ
+Abalanced (positive sequence)three-phaseACvoltagesourceis connected toabalanced,star
+connected load through a star-delta transformer as shown in the figure. The line-to-line voltage
+rating is 230 V on the star side, and 115 V on the delta side. If the magnetizing current is neglected
+and 1, = 100zo° A, then what is the value of I, in Ampere?
+(A) 50 Z30°
+(B) 50 Z- 30°
+(C) 50 V3 Z30°
+(D) 200 Z30°
+Options :
+1.
+=== PAGE 52 ===
+2.
+3.
+Question Number : 54 Question Type : MCQ
+In the given network Vi = 100Z0°V, V2 = 100/-120°V,Vs = 100/+ 120°V.Thephasor
+currenti(inAmpere)is
+j1
+YYY
+(B)173.2Z120°
+(C) 100.0Z-60°
+(A)173.2-60°
+(D)100.0Z120°
+Options :
+Question Number : 55 Question Type : NAT
+Asymmetrical squarewaveof 50%dutycyclehas amplitudeof±15Vand timeperiod of 0.4π
+ms. This square wave is applied across a series RLC circuit with R = 5 2, L = 10 mH, and
+C = 4 μF. The amplitude of the 50o0 rad/s component of the capacitor voltage (in Volt) is
+Correct Answer:
+190 to 192
+Question Number : 56 Question Type : NAT
+Two identical coils each having inductance L are placed together on the same core. If an overall
+inductance of aαL is obtained by interconnecting these two coils, the minimum value of aα is
+Correct Answer :
+=== PAGE 53 ===
+Question Number : 57 Question Type : MCQ
+A three-winding transformer is connected to an AC voltage source as shown in the figure. The
+number of turns are as follows: Ni = 100, N2 = 50, N = 50. If the magnetizing current is
+neglected, and the currents in two windings are 1, = 2 Z30° A and l, = 2z150° A, then what is
+the value of the current I in Ampere?
+Ni N3
+(A) 1 Z90°
+(B) 1 Z270°
+(C) 4 Z90°
+(D) 4 270°
+Options :
+4.
+Question Number : 58 Question Type : NAT
+With an armature voltage of 1oo V and rated field winding voltage, the speed of a separately
+excited DC motor driving a fan is 1000 rpm, and its armature current is 10 A. The armature
+resistance is 1 Q. The load torque of the fan load is proportional to the square of the rotor speed.
+Neglecting rotational losses, the value of the armature voltage (in Volt) which will reduce the rotor
+speed to500rpm is
+Correct Answer:
+47.5
+Question Number : 59 Question Type : NAT
+A three-phase, 11 kV, 5o Hz, 2 pole, star connected, cylindrical rotor synchronous motor is
+connected to an 11 kV, 5o Hz source. Its synchronous reactance is 50 Q per phase, and its stator
+resistance is negligible. The motor has a constant field excitation. At a particular load torque, its
+stator current is 1oo A at unity power factor. If the load torque is increased so that the stator current
+is 120 A, then the load angle (in degrees) at this load is
+Correct Answer :
+-48 to -46
+=== PAGE 54 ===
+Question Number : 60 Question Type : NAT
+A 220 V, 3-phase, 4-pole, 50 Hz inductor motor of wound rotor type is supplied at rated voltage
+and frequency. The stator resistance, magnetizing reactance, and core loss are negligible. The
+maximum torque produced by the rotor is 225 % of full load torque and it occurs at 15% slip. The
+actual rotor resistance is 0.03 Q/phase. The value of external resistance (in Ohm) which must be
+inserted in a rotor phase if the maximum torque is to occur at start is
+Correct Answer:
+0.16 to 0.18
+Question Number : 61 Question Type : NAT
+Two three-phase transformers are realized using single-phase transformers as shown in the figure
+A2
+00000A1
+a2
+ai
+00000
+B2
+b2
+00000B1
+00000
+C2
+A2
+a2
+Q0000
+B2
+b2
+00000B1
+bt
+C2
+C1
+00000
+Thephasedifference(indegree)betweenvoltagesViandV2is
+Correct Answer :
+30
+Question Number : 62 Question Type : MCQ
+=== PAGE 55 ===
+The following discrete-time equations result from the numerical integration of the differential
+equations of an un-damped simple harmonic oscillator with state variables x and y. The integration
+time step is h.
+Xk+1 - Xk
+Yk
+Yk+1 - Yk
+-Xk
+For this discrete-time system, which one of the following statements is TRUE?
+(A) The system is not stable for h > 0
+(C) The system is stable for 0 < h
+(D) The system is stable for
+2元
+Options :
+2.
+4.
+Question Number : 63 Question Type : MCQ
+=== PAGE 56 ===
+1-2s
+Theunit step response of a system with the transfer function G(s)=
+is given by which one of
+1+s
+the following waveforms?
+(A)
+(B)
+(C)
+(D)
+-0.75
+Options :
+3.
+Question Number : 64 Question Type : MCQ
+An open loop transferfunction G(s) ofa system is
+=(s)D
+s(s + 1)(s + 2)
+For a unity feedback system, the breakaway point of the root loci on the real axis occurs at,
+(A) -0.42
+(B) -1.58
+(C) -0.42 and -1.58
+(D) none of the above
+Options :
+=== PAGE 57 ===
+Question Number : 65 Question Type : MCQ
+For the system governed by the set of equations:
+dxi/ dt = 2 xi + x2 + u
+dx2 / dt = - 2 xi + u
+y= 3 xi
+the transfer function Y(s)/U(s) is given by
+(A) 3(s+1)/(s2 - 2s + 2)
+(B) 3(2s+1)/(s2 - 2s + 1)
+(C) (s+1)/(s2 - 2s + 1)
+(D) 3(2s+1)/(s2 - 2s + 2)
+Options :
