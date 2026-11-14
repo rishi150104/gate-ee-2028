@@ -23,7 +23,8 @@
 "Block Diagram, SFG & Transfer Function"
 ],
 "2007#50": [
-"Electric Circuits"
+"Electric Circuits",
+"Transients (RL/RC/RLC)"
 ],
 "2007#65": [
 "Control Systems"
@@ -1028,5 +1029,329 @@
 "2026#54": [
 "Power Systems",
 "Transmission Lines & Parameters"
+],
+"2007#24": [
+"Analog Electronics",
+"Diode Circuits"
+],
+"2007#26": [
+"Power Electronics",
+"Inverters & AC Controllers"
+],
+"2007#79": [
+"Engineering Mathematics",
+"Linear Algebra"
+],
+"2008#24": [
+"Electromagnetic Fields",
+"Electrostatics"
+],
+"2008#41": [
+"Analog Electronics",
+"Diode Circuits"
+],
+"2008#75": [
+"Electrical Machines",
+"DC Machines"
+],
+"2008#85": [
+"Electrical Machines",
+"Synchronous Machines"
+],
+"2009#43": [
+"Power Electronics",
+"Phase-Controlled Rectifiers"
+],
+"2009#46": [
+"Power Electronics",
+"Power Devices"
+],
+"2010#46": [
+"Digital Electronics",
+"Boolean Algebra & Logic Gates"
+],
+"2010#53": [
+"Digital Electronics",
+"Combinational Circuits"
+],
+"2010#55": [
+"Power Electronics",
+"Power Devices"
+],
+"2011#13": [
+"Power Electronics",
+"Inverters & AC Controllers"
+],
+"2011#28": [
+"Electrical & Electronic Measurements",
+"Bridges"
+],
+"2012#35": [
+"Power Electronics",
+"DC-DC Converters (Choppers)"
+],
+"2012#48": [
+"Power Electronics",
+"Inverters & AC Controllers"
+],
+"2012#49": [
+"Power Electronics",
+"Inverters & AC Controllers"
+],
+"2013#52": [
+"Power Systems",
+"Per-Unit, Ybus & Load Flow"
+],
+"2014-S1#25": [
+"Power Electronics",
+"Power Devices"
+],
+"2014-S1#54": [
+"Power Electronics",
+"DC-DC Converters (Choppers)"
+],
+"2014-S2#47": [
+"Electrical & Electronic Measurements",
+"Errors, CRO & Digital Instruments"
+],
+"2014-S3#54": [
+"Power Electronics",
+"Phase-Controlled Rectifiers"
+],
+"2015-S1#41": [
+"Power Electronics",
+"DC-DC Converters (Choppers)"
+],
+"2015-S1#42": [
+"Power Electronics",
+"DC-DC Converters (Choppers)"
+],
+"2016-S1#9": [
+"Signals & Systems",
+"Signal Basics & LTI Systems"
+],
+"2016-S1#42": [
+"Electrical Machines",
+"Transformers"
+],
+"2016-S1#44": [
+"Power Electronics",
+"Inverters & AC Controllers"
+],
+"2016-S2#48": [
+"Power Electronics",
+"Inverters & AC Controllers"
+],
+"2016-S2#51": [
+"Electrical Machines",
+"Transformers"
+],
+"2017_1#14": [
+"Analog Electronics",
+"Diode Circuits"
+],
+"2017_2#13": [
+"Power Electronics",
+"Inverters & AC Controllers"
+],
+"2017_2#48": [
+"Power Electronics",
+"Phase-Controlled Rectifiers"
+],
+"2017_2#50": [
+"Power Electronics",
+"DC-DC Converters (Choppers)"
+],
+"2017_2#52": [
+"Power Systems",
+"Transmission Lines & Parameters"
+],
+"2018#8": [
+"Power Systems",
+"Transmission Lines & Parameters"
+],
+"2019#11": [
+"Electrical Machines",
+"Synchronous Machines"
+],
+"2020#50": [
+"Power Electronics",
+"DC-DC Converters (Choppers)"
+],
+"2021#24": [
+"Analog Electronics",
+"Diode Circuits"
+],
+"2022#16": [
+"Analog Electronics",
+"Op-Amp Circuits"
+],
+"2023#26": [
+"Power Electronics",
+"Power Devices"
+],
+"2023#44": [
+"Power Electronics",
+"DC-DC Converters (Choppers)"
+],
+"2025#48": [
+"Power Electronics",
+"Phase-Controlled Rectifiers"
+],
+"2026#47": [
+"Power Electronics",
+"Inverters & AC Controllers"
+],
+"2026#48": [
+"Power Electronics",
+"DC-DC Converters (Choppers)"
+],
+"2007#49": [
+"Electric Circuits",
+"Three-Phase Circuits"
+],
+"2007#57": [
+"Electric Circuits",
+"Magnetically Coupled Circuits"
+],
+"2007#61": [
+"Electric Circuits",
+"Transients (RL/RC/RLC)"
+],
+"2007#62": [
+"Electric Circuits",
+"AC Steady State & Resonance"
+],
+"2009#22": [
+"Electric Circuits",
+"Transients (RL/RC/RLC)"
+],
+"2010#5": [
+"Electric Circuits",
+"Transients (RL/RC/RLC)"
+],
+"2010#54": [
+"Electric Circuits",
+"Transients (RL/RC/RLC)"
+],
+"2011#3": [
+"Electric Circuits",
+"AC Steady State & Resonance"
+],
+"2011#15": [
+"Electric Circuits",
+"AC Steady State & Resonance"
+],
+"2012#4": [
+"Electric Circuits",
+"AC Steady State & Resonance"
+],
+"2012#16": [
+"Electric Circuits",
+"AC Steady State & Resonance"
+],
+"2014-S1#8": [
+"Electric Circuits",
+"Transients (RL/RC/RLC)"
+],
+"2014-S2#30": [
+"Electric Circuits",
+"AC Steady State & Resonance"
+],
+"2014-S3#42": [
+"Electric Circuits",
+"AC Steady State & Resonance"
+],
+"2015-S1#55": [
+"Electric Circuits",
+"AC Steady State & Resonance"
+],
+"2016-S1#25": [
+"Electric Circuits",
+"Magnetically Coupled Circuits"
+],
+"2016-S1#39": [
+"Electric Circuits",
+"Transients (RL/RC/RLC)"
+],
+"2016-S1#52": [
+"Electric Circuits",
+"AC Steady State & Resonance"
+],
+"2016-S1#55": [
+"Electric Circuits",
+"AC Steady State & Resonance"
+],
+"2016-S2#11": [
+"Electric Circuits",
+"AC Steady State & Resonance"
+],
+"2016-S2#12": [
+"Electric Circuits",
+"AC Steady State & Resonance"
+],
+"2016-S2#36": [
+"Electric Circuits",
+"Three-Phase Circuits"
+],
+"2016-S2#37": [
+"Electric Circuits",
+"Transients (RL/RC/RLC)"
+],
+"2017_2#22": [
+"Electric Circuits",
+"Transients (RL/RC/RLC)"
+],
+"2017_2#29": [
+"Electric Circuits",
+"Three-Phase Circuits"
+],
+"2018#31": [
+"Electric Circuits",
+"Transients (RL/RC/RLC)"
+],
+"2018#48": [
+"Electric Circuits",
+"AC Steady State & Resonance"
+],
+"2018#55": [
+"Electric Circuits",
+"AC Steady State & Resonance"
+],
+"2019#41": [
+"Electric Circuits",
+"Transients (RL/RC/RLC)"
+],
+"2019#43": [
+"Electric Circuits",
+"AC Steady State & Resonance"
+],
+"2021#14": [
+"Electric Circuits",
+"AC Steady State & Resonance"
+],
+"2021#21": [
+"Electric Circuits",
+"AC Steady State & Resonance"
+],
+"2022#27": [
+"Electric Circuits",
+"AC Steady State & Resonance"
+],
+"2023#64": [
+"Electric Circuits",
+"Three-Phase Circuits"
+],
+"2024#49": [
+"Electric Circuits",
+"Magnetically Coupled Circuits"
+],
+"2026#26": [
+"Electric Circuits",
+"AC Steady State & Resonance"
+],
+"2026#42": [
+"Electric Circuits",
+"AC Steady State & Resonance"
 ]
 }
