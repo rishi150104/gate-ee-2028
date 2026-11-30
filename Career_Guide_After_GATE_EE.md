@@ -167,7 +167,72 @@
 
 ---
 
-## 5. Bottom line
+## 5. Tech stack by role
+
+**Common to almost every role:** MATLAB, Python, Excel, Git, and basic Linux.
+
+### ⚡ Power Systems
+| Role | Software | Hardware / lab | Languages and standards |
+|---|---|---|---|
+| Substation and commissioning | AutoCAD Electrical, ETAP (basic), SCADA HMI | Omicron CMC test sets, Megger IR testers, CT/PT analysers, breaker analysers | IEC 61850, IEC 62271, CEA regulations, IE Rules |
+| Protection and relay | Siemens DIGSI, ABB PCM600, SEL AcSELerator, Omicron Test Universe, DIgSILENT PowerFactory, ETAP | Numerical relays (SIPROTEC, SEL, ABB Relion, GE Multilin), Omicron CMC | IEC 60255, IEC 61850, COMTRADE, IEEE C37 |
+| PSU executive | SAP (PM/MM), Excel, Power BI, AutoCAD, GeM / e-tender portals | Depends on posting (substation, plant, pipeline) | CEA regulations, IE Rules, IS codes, CVC procurement rules |
+| HVDC / FACTS | PSCAD/EMTDC, RTDS, MATLAB/Simulink, PowerFactory | Thyristor/IGBT valves, converter control systems (Hitachi MACH, Siemens SIMATIC) | IEC 60700, IEEE 1204, IEC 61954 |
+| Grid operations / SCADA | SCADA/EMS (Siemens Spectrum Power, GE, Hitachi Network Manager), WAMS / PMU tools | RTUs, PMUs, communication networks | IEC 60870-5-104, IEC 61850, IEGC (Indian Electricity Grid Code) |
+| Renewable integration | PVsyst, HOMER, PSS/E, PowerFactory, PSCAD, QGIS, Python | Solar and wind plant equipment, inverters | CEA connectivity regulations, IEEE 1547, IEC 61400 |
+| Power system studies | PSS/E, ETAP, DIgSILENT PowerFactory, PSCAD, Python (pandapower, PSS/E API) | Mostly none | IEC 60909, IEEE 399, IEEE 1584 (arc flash) |
+
+### 🔋 Power Electronics and Drives
+| Role | Software | Hardware / lab | Languages and standards |
+|---|---|---|---|
+| Hardware and lab test | LabVIEW, Python (PyVISA), scope software | Oscilloscopes, power analysers (Yokogawa WT), current/differential probes, electronic loads, thermal camera, EMI receiver + LISN | CISPR 11/25, IEC 61000 (EMC) |
+| EV powertrain / drives | MATLAB/Simulink, PLECS, Vector CANoe/CANalyzer, ETAS INCA, dSPACE / Typhoon HIL | TI C2000, Infineon AURIX, motor dynamometers, inverters, PMSM motors | C, AUTOSAR, ISO 26262, AIS-038 / AIS-156 |
+| Magnetics and thermal | Ansys Maxwell, Ansys Icepak, COMSOL, FEMM | Impedance analyser, LCR meter, thermal chamber, ferrite and powder cores | IEC 60404, core vendor data (TDK, Ferroxcube) |
+| Converter / inverter design | LTspice, PLECS, PSIM, SIMetrix, Altium / KiCad / OrCAD | SiC and GaN devices, gate drivers, prototype PCBs | IEC 62477, IEC 62109 (PV inverters), IPC PCB standards |
+| BMS engineer | MATLAB / Simscape Battery, Vector CANoe | AFE chips (TI BQ, ADI LTC68xx), battery cyclers (Arbin, Chroma), EIS setup | C, ISO 26262, AIS-156, IEC 62619, UL 1973 |
+| Embedded firmware | TI Code Composer Studio, STM32CubeIDE, FreeRTOS, Git | TI C2000, STM32, AURIX, JTAG debuggers, HIL rigs | C / C++, MISRA C, AUTOSAR |
+| Simulation-only | MATLAB/Simulink, Simscape Electrical, PLECS, PSIM, LTspice | HIL (Typhoon, OPAL-RT) for validation | MATLAB scripting, Python |
+
+### 🎛️ Control Systems
+| Role | Software | Hardware / lab | Languages and standards |
+|---|---|---|---|
+| PLC / DCS on site | Siemens TIA Portal, Rockwell Studio 5000, Schneider EcoStruxure, Honeywell Experion, Emerson DeltaV, Yokogawa CENTUM, WinCC / FactoryTalk HMI | PLCs, DCS controllers, field instruments, VFDs | IEC 61131-3 (ladder, structured text), Modbus, PROFINET, OPC UA, IEC 61511 |
+| Robotics integration | ROS 2, Gazebo / NVIDIA Isaac Sim, MATLAB | Robot arms (ABB, KUKA, UR), NVIDIA Jetson, motor drives, encoders, LiDAR | C++, Python, ISO 10218 |
+| Automotive / aerospace, certified | Simulink, Stateflow, Embedded Coder, Polyspace, DOORS / Polarion, Vector CANoe, dSPACE | ECUs, HIL rigs | C, ISO 26262, DO-178C, DO-331, ASPICE |
+| Algorithm design and tuning | MATLAB Control System Toolbox, Simulink, Python (python-control, CasADi) | Speedgoat / real-time targets, lab plants | MATLAB, Python, C |
+| Model-based design / Simulink | Simulink, Stateflow, Embedded Coder, Simulink Test, Polyspace | MIL / SIL / HIL setups | MAB modelling guidelines, ISO 26262 |
+| Controls data / ML | Python (pandas, scikit-learn, PyTorch), SQL, AVEVA PI historian, Power BI / Grafana, AWS / Azure | Mostly none | Python, SQL |
+
+### 🧠 VLSI / Microelectronics
+| Role | Software | Hardware / lab | Languages and standards |
+|---|---|---|---|
+| Post-silicon validation | Lauterbach debugger, LabVIEW, Python / Perl / TCL scripts | Oscilloscopes, logic analysers, ATE (Advantest 93k, Teradyne), evaluation boards, thermal stream | JTAG (IEEE 1149.1), Python |
+| Analog / mixed-signal | Cadence Virtuoso, Spectre, ADE, Siemens Calibre (DRC/LVS), foundry PDKs | Silicon lab for characterisation | Verilog-A / AMS, SKILL |
+| Architecture | gem5, SystemC/TLM tools, Python | Mostly none | C / C++, SystemC, Python |
+| RTL design | Synopsys VCS / Cadence Xcelium, SpyGlass (lint, CDC), Design Compiler / Genus, Xilinx Vivado | FPGA boards for prototyping | Verilog, SystemVerilog, VHDL, TCL, Python |
+| Physical design | Cadence Innovus, Synopsys ICC2 / Fusion Compiler, PrimeTime (STA), StarRC, Calibre | Mostly none | TCL, Python, Linux shell |
+| Design verification / UVM | VCS / Xcelium / Questa, Synopsys Verdi, Cadence JasperGold (formal) | Mostly none | SystemVerilog, UVM, SVA, Python / Perl |
+| DFT / EDA scripting | Synopsys TestMAX, Siemens Tessent (ATPG, MBIST) | ATE (for pattern debug) | IEEE 1149.1, IEEE 1687, TCL, Python |
+
+### 📡 Signal Processing / Comm
+| Role | Software | Hardware / lab | Languages and standards |
+|---|---|---|---|
+| RF / antenna hardware | Ansys HFSS, CST Studio, Keysight ADS, AWR Microwave Office | VNA, spectrum analyser, signal generator, anechoic chamber | Smith chart, IEEE 802.11 / 3GPP RF specs |
+| Radar systems | MATLAB (Radar, Phased Array toolboxes), Xilinx Vivado | TI mmWave sensors, FPGA boards, radar front-ends | C / C++, VHDL, Python, MIL-STD |
+| Wireless PHY, 5G/6G | MATLAB 5G / LTE / Communications toolboxes, ns-3, Vienna simulators | SDRs, Keysight / Rohde & Schwarz test equipment | C / C++, Python, 3GPP specifications |
+| SDR / embedded DSP | GNU Radio, Xilinx Vivado, ARM CMSIS-DSP | USRP (Ettus), TI DSPs, FPGA boards | C / C++, Verilog / VHDL, Python |
+| DSP algorithm developer | MATLAB, Python (NumPy, SciPy), PyTorch | DSP / ARM boards for deployment | C / C++, fixed-point design |
+| Audio / image / ML signal processing | PyTorch / TensorFlow, OpenCV, librosa, ONNX / TensorRT, Docker, AWS / GCP | NVIDIA GPUs, Jetson | Python, CUDA, C++ |
+
+### What to learn now (during GATE prep, a few hours a week)
+- **MATLAB/Simulink:** useful in almost every role
+- **Python:** basic scripting and data handling
+- **LTspice or PLECS:** if Power Electronics is your target
+- **C:** embedded basics, for EV or BMS roles
+
+---
+
+## 6. Bottom line
 - **Best mix of pay and AI safety:** Power Electronics M.Tech, then a hardware or EV powertrain role (index 15–25, ₹14–28 LPA)
 - **Safest outright:** Power Systems, then a PSU or protection role (index 10–15)
 - **High pay:** VLSI, but aim for analog design or post-silicon validation, not verification
