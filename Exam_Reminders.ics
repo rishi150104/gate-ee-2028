@@ -1,0 +1,258 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//exam-reminders//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:barc2027@exam-reminders
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261220
+SUMMARY:BARC OCES/DGFS 2027: portal expected to open about 22 Dec
+DESCRIPTION:Check barcocesexam.in. Registration expected until about 28 Jan 2027.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:BARC 2027 registration
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mpsc2027cal@exam-reminders
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270105
+SUMMARY:MPSC 2027 calendar: check if released
+DESCRIPTION:mpsc.gov.in. Note the Engineering Services (Electrical) prelims date and its application window.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:MPSC calendar
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:upsc2028cal@exam-reminders
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270515
+SUMMARY:UPSC 2028 calendar: note ESE 2028 dates
+DESCRIPTION:upsc.gov.in. Usually out around May. Note the ESE 2028 notification and prelims dates.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:UPSC 2028 calendar
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gate2028reg@exam-reminders
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270815
+SUMMARY:GATE 2028 registration: expected to open late Aug
+DESCRIPTION:Find the GATE 2028 organising IIT's site. Apply before the no-late-fee deadline (usually late Sep to early Oct).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:GATE 2028 registration
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ese2028reg@exam-reminders
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270910
+SUMMARY:ESE 2028 notification: expected mid Sep
+DESCRIPTION:upsconline.nic.in. The window is about 3 weeks (2026: 16 Sep to 6 Oct).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ESE 2028 registration
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gate2028deadline@exam-reminders
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270925
+SUMMARY:Check GATE 2028 and ESE 2028 deadlines are met
+DESCRIPTION:Both registrations close around late Sep to early Oct 2027.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:GATE/ESE deadlines
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:barc2028@exam-reminders
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20271201
+SUMMARY:BARC OCES/DGFS 2028: watch for notification
+DESCRIPTION:Expected Dec 2027 to Jan 2028. BARC accepts a GATE score or its own test.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:BARC 2028
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:psu2028@exam-reminders
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20280105
+SUMMARY:PSU applications via GATE 2028 start (Jan to Apr)
+DESCRIPTION:NTPC, POWERGRID, NPCIL, IOCL, ONGC, GAIL, HPCL, BPCL, AAI, NLC, DVC, Grid-India. Each has its own window. Check weekly until April.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:PSU applications
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:psu2028result@exam-reminders
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20280315
+SUMMARY:GATE 2028 result (around mid Mar): apply to the remaining PSUs
+DESCRIPTION:POWERGRID and NPCIL usually open their windows right after the GATE result.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:PSU applications
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:monthly-check@exam-reminders
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261206
+RRULE:FREQ=MONTHLY;BYDAY=1SU;UNTIL=20280430
+SUMMARY:Monthly check: irregular Maharashtra recruitments
+DESCRIPTION:mpsc.gov.in, mahadiscom.in (MSEDCL), mahatransco.in, mahagenco.in, bestundertaking.com, rrbapply.gov.in (RRB JE), isro.gov.in careers (ISRO Scientist/Engineer, check it has Electrical posts). These have no fixed yearly dates.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Monthly recruitment check
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:afcat1-2027@exam-reminders
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261201
+SUMMARY:AFCAT 01/2027 registration closes 11 Dec 2026
+DESCRIPTION:afcat.edcil.co.in. EKT (Electrical) for the technical branch. Exam about 31 Jan 2027 (not confirmed).
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:AFCAT 01/2027 deadline
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:navy-jan2028@exam-reminders
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270105
+SUMMARY:Navy SSC (Electrical branch) Jan 2028 course: notice expected
+DESCRIPTION:joinindiannavy.gov.in. Applications about Jan to Feb 2027. No written exam: shortlist by marks, then SSB.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Navy SSC Jan 2028
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ssc-cal-2027@exam-reminders
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270301
+SUMMARY:SSC JE: check the SSC 2027-28 calendar for the JE notice date
+DESCRIPTION:ssc.gov.in. Sources disagree between about Mar 2027 and Aug to Sep 2027. The last cycle applied by 22 Sep 2026.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SSC JE calendar
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mtech-2027@exam-reminders
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270301
+SUMMARY:M.Tech entrance applications open (Mar to Apr 2027)
+DESCRIPTION:AP PGECET (exam about late Apr), TS PGECET (about late May), Karnataka PGCET (KEA, about May to Jun), CEETA-PG (Anna University, Tamil Nadu M.E./M.Tech), IIIT-H PGEE, BITS HD, OJEE PG. Most also admit through GATE.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:M.Tech entrances 2027
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tgc146@exam-reminders
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270401
+SUMMARY:Army TGC-146 (Jan 2028 course): notice expected
+DESCRIPTION:joinindianarmy.nic.in. No written exam: shortlist, then SSB interview.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Army TGC-146
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:afcat2-2027@exam-reminders
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270601
+SUMMARY:AFCAT 02/2027: notice expected around Jun
+DESCRIPTION:afcat.edcil.co.in. Exam usually about Aug.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:AFCAT 02/2027
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:navy-jun2028@exam-reminders
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270715
+SUMMARY:Navy SSC (Electrical branch) Jun 2028 course: notice expected
+DESCRIPTION:joinindiannavy.gov.in. Usually Jul to Aug for the following June course.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Navy SSC Jun 2028
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sscje-2027@exam-reminders
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270815
+SUMMARY:SSC JE 2027: notification may be out (Aug to Sep)
+DESCRIPTION:ssc.gov.in. Last cycle: notice 2 Sep 2026, last date 22 Sep 2026, Paper I 2 to 6 Nov 2026.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:SSC JE 2027
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tgc147@exam-reminders
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270915
+SUMMARY:Army TGC-147 (Jul 2028 course): notice expected
+DESCRIPTION:joinindianarmy.nic.in. Last cycle applied 30 Sep to 29 Oct 2026.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Army TGC-147
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:afcat1-2028@exam-reminders
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20271101
+SUMMARY:AFCAT 01/2028: registration expected Nov to Dec 2027
+DESCRIPTION:afcat.edcil.co.in. Exam about Jan to Feb 2028, close to GATE 2028.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:AFCAT 01/2028
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mtech-2028@exam-reminders
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20280301
+SUMMARY:M.Tech entrance applications open (Mar to Apr 2028)
+DESCRIPTION:AP PGECET, TS PGECET, Karnataka PGCET, CEETA-PG, IIIT-H PGEE, BITS HD, OJEE PG. A GATE 2028 score gives priority or direct admission at most of them.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:M.Tech entrances 2028
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
