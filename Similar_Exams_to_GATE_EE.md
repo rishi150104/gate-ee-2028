@@ -2,6 +2,41 @@
 
 > Compiled from general knowledge (Nov 2026), not from official notifications. PSU and utility recruitment modes change every year, so check each one's current notification.
 
+## Is GATE accepted?
+
+**Varies** means the exam has used GATE in some years and its own test in others. Check that year's notification.
+
+| Exam | Is GATE accepted? |
+|---|---|
+| **All-India** | |
+| ESE / IES (UPSC) | ❌ No (own exam) |
+| ISRO Scientist/Engineer 'SC' | ❌ No (own exam) |
+| BARC OCES/DGFS | ✅ Yes (GATE or own exam) |
+| FE Electrical & Computer (USA) | ❌ No |
+| **PSUs** | |
+| NTPC, POWERGRID, IOCL, ONGC, GAIL, HPCL, BPCL, AAI, NLC, DVC | ✅ Yes |
+| NHPC, THDC, SJVN, NPCIL | ✅ Yes (mostly) |
+| BHEL, SAIL, Coal India | ⚠️ Varies |
+| BEL, DMRC | ❌ No (own test) |
+| **State level (all states)** | |
+| State PSC Engineering Services (AE/AEE) | ❌ No |
+| State electricity boards (AE/JE) | ❌ Mostly no (own test) |
+| **Junior level and defence** | |
+| SSC JE, RRB JE/SSE | ❌ No |
+| DRDO, ISRO, BARC technical assistant | ❌ No |
+| AFCAT EKT, Navy SSC, Army TGC | ❌ No |
+| **M.Tech admissions** | |
+| AP PGECET, TS PGECET, Karnataka PGCET, CEETA-PG, OJEE PG | ✅ Yes (GATE candidates get priority) |
+| IIIT-H PGEE, BITS HD | ✅ Yes (direct GATE route) |
+| TANCET | ❌ No |
+| **Maharashtra** | |
+| MPSC Engineering Services | ❌ No |
+| MSEDCL, MAHATRANSCO, MAHAGENCO | ❌ No (own test) |
+| BMC, BEST, PMC, PCMC, TMC, NMC, CIDCO, MIDC, MMRDA, MHADA | ❌ No |
+| Maha Metro, MMRCL | ❌ No |
+| Tata Power, Adani Electricity | ⚠️ Varies |
+| COEP, VJTI, SPIT (M.Tech) | ✅ Yes |
+
 ## Tier 1: Nearly identical syllabus
 
 | Exam | Body | Notes |
