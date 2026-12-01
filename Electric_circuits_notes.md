@@ -337,3 +337,46 @@ Source:      I₂ − I₁ = 1
 | Easy sources | Current sources | Voltage sources |
 | Awkward source → fix | Voltage source between nodes → supernode | Current source between windows → supermesh |
 | Doesn't work for | Nothing; it always works | Circuits that can't be drawn flat |
+
+## 16. Linear vs non-linear: the GATE test
+
+### The 2-part test (an element must pass both to be linear)
+
+| Check | Question | Fails for |
+|---|---|---|
+| **1. Scaling (homogeneity)** | Does k×input give k×output, for any k (including negative)? | V = I²: double I gives 4× V |
+| **2. Adding (additivity)** | Does f(I₁ + I₂) = f(I₁) + f(I₂)? | V = 2I + 3: f(1) + f(1) = 10, but f(2) = 7 |
+
+Quick filter: if zero input doesn't give zero output, the element is non-linear.
+
+### Classify each
+
+| Relation | Linear? | Why |
+|---|---|---|
+| V = 5I | ✅ | Straight line through the origin |
+| V = I² | ❌ | Double I gives 4× V |
+| V = 2I + 3 | ❌ | 3 V at I = 0 |
+| V = \|I\| | ❌ | Fails for k = −1 |
+| V = L·dI/dt (constant L) | ✅ | The derivative of a sum is the sum of the derivatives |
+| I = C·dV/dt (constant C) | ✅ | Same reason |
+| V = I·dI/dt | ❌ | Double I gives 4× V |
+| q = C·V² | ❌ | Non-linear capacitor |
+| **V = R(t)·I** | ✅ | Linear but time-varying |
+| Diode, transistor, filament bulb, saturated iron-core inductor | ❌ | The curve bends |
+
+### GATE traps
+
+1. **Time-varying does not mean non-linear.** For V = R(t)·I, R depends on time, not on I, so the element is linear. Ask: does the property depend on V or I? If yes, it's non-linear.
+2. **A straight line not through the origin is non-linear.** V = 2I + 3 is a linear resistor plus a hidden 3 V source (see section 11).
+3. **Superposition doesn't apply to power.** With 2 A + 3 A through 1Ω:
+   - Adding the separate powers: 4 + 9 = 13 W ✗
+   - Real power: (2 + 3)² × 1 = 25 W ✓
+
+   Add the currents or voltages first, then compute the power.
+4. **Linear and active/passive are separate questions.** A negative resistance is linear and active; a diode is non-linear and passive. Check the shape for linearity and the quadrant for active/passive.
+
+### Why it matters
+
+These theorems work **only** for linear circuits: superposition, Thevenin/Norton, reciprocity, and maximum power transfer (as derived with Thevenin). For non-linear circuits, use KCL/KVL plus the device equation, or a graphical load line.
+
+**One-line rule:** if the property (R, L, C) depends on V or I, the element is non-linear. If it is constant or depends only on time, it is linear.
