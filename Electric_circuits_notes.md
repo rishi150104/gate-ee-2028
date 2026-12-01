@@ -183,3 +183,157 @@ With swapped axes, the 2nd and 4th are still the delivering ones.
 - Check the **quadrant**, not the slope.
 - If current is shown **leaving** the +ve terminal, the rule reverses.
 - Use it for V–I characteristics of resistive-type elements. **L and C** can have v–i points in all quadrants because they return stored energy, yet they are passive.
+
+## 14. KCL and nodal analysis: solve any circuit
+
+**KCL:** at any node, current in = current out. Equivalently, the sum of all currents leaving a node = 0.
+
+**Current through a resistor:** (V_this side − V_other side) / R. Current flows from high voltage to low voltage.
+
+### When to use KCL (nodal) vs KVL (mesh)
+
+Count the equations each method needs and pick the smaller (if tied, pick KCL):
+
+```
+KCL equations = (nodes − 1) − (voltage sources)
+KVL equations = (meshes)    − (current sources)
+```
+
+Choose KCL when:
+
+- the question asks for a **voltage**
+- there are many **parallel** branches
+- there are **current sources**
+- it's an **op-amp** circuit (KCL at the input pins)
+- the circuit **can't be drawn flat** without crossing wires (mesh doesn't work there)
+
+### The 6-step framework
+
+1. **Mark nodes.** One node = one whole connected wire piece.
+2. **Pick ground.** Choose the node with the most connections and set it to 0 V.
+3. **Label unknowns** A, B, C, … A voltage source from a node to ground means that node's voltage is already known.
+4. **KCL at each unknown node:** add up all the currents going OUT and set the total to 0.
+
+   | Element touching the node | Write |
+   |---|---|
+   | Resistor R to node X | (Node − X) / R |
+   | Resistor R to ground | Node / R |
+   | Current source, arrow **into** the node | −I |
+   | Current source, arrow **out of** the node | +I |
+   | R in series with a current source | Ignore R and write only I |
+   | L / C (AC) | Like a resistor, with Z = jωL or 1/(jωC) |
+
+5. **Special cases**
+   - **Voltage source between two unknown nodes (supernode):** draw a bubble around both nodes and the source. Write one KCL equation for the bubble, then add the source equation V₊ − V₋ = V.
+   - **Dependent source:** treat it like a normal source, then add one equation that writes its control variable (e.g. Iₓ = (A − B)/R) in node voltages.
+6. **Solve and check.** Current in = current out at one node.
+
+### Example 1: one unknown node
+
+12V → 2Ω → node V. From V, a 4Ω and another 4Ω each go to ground.
+
+```
+(V − 12)/2 + V/4 + V/4 = 0   →  ×4: 2V − 24 + 2V = 0  →  V = 6 V
+```
+
+Check: 3 A comes in from the source, and 1.5 + 1.5 = 3 A goes out to ground ✅
+
+### Example 2: two nodes plus a current source
+
+20V → 4Ω → A. A → 4Ω → ground. A → 2Ω → B. B → 2Ω → ground. A 2 A source pushes current into B.
+
+```
+Node A: (A − 20)/4 + A/4 + (A − B)/2 = 0  →  2A − B = 10
+Node B: (B − A)/2 + B/2 − 2 = 0           →  −A + 2B = 4
+→ A = 8 V, B = 6 V
+```
+
+Practice: change the source to 5 A. Answer: A = B = 10 V.
+
+### Example 3: supernode
+
+A 6V source sits between A (+) and B (−). A → 2Ω → ground. B → 4Ω → ground. A 6 A source pushes current into A.
+
+```
+Bubble:  A/2 + B/4 − 6 = 0  →  2A + B = 24
+Source:  A − B = 6
+→ B = 4 V, A = 10 V
+```
+
+### Shortcut: writing the matrix by inspection
+
+This works only when there are no dependent sources and only current sources. Write [G][V] = [I], where:
+
+- Gᵢᵢ = sum of the conductances at node i
+- Gᵢⱼ = −(conductance between nodes i and j)
+- Iᵢ = total source current flowing into node i
+
+## 15. KVL and mesh analysis: solve any circuit
+
+**KVL:** around any closed loop, the voltage pushed up by sources = the voltage dropped across resistors. A resistor drops I × R.
+
+**Mesh** = a "window" in the circuit drawing (a loop with nothing inside it). Mesh analysis works only for circuits that can be drawn flat.
+
+### When to use KVL (mesh)
+
+- The question asks for a **current**.
+- The circuit is mostly **series** elements.
+- There are several **voltage sources**.
+- The circuit has few windows but many nodes.
+
+### The 5-step framework
+
+1. **Find the windows.** Each window is one unknown current.
+2. **Make every mesh current clockwise:** I₁, I₂, … A negative answer means the current actually flows counter-clockwise.
+3. **KVL per window:** Σ resistor drops = Σ source pushes.
+
+   | Element in your window | Write |
+   |---|---|
+   | Resistor only in your window | R·I_this (left side) |
+   | Resistor shared with another window | R·(I_this − I_other) (left side) |
+   | Voltage source, you walk − to + | +V (right side) |
+   | Voltage source, you walk + to − | −V (right side) |
+   | Current source on an outer edge | I_this = ±I (already known) |
+   | L / C (AC) | Like a resistor, with Z = jωL or 1/(jωC) |
+
+4. **Special cases**
+   - **Current source shared between two windows (supermesh):** write one KVL equation for the outer loop that goes around the source, then add I_a − I_b = I_source.
+   - **Dependent source:** add one equation that writes its control variable (e.g. Iₓ = I₁ − I₂) in mesh currents.
+5. **Solve and check.** Drops = pushes in one loop. The current in a shared branch = the difference of the two mesh currents.
+
+### Example 1: one loop
+
+A 12V source with 2Ω and 4Ω in series: 2I + 4I = 12, so I = 2 A.
+
+### Example 2: two windows
+
+Left window: a 10V source (+ on top) and a 2Ω on top. A shared 4Ω sits in the middle. Right window: a 2Ω on top and a 5V source (+ on top) on the right.
+
+```
+Mesh 1: 2I₁ + 4(I₁ − I₂) = 10   →  6I₁ − 4I₂ = 10
+Mesh 2: 4(I₂ − I₁) + 2I₂ = −5   →  −4I₁ + 6I₂ = −5
+→ I₁ = 2 A, I₂ = 0.5 A; current in the 4Ω = 1.5 A (downward)
+```
+
+Practice: change the 5V to 15V. Answer: I₁ = −1 A, I₂ = −3.5 A.
+
+### Example 3: supermesh
+
+Left window: a 10V source and a 2Ω. The middle branch is a 1 A current source pointing up. Right window: a 4Ω.
+
+```
+Outer loop:  2I₁ + 4I₂ = 10
+Source:      I₂ − I₁ = 1
+→ I₁ = 1 A, I₂ = 2 A
+```
+
+### KCL vs KVL
+
+| | KCL (nodal) | KVL (mesh) |
+|---|---|---|
+| Unknowns | Node voltages | Loop currents |
+| Rule | Currents out = 0 | Drops = pushes |
+| Shared element | (V_this − V_other)/R | R(I_this − I_other) |
+| Easy sources | Current sources | Voltage sources |
+| Awkward source → fix | Voltage source between nodes → supernode | Current source between windows → supermesh |
+| Doesn't work for | Nothing; it always works | Circuits that can't be drawn flat |
