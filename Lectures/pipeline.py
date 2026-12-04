@@ -1,16 +1,18 @@
 """Lecture pipeline: video -> Hinglish transcript -> long notes -> short notes -> git push.
 
 Per lecture folder  Lectures/<Subject>/<Lecture N>/  (videos + notes PDF):
-  transcript.md   Hinglish (Roman script), ## Part N sections, [mm:ss] timestamps
+  transcript.md   Hinglish (Roman script), ## Part N, [mm:ss]; misheard terms fixed by AI using the slides
   long_notes.md   exhaustive, 16 fixed categories, every item sourced (Claude, then a coverage audit)
   short_notes.md  revision sheet derived from long_notes.md
-  .work/          gitignored cache: part-K.md, pdf page images, drafts
+  .work/          gitignored cache: part-K.md, transcript.raw.md, pdf page images, drafts
 
 Every step is skipped when its output exists, so just rerun after any interruption.
 To redo a step, delete its output file (e.g. long_notes.md).
 
-Usage:  python pipeline.py                 # every lecture
+Usage:  python pipeline.py                 # every lecture, fully automatic (claude -p)
         python pipeline.py "Lecture 12"    # only folders whose path contains this
+        python pipeline.py --no-ai ...     # only transcribe + slide images; then an agent
+                                           # (Claude Code / Antigravity) follows AGENTS.md
         python pipeline.py --test
 Transcription: Oriserve/Whisper-Hindi2Hinglish-Prime as CTranslate2 (~/models/hinglish-ct2), local GPU.
 Notes: `claude -p` on the Claude subscription (ANTHROPIC_API_KEY is stripped so it is never billed).
@@ -73,7 +75,12 @@ def transcribe(lec, work):
     body = [f"# {lec.parent.name} - {lec.name}\n"]
     for k, video in parts:
         body.append(f"## Part {k} ({video.name})\n\n" + (work / f"part-{k}.md").read_text(encoding="utf-8"))
-    write_atomic(lec / "transcript.md", "\n".join(body))
+    write_atomic(work / "transcript.raw.md", "\n".join(body))
+
+
+def skeleton(text):
+    """Timestamps and part headings, in order: cleaning must keep these identical."""
+    return re.findall(r"^(\[\d+:\d\d\]|## Part .*)", text, re.M)
 
 
 def pdf_pages(lec, pages):
@@ -119,14 +126,23 @@ def git_push(lec):
     print("  pushed to GitHub", flush=True)
 
 
-def process(lec):
+def process(lec, ai=True):
     work = lec / ".work"
     work.mkdir(exist_ok=True)
     print(f"\n== {lec.parent.name} / {lec.name}", flush=True)
-    if not (lec / "transcript.md").exists():
+    raw = work / "transcript.raw.md"
+    if not (lec / "transcript.md").exists() and not raw.exists():
         transcribe(lec, work)
     if not (work / "pages").exists() and any(lec.glob("*.pdf")):
         pdf_pages(lec, work / "pages")
+    if not ai:
+        return  # an agent (Claude Code / Antigravity) does the rest by following AGENTS.md
+    if not (lec / "transcript.md").exists():
+        claude(lec, "clean_transcript.md", ".work/transcript.clean.md")
+        clean = work / "transcript.clean.md"
+        if skeleton(clean.read_text(encoding="utf-8")) != skeleton(raw.read_text(encoding="utf-8")):
+            sys.exit(f"cleaning changed timestamps/lines; compare {raw} and {clean}, then rerun.")
+        clean.replace(lec / "transcript.md")
     if not (lec / "long_notes.md").exists():
         draft, audited = work / "long_notes.draft.md", work / "long_notes.audited.md"
         if not draft.exists():
@@ -144,18 +160,22 @@ def process(lec):
     git_push(lec)
 
 
-def main(filt=""):
+def main(filt="", ai=True):
     lectures = sorted(p for p in ROOT.glob("*/*") if p.is_dir() and filt in str(p)
                       and (any(v.suffix.lower() in VIDEO_EXT for v in p.iterdir()) or (p / "transcript.md").exists()))
     for lec in lectures:
-        process(lec)
+        process(lec, ai)
 
 
 if __name__ == "__main__":
-    if sys.argv[1:] == ["--test"]:
+    args = sys.argv[1:]
+    if args == ["--test"]:
         assert ts(65.9) == "[01:05]" and ts(4530) == "[75:30]"
         assert part_no("lec 12 part 2.mp4", 9) == 2 and part_no("Lec 12.mp4", 1) == 1
         assert audit_ok("abc", "abcd") and not audit_ok("abcd", "abc")
+        raw = "## Part 1 (a.mp4)\n\n[00:01] icon function\n[01:05] courier"
+        assert skeleton(raw) == skeleton(raw.replace("icon", "eigen").replace("courier", "Fourier"))
+        assert skeleton(raw) != skeleton(raw.replace("[01:05] courier", "")), "dropped line must fail"
         print("ok")
     else:
-        main(" ".join(sys.argv[1:]))
+        main(" ".join(a for a in args if a != "--no-ai"), ai="--no-ai" not in args)
