@@ -1,4 +1,4 @@
-"""Topic x year marks table for every paper -> ../GATE_EE_Topic_by_Year.md (run from ocr_text/)"""
+"""Topic x year marks table for every paper -> ../Strategy/GATE_EE_Topic_by_Year.md (run from ocr_text/)"""
 import json, collections
 rows = json.load(open('classified.json', encoding='utf-8'))
 years = sorted({r['year'] for r in rows})
@@ -26,5 +26,5 @@ for s in sorted(subj_tot, key=lambda s: -subj_tot[s]):
         last = max((y for y in years if d.get(y, 0) > 0), default='—')
         out.append(f'| {t} | ' + ' | '.join(cells) + f' | {sum(d.get(y, 0) for y in recent) / len(recent):.1f} | {last} |')
     out.append('')
-open('../GATE_EE_Topic_by_Year.md', 'w', encoding='utf-8').write('\n'.join(out))
+open('../Strategy/GATE_EE_Topic_by_Year.md', 'w', encoding='utf-8').write('\n'.join(out))
 print('\n'.join(out[:20]))
