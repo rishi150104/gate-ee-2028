@@ -4,3 +4,6 @@
 *.webm
 *.mov
 *.avi
+
+# per-lecture pipeline cache (parts, pdf page images, drafts)
+.work/
