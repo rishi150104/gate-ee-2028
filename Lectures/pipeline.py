@@ -4,6 +4,7 @@ Per lecture folder  Lectures/<Subject>/<Lecture N>/  (videos + notes PDF):
   transcript.md   Hinglish (Roman script), ## Part N, [mm:ss]; misheard terms fixed by AI using the slides
   long_notes.md   exhaustive, 16 fixed categories, every item sourced (Claude, then a coverage audit)
   short_notes.md  revision sheet derived from long_notes.md
+  slides/         only the slide images the notes embed (diagrams, waveforms, circuits)
   .work/          gitignored cache: part-K.md, transcript.raw.md, pdf page images, drafts
 
 Every step is skipped when its output exists, so just rerun after any interruption.
@@ -94,6 +95,27 @@ def pdf_pages(lec, pages):
     print(f"  {len(list(pages.iterdir()))} slide images from {len(pdfs)} pdf", flush=True)
 
 
+def slide_refs(text):
+    return set(re.findall(r"\]\(slides/([^)\s]+)\)", text))
+
+
+def copy_slides(lec):
+    """Copy only the slide images the notes embed (.work/pages -> slides/), so git gets just those."""
+    refs = set()
+    for f in ("long_notes.md", "short_notes.md"):
+        if (lec / f).exists():
+            refs |= slide_refs((lec / f).read_text(encoding="utf-8"))
+    if refs:
+        (lec / "slides").mkdir(exist_ok=True)
+    for name in sorted(refs):
+        src, dst = lec / ".work" / "pages" / name, lec / "slides" / name
+        if not dst.exists():
+            if src.exists():
+                shutil.copy2(src, dst)
+            else:
+                print(f"  WARNING: notes embed slides/{name} but .work/pages/{name} does not exist", flush=True)
+
+
 def claude(lec, prompt, target):
     """Run headless Claude Code in the lecture folder; it reads inputs and writes `target` itself."""
     env = {k: v for k, v in os.environ.items() if k != "ANTHROPIC_API_KEY"}  # subscription only
@@ -136,6 +158,7 @@ def process(lec, ai=True):
     if not (work / "pages").exists() and any(lec.glob("*.pdf")):
         pdf_pages(lec, work / "pages")
     if not ai:
+        copy_slides(lec)  # rerun after an agent wrote the notes
         return  # an agent (Claude Code / Antigravity) does the rest by following AGENTS.md
     if not (lec / "transcript.md").exists():
         claude(lec, "clean_transcript.md", ".work/transcript.clean.md")
@@ -157,6 +180,7 @@ def process(lec, ai=True):
     if not (lec / "short_notes.md").exists():
         claude(lec, "short_notes.md", ".work/short_notes.draft.md")
         (work / "short_notes.draft.md").replace(lec / "short_notes.md")
+    copy_slides(lec)
     git_push(lec)
 
 
@@ -176,6 +200,8 @@ if __name__ == "__main__":
         raw = "## Part 1 (a.mp4)\n\n[00:01] icon function\n[01:05] courier"
         assert skeleton(raw) == skeleton(raw.replace("icon", "eigen").replace("courier", "Fourier"))
         assert skeleton(raw) != skeleton(raw.replace("[01:05] courier", "")), "dropped line must fail"
+        assert skeleton(raw) == skeleton(raw.replace("[01:05] courier", "[01:05] (replay) Fourier"))
+        assert slide_refs("x ![Slide 8: a](slides/p08.jpg)\n![b](slides/p9-1.png) [slide 3]") == {"p08.jpg", "p9-1.png"}
         print("ok")
     else:
         main(" ".join(a for a in args if a != "--no-ai"), ai="--no-ai" not in args)

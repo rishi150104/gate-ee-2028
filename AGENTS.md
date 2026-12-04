@@ -7,6 +7,8 @@ If you were started with a specific task prompt (e.g. by `Lectures/pipeline.py`)
 
 ## Workflow: "process the new lectures"
 
+Videos are the student's own screen recordings and may contain rewinds (a passage heard twice); the prompts handle this.
+
 A lecture folder is done when it has `transcript.md`, `long_notes.md` and `short_notes.md`. For each lecture folder that is not done, in order:
 
 1. **Transcribe + slide images**: run `python Lectures/pipeline.py --no-ai "<Lecture N>"`.
@@ -17,7 +19,8 @@ A lecture folder is done when it has `transcript.md`, `long_notes.md` and `short
 3. **Long notes** (skip if `long_notes.md` exists): follow `Lectures/prompts/long_notes.md`, write `.work/long_notes.draft.md`.
 4. **Audit**: follow `Lectures/prompts/audit.md`, write `long_notes.md`. It must not be shorter than the draft.
 5. **Short notes** (skip if `short_notes.md` exists): follow `Lectures/prompts/short_notes.md`, write `short_notes.md`.
-6. **Commit and push**: `git add "Lectures/<Subject>/<Lecture N>"`, commit `"<Subject> - <Lecture N>: transcript + notes"`, `git pull --rebase --autostash`, `git push`.
+6. **Slides**: run `python Lectures/pipeline.py --no-ai "<Lecture N>"` again; it copies the slide images the notes embed into `slides/`.
+7. **Commit and push**: `git add "Lectures/<Subject>/<Lecture N>"`, commit `"<Subject> - <Lecture N>: transcript + notes"`, `git pull --rebase --autostash`, `git push`.
 
 Rules: read every slide image; no Devanagari in any output; keep `[P<part> mm:ss]` / `[slide N]` sources; never commit videos or `.work/`.
 Prompt paths inside the prompt files are relative to the lecture folder.

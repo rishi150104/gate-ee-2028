@@ -8,6 +8,7 @@ INPUTS (in the current folder)
 TASK
 1. Go through the transcript in order, roughly every 2 minutes of each part, and through every slide. For each passage, check that its substance (concept, formula, example, trap, tip, guidance, motivation, doubt, admin) is present in the notes under the right section.
 2. Check every formula and worked answer in the notes against the slides; fix any errors.
+   Ignore transcript lines starting with `(replay)` (the student rewinding the recording). Keep every embedded slide image line `![...](slides/...)`; add one where a diagram slide would clearly help and is not yet embedded.
 3. Write the revised COMPLETE notes to the file named in the task: keep everything already there (do not shorten, summarise or drop anything), add every missing item in the correct section with its `[P<part> mm:ss]` / `[slide N]` source, move misplaced items, and fix errors. Keep the same 16-section structure.
 4. Append at the end:
 

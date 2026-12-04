@@ -9,6 +9,9 @@ FIX
 - Keep spoken maths as spoken words (do not turn it into equations); only fix the misheard terms in it.
 - Obvious word-splitting/joining errors ("honelaki hai" -> "hone lagti hai").
 
+REWINDS
+The video is a screen recording made by the student while watching the class, and the student sometimes rewound a few seconds (up to about a minute) to hear something again. So a passage can appear twice: the same words again right after, with the timestamps still moving forward. Start the text of every line belonging to the SECOND (replayed) copy with `(replay) `, keeping its timestamp. Only mark a replay when the wording is nearly identical (allowing small speech-to-text differences); a teacher restating a point in different words is not a replay.
+
 DO NOT
 - Do not translate, summarise, reorder, merge or split lines, and do not add or drop content.
 - Do not change any `[mm:ss]` timestamp or `## Part` heading. The output must have exactly the same lines, in the same order, with the same timestamps.

@@ -9,6 +9,8 @@ Write Markdown to the file named in the task, in clear English, LaTeX for maths,
 
 # <same title as the long notes> - Short notes
 
+Embed only the 3-5 most useful diagram slides that the long notes already embed (same `![Slide N: ...](slides/pNN.jpg)` lines), next to the formula or concept they explain.
+
 ## Key concepts
 - One line each: the core idea, in exam-ready words.
 

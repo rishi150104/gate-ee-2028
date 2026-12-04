@@ -2,6 +2,7 @@ You are making exhaustive study notes for a GATE Electrical Engineering student 
 
 INPUTS (in the current folder)
 - `transcript.md`: the lecture transcript in Hinglish (Hindi in Roman script + English), with `## Part N` sections and `[mm:ss]` timestamps. It is speech-to-text, so technical words are often misheard (e.g. "icon" = eigen, "courier" = Fourier, "face" = phase, "sign" = sine, "sinocide" = sinusoid, "theorym" = theorem). Fix these silently.
+  Lines starting with `(replay)` are the student rewinding the recording: ignore them (they are not the teacher repeating for emphasis).
 - `.work/pages/`: images of the teacher's slides/notes PDF for this lecture, in order (p01, p02, ...). Read EVERY page. The slides are the source of truth for formulas, symbols, figure labels and spellings; the transcript is the source of truth for explanations, reasoning, tips and everything said aloud.
 
 GOAL
@@ -9,6 +10,10 @@ Nothing the teacher said or showed that could matter to the student may be lost.
 
 OUTPUT
 Write the notes in Markdown to the file named in the task. Write in clear English; keep standard technical terms; quote the teacher's memorable lines in Hinglish in quotes. Use LaTeX ($...$, $$...$$) for maths. Do not output Devanagari.
+
+DIAGRAMS: embed the slides that carry a diagram, waveform, circuit, graph or solved figure that helps understanding (typically 10-15 per lecture; skip text-only slides). Put each on its own line where it helps most (usually right after the concept, formula or example it illustrates), using the slide's file name from `.work/pages/` but under `slides/`:
+`![Slide 8: standard waveform energies (rectangle, sawtooth, triangle, sine lobe)](slides/p08.jpg)`
+Embed each slide at most once, with a caption that says what to look at.
 
 Every bullet / item MUST end with its source: `[P<part> mm:ss]` from the transcript, and/or `[slide N]` for the PDF page. Content only on slides (never spoken) still goes in, tagged `[slide N]`.
 
