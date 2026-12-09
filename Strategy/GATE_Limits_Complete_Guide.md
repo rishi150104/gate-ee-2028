@@ -254,6 +254,16 @@ Rules:
   - F = 1/(s − 2) gives 0, but f = e^{2t} → ∞. The theorem is **invalid** here.
   - F = 1/(s² + 1) gives 0, but f = sin t oscillates. **Invalid** again.
 - **Initial value theorem:** f(0⁺) = lim_{s→∞} sF(s). It needs F to be strictly proper.
+
+**Real GATE EC questions** (from `EC_Limits_Questions.md`, every answer checked with sympy):
+
+| Paper | Question | Manipulation | Answer |
+|---|---|---|---|
+| EC 2024 (1 mark) | Unity feedback, G = 6/(s(s+1)(s+2)), unit step input: find lim e(t) | **Trap.** The naive final value theorem gives 0, which is option A. But the characteristic polynomial s³ + 3s² + 2s + 6 = (s² + 2)(s + 3) has poles at ±j√2, so the theorem doesn't apply | **(D) e(t) is oscillatory, so the limit does not exist** |
+| EC 2010 (2 marks) | f = L⁻¹[(3s+1)/(s³ + 4s² + (K−3)s)], lim f = 1; find K | sF(s) at s = 0 is 1/(K−3) = 1. Check: the poles of s² + 4s + 1 are −2 ± √3, both in the left half-plane, so the theorem is valid | **K = 4** |
+| EC 2017 (1 mark) | ẋ₁ = 0, ẋ₂ = −9x₂ + 45u, zero initial state: find lim √(x₁² + x₂²) | x₁ stays at 0, and x₂ → 45/9 | **5** |
+| EC 2017 (2 marks) | H = 1/s, input sin t/(πt)·u(t): find y(∞) | 1/s is an integrator, so y(∞) = ∫₀^∞ sin t/(πt) dt = (1/π)(π/2) (the Dirichlet integral) | **0.5** |
+| EC 2022 (2 marks) | y = e⁻ᵗu(t) convolved with (u(t) − u(t−2)): find lim y | For t > 2, y = ∫_{t−2}^{t} e^{−τ}dτ = (e² − 1)e⁻ᵗ → 0. Or by the final value theorem: sY(s) → 0 | **0.0** |
 - **sinc:** lim_{ω→0} sin(ωT/2)/(ω/2) = **T**. This is the DC value of a rectangular pulse's spectrum.
 - **Complex exponentials (IN 1999):** 1 − e^{−jax} ~ jax.
   So lim_{x→0} (1/10)(1 − e^{−j5x})/(1 − e^{−jx}) = (1/10)·5 = **0.5**.
@@ -311,6 +321,11 @@ Rules:
 | CS 2015 | (1 + x²)e⁻ˣ | growth order | 0 |
 | CS 2010 (reconstructed) | (1 − 1/n)^{2n} | 1^∞ | e⁻² |
 | CS 2008 | (x − sin x)/(x + cos x) | divide by x (L'Hospital oscillates) | 1 |
+| EC 2024 | lim e(t), G = 6/(s(s+1)(s+2)) | final value theorem invalid (poles ±j√2) | oscillatory, DNE |
+| EC 2010 | final value of (3s+1)/(s³+4s²+(K−3)s) = 1 | final value theorem + stability check | K = 4 |
+| EC 2017 | state-space lim of the norm | steady state 45/9 | 5 |
+| EC 2017 | integrator, input sin t/(πt) | Dirichlet integral | 0.5 |
+| EC 2022 | lim of e⁻ᵗu(t) convolved with a 2-second pulse | decays | 0 |
 
 ---
 
