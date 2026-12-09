@@ -1,0 +1,1149 @@
+=== PAGE 1 ===
+Graduate Aptitude Test in Engineering 2017
+Question Paper Name:
+Electronics and Communication Engineering 5th Feb 2017 session1
+Subject Name:
+Electronics and Communication Engineering
+Duration:
+180
+Total Marks:
+100
+gtelfrot
+INDIAN
+Organizing
+ Institute:
+Indian Institute of Technology Roorkee
+=== PAGE 2 ===
+Question Number : 1 Correct : 1 Wrong : -0.33
+Considerthe5x5matrix
+1
+2
+3
+4
+5
+54
+2
+3
+４３２
+A=
+5
+1
+2
+3
+4
+5
+1
+2
+3
+4
+5
+1
+Itisgiven thatA hasonly onerealeigenvalue.Then therealeigenvalueofAis
+(A)-2.5
+(B) 0
+(C) 15
+(D) 25
+Question Number : 2 Correct : 1 Wrong : -0.33
+[5
+10
+10]
+TherankofthematrixM=
+1
+0
+2
+is
+3
+6
+6
+(A) 0
+(B) 1
+(C) 2
+(D) 3
+Question Number : 3 Correct : 1 Wrong : -0.33
+Considerthefollowingstatements aboutthelineardependenceoftherealvaluedfunctions
+y=1,y2=x and y=x²,over the field of real numbers.
+1. y1, y2 and y are linearly independent on -1 ≤x≤ 0
+I1.y. y2 and y are linearly dependent on 0 ≤x ≤ 1
+III.
+y1.y2and yarelinearly independent on 0≤x≤1
+IV. y1. y2 and y are linearly dependent on -1 ≤ x ≤ 0
+Which one among thefollowingis correct?
+(A)Both Iand IIare true
+(B)Both I and III are true
+(C)Both II and IV are true
+(D)Both III and IV are true
+=== PAGE 3 ===
+Question Number : 4
+Correct : 1 Wrong : 0
+Threefaircubical dice arethrownsimultaneously.Theprobabilitythatall threedicehavethesame
+numberof dotson thefacesshowingupis(uptothird decimalplace)
+Question Number : 5
+Correct : 1 Wrong : -0.33
+Considerthefollowingstatementsfor continuous-timelinear timeinvariant(LTI) systems.
+1.There isnoboundedinput bounded output(BIBO) stablesystem with a polein the right
+halfofthecomplexplane.
+I1.
+Thereisnocausal andBIBOstablesystemwithapoleintherighthalfofthecomplex
+plane.
+Which one amongthefollowingis correct?
+(A) Both I and II are true
+(B)Both Iand II arenot tiue
+(C) Only Iis true
+(D)Only II is true
+Question Number : 6
+Correct : 1 Wrong : -0.33
+Consider a singleinput single output discrete-time systemwithx[n]asinput andy[n]as output,
+wherethetwoarerelatedas
+n|x[n]],
+for0≤n≤10
+y[n]=
+（x[n]-x[n-1],
+otherwise.
+Which oneof thefollowingstatementsis true about thesystem?
+(A)It is causal and stable
+(B)It is causal but not stable
+(C)Itisnotcausalbutstable
+(D)It isneither causalnor stable
+=== PAGE 4 ===
+Question Number : 7
+Correct : 1 Wrong : 0
+Inthecircuit shown,thepositive angularfrequency（inradianspersecond)atwhichthemagnitude
+ofthephasedifferencebetween thevoltagesVandVequals
+—radians,is
+10
+1H
+100 cosot
+1Ω
+Question Number : 8 Correct : 1 Wrong : -0.33
+Aperiodicsignalx(t)hasatrigonometricFourierseriesexpansion
+x(t) =ao +
+(an cosnwot + bnsinnwot)
+Ifx（t)=-x（-t)=-x（t-π/@。).wecanconclude that
+(A) a are zero for all n and b,are zero for n even
+(B) a, are zero for all nand b, are zero for n odd
+(C) an are zero for n even and b, are zero for n odd
+(D)an are zerofor n odd and b,are zerofor n even
+Question Number : 9 Correct : 1 Wrong : -0.33
+Abarof GalliumArsenide(GaAs)isdopedwithSiliconsuch that theSilicon atomsoccupyGallium
+andArsenicsitesinthe GaAs crystal.Which one ofthefollowingstatementsis true?
+(A) Silicon atoms act as p-type dopants in Arsenic sites and n-type dopants in Gallium sites
+(B) Silicon atoms act as n-type dopants in Arsenic sites and p-type dopants in Gallium sites
+(C) Silicon atoms act as p-type dopants in Arsenic as well as Gallium sites
+(D) Silicon atoms act as n-type dopants in Arsenic as well as Gallium sites
+=== PAGE 5 ===
+Question Number : 10
+Correct : 1 Wrong : -0.33
+Ann-nSilicondeviceisfabricatedwithuniformandnon-degeneratedonordopingconcentrations
+of Np1=1×1018cm-3and ND2=1x1015cm-3c
+coiresponding tothenand nregions
+respectively.At the operational temperature T,assume completeimpurity ionization,kT/q=
+25 mV, and intrinsic carrier concentration to be n;= 1 x 101° cm-3.What is the magnitude of the
+built-inpotential of this device?
+(A) 0.748 V
+(B) 0.460 V
+(C) 0.288 V
+(D) 0.173 V
+Question Number : 11
+Correct : 1 Wrong : -0.33
+For a narrowbasePNPBJT,the excessminority carrier concentrations(△ngfor emitter,pfor
+base,neforcollector)normalizedtoequilibriumminoritycarrier concentrations(neoforemitter,
+pBo for base,nco for collector) in the quasi-neutral emitter, base and collector regions are shown
+below.Which one of thefollowingbiasingmodes is the transistor operatingin?
+Carrier Concentration
+△PB
+NormalizedExcess
+PBO
+△nc
+nco
+△nE
+Emitter (P)
+Base (N)
+Collector (P)
+XandYaxesarenottoscale
+(A) Forward active
+(B)Saturation
+(C) Inverse active
+(D) Cutoff
+Question Number : 12
+Correct : 1 Wrong : -0.33
+For theoperationalamplifiercircuitshown,theoutputsaturationvoltagesare±15V.Theupper and
+lower threshold voltagesfor the circuit are,respectively,
++o
+Vout
+Vin
+10kQ
+5kΩ
+3V
+(A)+5Vand-5V
+(B)+7V and-3V
+(C)+3Vand-7V
+(D) +3 V and -3 V
+=== PAGE 6 ===
+Question Number : 13
+Correct : 1 Wrong : -0.33
+Agoodtransconductanceamplifiershouldhave
+(A)highinputresistanceandlowoutputresistance
+(B)lowinputresistance andhighoutputresistance
+(C)high input and outputresistances
+（D)lowinputandoutputresistances
+Question Number : 14
+Correct : 1 Wrong : -0.33
+TheMillereffectin thecontext ofa CommonEmitteramplifierexplains
+(A) an increase in thelow-frequency cutoff frequency
+(B) an increase in the high-frequency cutoff frequency
+(C) a decrease in the low-frequency cutoff frequency
+(D) a decrease in the high-frequency cutoff frequency
+Question Number : 15
+Correct : 1 Wrong : -0.33
+In thelatchcircuit shown,theNANDgateshavenon-zero,butunequal propagationdelays.The
+present input condition is:P=Q=‘OIf the input condition is changed simultaneously to
+P=Q=‘1',theoutputsXandYare
+(A)X=‘1',Y=^1'
+(B)eitherX=1',Y=‘0’orX=^0',Y=‘1’
+（C)eitherX=^1,Y=1’orX=‘0'Y=‘0
+(D)X=‘0',Y=^0'
+=== PAGE 7 ===
+Question Number : 16
+Correct : 1 Wrong : -0.33
+Theclockfrequencyofan8085microprocessoris5MHz.Ifthetimerequiredtoexecutean
+instructionis1.4ps,thenthenumber of T-statesneededfor executingtheinstruction is
+(A) 1
+(B) 6
+(C) 7
+(D) 8
+Question Number : 17
+Correct : 1 Wrong : 0
+ConsidertheD-Latchshowninthefigure,which istransparentwhenitsclockinputCKishigh and
+has zero propagation delay. In the figure, the clock signal CLK1 has a 50% duty cycle and CLK2 is
+aone-fifthperioddelayedversionofCLK1.Thedutycycle attheoutputofthelatchinpercentageis
+TcIk
+CLK1
+D
+Q
+Output
+CLK1
+D-Latch
+CLK2
+CK
+CLK2
+TCIK/5
+QuestionNumber:18
+Correct : 1 Wrong : 0
+Theopenlooptransferfunction
+(s + 1)
+=(s)5
+sP(s + 2)(s + 3)
+wherepis aninteger,is connectedinunityfeedbackconfiguration asshownin thefigure.
+G(s)
+Giventhat thesteadystate erroriszeroforunitstepinput andis6forunit rampinput,thevalue of
+the parameter p is
+=== PAGE 8 ===
+Question Number : 19
+Correct : 1 Wrong : -0.33
+Considerastablesystemwithtransferfunction
+sP+bsp-1+.·+b,
+G(s) =
+sq+asq-1+...+aq
+where b,..,b, and a,..., aq are real valued constants. The slope of the Bode log magnitude curve
+of G(s)converges to-60 dB/decade as→oo.Apossible pair ofvaluesfor pand q is
+(A)p=0andq=3
+(B)p=1andq= 7
+(C)p=2andq=3
+(D)p=3andq=5
+Question Number : 20
+Correct : 1 Wrong :-0.33
+Which of the following can be the pole-zero configuration ofaphase-lag controller (lag
+compensator)?
+(A)
+(B)
+jo
+xPole
+xPole
+s-plane
+oZero
+s-plane
+oZero
+(C)
+(D)
+xPole
+xPole
+s-plane
+oZero
+s-plane
+oZero
+Question Number : 21
+Correct : 1 Wrong : 0
+Let (X,X) be independent random variables.Xhas mean 0 and variance 1,while Xhas mean
+1andvariance4.ThemutualinformationI(X;X2)betweenXandXinbitsis
+=== PAGE 9 ===
+QuestionNumber:22
+Correct : 1 Wrong : -0.33
+Whichoneof thefollowingstatements aboutdifferentialpulsecodemodulation(DPCM)istrue?
+(A)The sum ofmessage signal samplewith itsprediction is quantized
+(B)The message signal sample is directly quantized,and itsprediction is not used
+(C) The difference of message signal sample and a random signal is quantized
+(D)The difference of messagesignal samplewith itsprediction is quantized
+QuestionNumber : 23
+Correct : 1 Wrong : -0.33
+Inadigital communication system,theoverall pulse shapep(t)at thereceiverbeforethe sampler
+hastheFouriertransformP(f).Ifthesymbols aretransmitted attherateof2000symbolspersecond.
+forwhichof thefollowingcasesis theintersymbol interferencezero?
+(A)
+(B)
+P(f)
+P(f)
+1
+1
+-f(kHz)
+-1.2
+1.2-f (kHz)
+-1.2-0.8
+0.81.2
+(C)
+(D)
+P(f)
+P(f)
+-f(kHz)
+1.2
+-1.2
+(ZHY) —ZI
+-1.2
+0
+uestion Number : 24
+Correct : 1 Wrong : 0
+Thevoltage ofanelectromagneticwavepropagatingin a coaxial cablewithuniform characteristic
+impedance is V(l) = e-rl+jwt Volts, where l is the distance along the length of the cable in metres,
+ =(0.1 + j40) m-1 is the complex propagation constant, and @ =2π × 109rad/s is the angular
+frequency.The absolutevalueof the attenuationinthecablein dB/metreis
+=== PAGE 10 ===
+Question Number : 25
+Correct : 1 Wrong : -0.33
+Considerawirelesscommunicationlinkbetweenatransmitterand areceiverlocatedinfreespace,
+with finite and strictly positive capacity.If the effective areas of the transmitter and the receiver
+antennas,and the distancebetweenthemare all doubled,and everythingelseremainsunchanged,the
+maximumcapacityofthewirelesslink
+(A)
+increasesbya factor of2
+(B)
+decreasesbyafactorof2
+C
+remains unchanged
+(D) decreases by a factor of √2
+Question Number : 26
+Correct : 2 Wrong : -0.66
+of f(x) around x =0,which includes all powers of x less than or equal to 3.
+(A)1+x+x²+x3
+(B)1+x+x²+x3
+3
+3
+（D）1+x+3x²+7x3
+（C）1+x+x
+2
+6
+Question Number : 27
+Correct : 2 Wrong : 0
+A three dimensional region R of finitevolume is described by
+x²+y²＜23;0≤z≤1,
+wherex, y,z are real.Thevolume of R (up to two decimal places) is
+Question Number : 28
+Correct : 2 Wrong : 0
+Let I = J(2z dx + 2y dy + 2x dz) where x, y, z are real, and let C be the straight line segment
+from point A: (0, 2, 1) to point B: (4, 1, -1). The value of I is
+=== PAGE 11 ===
+Question Number : 29
+Correct : 2 Wrong : -0.66
+Whichoneof thefollowingisthegeneralsolutionof thefirstorderdifferentialequation
+迎仰
+=（x+y-1)²，
+where x, y are real?
+(A)y=1+x+ tan-（x+c),where cis a constant.
+(B)y=1+x+tan(x+c),where c is a constant.
+（C）y=1-x+tan-（x+c）,wherecisa constant.
+(D)y=1-x+ tan(x+c),where c is a constant.
+Question Number : 30
+Correct : 2 Wrong : 0
+Startingwith.x=1,the solution ofthe equationx²+x=1,after twoiterations ofNewton-Raphsons
+method(uptotwodecimalplaces)is
+Question Number : 31
+Correct : 2 Wrong : -0.66
+Let x（t)beacontinuous timeperiodicsignal with fiundamental period T=1 seconds.Let{ak}be
+the complex Fourier series coefficients of x(t),where k is integer valued. Consider the following
+statements about x(3t):
+The complexFourier seriescoefficientsofx(3t) are{ak}wherekisintegervalued
+I1.
+ThecomplexFourier seriescoefficientsofx(3t) are{3ak}wherekisintegervalued
+III.
+Thefundamentalangularfrequencyofx(3t)is6itrad/s
+For thethreestatements above.which oneof thefollowingiscorrect?
+(A) only II and III are true
+(B)only I and III are true
+(C) only III is true
+(D) only Iis true
+Question Number : 32
+Correct : 2 Wrong : 0
+Twodiscrete-time signalsx[n]and h[n]areboth non-zeroonlyforn=0,1,2,and arezero
+otherwise.Itisgiven that
+x[0]=1,
+x[1] =2,
+x[2]=1,
+h[0] = 1.
+Let y[n] be the linearconvolution of x[n] and h[n]. Given that y[1]=3 and y[2]=4,thevalue
+oftheexpression（10y[3]+y[4]）is
+=== PAGE 12 ===
+Question Number : 33
+Correct : 2 Wrong : 0
+Let h[n] be the impulse response of a discrete-time linear time invariant (LTI) filter.The impulse
+responseisgivenby
+=[0]
+1
+h[2] =3;
+h[1]=
+andh[n]=0forn<0andn>2.
+Let H(の) be the discrete-time Fourier transform(DTFT) of h[n],where w is the normalized angular
+frequencyinradians.GiventhatH（w。)=0and 0<w<π,thevalueof。（inradians)isequal
+to
+Question Number : 34
+Correct : 2 Wrong : 0
+Thefigureshows anRLCcircuitexcited bythesinusoidalvoltage100cos(3t)Volts,where tisin
+seconds. Theratio
+amplitude ofV
+W
+m
+42
+1H
+100cos3t
+5Ω
+QuestionNumber:35
+Correct : 2 Wrong : 0
+In the circuit shown,the voltage Vin(t) is described by:
+0,
+fort<0
+VIN(t) =
+(15 Volts,
+fort≥0
+where tisinseconds.The time(inseconds)atwhich thecuirent Iin the circuit will reach thevalue
+2Amperesis
+1Q
+W
++
+1H
+VIN(t)
+2H
+=== PAGE 13 ===
+QuestionNumber:36
+Correct : 2 Wrong : 0
+Thedependenceofdriftvelocityofelectronsonelectricfieldinasemiconductorisshownbelow.
+The semiconductor has a uniform electron concentration of n = 1 × 1016 cm-3 and electronic
+charge q = 1.6 × 10-19 C. If a bias of 5 V is applied across a 1 μm region of this semiconductor, the
+resulting current densityin this region,inkA/cm²,is
+Drift velocity (cm/s)
+constant
+10
+linear
+5x105
+Electricfield (V/cm)
+QuestionNumber :37
+Correct : 2 Wrong : 0
+As shown, a uniformly doped Silicon(Si) bar of length L =0.1 μm with a donor concentration N,=
+1016 cm-3 is illuminated at x =O such that electron and hole pairs are generated at the rate of G=
+GLo (1 -),0 ≤x ≤ L,where G = 1017 cm-3s-1. Hole lifetime is 10-4 s,electronic charge q =
+1.6×10-19C,hole diffusioncoefficient D=100 cm²/s and 1ow level injection condition
+prevails.Assuming alinearly decaying steadystateexcesshole concentration thatgoes to Oatx=L,
+themagnitudeofthediffusion currentdensityatx=L/2.inA/cm²,is
+Light
+sSS
+Si (ND=1016 cm²3)
+x=0
+L=0.1 μm
+=== PAGE 14 ===
+Question Number : 38
+Correct : 2 Wrong : 0
+As shown, two Silicon (Si) abrupt p-n junction diodes are fabricated with uniform donor doping
+concentrations of Np1 = 1014 cm-3 and Np2 = 1016 cm-² in the n-regions of the diodes, and
+uniform acceptor doping concentrations of NA1 = 1014 cm-3 and NA2 = 1016 cm-3 in the p-regions
+ofthediodes,respectively.Assuming that thereversebiasvoltage is>built-inpotentials of the
+diodes,theratio C/Cof their reverse bias capacitances for the same appliedreverse bias,is
+n
+n
+1014
+1014
+1016
+1016
+-3
+-3
+-3
+cm`
+cm
+cm
+cm
+C
+C2
+Diode 1
+Diode2
+Question Number : 39
+Correct : 2 Wrong : 0
+In thefigureshown,thenpntransistoractsasaswitch.
++5V
+4.8kQ
+Vin(t)
+12kQ
+2V
+Vin(t)
+t(in seconds)
+For theinputV(t) asshownin thefigure,thetransistorswitchesbetween the cut-off andsaturation
+regions of operation, when T is large. Assume collector-to-emitter voltage at saturation Vce(sat) = 0.2V
+andbase-to-emittervoltageVBe=0.7V.Theminimumvalueof the common-base currentgain（a)of
+thetransistorfortheswitchingshouldbe
+=== PAGE 15 ===
+Question Number : 40
+Correct : 2 Wrong : 0
+For the circuit shown, assume that the NMOS transistor is in saturation.Its threshold voltage Vtn
+1 V and its transconductance parameter μn Cox
+=1mA/v2.Neglectchannellengthmodulation
+andbodybias effects.Under these conditions,the drain current Ip in mA is
+Vdd= 8 V
+1 kQ
+R
+3MQ
+R
+5MQ
+1kQ
+Question Number : 41
+Correct : 2 Wrong : 0
+FortheDCanalysisof theCommon-Emitteramplifiershown,neglect thebasecurrentand assume
+that the emitter and collector currents are equal.Given that V=25 mV,VBe=0.7V,and the BJT
+output resistance r。is practicallyinfinite.Under theseconditions.the midband voltage gain
+magnitude,A,=|v。/v;|V/V,is
+Vcc= 12 V
+73kQ
+kQ
+10μF
+10μF
+R
+V
+kQ
+8kQ
+47kQ
+100uF
+=== PAGE 16 ===
+Question Number : 42
+Correct : 2 Wrong : 0
+The amplifier circuitshownin thefigureisimplementedusing a compensatedoperational amplifier
+(op-amp), and has an open-loop voltage gain, A。 = 105 v/V and an open-loop cut-off frequency,
+f=8 Hz.Thevoltage gain of the amplifier at 15 kHz,in V/V,is
+R2=79kΩ2
+W
+R=1kΩ
+Question Number : 43
+Correct : 2 Wrong : -0.66
+Which one of thefollowinggives the simplified sum of products expressionfor theBooleanfunction
+F =m+ m+m + m,where mo,m2,m and m are minterms corresponding to the inputs A, B
+and CwithAastheMSBand CastheLSB?
+(A) AB + ABC + ABC
+(B) AC+AB + ABC
+(C) AC + AB + ABC
+(D) ABC + AC + ABC
+Question Number : 44
+Correct : 2 Wrong : 0
+A 4-bit shift register circuit configured for right-shift operation,i.e.Din→A,A→ B,B→ C,C→
+D,is shown.If the present stateof the shift register isABcD=1101,thenumber of clock cycles
+requiredtoreachthestateABCD=1111is
+A
+B
+C
+Clock
+=== PAGE 17 ===
+Question Number : 45
+Correct : 2 Wrong : -0.66
+ThefollowingFIVEinstructionswereexecutedonan8085microprocessor.
+MVIA,33H
+MVIB,78H
+ADDB
+CMA
+ANI32H
+TheAccumulatorvalueimmediatelyafter theexecutionof thefifthinstructionis
+(A) 00H
+(B) 10H
+(C) 11H
+(D) 32H
+Question Number : 46
+Correct : 2 Wrong : -0.66
+Afinite statemachine(FSM) isimplemented using theDflip-flopsA and B,and logicgates,as
+shown in the figure below. The four possible states of the FSM are QaQB = 00, 01, 10, and 11.
+D
+Q
+D
+Q
+A
+B
+CK
+Q
+NIX
+CK
+Q
+CLK-
+Assume thatXinisheldata constantlogiclevel throughouttheoperationof theFSM.When the
+FSM is initialized to the state QaQB = 00 and clocked, after a few clock cycles, it starts cycling
+through
+(A) all of the four possible states if Xin= 1
+(B) three of the four possible states if Xiv = 0
+(C) only two of the four possible states if Xin = 1
+(D)only two of the four possible states if Xin=0
+=== PAGE 18 ===
+Question Number : 47
+Correct : 2 Wrong : -0.66
+Alineartimeinvariant(LTI)systemwiththetransferfunction
+K(s² + 2s + 2)
+= (s)5
+(s2 -3s + 2)
+isconnectedinunityfeedbackconfiguration asshownin thefigure.
+G(s)
+For theclosed loop system shown,theroot locusfor 0<K<ointersectstheimaginary axisfor
+K=1.5.The closed loop system is stable for
+(A) K > 1.5
+(B)1<K<1.5
+(C) 0<K<1
+(D)no positive value of K
+Question Number : 48
+Correct : 2 Wrong : -0.66
+Which one of thefollowingoptionscorrectly describes thelocations of theroots of theequation
+s4+ s²+ 1 =0 on the complex plane?
+（A)Fourlefthalfplane（LHP)roots
+(B)One right half plane (RHP) root,oneLHProot and two roots on the imaginary axis
+(C) Two RHP roots and two LHP roots
+(D) All four roots are on the imaginary axis
+Question Number : 49
+Correct : 2 Wrong : -0.66
+TheNyquistplotof thetransferfunction
+K
+G(s) = (
+(s² + 2s + 2)(s + 2)
+does not encircle the point (-1 + j0) for K = 10 but does encircle the point (-1 + j0) for
+K =100. Then the closed loop system (having unity gain feedback) is
+(A)
+stableforK=10andstableforK=100
+(B)
+stableforK=10andunstableforK=100
+(C)
+unstable forK=10 and stable forK=100
+D
+）unstablefor K=10 and unstable for K=100
+=== PAGE 19 ===
+Question Number : 50
+Correct : 2 Wrong : -0.66
+In binary frequency shift keying (FSK),the given signal waveforms are
+uo(t)=5cos(20000πt);0 ≤ t≤T,and
+u（t)=5cos(22000πt);0≤t≤T,
+where T is the bit-duration interval and t is in seconds. Both u。(t) and u (t) are zero outside the
+interval O≤t≤T.Withamatchedfilter(correlator)basedreceiver,thesmallestpositivevalueof
+T (in milliseconds) required to have uo(t) and u (t) uncorrelated is
+(A) 0.25 ms
+(B) 0.5 ms
+(C) 0.75 ms
+(D) 1.0 ms
+Question Number : 51
+Correct : 2 Wrong : -0.66
+LetX(t)beawidesensestationaryrandomprocesswiththepowerspectral densitySx(f)asshown
+inFigure (a),where f is in Hertz(Hz).The randomprocessX(t) is input to an ideal lowpass filter
+withthefrequencyresponse
+1
+Ifl≤
+Hz
+H()=
+as shown in Figure (b). The output of the lowpass filter is Y(t).
+Sxf)
+ideal lowpass
+X(t)
+Y(t)
+filter h(t)
+exp(-1fl)
+cutoff=1/2Hz
+0
+(a)
+(b)
+Let Ebetheexpectation operatorand considerthefollowingstatements:
+1. E(x(t)) =E(Y(t))
+((+)x) = (()x) 11
+III. E(Y²(t)) = 2
+Select thecorrect option:
+(A) only Iis true
+(B)only II and III are true
+(C) only I and II are true
+(D) only I and III are true
+=== PAGE 20 ===
+Question Number : 52
+Correct : 2 Wrong : 0
+A continuous time signalx（t)=4cos(200πt)+8cos(400πt),where tis in seconds,is theinput
+to a lineartimeinvariant (LTI)filterwiththeimpulseresponse
+2sin(300πt)
+0+1
+h(t)=
+Tt
+600,
+t=0.
+Let y(t)be the output of thisfilter.The maximumvalue of ly(t)|is
+Question Number : 53
+Correct : 2 Wrong : 0
+An opticalfiberiskeptalongthedirection.TherefractiveindicesfortheelectricfieldsalongXand
+y directions in the fiber are nx = 1.5000 and ny = 1.5001respectively (nx ≠ ny due to the
+imperfection in the fiber cross-section). The free space wavelength of a light wave propagating in the
+fiber is 1.5pm.If thelightwave is circularlypolarizedat theinputof the fiber,theminimum
+propagation distance after which it becomes linearly polarized, in centimetres,is
+Question Number : 54
+Correct : 2 Wrong : -0.66
+x,y,zrepresent the spatial coordinates,trepresents time,and ,k are constants.This electricfield
+(A)doesnotrepresent aplanewave.
+(B)represents a circularly polarized plane wave propagating normal to the z-axis.
+(C)represents an elliptically polarized plane wave propagating along the x-y plane.
+(D)represents a linearly polarized plane wave.
+Question Number : 55
+Correct : 2 Wrong : -0.66
+Ahalfwavelengthdipoleiskeptin the.x-yplane andoriented along45°from thex-axis.Determine
+thedirectionofnullintheradiationpatternforO≤≤π.Heretheangle0（O≤0≤π)ismeasured
+from the z-axis,and the angleΦ(O≤Φ≤2πt)ismeasured from the.x-axisin the.x-y plane.
+(A)0=90°,=45°
+(B)θ=45°,Φ=90°
+（C)θ=90°,Φ=135°
+(D)θ=45°,Φ=135°
+=== PAGE 21 ===
+Question Number : 56
+Correct : 1 Wrong : -0.33
+Shehas a sharp tongue and it can occasionallyturn
+(A) hurtful
+(B) left
+(C) methodical
+(D) vital
+Question Number : 57
+Correct : 1 Wrong : -0.33
+I
+made arrangements had I
+informed earlier.
+(A) could have.been
+（B)would have.being
+(C) had, have
+(D) had been. been
+Question Number : 58
+Correct : 1 Wrong : -0.33
+In thesummer.waterconsumptionisknown todecreaseoverall by25%.AWaterBoardofficial
+statesthatinthesummerhouseholdconsunptiondecreasesby2o%.whileotherconsumption
+increases by 70%.
+Which ofthefollowingstatementsis correct?
+(A)Theratioofhouseholdtootherconsumptionis8/17
+(B)Theratioofhouseholdtootherconsumptionis1/17
+(C)Theratioofhouseholdtootherconsumptionis17/8
+(D) There are errors in the official’s statement.
+Question Number : 59
+Correct : 1 Wrong : -0.33
+40%of deathson cityroadsmaybe attributed todrunkendriving.Thenumberof degreesneeded to
+represent this as a slice of a pie chart is
+(A) 120
+(B) 144
+(C) 160
+(D)212
+=== PAGE 22 ===
+Question Number : 60
+Correct : 1 Wrong : -0.33
+Some tables are shelves. Some shelves are chairs. All chairs are benches. Which of the following
+conclusionscanbededucedfromtheprecedingsentences?
+i.
+Atleastonebenchisatable
+ii.
+Atleastoneshelfisabench
+ii.
+Atleastonechairisatable
+iv.
+All benchesare chairs
+(A) Only i
+(B) Only ii
+(C) Only ii and iii
+(D) Only iv
+Question Number : 61
+Correct : 2 Wrong : -0.66
+“Ifyou arelookingfor a historyof India,orforan account oftheriseand fall of theBritishRaj.or
+for thereason of thecleavingof thesubcontinentintotwomutually antagonisticparts and the
+effectsthismutilation will haveintherespectivesections.andultimately onAsia.you will notfind
+it in these pages: for though I have spent a lifetime in the country. I lived too near the seat of
+events,andwastoointimatelyassociatedwiththe actors,togettheperspectiveneededforthe
+impartialrecordingofthesematters".
+Here,the word‘antagonistic'is closest in meaning to
+(A) impartial
+(B) argumentative
+(C) separated
+(D) hostile
+Question Number : 62
+Correct : 2 Wrong : -0.66
+S.T.U,V,W.X.Y.and Z are seated around a circular table.T's neighbours areYand V.Zis
+seated third to theleftofTand second to therightof S.U'sneighbours areSand Y:and Tand W
+arenot seated oppositeeach other.Who is third to theleft ofV?
+(A)X
+(B) W
+(C) U
+(D) T
+Question Number : 63
+Correct : 2 Wrong : -0.66
+Trucks (10 m long) and cars (5 m long) go on a single lane bridge.There must be a gap of at least
+20m aftereach truck and agapof at least15mafter each car.Trucks and carstravel at a speedof
+36km/h.If cars and trucksgo alternately,what is the maximum number ofvehicles that canuse the
+bridge in one hour?
+(A)1440
+(B) 1200
+(C) 720
+(D) 600
+=== PAGE 23 ===
+Question Number : 64
+Correct : 2 Wrong :-0.66
+There are 3Indians and 3 Chinese in a group of 6people.Howmany subgroups of this group can
+wechoosesothateverysubgrouphas atleastoneIndian?
+(A) 56
+(B) 52
+(C) 48
+(D) 44
+Question Number : 65
+Correct : 2 Wrong : -0.66
+A contour linejoinslocationshaving thesameheight above themeansealevel.Thefollowing is a
+contourplotof ageographical region.Contour lines are shown at 25mintervalsin thisplot.
+425
+450
+550
+575
+550
+500
+475
+ThepathfromPtoQisbestdescribedby
+(A) Up-Down-Up-Down
+(B)Down-Up-Down-Up
+(C) Down-Up-Down
+(D) Up-Down-Up
+=== PAGE 24 ===
+Q. No.
+Type
+Section
+Key
+Marks
+1
+MCQ
+EC-1
+C
+1
+2
+MCQ
+EC-1
+C
+1
+3
+MCQ
+EC-1
+B
+1
+4
+NAT
+EC-1
+0.027 to 0.028
+1
+5
+MCQ
+EC-1
+D
+1
+6
+MCQ
+EC-1
+A
+1
+7
+NAT
+EC-1
+0.9 to 1.1
+1
+8
+MCQ
+EC-1
+A
+1
+9
+MCQ
+EC-1
+A
+1
+10
+MCQ
+EC-1
+D
+1
+11
+MCQ
+EC-1
+C
+1
+12
+MCQ
+EC-1
+B
+1
+13
+MCQ
+EC-1
+C
+1
+14
+MCQ
+EC-1
+D
+1
+15
+MCQ
+EC-1
+B
+1
+16
+MCQ
+EC-1
+C
+1
+17
+NAT
+EC-1
+29.9 to 30.1
+1
+18
+NAT
+EC-1
+0.99 to 1.01
+1
+19
+MCQ
+EC-1
+A
+1
+20
+MCQ
+EC-1
+A
+1
+21
+NAT
+EC-1
+0.0 to 0.0
+1
+22
+MCQ
+EC-1
+D
+1
+23
+MCQ
+EC-1
+B
+1
+24
+NAT
+EC-1
+0.85 to 0.88
+1
+25
+MCQ
+EC-1
+C
+1
+26
+MCQ
+EC-1
+C
+2
+27
+NAT
+EC-1
+0.70 to 0.85
+2
+28
+NAT
+EC-1
+ -11.1  to  -10.9
+2
+29
+MCQ
+EC-1
+D
+2
+30
+NAT
+EC-1
+0.65 to 0.72
+2
+31
+MCQ
+EC-1
+B
+2
+32
+NAT
+EC-1
+31.00 to 31.00
+2
+33
+NAT
+EC-1
+2.05 to 2.15
+2
+34
+NAT
+EC-1
+2.55 to 2.65
+2
+35
+NAT
+EC-1
+0.30 to 0.40
+2
+36
+NAT
+EC-1
+1.5 to 1.7
+2
+
+=== PAGE 25 ===
+37
+NAT
+EC-1
+15.9 to 16.1
+2
+38
+NAT
+EC-1
+10.0 to 10.0
+2
+39
+NAT
+EC-1
+0.89 to 0.91
+2
+40
+NAT
+EC-1
+1.9 to 2.1
+2
+41
+NAT
+EC-1
+127.0 to 129.0
+2
+42
+NAT
+EC-1
+43.3 to 45.3
+2
+43
+MCQ
+EC-1
+B
+2
+44
+NAT
+EC-1
+10.0 to 10.0
+2
+45
+MCQ
+EC-1
+B
+2
+46
+MCQ
+EC-1
+D
+2
+47
+MCQ
+EC-1
+A
+2
+48
+MCQ
+EC-1
+C
+2
+49
+MCQ
+EC-1
+B
+2
+50
+MCQ
+EC-1
+B
+2
+51
+MCQ
+EC-1
+A
+2
+52
+NAT
+EC-1
+7.90 to 8.10
+2
+53
+NAT
+EC-1
+0.36 to 0.38
+2
+54
+MCQ
+EC-1
+C
+2
+55
+MCQ
+EC-1
+A
+2
+56
+MCQ
+GA
+A
+1
+57
+MCQ
+GA
+A
+1
+58
+MCQ
+GA
+D
+1
+59
+MCQ
+GA
+B
+1
+60
+MCQ
+GA
+B
+1
+61
+MCQ
+GA
+D
+2
+62
+MCQ
+GA
+A
+2
+63
+MCQ
+GA
+A
+2
+64
+MCQ
+GA
+A
+2
+65
+MCQ
+GA
+C
+2

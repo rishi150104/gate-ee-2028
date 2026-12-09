@@ -1,0 +1,1260 @@
+=== PAGE 1 ===
+GATE?
+Electronics and Communication Engineering (EC)
+General Aptitude (GA)
+Q.1 -Q.5 Carry ONE markEach
+Q.1
+"I cannot support this proposal. My
+will not permit it."
+(A)
+conscious
+(B)
+consensus
+(C)
+conscience
+(D)
+consent
+Q.2
+Courts :
+: : Parliament : Legislature
+(By word meaning)
+(A)
+ Judiciary
+(B)
+Executive
+(C)
+Governmental
+(D)
+Legal
+Page 1 of 44
+Organizing Institute: IIT Kanpur
+=== PAGE 2 ===
+GATE?
+Electronics and Communication Engineering (EC)
+Q.3
+What is the smallest number with distinct digits whose digits add up to 45?
+(A)
+123555789
+(B)
+123457869
+(C)
+123456789
+(D)
+99999
+Q.4
+In aclassof100students,
+(i)
+there are 30 students who neither like romantic movies nor comedy movies,
+(i)
+the number of students who like romantic movies is twice the number of
+students who like comedy movies, and
+(iii)
+the number of students who like both romantic movies and comedy movies
+is 20.
+How many students in the class like romantic movies?
+(A)
+40
+(B)
+20
+(C)
+60
+(D)
+30
+Page 2 of 44
+OrganizingInstitute:IITKanpur
+=== PAGE 3 ===
+GATE
+Electronics and Communication Engineering (EC)
+Q.5
+How many rectangles are present in the given figure?
+(A)
+8
+(B)
+9
+(C)
+10
+(D)
+12
+Page3of 44
+Organizing Institute: IIT Kanpur
+=== PAGE 4 ===
+GATE?
+Electronics and Communication Engineering (EC)
+Q.6 - Q.10 Carry TWO marks Each
+Q.6
+Forestland is a planet inhabited by different kinds of creatures. Among other
+creatures, it is populated by animals all of whom are ferocious. There are also
+creatures that have claws,and some that do not.All creatures that have claws are
+ferocious.
+Based only on the information provided above, which one of the following options
+can be logically inferred with certainty?
+(A)
+All creatures with claws are animals.
+(B)
+Somecreatureswithclawsarenon-ferocious.
+(C)
+Some non-ferocious creatures have claws.
+(D)
+Someferocious creatures are creatures with claws.
+Page 4of 44
+Organizing Institute: IIT Kanpur
+=== PAGE 5 ===
+GATE:
+Electronics and Communication Engineering (EC)
+Q.7
+Which one of the following options represents the given graph?
+f(x)
+x
+(A)
+f(x)=x²2-x
+(B)
+f(x)=x2-x
+(C)
+f(x)=|x|2-x
+(D)
+f(x)=x2-x
+Page5of44
+Organizing Institute: IIT Kanpur
+=== PAGE 6 ===
+GATE
+Electronics and Communication Engineering (EC)
+Q.8
+Which one of the following options can be inferred from the given passage alone?
+When I was a kid, I was partial to stories about other worlds and
+interplanetary travel. I used to imagine that I could just gaze off into space
+and bewhisked to another planet.
+[Excerpt from The Truth about Stories by T. King]
+(A)
+It is a child's description of what he or she likes.
+(B)
+It is an adult's memory of what he or she liked as a child.
+(C)
+The child in the passage read stories about interplanetary travel only in parts.
+(D)
+It teaches us that stories are good for children.
+Page6of 44
+Organizing Institute: IIT Kanpur
+=== PAGE 7 ===
+Electronics and Communication Engineering (EC) 
+Page 7 of 44 
+Organizing Institute: IIT Kanpur 
+Q.9 
+Out of 1000 individuals in a town, 100 unidentified individuals are covid positive. 
+Due to lack of adequate covid-testing kits, the health authorities of the town devised 
+a strategy to identify these covid-positive individuals. The strategy is to: 
+(i) 
+Collect saliva samples from all 1000 individuals and randomly group 
+them into sets of 5.  
+(ii) 
+Mix the samples within each set and test the mixed sample for covid.  
+(iii) 
+If the test done in (ii) gives a negative result, then declare all the 5 
+individuals to be covid negative.  
+(iv) 
+If the test done in (ii) gives a positive result, then all the 5 individuals 
+are separately tested for covid. 
+Given this strategy, no more than _______ testing kits will be required to identify 
+all the 100 covid positive individuals irrespective of how they are grouped. 
+ 
+ 
+ 
+ 
+(A) 
+700 
+(B) 
+600 
+(C) 
+800 
+(D) 
+1000 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+=== PAGE 8 ===
+GATE
+Electronics and Communication Engineering (EC)
+Q.10
+A 100 cm x 32 cm rectangular sheet is folded 5 times. Each time the sheet is folded,
+the long edge aligns with its opposite side. Eventually, the folded sheet is a rectangle
+of dimensions 100 cm x 1 cm.
+The total number of creases visible when the sheet is unfolded is
+(A)
+32
+(B)
+5
+(C)
+31
+(D)
+63
+Page8 of 44
+Organizing Institute: IIT Kanpur
+=== PAGE 9 ===
+GATE:
+Electronics and Communication Engineering (EC)
+Q.11 - Q.35 Carry ONE mark Each
+Q.11
+[2]
+Let v1 =
+2
+andv2
+二
+1
+be two vectors. The value of the coefficient α in the
+01
+3
+expression v1 = av2 + é, which minimizes the length of the error vector e, is
+(A)
+7
+-2
+(B)
+-2
+7
+(C)
+2
+-7
+(D)
+-7
+2
+Q.12
+The rate of increase, of a scalar field f(x, y, z) = xyz, in the direction v = (2,1,2)
+at a point (0,2,1) is
+(A)
+2
+-3
+(B)
+4
+-3
+(C)
+2
+(D)
+4
+Page 9 of 44
+Organizing Institute: IIT Kanpur
+=== PAGE 10 ===
+GATE?
+Electronics and Communication Engineering (EC)
+Q.13
+Let w4 = 16j. Which of the following cannot be a value of w?
+(A)
+j2π
+2e8
+(B)
+2e8
+(C)
+j5π
+2e8
+(D)
+j9π
+2e8
+Q.14
+The value of the contour integral, fc.
+Z+2
+)dz , where the contour C is
+z2+2z+2
+{z: |z + 1 - = 1}, taken in the counter clockwise direction, is
+(A)
+-π(1 +j)
+(B)
+π(1 +j)
+(C)
+π(1 -j)
+(D)
+-π(1 -j)
+Page10 of 44
+Organizing Institute: IIT Kanpur
+=== PAGE 11 ===
+GATE?
+Electronics and Communication Engineering (EC)
+Q.15
+Let the sets of eigenvalues and eigenvectors of a matrix B be {k |1 ≤ k ≤ n} and
+{vk | 1 ≤ k ≤ n}, respectively. For any invertible matrix P, the sets of eigenvalues
+and eigenvectors of the matrix A, where B = P-1AP, respectively, are
+(A)
+{k det(A) | 1 ≤ k ≤n} and {Pvk |1 ≤ k ≤ n}
+(B)
+{k|1 ≤k ≤n}and {uk|1 ≤k ≤n}
+(C)
+{k|1 ≤ k ≤n}and{Pvk|1 ≤k ≤ n}
+(D)
+{k|1 ≤k ≤n} and {P-1vk | 1 ≤k ≤n}
+Q.16
+In a semiconductor, if the Fermi energy level lies in the conduction band, then the
+semiconductor is known as
+(A)
+degenerate n-type.
+(B)
+degenerate p-type.
+(C)
+non-degenerate n-type.
+(D)
+non-degenerate p-type.
+Page 11 of 44
+Organizing Institute: IIT Kanpur
+=== PAGE 12 ===
+Electronics and Communication Engineering (EC) 
+Page 12 of 44 
+Organizing Institute: IIT Kanpur 
+Q.17 
+For an intrinsic semiconductor at temperature 𝑇= 0 𝐾, which of the following 
+statement is true? 
+ 
+ 
+(A) 
+All energy states in the valence band are filled with electrons and all energy states 
+in the conduction band are empty of electrons. 
+(B) 
+All energy states in the valence band are empty of electrons and all energy states 
+in the conduction band are filled with electrons. 
+(C) 
+All energy states in the valence and conduction band are filled with holes. 
+(D) 
+All energy states in the valence and conduction band are filled with electrons. 
+ 
+ 
+Q.18 
+A series 𝑅𝐿𝐶 circuit has a quality factor 𝑄 of 1000 at a center frequency of 
+106 rad/s. The possible values of 𝑅, 𝐿 and C are 
+ 
+ 
+(A) 
+𝑅= 1 Ω, 𝐿= 1 𝜇𝐻 and 𝐶= 1 𝜇𝐹 
+(B) 
+𝑅= 0.1 Ω, 𝐿= 1 𝜇𝐻 and 𝐶= 1 𝜇𝐹 
+(C) 
+𝑅= 0.01 Ω, 𝐿= 1 𝜇𝐻 and 𝐶= 1 𝜇𝐹 
+(D) 
+𝑅= 0.001 Ω, 𝐿= 1 𝜇𝐻 and 𝐶= 1 𝜇𝐹 
+ 
+ 
+ 
+ 
+
+=== PAGE 13 ===
+GATE:
+Electronics and Communication Engineering (EC)
+Q.19
+ For a MOS capacitor, Vfo and Vt are the flat-band voltage and the threshold voltage,
+respectively. The variation of the depletion width (Wdep） for varying gate voltage
+(Vg) is best represented by
+(A)
+Wdep
+Vfb
+accumulation
+depletion
+inversion
+(B)
+Wdep
+Vfb
+accumulation
+depletion
+inversion
+(C)
+Wdep
+Vfb
+accumulation
+depletion
+inversion
+(D)
+Wdep
+Vfb
+accumulation
+depletion
+inversion
+Page 13 of 44
+Organizing Institute: IIT Kanpur
+=== PAGE 14 ===
+GATE
+Electronics and Communication Engineering (EC)
+Q.20
+Consider a narrow band signal, propagating in a lossless dielectric medium
+(Er = 4,μr = 1), with phase velocity Vp and group velocity Vg. Which of the
+following statement is true? (c is the velocity of light in vacuum.)
+(A)
+Vp > C,vg > C
+(B)
+Vp < C,vg > C
+(C)
+Vp > C,Vg < c
+(D)
+Vp < C,vg < c
+Page 14 of 44
+Organizing Institute: IIT Kanpur
+=== PAGE 15 ===
+Electronics and Communication Engineering (EC) 
+Page 15 of 44 
+Organizing Institute: IIT Kanpur 
+Q.21 
+In the circuit shown below, V1 and V2 are bias voltages. Based on input and output 
+impedances, the circuit behaves as a  
+ 
+V1
+V2
+vIN
+vOUT
+VDD
+R1
+ 
+(A) 
+voltage controlled voltage source. 
+(B) 
+voltage controlled current source. 
+(C) 
+current controlled voltage source. 
+(D) 
+current controlled current source. 
+ 
+ 
+Q.22 
+A cascade of common-source amplifiers in a unity gain feedback configuration 
+oscillates when 
+ 
+ 
+(A) 
+the closed loop gain is less than 1 and the phase shift is less than 180°. 
+(B) 
+the closed loop gain is greater than 1 and the phase shift is less than 180°. 
+(C) 
+the closed loop gain is less than 1 and the phase shift is greater than 180°. 
+(D) 
+the closed loop gain is greater than 1 and the phase shift is greater than 180°. 
+
+=== PAGE 16 ===
+GATE
+Electronics and Communication Engineering (EC)
+Q.23
+In the circuit shown below, P and Q are the inputs. The logical function realized by
+the circuit shown below is
+1o
+2x1
+MUX
+11
+Sel
+(A)
+Y = PQ
+(B)
+Y=P+Q
+(C)
+Y = PQ
+(D)
+Y = P+Q
+Page 16 of 44
+Organizing Institute: IIT Kanpur
+=== PAGE 17 ===
+GATE?
+Electronics and Communication Engineering (EC)
+Q.24
+The synchronous sequential circuit shown below works at a clock frequency of
+1 GHz. The throughput, in Mbits/s, and the latency, in ns, respectively, are
+Input
+Output
+Do
+Qo
+D1
+Q1
+D2
+Q2
+D
+D
+D
+Flip Flop
+Flip Flop
+Flip Flop
+CLK=1GHz
+(A)
+1000, 3
+(B)
+333.33,1
+(C)
+2000, 3
+(D)
+333.33,3
+Page17of44
+OrganizingInstitute:IITKanpur
+=== PAGE 18 ===
+GATE?
+Electronics and Communication Engineering (EC)
+Q.25
+The open loop transfer function of a unity negative feedback system is
+G(s) :
+k
+over frequency, in rad/s, is
+(A)
+1
+√TIT2
+(B)
+1
+TT2
+(C)
+1
+T1√T2
+(D)
+1
+T2√T1
+Q.26
+Consider a system with input x(t) and output y(t) = x(et). The system is
+(A)
+Causal and time invariant.
+(B)
+Non-causal and time varying.
+(C)
+Causal and time varying.
+(D)
+Non-causal and time invariant.
+Page 18 of 44
+Organizing Institute: IIT Kanpur
+=== PAGE 19 ===
+GATE
+Electronics and Communication Engineering (EC)
+Q.27
+Let m(t) be a strictly band-limited signal with bandwidth B and energy E.
+Assuming wo = 10B, the energy in the signal m(t) cos wot is
+(A)
+E
+4
+(B)
+E
+-2
+(C)
+E
+(D)
+2E
+Q.28
+The Fourier transform X(w) of x(t) = e-t? is
+Note: ∫ e-y² dy = Vπ
+(A)
+@2
+√πe
+(B)
+w2
+e4
+2√π
+(C)
+√πe
+@2
+(D)
+√πe-2
+Page 19 of 44
+Organizing Institute: IIT Kanpur
+=== PAGE 20 ===
+GATE
+Electronics and Communication Engineering (EC)
+Q.29
+In the table shown below, match the signal type with its spectral characteristics.
+Signal type
+Spectral characteristics
+(i)
+Continuous, aperiodic
+(a) Continuous,aperiodic
+(i)
+Continuous, periodic
+(b) Continuous, periodic
+(ii)
+Discrete, aperiodic
+(c) Discrete, aperiodic
+(iv)
+Discrete, periodic
+(d) Discrete, periodic
+(A)
+(p) ← (a)() ← (!)‘(q) ←(!)‘(o) ← (!)
+(B)
+(i) → (a),(ii) → (c),(ii) → (b),(iv) → (d)
+(C)
+(i) → (d),(ii) → (b),(ii) →(c),(iv) → (a)
+(D)
+(q) ←(a!)(p) ←(!)(o) ←(！!)(∞) ←(!)
+Page 20 of 44
+Organizing Institute: IIT Kanpur
+=== PAGE 21 ===
+GATE?
+Electronics and Communication Engineering (EC)
+Q.30
+For a real signal, which of the following is/are valid power spectral
+density/densities?
+(A)
+2
+(B)
+Sx(w) = e-w² cos2w
+(C)
+↑ Sx(の )
+(D)
+↑ Sx(∞ )
+Q.31
+The signal-to-noise ratio (SNR) of an ADC with a full-scale sinusoidal input is
+given to be 61.96 dB. The resolution of the ADC is
+bits (rounded off to
+the nearest integer).
+Page 21 of 44
+OrganizingInstitute:IITKanpur
+=== PAGE 22 ===
+GATE
+Electronics and Communication Engineering (EC)
+Q.32
+In the circuit shown below, the current i flowing through 200 Q resistor is
+mA (rounded off to two decimal places).
+1 mA
+1 kQ
+mA
+2kQ
+200Q
+2k9
+Q.33
+For the two port network shown below, the [Y]-parameters is given as
+1
+「2
+-1
+The value of load impedance ZL, in Ω, for maximum power transfer will be
+(roundedofftothenearestinteger).
+10Q
+[Y]
+120 V
+Page 22of 44
+Organizing Institute: IIT Kanpur
+=== PAGE 23 ===
+GATE
+Electronics and Communication Engineering (EC)
+Q.34
+For the circuit shown below, the propagation delay of each NAND gate is 1 ns. The
+critical path delay, in ns, is
+(roundedofftothenearestinteger).
+B
+Q.35
+In the circuit shown below, switch S was closed for a long time. If the switch is
+opened at t = O, the maximum magnitude of the voltage Vr, in volts, is
+(rounded off to the nearest integer).
+1H
+V=
+Page 23 of 44
+Organizing Institute: IIT Kanpur
+=== PAGE 24 ===
+GATE?
+Electronics and Communication Engineering (EC)
+Q.36 - Q.65 Carry TWO marks Each
+Q.36
+A random variable X, distributed normally as N(0,1), undergoes the transformation
+Y = h(X), given in the figure. The form of the probability density function of Y is
+(In the options given below, a, b,c are non-zero constants and g(y) is piece-wise
+continuous function)
+y = h(x)
+(A)
+a8(y - 1) + b8(y + 1) + g(y)
+(B)
+a8(y + 1) + b8(y) + c8(y - 1) + g(y)
+(C)
+a8(y + 2) + b8(y) + c8(y - 2) + g(y)
+(D)
+a8(y + 2) + b8(y - 2) + g(y)
+Page 24 of 44
+Organizing Institute: IIT Kanpur
+=== PAGE 25 ===
+GATE?
+Electronics and Communication Engineering (EC)
+Q.37
+The value of the line integral J(z2 dx + 3y2 dy + 2xz dz) along the straight line
+joining the points P (1,1,2) and Q (2,3,1) is
+(A)
+20
+(B)
+24
+(C)
+29
+(D)
+-5
+Q.38
+Let x be an n × 1 real column vector with length l = √xTx. The trace of the matrix
+P = xxT is
+(A)
+[2
+(B)
+[2
+4
+(C)
+L
+(D)
+[2
+2
+Page 25 of 44
+Organizing Institute: IIT Kanpur
+=== PAGE 26 ===
+GATE
+Electronics and Communication Engineering (EC)
+Q.39
+The
+VIN
+R2
+R1
+R4
+VIN
+R3.
+VEE
+VoUT
+R3
+R1
+-VEE
+W
+R2
+(A)
+R4
+R3
+(B)
+R4
+R3
+(C)
+R4
+1+
+R3
+(D)
+R4
+1-
+R3
+Page 26of 44
+Organizing Institute: IIT Kanpur
+=== PAGE 27 ===
+GATE
+Electronics and Communication Engineering (EC)
+Q.40
+In the circuit shown below, D1 and D2 are silicon diodes with cut-in voltage of 0.7 V.
+VIn and Vour are input and output voltages in volts. The transfer characteristic is
+KQ
+D
+(A)
+(B)
+(C)
+(D)
+0.3
+Page27of 44
+Organizing Institute: IIT Kanpur
+=== PAGE 28 ===
+GATE
+Electronics and Communication Engineering (EC)
+Q.41
+A closed loop system is shown in the figure where k > 0 and α > 0. The steady state
+error due to a ramp input (R(s) = α/s²) is given by
+k
+E(s)
+Y(s)
+R(s) = α /s²
+s(s+2)
+(A)
+2α
+k
+(B)
+α
+k
+(C)
+x
+2k
+(D)
+4k
+Page28of44
+OrganizingInstitute:IITKanpur
+=== PAGE 29 ===
+GATE?
+Electronics and Communication Engineering (EC)
+Q.42
+In the following block diagram, R(s) and D(s) are two inputs. The output Y(s) is
+expressed as Y(s) = G1(s)R(s) + G2(s)D(s).
+G1 (s) and G2 (s) are given by
+D(s)
+Y(s)
+G(s)
+R(s)
+H(s)
+(A)
+G(s)
+G(s)
+(B)
+G(s)
+G(s)
+G(s) =
+1 + G(s) + H(s)
+and G2(s) =
+1 + G(s) + H(s)
+(C)
+G(s)
+G(s)
+G(s) =
+and G2(s) =
+1 + G(s) + H(s)
+1 + G(s) + G(s)H(s)
+(D)
+G(s)
+G(s)
+and G2(s) = 
+1 + G(s) + H(s)
+Page 29 of 44
+Organizing Institute: IIT Kanpur
+=== PAGE 30 ===
+GATE
+Electronics and Communication Engineering (EC)
+Q.43
+The state equation of a second order system is
+x (t) = Ax(t)，
+x(O) is the initial condition.
+Suppose Ai and X2 are two distinct eigenvalues of A and v1 and v2 are the
+corresponding eigenvectors. For constants α1 and α2, the solution, x(t), of the state
+equation is
+(A)
+(B)
+i=1
+(C)
+(D)
+Page 30 of 44
+Organizing Institute: IIT Kanpur
+=== PAGE 31 ===
+GATE
+Electronics and Communication Engineering (EC)
+Q.44
+The switch S1 was closed and S2 was open for a long time. Att = 0, switch S is
+opened and S2 is closed, simultaneously. The value of ic(o+), in amperes, is
+S1
+100Q
+1A
+0.01F:
+25Q
+H
+(A)
+1
+(B)
+-1
+(C)
+0.2
+(D)
+0.8
+Page 31 of 44
+Organizing Institute: IIT Kanpur
+=== PAGE 32 ===
+GATE:
+Electronics and Communication Engineering (EC)
+Q.45
+Let a frequency modulated (FM) signal
+x(t) = A cos(wct + kf J. m()d), where m(t) is a message signal of bandwidth
+W. It is passed through a non-linear system with output y(t) = 2x(t) + 5(x(t))2.
+Let Br denote the FM bandwidth. The minimum value of wc required to recover
+x(t) from y(t) is
+(A)
+Br + W
+(B)
+3
+BT
+2
+(C)
+2BT +W
+(D)
+5-2
+BT
+Page32 of 44
+Organizing Institute: IIT Kanpur
+=== PAGE 33 ===
+GATE
+Electronics and Communication Engineering (EC)
+Q.46
+The h-parameters of a two port network are shown below. The condition for the
+Voutis
+maximum small signal voltage gain
+Vs
+h11
+11
+h12V
+h22
+h21V1
+Vout
+(A)
+h11 = 0, h12 = 0, h21 = very high and h22 = 0
+(B)
+h11 = very high, h12 = 0, h21 = very high and h22 = 0
+(C)
+h11 = 0, h12 = very high, h21 = very high and h22 = 0
+(D)
+h11 = 0, h12 = 0, h21 = very high and h22 = very high
+Page33of 44
+Organizing Institute: IIT Kanpur
+=== PAGE 34 ===
+GATE?
+Electronics and Communication Engineering (EC)
+Q.47
+Consider a discrete-time periodic signal with period N = 5. Let the discrete-time
+jk2πn
+Fourier series (DTFS) representation be x[n] = Z=o akes , where ao = 1, a =
+3j,a2 = 2j,a3 = -2j and a4 = -3j. The value of the sum En=o x[n] sin 
+4πn
+iS
+5
+(A)
+-10
+(B)
+10
+(C)
+-2
+(D)
+2
+Q.48
+Let an input x[n] having discrete time Fourier transform
+X(ej2) = 1 - e-j2 + 2e-3j2 be passed through an LTI system. The frequency
+response of the LTI system is H(ei2) = 1 - 
+e-j2Ω. The output y[n] of the system
+2
+is
+(A)
+5
+8[n] +8[n - 1] -8[n- 2] -8[n- 3] + 8[n- 5]
+2
+(B)
+1
+5
+8[n] - 8[n- 1]-8[n-2] -8[n-3]+8[n- 5]
+(C)
+5
+8[n] - o[n - 1] -8[n -2] +8[n-3] -o[n - 5]
+(D)
+1
+5
+8[n] +8[n- 1] +[n-2] +8[n-3] +8[n-5]
+2
+2
+Page34of 44
+Organizing Institute: IIT Kanpur
+=== PAGE 35 ===
+GATE:
+Electronics and Communication Engineering (EC)
+Q.49
+Let x(t) = 10 cos(10.5Wt) be passed through an LTI system having impulse
+(sinWt)
+response h(t) = π
+cos 10Wt.The output of the system is
+(A)
+/15W
+cos(10.5Wt)
+4
+(B)
+/15W
+cos(10.5Wt)
+2
+(C)
+/15W
+cos(10.5Wt)
+(D)
+(15W) cos(10.5Wt)
+Page 35 of 44
+OrganizingInstitute:IITKanpur
+=== PAGE 36 ===
+GATE?
+Electronics and Communication Engineering (EC)
+Q.50
+Let x1 (t) and x2(t) be two band-limited signals having bandwidth
+B = 4πt × 103 rad/s each. In the figure below, the Nyquist sampling frequency, in
+rad/s, required to sample y(t), is
+cos(4πx10²t)
+x1(t)
+cos(12πx10²t)
+y(t)
+X2(t)
+(A)
+20π× 103
+(B)
+40π×103
+(C)
+8π × 103
+(D)
+32π × 103
+Page 36 of 44
+Organizing Institute: IIT Kanpur
+=== PAGE 37 ===
+GATE?
+Electronics and Communication Engineering (EC)
+Q.51
+The S-parameters of a two port network is given as
+[S] =
+[S11
+S12]
+[S21
+S22]
+with reference to Zo. Two lossless transmission line sections of electrical lengths
+01 = βl, and 02 = βl2 are added to the input and output ports for measurement
+purposes, respectively. The S-parameters [S'] of the resultant two port network is
+0 =βl
+θ2 =βl2
+Zo
+[S]
+Zo
+Z1=0
+Z2=0
+Z2=l2
+[S]
+(A)
+[S11e-j201
+S12e-j(01+02)]
+[S21e-j(01+02)
+S22e-j202
+(B)
+[S11ei201
+S12e-j(01+02)]
+[S21e-j(01+02)
+S22ei202
+(C)
+[S11ej201
+S12ej(01+02)]
+[S21ej(01+02)
+S22ei202
+(D)
+[S11e-j201
+S12ej(01+02)
+[S21ej(01+02)
+S22e-j202
+Page37of44
+OrganizingInstitute:IITKanpur
+=== PAGE 38 ===
+GATE
+Electronics and Communication Engineering (EC)
+Q.52
+The standing wave ratio on a 50 Q lossless transmission line terminated in an
+unknown load impedance is found to be 2.o. The distance between successive
+voltage minima is 30 cm and the first minimum is located at 10 cm from the load.
+Z, can be replaced by an equivalent length lm and terminating resistance Rm of the
+same line. The value of Rm and lm, respectively, are
+Zo
+Z=ZmZ=0
+(A)
+Rm=100 Ω, lm= 20 cm
+(B)
+Rm= 25 Ω, lm= 20 cm
+(C)
+Rm=100Q,lm=5cm
+(D)
+Rm= 25 Ω, lm= 5 cm
+Page 38of 44
+OrganizingInstitute:IITKanpur
+=== PAGE 39 ===
+GATE
+Electronics and Communication Engineering (EC)
+Q.53
+The electric field of a plane electromagnetic wave is
+E = axC1x cos(wt -βz) + ayC1y cos(wt -βz + θ)
+V/m.
+Which of the following combination(s) will give rise to a left handed elliptically
+polarized (LHEP) wave?
+(A)
+C1x = 1, Ciy = 1, 0 = π/4
+(B)
+C1x = 2, C1y = 1, θ = π/2
+(C)
+C1x = 1, C1y = 2, θ = 3π/2
+(D)
+C1x = 2,C1y = 1, θ = 3π /4
+Page 39 of 44
+OrganizingInstitute:IITKanpur
+=== PAGE 40 ===
+GATE?
+Electronics and Communication Engineering (EC)
+Q.54
+The following circuit(s) representing a lumped element equivalent of an
+infinitesimal section of a transmission line is/are
+(A)
+LAz
+RAZ
+C△z/2
+G△z/2
+(B)
+LAz
+RAZ
+GAz
+CAZ
+(C)
+LAz
+RAZ
+333|3
+G△z/2
+CAz/2
+G△z/2
+W
+宁C△z/2
+(D)
+RAz/2
+LAz/2
+L△z/2
+RAz/2
+13
+GAz
+CAZ
+Page 40 of 44
+OrganizingInstitute:IITKanpur
+=== PAGE 41 ===
+Electronics and Communication Engineering (EC) 
+Page 41 of 44 
+Organizing Institute: IIT Kanpur 
+Q.55 
+The value of the integral ∬
+xy dx dy
+R
+ over the region R, given in the figure, is 
+_______ (rounded off to the nearest integer).  
+ 
+ 
+ 
+ 
+Q.56 
+In an extrinsic semiconductor, the hole concentration is given to be 1.5𝑛𝑖 where 𝑛𝑖 
+is the intrinsic carrier concentration of 1 × 1010 𝑐𝑚−3. The ratio of electron to hole 
+mobility for equal hole and electron drift current is given as __________ (rounded 
+off to two decimal places). 
+ 
+ 
+Q.57 
+The asymptotic magnitude Bode plot of a minimum phase system is shown in the 
+figure. The transfer function of the system is (𝑠) =
+𝑘(𝑠+𝑧)𝑎
+𝑠𝑏(𝑠+𝑝)𝑐 , where 𝑘, 𝑧, 𝑝, 𝑎, 𝑏 and 
+𝑐 are positive constants. The value of (𝑎+ 𝑏+ 𝑐) is __________(rounded off to the 
+nearest integer). 
+log ω 
+|G(jω )| in dB
+ω1 
+ω2 
+-20 dB/decade
+-40 dB/decade
+ 
+ 
+ 
+1
+2
+y
+x
+y = x
+y = -x
+y = -x+2
+y = x+2
+R
+1
+O
+
+=== PAGE 42 ===
+Electronics and Communication Engineering (EC) 
+Page 42 of 44 
+Organizing Institute: IIT Kanpur 
+Q.58 
+Let x1(t) = u(t + 1.5) −u(t −1.5) and x2(t) is shown in the figure below. For 
+y(t) = x1(t) ∗x2(t), the ∫
+y(t)dt
+∞
+−∞
+ is ______________________(rounded off to 
+the nearest integer).  
+ 
+t
+0
+x2(t)
+1
+-1
+2
+-2
+-3
+1
+2
+1
+ 
+ 
+ 
+Q.59 
+Let 𝑋(𝑡) be a white Gaussian noise with power spectral density 
+1
+2 W/Hz. If 𝑋(𝑡) is 
+input to an LTI system with impulse response 𝑒−𝑡𝑢(𝑡). The average power of the 
+system output is ___________ W (rounded off to two decimal places).  
+ 
+ 
+Q.60 
+A transparent dielectric coating is applied to glass (𝜀𝑟= 4, 𝜇𝑟= 1) to eliminate the 
+reflection of red light (𝜆0 = 0.75 μm). The minimum thickness of the dielectric 
+coating, in μm, that can be used is _________ (rounded off to two decimal places).   
+ 
+ 
+Q.61 
+In a semiconductor device, the Fermi-energy level is 0.35 eV above the valence band 
+energy. The effective density of states in the valence band at T = 300 K is  
+1 × 1019cm−3. The thermal equilibrium hole concentration in silicon at 400 K is 
+____________ × 1013cm−3 (rounded off to two decimal places).  
+Given kT at 300 K is 0.026 eV. 
+ 
+ 
+Q.62 
+A sample and hold circuit is implemented using a resistive switch and a capacitor 
+with a time constant of 1 μs. The time for the sampling switch to stay closed to 
+charge a capacitor adequately to a full scale voltage of 1 V with 12-bit accuracy is 
+_______ μs (rounded off to two decimal places).  
+ 
+ 
+
+=== PAGE 43 ===
+GATE:
+Electronics and Communication Engineering (EC)
+Q.63
+In a given sequential circuit, initial states are Q1 = 1 and Q2 = 0. For a clock
+frequency of 1 MHz, the frequency of signal Q2 in kHz, is
+(rounded
+off tothenearest integer).
+Q
+D
+Flip Flop
+Flip Flop
+Q
+Q2
+CLK = 1 MHz
+Q.64
+In the circuit below, the voltage Vl is
+V (rounded off to two decimal
+places).
+W/L=10
+W/L=
+W/L=7
+1 mA
+W/L=10
+W/L=5
+1 kQ
+Page 43 of 44
+Organizing Institute: IIT Kanpur
+=== PAGE 44 ===
+GATE?
+Electronics and Communication Engineering (EC)
+Q.65
+The frequency of occurrence of 8 symbols (a-h) is shown in the table below. A
+symbol is chosen and it is determined by asking a series of“yes/no" questions which
+are assumed to be truthfully answered. The average number of questions when asked
+in the most efficient sequence, to determine the chosen symbol, is
+(rounded
+offtotwodecimalplaces).
+Symbols
+a
+b
+C
+p
+e
+f
+g
+h
+Frequency
+1
+1
+1
+1
+1
+1
+1
+1
+of
+-2
+4
+-0
+16
+32
+64
+128
+128
+occurrence
+ENDOFQUESTIONPAPER
+Page44of 44
+Organizing Institute: IIT Kanpur

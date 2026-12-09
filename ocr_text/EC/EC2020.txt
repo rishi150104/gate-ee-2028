@@ -1,0 +1,1284 @@
+=== PAGE 1 ===
+GATE 2020
+IIT Delhi
+Organising Institute
+Graduate Aptitude Test in Engineering 2020
+Home
+Information Brochure
+GATEInternational
+Pre Examination
+Important Dates
+FAQs
+Contact Us
+EC: Electronics and Communication Engg.
+GA- General Aptitude
+Q1-Q5carry one mark each.
+Q.No. 1
+Theuntimelyloss of life is acause of seriousglobal concern as thousandsofpeopleget
+killed
+accidentseveryyearwhilemanyotherdie
+diseaseslikecardiovascular
+disease,cancer,etc.
+(A)
+in,of
+(B)
+from,of
+(C)
+during, from
+(D)
+from,from
+Q.No.2
+Hewasnotonlyaccusedoftheft
+of conspiracy.
+(A)
+rather
+(B)
+but also
+(C)
+buteven
+(D)
+ratherthan
+Q.No.3
+Select theword thatfits the analogy:
+Explicit:Implicit :Express:
+(A)
+Impress
+(B)
+Repress
+(C)
+Compress
+(D)
+Suppress
+Q.No.4
+TheCanadianconstitutionrequires thatequal importancebegiventoEnglishandFrench.
+Lastyear,Air Canada lost a lawsuit,and had topay a six-figurefine to aFrench-speaking
+couple after theyfiledcomplaints aboutformalin-flight announcementsinEnglishlasting
+15seconds,as opposed toinformal 5second messages inFrench.
+TheFrench-speaking couplewere upset at
+(A)
+thein-flight announcementsbeingmadeinEnglish.
+(B)
+theEnglishannouncementsbeingclearer thantheFrenchones.
+(C)
+theEnglishannouncementsbeinglongerthantheFrenchones.
+(D)
+equal importance being given to English andFrench.
+Q.No.5
+A superadditivefunctionf()satisfiesthefollowingproperty
+f（x+x2)≥f（x1)+f（x2)
+Which of thefollowingfunctions is a superadditivefunctionfor x>1?
+(A)
+ex
+(B)
+√x
+(C)
+1/x
+(D)
+x_a
+=== PAGE 2 ===
+Q6-Q10carrytwomarkseach.
+Q.No.6
+Theglobalfinancialcrisisin2008isconsideredtobethemostseriousworld-wide
+financial crisis,which startedwith the sub-primelending crisis inUSAin2007.The sub-
+primelendingcrisisledtothebankingcrisisin2008withthecollapseofLehmanBrothers
+in20o8.Thesub-primelendingreferstotheprovisionof loanstothoseborrowerswho
+mayhave difficulties inrepayingloans,andit arises because of excess liquidityfollowing
+the East Asian crisis.
+Which one of the following sequences shows the correct precedence as per the given
+passage?
+(A)
+EastAsian crisis→subprimelending crisis→bankingcrisis→global financial crisis.
+(B)
+Subprimelending crisis→globalfinancial crisis→banking crisis→EastAsian crisis.
+(C)
+Bankingcrisis→subprimelending crisis→global financial crisis→EastAsian crisis.
+(D)
+Global financial crisis→EastAsian crisis→banking crisis→subprimelending
+crisis.
+Q.No.7
+It isquarterpast threeinyourwatch.The anglebetween thehour hand and theminute hand
+is
+(A)
+0°
+(B)
+7.5°
+(C)
+15°
+(D)
+22.5°
+Q.No.8
+AcirclewithcentreOisshowninthefigure.ArectanglePQRSofmaximumpossiblearea
+isinscribedinthecircle.If theradius ofthecircleisa,thenthe area oftheshadedportion
+is
+P
+S
+R
+(A)
+πa² -a2
+(B)
+πa²-√2a²
+(C)
+πa²-2a²
+(D)
+πa²-3a²
+Q.No. 9
+a,b,c are realnumbers.The quadratic equation ax²-bx+c=0 has equal roots,which
+isβ,then
+(A)
+β=b/a
+(B)
+β2 = ac
+(C)
+β²=bc/(2a²)
+(D)
+b² ≠ 4ac
+Q.No.10
+=== PAGE 3 ===
+Thefollowingfigureshowsthedataof studentsenrolledin5years(2014to2018)fortwoschools
+PandQ.Duringthisperiod,theratioofthe averagenumberof thestudentsenrolledinschoolPto
+theaverageofthedifferenceofthenumberofstudentsenrolledinschoolsPandQis
+SchoolP
+SchoolQ
+2014
+2015
+2016
+2017
+2018
+Year
+(A)
+8:23
+(B)
+23:8
+(C)
+23:31
+(D)
+31:23
+EC: Electronics and Communication Engg.
+Q1 - Q25 carry one mark each.
+Q.No. 1
+If V1, V2..., V。 are six vectors in R4, which one of the following statements is
+FALSE?
+(A)
+It is not necessary that these vectors span R4.
+(B)
+Thesevectors are not linearlyindependent.
+(C)
+Any four of thesevectors form abasisfor R4.
+(D)
+If {V1,V3,Vs,V} spans R4, then it forms a basis for R4.
+Q.No.2
+For avectorfieldA,whichone of thefollowingisFALSE?
+(A)
+Ais solenoidal if V·A = 0.
+(B)
+V x A is another vector field.
+(C)
+A is irrotational if V² A = 0.
+(D)
+-(·△)=(x)x
+Q.No.3
+Thepartialderivativeofthefunction
+f(x,y,z) = e1-xcosy + xze-1/(1+y2)
+withrespect toxat the point (1,0,e)is
+(A)
+-1
+(B)
+0
+(C)
+1
+(D)
+1
+e
+Q.No.4
+The general solution of
+d²y
+6+9y= 0 is
+dx2
+dx
+(A)
+y = Ce3x+ C2e-3x
+(B)
+y =(C + C2x)e-3x
+=== PAGE 4 ===
+(C)
+y=(C + C2x)e3x
+(D)
+y= Ce3x
+Q.No. 5
+Theoutputy[n]ofadiscrete-timesystemfor aninputx[n]is
+y[n] =
+max Ix[k]].
+≤k≤n
+Theunitimpulseresponseofthesystemis
+(A)
+O for all n.
+(B)
+1 for all n.
+(C)
+unit step signal u[n].
+(D)
+unit impulse signal 8[n].
+Q.No.6
+Asinglecrystalintrinsicsemiconductoris at atemperatureof300Kwitheffective
+densityof statesforholestwicethat of electrons.The thermalvoltage is26mV.
+TheintrinsicFermilevelisshiftedfrommid-bandgapenergylevel by
+(A)
+18.02 meV.
+(B)
+9.01 meV.
+(C)
+13.45meV.
+(D)
+26.90 meV.
+Q.No.7
+Considertherecombinationprocessviabulktrapsinaforwardbiased
+pn homojunction diode.ThemaximumrecombinationrateisUmax.If theelectron
+and the hole capture cross-sections are equal,whichone ofthefollowing is FALSE?
+(A)
+With all otherparameters unchanged,Umax decreasesif theintrinsic carrierdensity
+is reduced.
+(B)
+Umax occurs at theedgesof thedepletionregioninthedevice.
+(C)
+Umaxdependsexponentiallyontheappliedbias.
+(D)
+Withall otherparameters unchanged,Umaxincreases if the thermalvelocity of the
+carriers increases.
+Q.No.8
+Thecomponentsinthecircuitshownbelowareideal.If theop-ampisinpositive
+feedback andtheinputvoltageVis asinewaveofamplitude1V,theoutputvoltage
+Vo is
+1kQ
++5V
+1V
+1kQ
+0
+-1V
+oV。
+-5V
+(A)
+anon-invertedsinewaveof2Vamplitude.
+(B)
+aninvertedsinewaveof1Vamplitude.
+(C)
+asquarewaveof5Vamplitude
+(D)
+a constantofeither+5Vor-5V.
+Q.No.9
+=== PAGE 5 ===
+In the circuit shownbelow,theTheveninvoltageVTHis
+2V
+2Ω
+4Q
+W
+一o+
+1A
+M15
+2A
+M20
+HLA
+(A)
+2.4V
+(B)
+2.8V
+(C)
+3.6V
+(D)
+4.5V
+Q.No.10
+Thefigurebelowshowsamultiplexer where SandSoare theselectlines,
+Io to I3 are the input data lines,EN is the enable line,and F(P, Q,R) is the output.
+Fis
+0
+EN
+R
+Io
+MUX
+0
+I1
+R
+I2
+1
+I3
+S1
+So
+P
+Q
+(A)
+PQ + QR.
+(B)
+P+QR.
+(C)
+PQR+PQ.
+(D)
+Q+PR.
+Q.No.11
+Thepole-zeromapofarationalfunctionG(s)isshownbelow.Whentheclosed
+contourismapped into theG(s)-plane,then themappingencircles
+Im
+s-plane
+X
+Re
+X
+(A)
+the origin of the G(s)-plane once in the counter-clockwise direction.
+(B)
+the origin of the G(s)-plane oncein the clockwise direction.
+(C)
+the point-1+j0 of the G(s)-plane once in the counter-clockwise direction.
+(D)
+thepoint-1+j0of theG(s)-planeonce in the clockwise direction.
+=== PAGE 6 ===
+Q.No.12A digitalcommunication systemtransmits ablock of N bits.The probability of
+errorindecodingabitisa.Theerroreventofeachbitisindependentoftheerror
+eventsoftheotherbits.Thereceivedblockisdeclarederroneousifatleastone of
+itsbits is decodedwrongly.Theprobability that thereceivedblockis erroneousis
+(A)
+N(1-α)
+(B)
+aN
+(C)
+1-αN
+(D)
+1-(1-α)N
+Q.No.13
+The impedances Z=jX,for all X in the range (-o,∞),map to theSmith chart
+as
+(A)
+a circle of radius 1 with centre at (0,0).
+(B)
+apoint at thecentre ofthechart.
+(C)
+a line passing through the centre of the chart.
+(D)
+acircleofradius 0.5withcentreat(0.5,0).
+Q.No.14
+Whichoneof thefollowingpole-zeroplotscorrespondstothetransferfunctionof
+anLTIsystemcharacterized bytheinput-output differenceequationgivenbelow?
+3
+y[n]=
+>(-1)kx[n-k]
+0=
+(A)
+3rdorderpole
+(B)
+Im
+3dorder pole
+Re
+(C)
+=== PAGE 7 ===
+3rdorderpole
+(D)
+orderpole
+Q.No.15In the given circuit,the two-port network has the impedance matrix
+[40
+[z]=
+60
+120
+load is
+Ω.
+10Q
+MW
++
+120V
+[Z]
+V
+V2
+ZL
+Q.No.16The current in the RL-circuit shown below is i(t)=10 cos(5t-π/4) A.
+Thevalue of the inductor(rounded off to two decimal places) is
+H.
+R
+it)
+200cos(5t)V
+Q.No.17
+=== PAGE 8 ===
+In the circuit shown below,all the components are ideal and the inputvoltage is
+sinusoidal.Themagnitudeofthesteady-stateoutputV。(roundedofftotwodecimal
+places) is
+V.
+C=0.1μF
+D2
+230V(rms)
+C2=0.1μF
+Vo
+Q.No.18In the circuit shown below,all the components are ideal.If Vis +2V, the current l
+sourced by the op-ampis
+mA.
+1kQ
+5V
+1kQ
+W
+1kQ
+-5V
+Q.No.19In an 8085 microprocessor, the number of address lines required to access
+a16Kbytememorybankis
+Q.No.20
+A10-bitD/Aconverteriscalibratedoverthefullrangefrom0to10V.Iftheinput
+to theD/Aconverteris13A(inhex),theoutput(roundedoff to threedecimal
+places) is
+V.
+Q.No.21
+A transmissionlineoflength34andhavingacharacteristicimpedanceof50Qis
+terminatedwith a loadof400Q.Theimpedance(roundedoff to twodecimal
+places) seen at the input end of the transmission line is
+Ω.
+Q.No.22
+AbinaryrandomvariableXtakesthe value +2or -2.Theprobability
+P(X=+2)=α.Thevalue of α(roundedoff to one decimal place),for which
+theentropyofXismaximum,is
+Q.No.23Theloop transferfunction ofanegativefeedbacksystemis
+K(s+11)
+G(s)H(s)=-
+s(s+2)(s+8)
+Thevalue of K,forwhich the system ismarginally stable,is
+Q.No. 24
+=== PAGE 9 ===
+Therandomvariable
+Y = ∫ w(t)p(t)dt, where Φ(t) =
+1；5≤t≤7
+(0;otherwise
+andW(t)is arealwhite Gaussian noise process withtwo-sided power spectral
+densitySw(f)=3W/Hz,for all f.The variance of Yis
+Q.No.25
+The twosides of afair coinarelabelled as O and1.Thecoin is tossed twotimes
+independently.LetMandNdenote thelabelscorrespondingto theoutcomes of
+those tosses.For a random variable X,defined as X =min(M,N),the expected
+valueE(x)(roundedoffto two decimal places)is
+Q26-Q55carry two markseach.
+Q.No. 26Consider the following system of linear equations.
+x+2x=b；2
+2x+4x=b；3x+7x=b；3x+9x=b
+Which one of thefollowingconditions ensures that a solutionexistsfor the above
+system?
+(A)
+b=2band6b-3b+b=0
+(B)
+b=2b
+and6b,-3b+b=0
+(C)
+b=2band3b-6b+b=0
+(D)
+b=2band3b,-6b+b=0
+Q.No.27
+Whichoneof thefollowingoptionscontainstwosolutionsof thedifferential
+=(y-1)x?
+equation
+dx
+(A)
+lnly-1|=0.5x²+Candy=1
+(B)
+lnly-1|=2x²+Candy= 1
+(C)
+lnly-1|=0.5x²+Candy=-1
+(D)
+lnly-1|=2x²+Candy=-1
+Q.No.28
+ThecurrentIinthegivennetworkis
+120-90°
+Z
+Z=(80-j35)Ω
+120-30°V
+Z
+(A)
+0A.
+(B)
+2.38Z-96.37°A.
+(C)
+2.38143.63°A.
+(D)
+2.38Z-23.63°A.
+=== PAGE 10 ===
+Q.No.29A finite duration discrete-time signal x[n] is obtained by sampling the
+continuous-time signal x(t)=cos(200πt) at sampling instants t=n/400,
+n=0,1,.,7. The 8-point discrete Fourier transform (DFT) of x[n] is defined
+as
+7
+nkn
+x[k]=
+x[n]e-
+k=0,1,.….，7.
+n=0
+Which oneof thefollowingstatementsisTRUE?
+(A)
+All x[k] are non-zero.
+(B)
+Only X[4] is non-zero.
+(C)
+OnlyX[2] andx[6] arenon-zero.
+(D)
+OnlyX[3] andx[5]arenon-zero.
+Q.No.3oFor the given circuit,which one of the following is the correct state equation?
+0.5H
+00
++
+0.25F
+%[]
+=[二2 
+4]+[ ]
+(A)
+]=[ ]+[ ]
+(B)
+品]=[ 二]+[ 利]
+(C)
+乳+到=”
+(D)
+Q.No.31
+A one-sided abrupt pnjunction diodehas a depletion capacitanceCpof 50 pF at
+areversebiasof 0.2V.Theplotof1/C2versus the appliedvoltageVfor this
+diodeis a straightline as shown in thefigurebelow.The slope of theplot
+is
+×1020F-2v-1.
+1/C,2
+0
+(A)
+-5.7
+(B)
+-3.8
+(C)
+-1.2
+-0.4
+(D)
+=== PAGE 11 ===
+Q.No.32
+Theband diagramof ap-typesemiconductorwitha band-gap of1 eVis shown.
+Using this semiconductor, a MOS capacitor having Vrh of -0.16V, Cox of
+100nF/cm²and a metalwork function of 3.87eV is fabricated.There is no
+charge within the oxide.If thevoltage across the capacitoris Vrh,the magnitude
+of depletionchargeperunitarea(inC/cm²)is
+Vacuumlevel
+4eV
+Ec
+0.5 eV
+Ei
+EFs
+0.2eV
+Ev
+(A)
+1.70 x 10-8
+(B)
+0.52×10-8
+(C)
+1.41 x 10-8
+(D)
+0.93×10-8
+Q.No.33
+The base of an npn BJT T1 has a linear doping profile Ne(x) as shown below.
+The base of another npn BJT T2 has a uniform doping Np of 1017 cm-3. All other
+parameters are identical for both the devices. Assuming that the hole density
+profileis thesame as that of doping,thecommon-emittercurrentgainofT2is
+1017 (cm
+NB(x)
+1014(cm
+Emitter
+Base
+Collector
+0
+W
+(A)
+approximately 2.0 times that of T1.
+(B)
+approximately 0.3 times that of T1.
+(C)
+approximately 2.5 times that of T1.
+(D)
+approximately 0.7 times that of T1.
+Q.No.34
+A pn junction solar cell of area 1.0 cm²,illuminated uniformly with
+100 mW cm-2,has the following parameters: Efficiency = 15%, open circuit
+voltage=0.7V,fill factor=0.8,and thickness =200μm.The charge of an
+electron is 1.6 x 10-19 C. The average optical generation rate (in cm-3s-1) is
+(A)
+0.84x1019.
+(B)
+5.57 x1019.
+(C)
+1.04x1019.
+(D)
+=== PAGE 12 ===
+83.60 x 1019.
+Q.No.35
+For the BJT in the amplifier shown below,VBE=0.7V,kT/q=26mV.Assume
+that BJT output resistance(ro)is very high and thebase current isnegligible.The
+capacitors are also assumed tobe shortcircuited at signalfrequencies.Theinput
+Vi is direct coupled.The lowfrequencyvoltage gainVo/Viof the amplifieris
+Vcc=10V
+Rc
+10kQ
+C
+1μF
+RL
+10kQ
+RE
+CE
+20kQ
+100μF
+VEE=-10V
+(A)
+-89.42
+(B)
+-128.21
+(C)
+-178.85
+(D)
+-256.42
+Q.No.36
+AnenhancementMOSFETof thresholdvoltage3Visbeingusedinthesample
+andholdcircuitgivenbelow.Assume thatthe substrate of theMOSdevice is
+connected to-10V.If theinputvoltageV liesbetween±10V,theminimum
+andthemaximumvaluesofVgrequiredforproper samplingandholding
+respectively,are
+Vo
+oVo
+(A)
+3Vand-3V.
+(B)
+10Vand-10V.
+(C)
+13Vand-7V.
+(D)
+10Vand-13V.
+Q.No.37
+=== PAGE 13 ===
+Usingtheincremental lowfrequencysmall-signalmodelof theMOSdevice,the
+Nortonequivalentresistanceofthefollowingcircuitis
+gm,rds
+(A)
+ras+R+gmrasR
+(B)
+ras+ R
+1+gmrds
+(C)
+1
+ras+—+R
+9m
+(D)
+ras+ R
+Q.No.38
+P,Q,andR arethe decimalintegers corresponding to the4-bit binarynumber
+1100 considered in signed magnitude,1's complement, and 2's complement
+representations,respectively.The 6-bit 2's complement representation of
+(P+Q+R)is
+(A)
+110101
+(B)
+110010
+(C)
+111101
+(D)
+111001
+Q.No.39
+Thestatediagramofasequencedetectorisshownbelow.StateSoistheinitial
+state of the sequence detector.If the output is 1,then
+0/0
+1/0
+0/0
+So
+S1
+S2
+S3
+1/0
+0/0
+0/0
+1/0
+S4
+1/0
+0/1
+1/0
+(A)
+the sequence01010isdetected.
+(B)
+thesequence01011isdetected.
+(C)
+thesequence01110isdetected.
+(D)
+thesequence01001isdetected.
+Q.No.40
+=== PAGE 14 ===
+Thecharacteristicequationofasystemis
+s²+3s²+(K+2)s+3K=0.
+In the root locus plot for the given system, as K varies from O to oo, the
+break-away orbreak-inpoint(s)liewithin
+(A)
+(-1, 0).
+(B)
+(-2,-1).
+(C)
+(-3, -2).
+(D)
+(-0, -3).
+Q.No.41
+Thecomponents in the circuit givenbelow are ideal.If R=2kQ and C=1μF,
+the-3 dBcut-off frequency of thecircuit inHzis
+R
+w
+V;(j@)
+R
+w
+Vo(j@)
+(A)
+14.92
+(B)
+34.46
+(C)
+59.68
+(D)
+79.58
+Q.No.42
+For the modulated signal x(t)=m(t)cos(2πfet),the message signal
+m(t)=4cos(1000πt) and the carrier frequency fcis 1 MHz.The signal x(t) is
+passed through a demodulator,as shown in thefigure below.The output y(t) of
+the demodulatoris
+x(t)
+IdealLPFwithcut-off510Hz
+y(t)
+f(Hz)
+-510
+510
+cos(2π(fc+40)t)
+(A)
+cos(460πt).
+(B)
+cos(920πt).
+(C)
+cos(1000πt).
+(D)
+cos(540πt).
+Q.No.43
+=== PAGE 15 ===
+For aninfinitesimally small dipoleinfree space,the electricfield Egin the far
+fieldisproportionalto（e-jkr/r)sinθ,wherek=2nt/.Avertical
+infinitesimallysmallelectricdipole(8l《x)is placed at a distanceh(h>0)
+above an infinite ideal conducting plane,as shown in thefigure.Theminimum
+valueofh,forwhichoneof themaximainthefarfieldradiationpattern occurs
+atθ=60°,is
+181
+h
+7777y
+Infinite conducting plane
+(A)
+入
+(B)
+0.5
+(C)
+0.25
+(D)
+0.75
+Q.No.44
+In thevoltageregulator shownbelow,Vis theunregulated input at 15V.Assume
+VBE=0.7V and the base current is negligibleforboth theBJTs.If theregulated
+outputVois9V,thevalueofR2is
+Ω.
+V=15V
+Vo=9V
+R=1kQ
+R=1kQ
+R2
+z=3.3V
+Q.No.45The magneticfield ofa uniform planewave invacuum is given by
+H(x,y,z,t) = (ax + 2ay + baz) cos(wt + 3x -y - z).
+Thevalueofbis
+=== PAGE 16 ===
+Q.No.46For a 2-port network consisting ofanideal lossless transformer,the parameter S21
+(roundedofftotwodecimalplaces)forareferenceimpedanceof10Q,
+is
+2PortNetwork
+2:1
+Port1
+Port2
+Q.No.47
+Spm(t) and Srm(t) as defined below,are thephase modulated and the frequency
+modulatedwaveforms,respectively,corresponding tothe message signal m(t)
+shown in the figure.
+SpM(t) = cos(1000πt +Kpm(t)
+and SFm(t) = cos(1000πt + Kf Sm(t)dt)
+whereKpis the phase deviation constant in radians/volt andK is the frequency
+deviationconstant inradians/second/volt.If thehighestinstantaneousfrequencies
+ofSpM(t)
+andSrm(t)aresame,thenthevalueoftheratio
+K卫 is
+seconds.
+Kf
+m(t)
+10
+1
+3
+67
+t(sec)
+Q.No.48In a digital communication system,a symbol S randomly chosen from the set
+{S1,S2,S3,S4} is transmitted.It is given that S1 =-3,s2=-1,S3=+1 and
+S4 =+2. The received symbol is Y =S+ W.W is a zero-mean unit-variance
+Gaussianrandomvariable and is independent of S.Pis theconditional probability
+ofsymbol errorforthemaximumlikelihood(ML)decodingwhenthetransmitted
+symbol S=s.Theindexi for whichtheconditional symbolerrorprobability
+Pis the highest is
+Q.No.49
+=== PAGE 17 ===
+AsystemwithtransferfunctionG（s)=
+a>Oissubjectedtoan
+(s+1)(s+a)
+1
+input5cos3t.Thesteadystateoutputof thesystemis
+cos(3t-1.892).The
+√10
+valueofais
+Q.No.50
+For the componentsin thesequentialcircuit shownbelow,tpais thepropagation
+delay, t setup is the setup time, and t hold is the hold time. The maximum clock
+frequency (rounded off to the nearest integer), at which the given circuit can
+operate reliably, is
+MHz.
+FlipFlopl
+tpd=2ns
+1pd=2ns
+1pd=3ns
+tsetup=5ns
+thold-1ns
+CIk
+IN
+Flip Flop2
+tpd=8ns
+tsetup=4ns
+hold=3ns
+Q.No.51
+For the solid S shown below, the value of [ff xdxdydz (rounded off to two
+decimal places) is
+Q.No.52
+=== PAGE 18 ===
+X(w)isthe Fouriertransformofx(t)shownbelow.Thevalueof
+JIX(@))2 dw (rounded off to two decimal places) is
+x(t)
+-3-2-1
+0
+Q.No.53
+K(z-α)
+The transfer function of a stable discrete-time LTI system is H(z) =
+Z+0.5
+whereKandaarerealnumbers.Thevalueofa(roundedoff toonedecimal
+place)with|a|>1,forwhich themagnitude response of the system is constant
+over all frequencies,is
+Q.No.54Xis a randomvariablewith uniformprobabilitydensityfunctionin theinterval
+[2,10].For Y=2x-6,the conditional probability P(Y≤ 7|X ≥5)(rounded
+offtothreedecimalplaces)is
+Q.No.55
+Considerthefollowingclosed loopcontrolsystem
+R(s)
+C(s)
+G(s)
+Y(s)
+where G(s)=
+1
+and C(s)= K +1
+Ifthesteadystateerrorforaunit
+s(s+1)
+S+3
+ramp input is O.1, then the value of K is
+Copyright : GATE 2020, IIT Delhi
+=== PAGE 19 ===
+GATE2020
+IIT Delhi
+OrganisingInstitute
+GraduateAptitudeTestin Engineering 2020
+Home
+InformationBrochure
+GATE International
+Pre Examination
+Important Dates
+FAQs
+Contact Us
+Answer Key - EC: Electronics and Communication Engg.
+Q.No.
+Session
+Que.Type
+Sec.NameKey
+Marks
+1
+4
+MCQ
+GA
+A
+1
+2
+4
+MCQ
+GA
+B
+1
+3
+4
+MCQ
+GA
+B
+1
+4
+4
+MCQ
+GA
+C
+1
+5
+4
+MCQ
+GA
+A
+1
+6
+4
+MCQ
+GA
+A
+2
+7
+4
+MCQ
+GA
+B
+2
+8
+4
+MCQ
+GA
+C
+2
+9
+4
+MCQ
+GA
+2
+10
+4
+MCQ
+GA
+B
+2
+1
+4
+MCQ
+EC
+C
+1
+2
+4
+MCQ
+EC
+C
+1
+3
+4
+MCQ
+EC
+B
+1
+4
+4
+MCQ
+EC
+C
+1
+5
+4
+MCQ
+EC
+C
+1
+6
+4
+MCQ
+EC
+B
+1
+7
+4
+MCQ
+EC
+B
+1
+8
+4
+MCQ
+EC
+D
+1
+6
+4
+MCQ
+EC
+1
+10
+4
+MCQ
+EC
+A
+1
+11
+4
+MCQ
+EC
+B
+1
+12
+4
+MCQ
+EC
+D
+1
+13
+4
+MCQ
+EC
+A
+1
+14
+4
+MCQ
+EC
+A
+1
+15
+4
+NAT
+EC
+48 to 48
+1
+16
+4
+NAT
+EC
+2.80 to 2.85
+1
+17
+4
+NAT
+EC
+644 to 657
+1
+18
+4
+NAT
+EC
+6to6
+1
+19
+4
+NAT
+EC
+14 to 14
+1
+20 
+4
+NAT
+EC
+3.050 to 3.080
+1
+21 
+4
+NAT
+EC
+6.25 to 6.25
+1
+22
+4
+NAT
+EC
+0.5 to 0.5
+1
+23
+4
+NAT
+EC
+160 to 160
+1
+24
+4
+NAT
+EC
+6to6
+1
+25
+4
+NAT
+EC
+0.25 to 0.25
+1
+26 
+4
+MCQ
+EC
+A
+2
+27
+4
+MCQ
+EC
+A
+2
+28
+4
+MCQ
+EC
+C
+2
+29
+4
+MCQ
+EC
+C
+2
+30
+4
+MCQ
+EC
+A
+2
+31
+4
+MCQ
+EC
+MTA
+2
+32
+4
+MCQ
+EC
+A
+2
+33
+4
+MCQ
+EC
+MTA
+2
+=== PAGE 20 ===
+34
+4
+MCQ
+EC
+A
+2
+35
+4
+MCQ
+EC
+A
+2
+36
+4
+MCQ
+EC
+C
+2
+37
+4
+MCQ
+EC
+B
+2
+38
+4
+MCQ
+EC
+A
+2
+39
+4
+MCQ
+EC
+A
+2
+40
+4
+MCQ
+EC
+A
+2
+41
+4
+MCQ
+EC
+D
+2
+42
+4
+MCQ
+EC
+B
+2
+43
+4
+MCQ
+EC
+A
+2
+44
+4
+NAT
+EC
+800 to 800
+2
+45
+4
+NAT
+EC
+1 to 1
+2
+46
+4
+NAT
+EC
+0.8 to 0.8
+2
+47
+4
+NAT
+EC
+2 to 2
+2
+48
+4
+NAT
+EC
+3 to 3
+2
+49
+4
+NAT
+EC
+3.95 to 4.05
+2
+50
+4
+NAT
+EC
+76 to 77
+2
+51
+4
+NAT
+EC
+2.25 to 2.25
+2
+52
+4
+NAT
+EC
+58.50 to 58.80
+2
+53
+4
+NAT
+EC
+-2 to -2
+2
+54
+4
+NAT
+EC
+0.299 to 0.301
+2
+55
+4
+NAT
+EC
+30 to 30
+2
+Copyright : GATE 2020, IIT Delhi

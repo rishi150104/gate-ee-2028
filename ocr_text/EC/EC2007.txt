@@ -1,0 +1,1090 @@
+=== PAGE 1 ===
+2007
+EC:Electronics and Communication Engineering
+Duration:Three Hours
+Maximum Marks:150
+Read the following instructions carefully.
+1.This question paper contains 85 objective type questions.Q.1 to Q.20 carry one mark
+each and Q.21 to Q.85carry two marks each.
+2.Attempt all the questions.
+3.Questions must be answered on Objective Response Sheet (oRS) by darkening the
+appropriate bubble（marked A,B,C,D) using HB pencil against the question number on
+the left hand side of the ORs.Each question has only one correct answer.In case you
+wish to change an answer,erase the old answer completely.
+4.Wrong answers will carry NEGATIVE marks.In Q.1 to Q.20,0.25 mark will be
+deducted for each wrong answer.In Q.21 toQ.76,Q.78,Q.80,Q.82and in Q.84,0.5
+mark will be deducted for each wrong answer. However,there is no negative marking in
+Q.77,Q.79,Q.81, Q.83 and in Q.85.More than one answer bubbled against a question
+will be taken as an incorrect response. Unattempted questions will not carry any marks.
+5.Write your registration number,your name and name of the examination centre at the
+specified locations on therighthalf of the ORs.
+6.Using HB pencil, darken the appropriate bubble under each digit of your registration
+number and the letters corresponding to your paper code.
+Calculator is allowed in the examination hall.
+8.Charts,graph sheets or tables are NOT allowed in the examination hall.
+9.Rough work can be done on the question paper itself.Additionally blank pages are given
+at the end of the question paperforroughwork.
+10.This question paper contains 28 printed pages including pages for rough work.Please
+check all pages and report,if there is any discrepancy.
+EC1/28
+S/121Fo0d/06-EC-1A
+=== PAGE 2 ===
+Q.1-Q.20 carry one mark each.
+Q.1
+If E denotes expectation,the variance ofa random variable Xis given by
+(A)E[X²]-E²[X]
+(B)E[X²]+E²[X]
+(C)E[X²]
+(D)E²[X]
+Q.2
+The following plot shows a function y which varies linearly with x.The value of the
+2
+integral I =y dxis
+(A)1.0
+(B)2.5
+(C)4.0
+(D)5.0
+Q.3
+For |x《1, coth(x) can be approximated as
+(A)x
+(B)x²
+(C)
+(D)
+x
+2
+Q.4
+sin(012)
+lim
+is
+0-→0
+θ
+(A)0.5
+(B)1
+(C)2
+(D)not defined
+Q.5
+Which one of the followingfunctions is strictly bounded?
+(A)
+(B)ex
+(C)x²
+(D)
+Q.6
+For the function e-,the linear approximation around x=2is
+(A)(3-x)）e-2
+(B)1-x
+(C)3+2√2-(1+
+(D)e-2
+Q.7
+An independent voltage source in series with an impedance Zs=Rs + jX delivers a
+maximum averagepower to a load impedance Z when
+(A)ZL=Rs+jXs
+(B)ZL=Rs
+(C)ZL=jXs
+(D)ZL=Rs-jXs
+EC2/28
+S/121Fo0d/06-EC-1B
+=== PAGE 3 ===
+Q.8
+The RC circuit shown in the figure is
+WW
+R
+R
+(A)a low-pass filter
+(B)a high-pass filter
+(C)aband-pass filter
+(D)a band-rejectfilter
+Q.9
+The electron and hole concentrations in an intrinsic semiconductor are n, per cmat
+300K.Now,if acceptor impurities are introduced with a concentration of N per
+cm²(where NA n), the electron concentration per cm² at 300Kwill be
+(A)n,
+(B)n,+NA
+(C)NA-n,
+(D)
+n,
+N
+Q.10
+In a pn junction diode under reverse bias,themagnitude of electric field is maximum
+at
+(A) the edge of the depletion region on the p-side
+(B) the edge of the depletion region on the n-side
+(C) the pn junction
+(D) the centre of the depletion region on the n-side
+Q.11
+The correct full wave rectifier circuit is
+(A)
+(B)
+Input
+Input
+Output
+Output
+(C)
+(D)
+Input
+Input
+Output
+Output
+EC3/28
+=== PAGE 4 ===
+Q.12
+In a transconductance amplifier,it is desirable to have
+(A) a large input resistance and a large output resistance
+(B) a large input resistance and a small output resistance
+(C) a small input resistance and a large output resistance
+(D) a small input resistance and a small output resistance
+Q.13
+X=01110 and Y=11001 are two5-bit binary numbers represented in two's
+complement format.The sumofX andYrepresented in two's complement format
+using6bits is
+(A)100111
+(B)001000
+(C）000111
+(D)101001
+Q.14
+The Boolean function Y= AB+ CD is to be realized using only 2-input NAND gates.
+The minimum number of gates required is
+(A)2
+(B)3
+(C)4
+(D)5
+Q.15
+If the closed-loop transfer function of a control system is given as
+S-5
+T(s）=
+then it is
+（s+2）（s+3)
+(A) an unstable system
+(B) an uncontrollable system
+(C)a minimum phase system
+(D)a non-minimum phase system
+Q.16
+If the Laplace transform ofa signal y(t) is Y(s)=-
+,then its final value is
+s(s-1)
+(A)-1
+(B)0
+(C)1
+(D)Unbounded
+Q.17
+If R（t)is the autocorrelation function of a real,wide-sense stationary random process,
+then which of the followingisNOT true?
+(A)R(t)=R（-t)
+(B)|R()）≤R(O)
+(C)R（t)=-R（-t)
+(D) The mean square value of the process is R(o)
+Q.18
+If S(f) is thepower spectral density of a real,wide-sense stationary random process,
+thenwhichofthefollowingisALWAYS true?
+(A)S(0)≥S(f)
+(B)S(f)≥0
+(D){s(f)df=0
+(C)S(-f）=-S（f)
+EC4/28
+=== PAGE 5 ===
+Q.19
+A plane wave of wavelength  is travelling in a direction making an angle 30°with
+positive x-axis and 9o°with positive y-axis. The E field of the plane wave can be
+represented as(Eis a constant)
+√3π
+ot
+(A)E=Eoe
+入
+(B)E=Eoe
+√3π
++100
+ot
+(C)E=Eoe
+(D)E=Eoe
+Q.20
+If Cis a closed curve enclosing a surface S,then the magnetic field intensity H,the
+current density J and the electric flux density D are related by
+aD
+=SP·H(V)
+oD
+.dl
+f=1P·H(a
+.ds
+at.
+10
+aD
+aD
+(C)ffH·ds =
+dl
+(D)H·dl=
+ds
+1e
+1e
+S
+Q.21 to Q.75 carry two marks each.
+Q.21
+It is given that X,XXm are M non-zero,orthogonal vectors.The dimension
+of the vector space spanned by the2M vectors X,X2,..Xm,-X,-X2,-XM
+is
+(A)2M
+(B)M+1
+(C)M
+(D) dependent on the choice of X,X2,.Xm
+Q.22
+Consider the function f（x)=x²-x-2.The maximum value of f（x) in the closed
+interval[-4,4] is
+(A)18
+(B)10
+(C)-2.25
+(D) indeterminate
+Q.23
+An examination consists of two papers,Paper 1 and Paper 2.The probability of
+failing in Paper 1 is 0.3 and that in Paper 2 is 0.2. Given that a student has failed in
+Paper 2,the probability of failing inPaper 1 is 0.6.The probability of a student failing
+in both the papers is
+(A)0.5
+(B)0.18
+(C)0.12
+(D)0.06
+EC5/28
+=== PAGE 6 ===
+Q.24
+=y-y,under the boundary
+xp
+conditions (i) y=y at x=0 and(i) y=y at x=∞,where k,y and y2 are
+constants,is
+(A)y=（y-y2）exp（-x/k²)+y2
+(B)y=（y2-y）exp（-x/k)+y
+(C)y=（y-y)sinh（x/k)+y
+(D)y=（y-y2)exp（-x/k)+y2
+Q.25
+The equation x²-x²+ 4x-4=0 is to be solved using theNewton-Raphson method.
+If x=2 is taken as the initial approximation of the solution,then the next
+approximation using thismethod will be
+2
+4
+3
+(A)
+(B)
+(C)1
+(D)
+3
+3
+2
+Q.26
+Three functions f(t),f(t) and f（t),which are zero outside the interval [o,T],are
+shown in thefigure.Which of the following statements is correct?
+2T/3
+0
+T/3
+S(1)
+(A)fi(t) and fe(t) are orthogonal
+(B) fi(t)and fs(t) are orthogonal
+(C)f(t) and f3(t)are orthogonal
+(D)fi(t) and fe(t) are orthonormal
+Q.27
+If the semi-circular contour D of radius 2 is as shown in the figure, then the value of
+the integral
+dsis
+(s²-1)
+4j@
+(A)jx
+(B)-jπ
+(C)-π
+(D）π
+EC6/28
+=== PAGE 7 ===
+Q.28
+Two series resonant filters are as shown in the figure. Let the 3-dB bandwidth of
+B2
+C
+L
+C2=4CL2=L↓/4
+on
+Vi
+R
+Vo
+V
+R
+Filter1
+Filter2
+(A)4
+(B)1
+(C)
+(D)
+2
+4
+Q.29
+For the circuit shown in the figure,the Thevenin voltage and resistance looking into
+X-Yare
+10
+WW
+X
+10
+2A
+20
+(A)4/3V,2
+(B)4V,2/3
+(C)4/3V,2/3
+(D)4V,2
+Q.30
+In the circuit shown,Vcis 0 volts at t= 0 sec.For t> O, the capacitor current i(t),
+where tis in seconds,is given by
+20k0
+ic
+W
++
+10V
+20kQ
+V
+4μF
+(A)0.50exp(-25t)mA
+B)0.25exp（-25t)mA
+(C)0.50exp(-12.5t)mA
+(D)0.25exp(-6.25t)mA
+Q.31
+In the ACnetwork shown in the figure,the phasor voltage VaB(in Volts） is
+5Ω
+50
+>
+5/30A
+-j3Ω
+j3Ω
+B
+(A)0
+(B)530°
+(C)12.530°
+(D) 1730°
+EC7/28
+=== PAGE 8 ===
+Q.32
+A pn junction has a built-in potential of O.8 V. The depletion layer width at a
+reverse biasof 1.2Vis 2μm.For a reverse bias of7.2V,the depletion layer width
+will be
+(A)4μm
+(B)4.9μm
+(C)8μm
+(D)12μm
+Q.33
+Group I lists four types of p-n junction diodes.Match each device in Group I with one
+of the options in Group II to indicate the bias condition of that device in itsnormal
+mode ofoperation.
+GroupI
+GroupII
+P.Zener Diode
+1.Forward bias
+Q.Solar cell
+2.Reverse bias
+R.LASER diode
+S.Avalanche Photodiode
+(A)P-1,Q-2,R-1,S-2
+(B)P-2,Q-1,R-1,S-2
+(C)P-2,Q-2,R-1,S-1
+(D）P-2,Q-1,R-2,S-2
+Q.34
+The DC current gain (β) of a BJT is 50.Assuming that the emitter injection efficiency
+is 0.995,thebase transport factor is
+(A)0.980
+(B)0.985
+(C)0.990
+(D)0.995
+Q.35
+Group I lists four different semiconductor devices.Match each devicein Group I with
+its characteristic property in Group II.
+GroupI
+GroupII
+P.BJT
+1.Population inversion
+Q.MOS capacitor
+2.Pinch-off voltage
+R.LASER diode
+3.Early effect
+4.Flat-band voltage
+S.JFET
+（A)P-3,Q-1,R-4,S-2
+(B)P-1,Q-4,R-3,S-2
+(C)P-3,Q-4,R-1,S-2
+(D）P-3,Q-2,R-1,S-4
+Q.36
+For the Op-Amp circuit shown in the figure,Vis
+2kΩ
+1kΩ
+W
+1k0
+kΩ
+(B)-1V
+(C)-0.5V
+(D) 0.5V
+(A)-2V
+EC8/28
+=== PAGE 9 ===
+Q.37
+For the BJT circuit shown,assume that the β of the transistor is very large and
+VBE=O.7 V.The mode ofoperation of theBJT is
+10kQ
+10V
+1kQ
+(A)cut-off
+(B) saturation
+(C)normal active
+(D)reverse active
+Q.38
+In the Op-Amp circuit shown,assume that the diode current follows the equation
+I=Isexp(V/V).ForV=2V,V。=V,and forV=4V,V=V2.Therelationship
+between Vand V。2is
+W
+2k0
+(A)V=√2v
+(B)V2=e²V
+(C)V2=V1n2
+(D)V-V2=V1n2
+Q.39
+In the CMOs inverter circuit shown,if the transconductance parameters of the NMos
+and PMOS transistors arek=kp=μCoax
+W
+7
+ox
+threshold voltages are VTHn =VTHp=1 V, the current I is
+PMOS
+2.5V
+NMOS
+(A)OA
+(B)25μA
+(C)45μA
+(D)90μA
+EC9/28
+S/121Fo0d/06-EC-2
+=== PAGE 10 ===
+Q.40
+For the Zener diode shown in the figure,the Zener voltage at knee is 7V,the knee
+current is negligible and the Zener dynamic resistance is 10 Q. If the input voltage
+(V)range is from 10 to16V,the output voltage（Vo)ranges from
+200Ω
+(A) 7.00 to7.29V
+(B)7.14to7.29V
+(C)7.14to7.43V(D)7.29to7.43V
+Q.41
+The Boolean expression Y=AB CD+ABC D+ABC D+ABCDcan be
+minimized to
+(A)Y=ABCD+ABC+ACD
+(B)Y=ABCD+BCD+ABCD
+(C)Y=ABCD+BCD+ABCD
+(D)Y=ABCD+BCD+ABCD
+Q.42
+The circuit diagram of a standard TTL NOT gate is shown in the figure. When
+V=2.5 V,the modes of operation of the transistors will be
+VcC=5v
+1.4kQ
+M100
+4k2
+1kΩ
+(A) Q:reverse active;Qz:normal active;Qs:saturation;Q4: cut-off
+（B) Qi:reverse active;Q2: saturation;
+Q3:saturation;Q4:cut-off
+(C) Q:normalactive;Q2:cut-off;
+Q3:cut-off;
+Q4:saturation
+(D) Q:saturation;
+Q2:saturation;
+Q3:saturation;Q4:normal active
+EC10/28
+=== PAGE 11 ===
+Q.431
+In the following circuit,X is given by
+0
+0
+4-to-1
+4-to-1
+2
+MUX
+MUX
+X
+L
+2
+0
+13
+SSo
+13SSo
+A
+B
+C
+(A)X=ABC+ABC+ABC+ABC
+(B)X=ABC+ABC+ABC+ABC
+(C)X=AB+BC+AC
+++x(
+Q.44
+The following binary values were applied to the X and Y inputs of the NAND latch
+shown in the figure in the sequence indicated below:
+X=0,Y=1;X=0,Y=0;X=1,Y=1.
+The corresponding stable P,Q outputs will be
+X
+(A)P=1,Q=0;
+P=1,Q=0;
+P=1,Q=0orP=0,Q=1
+(B)P=1,Q=0;
+P=0,Q=1orP=0,Q=1;
+P=0,Q=1
+(C)P=1,Q=0;
+P=1,Q=1;
+P=1,Q=0orP=0,Q=1
+(D)P=1,Q=0;
+P=1,Q=1;
+P=1,Q=1
+Q.45
+For the circuit shown,the counter state (QQo) follows the sequence
+Clock
+（A)00,01,10,11,00...
+（B)00,01,10,00,01.
+（C）00,01,11,00,01.
+（D)00,10,11,00,10..
+EC11/28
+=== PAGE 12 ===
+Q.46
+An 8255chip is interfaced to an 8085microprocessor system as an I/O mapped 1/O as
+shown in the figure.The address lines Ao and Aof the 8085 are used by the 8255
+chip to decode internally its three ports and the Control register.The address lines A3
+to A as well as the IO/M signal are used for address decoding.The range of
+addresses for which the 8255 chipwould getselected is
+8255
+1BAA
+(A)F8H-FBH
+(B)F8H-FCH
+(C)F8H-FFH
+(D)F0H-F7H
+Q.47
+The 3-dB bandwidth of the low-pass signal eu（t),where u（t)is the unit step
+function, is given by
+I
+(A)
+Hz
+√2-1Hz
+(B)
+2π
+2π
+(C)
+(D)1 Hz
+Q.48
+A Hilbert transformer is a
+(A)non-linear system
+(B) non-causal system
+(C) time-varying system
+(D) low-pass system
+Q.49
+The frequency response of a linear,time-invariant system is given by
+5
+The step response of the system is
+A
+u(t)
+(B)51-
+u(t)
+u(t)
+Q.50 A 5-point sequence x[n] is given as
+x[-3]=1,x[-2]=1,x[-1]=0,x[0]=5,x[1]=1.
+Let X（el) denote the discrete-time Fourier transform of x[n].The value of
+x(eja)dais
+(A)5
+(B）10π
+(C)16π
+(D)5+j10π
+EC12/28
+=== PAGE 13 ===
+Q.51
+0.5
+The z-transform X[z] of a sequence x[n] is given by X[z]
+the region of convergence of X[z] includes the unit circle. The value of x[O]is
+(A)-0.5
+(B)0
+(C)0.25
+(D) 0.5
+Q.52
+A control system with a PD controller is shown in the figure.If the velocity error
+constant K=10o0 and the damping ratio =0.5,then the values of K, and Kp are
+100
+Kp+KD
+s(s+10)
+(A)K,=100,KD=0.09
+(B)K,=100,KD=0.9
+(C)K,=10,K，=0.09
+(D)K，=10,KD=0.9
+Q.53
+5
+The transfer function of a plant isT(s)=
+The second-order
+(s+5）（s²+s+1)
+approximation of T（s) using dominant pole concept is
+5
+(V)
+(B)
+（s+5）（s+1)
+(s+5）（s+1)
+5
+1
+(C)
+(D)
+s²+s+1
+s²+s+1
+Q.54
+The open-loop transfer function of a plant is given as G(s)
+If theplant is
+$²-1
+operated in a unity feedbackconfiguration,then the lead compensator that can
+stabilize this control system is
+10(s-1)
+10(s+4)
+10(s+2)
+2（s+2)
+(A)
+(B)
+(C)
+(D)
+s+2
+S+2
+s+10
+s+10
+Q.55
+A unity feedback control system has an open-loop transfer function
+K
+G(s)=
+.The gain K for which s =-1+ jl will lie on theroot locus of
+s（s²+7s+12)
+this system is
+(B) 5.5
+(C) 6.5
+(D)10
+(A)4
+EC13/28
+S/121F00d/06-EC-3
+=== PAGE 14 ===
+Q.56
+The asymptotic Bode plot of a transfer function is as shown in the figure. The transfer
+function G(s)corresponding to this Bode plot is
+丨G(j0)(dB)
+60-
+-20 dB/decade
+40-
+40dB/decade
+20+
+0
+20
+0.1
+10
+100
+60dB/decade
+(A)
+1
+(B)
+（s+1）（s+20)
+s（s+1)（s+20)
+100
+100
+(C)
+(D)
+s（s+1）（s+20)
+s（s+1)(1+0.05s)
+Q.57
+The state spacerepresentation of a separately excited DC servomotor dynamics is
+given as
+op
+1p
+dia
+10
+10
+p
+where @is the speed of the motor,iis the armature current and uis the armature
+@(s)
+voltage.The transfer function
+of themotor is
+U(s)
+10
+10s+10
+(A)
+(B)
+(C)
+(D)
+s²+11s+11
+s²+11s+11
+s²+11s+11
+s²+s+1
+Q.58
+In deltamodulation,the slope overload distortion canbe reduced by
+(A) decreasing the step size
+(B) decreasing the granular noise
+(C) decreasing the sampling rate
+(D) increasing the step size
+Q.59
+The raised cosine pulse p(t) is used for zero ISI in digital communications. The
+sin4πWt
+expression for p(t) with unity roll-off factor is given by p(t)=
+4πWt(1-16W2t2)
+The value of p（t) at t=
+is
+4W
+(A)-0.5
+(B)0
+(C) 0.5
+(D)8
+EC14/28
+=== PAGE 15 ===
+Q.60
+In the following scheme,if the spectrum M(f) of m（t) is as shown, then the
+spectrum Y(f)ofy(t)will be
+cos(2πBt)
+M()
+m(t)
+y(t)
+Hilbert
+transformer
+0
++B
+sin(2πBt)
+(B)
+Y(S)
+Y()
+0
++B
+-2B
+-B
+0
++B
++2B
+(C)
+(D)
+YS
+YS
+-2B
+-B
+10
++B
++2B
+0
++B
+Q.61
+During transmission over a certain binary communication channel,bit errors occur
+independently withprobabilityp.TheprobabilityofAT MOsTone bit in error in a
+blockofnbitsis given by
+(A)p"
+(B)1-p”
+(C)np(1-p)"-+(1-p)
+(D)1-(1-p)"
+Q.62
+Ina GSM system,8 channels can co-exist in200kHz bandwidth using TDMA.A
+GSMbased cellular operator is allocated 5MHz bandwidth.Assuming a frequency
+reusefactorof
+i.e.a five-cell repeatpattern,themaximum number of
+5
+simultaneous channels that can exist in one cell is
+(A)200
+(B)40
+(C)25
+(D)5
+Q.63
+In a Direct Sequence CDMA system the chip rate is 1.2288x 10°chips per second.If
+the processing gain is desired to be AT LEAST 10o,the data rate
+(A)must be less than or equal to 12.288x 10²bitspersec
+（B)must be greater than 12.288x 10 bits persec
+（C)must beexactlyequal to12.288x10bits persec
+（D) can take any value less than 122.88x10²bits persec
+EC15/28
+=== PAGE 16 ===
+Q.64
+An air-filled rectangular waveguide has inner dimensions of 3 cmx2 cm. The wave
+impedance of the TE2o modeofpropagation in the waveguide at a frequency of
+30 GHz is（free space impedance no=377 Q2)
+(A)308Q
+(B)355Ω
+(C)400Q
+(D)461Q
+Q.65
+The H field (in A/m) of a plane wave propagating in free space is given by
+H=xSV√3
+5
+π
+cos(@t-βz)+y-sin
++2g-10
+70
+70
+2
+The time average power flow density in Watts is
+100
+(C)50n²
+70
+50
+(A)
+(B)
+(D)
+100
+170
+70
+Q.66
+The E field in a rectangular waveguide of inner dimensions axb is given by
+π
+2πx
+E=@u
+Hsin
+sin(ot-βz)y
+h²
+where His a constant,and a and b are the dimensions along the x-axis and the y-axis
+respectively.The mode of propagation in the waveguide is
+(A)TE20
+(B)TM11
+(C)TM20
+(D)TE10
+Q.67
+A load of50 Q is connected in shunt in a 2-wire transmission lineof Z。=50Q as
+shown in the figure.The 2-port scattering parameter matrix(S-matrix) of the shunt
+elementis
+Z=50S
+05=Z0
+2
+(A)
+(B)
+0
+-2
+2-3
+14
+3
+4
+(C)
+(D)
+2-3
+3
+3
+4
+4
+EC.16/28
+=== PAGE 17 ===
+Q.68
+The parallel branches ofa 2-wire transmission line are terminated in 100 Q and
+200 Q resistors as shown in the figure.The characteristic impedance of the line is
+at theinput is
+入/4
+入/4
+100Ω
+Z=50
+Z0=5002
+200
+-(V)
+(B)
+-5
+(C)
+(D)
+5
+7
+Q.69
+A
+一
+2
+2
+infinite ground plane.The radiation pattern in the plane of the dipole(E plane) looks
+approximatelyas
+(A)
+(B)
+(C)
+(D)
+Q.70
+A right circularly polarized (RCP) plane wave is incident at an angle of 60° to the
+normal,on an air-dielectric interface.If the reflected wave is linearly polarized,the
+relative dielectric constant&2 is
+linearly
+RCP
+polarized
+60°
+60°
+air
+E1=1
+77
+dielectric
+E2
+(A)V2
+(B)√3
+(C)2
+(D)3
+EC17/28
+=== PAGE 18 ===
+Common Data Questions
+Common Data for Questions 71,72,73:
+The figure shows the high-frequency capacitance-voltage (C-V) characteristics of a
+Metal/SiO/silicon (MOS) capacitor having an area of 1x10cm².Assume that the
+permitivities (Eoer) of silicon and SiO2 are 1x10-12F/cm and 3.5x10-13 F/cm respectively.
+PP
+1pF
+Q.71
+The gate oxide thickness in the MOS capacitor is
+(A)50nm
+(B)143nm
+(C)350nm
+(D）1m
+Q.72
+The maximum depletion layer width in silicon is
+(A)0.143μm
+(B)0.857μm
+(C)1μm
+(D)1.143μm
+Q.73
+Consider the following statements about the C-V characteristics plot:
+S1:The MOS capacitor has an n-type substrate.
+S2:If positive charges are introduced in the oxide,the C-V plot will shift to the left.
+Then which of the following is true?
+(A) Both S1 and S2 are true
+(B) S1 is true and S2 is false
+(C) S1 is false and S2 is true
+(D) Both S1 and S2 are false
+EC18/28
+=== PAGE 19 ===
+Common Data for Questions 74,75:
+Two 4-ary signal constellations are shown.It is given that  and  constitute an orthonormal
+basis for the two constellations.Assume that the four symbols in both the constellations are
+equiprobable.Let
+N
+denote the power spectral density of white Gaussian noise.
+2
+V2a
+-√2a
+Constellation 1
+Constellation2
+Q.74
+The ratio of the average energy of Constellation 1 to the average energy of
+Constellation 2 is
+(A)4a²
+(B)4
+(C)2
+(D)8
+Q.75
+If these constellations are used for digital communications over an A WGN channel,
+then which of the following statements is true?
+(A) Probability of symbol error for Constellation 1 is lower
+(B) Probability of symbol error for Constellation 1 ishigher
+(C) Probability of symbol error is equal for both the constellations
+(D) The value of N。will determine which of the two constellations has a lower
+probability of symbol error
+EC19/28
+=== PAGE 20 ===
+Linked Answer Questions: Q.76 to Q.85 carry two marks each.
+Statement for Linked Answer Questions76 & 77:
+Consider the Op-Amp circuit shown in the figure.
+R,
+R,
+W
+R
+Q.76
+The transfer function V(s)/ V,(s) is
+1-sRC
+1+sRC
+(A)
+(B)
+1+sRC
+1-sRC
+(C)
+(D)
+1-sRC
+1+sRC
+Q.77
+If V=Vsin（@t) and V。=Vsin（@t+),then theminimum and maximum values
+of (inradians)arerespectively
+（A)-π/2andπ/2
+(B)0andπ/2
+(C)-πand0
+(D)-π/2and0
+Statement for Linked Answer Questions 78 & 79:
+An 8085 assembly language program is given below.
+Line1:MVIA,B5H
+2:MVIB,OEH
+3:XRI69H
+4:ADDB
+ANI9BH
+6:
+CPI9FH
+7:
+STA3010H
+8:HLT
+Q.78
+The contents of the accumulator just after execution of the ADD instruction in line 4
+will be
+(A)C3H
+(B)EAH
+(C)DCH
+(D)69H
+Q.79
+After execution of line 7 of the program,the status of the CY and Z flags will be
+(A) CY=0,Z=0
+(B)CY=0,Z=1
+(C) CY=1,Z=0
+(D)CY=1,Z=1
+EC20/28
+=== PAGE 21 ===
+Statement for Linked Answer Questions 80 & 81:
+Consider a linear system whose state space representation is x(t)=Ax（t). If the initial state
+vector of the system is x（0)
+then the system response isx(t)=
+公日
+-2e-1
+If the initial state vector of the system changes to x（O)
+then the system response
+becomesx(t)
+Q.80
+Theeigenvalue and eigenvector pairs (,,v,） for the system are
+(a)[-,[-] an [2,[2]
+B)
+and
+2
+(e)[-[i] na (2 [-2]
+(-2,[-1] na[[-2]
+D)
+Q.81
+The system matrix Ais
+。17
+(A)
+(B)
+0
+(C)
+(D)
+Statement for Linked Answer Questions 82 &83:
+An input to a 6-level quantizer has the probability density function f(x) as shown in the
+figure.Decision boundaries of the quantizer are chosen so as to maximize the entropy of the
+quantizer output.It is given that 3 consecutive decision boundaries are‘-1',0’and 1′
+f(x)
+0
+Q.82
+The values of a and b are
+(A)a=1/6andb=1/12
+（B)a=1/5andb=3/40
+(C)a=1/4 and b=1/16
+(D)a=1/3andb=1/24
+Q.83
+Assuming that the reconstruction levels of the quantizer are the mid-points of the
+decision boundaries,theratio of signal power to quantization noisepower is
+152
+64
+76
+(D)28
+(A).
+(B)
+(C)
+9
+3
+3
+EC21/28
+=== PAGE 22 ===
+Statement for Linked Answer Questions84 &85:
+In the Digital-to-Analog converter circuit shown in the figure below,VR= 10 V and
+R=10kQ2.
+R
+R
+R
+i
+2R
+W
+W
+2R
+2R
+2R
+2R
+R
+Q.84
+The currentiis
+(A)31.25μA
+(B)62.5μA
+(C)125μA
+(D)250μA
+Q.85
+ThevoltageVis
+(A)-0.781V
+(B)-1.562V
+(C)-3.125V
+(D)-6.250V
+END OF THE QUESTIONPAPER
+EC 22/28

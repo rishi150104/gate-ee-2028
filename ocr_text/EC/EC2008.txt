@@ -1,0 +1,1262 @@
+=== PAGE 1 ===
+2008
+MAINPAPER-EC
+EC:ELECTRONICSAND COMMUNICATIONENGINEERING
+Duration:Three Hours
+Maximum Marks:150
+Read the following instructions carefully
+1.This question paper contains 28 printed pages including pages for rough work.Please check all pages
+and report discrepancy,if any.
+Write your registration number,your name and name of the examination centre at the specified
+locations on therighthalfof theORS.
+Using HB pencil,darken the appropriate bubble under each digit ofyour registration number and the
+letters corresponding toyour paper code.
+4.All the questions in this question paper are of objective type.
+5.
+Questions must be answered on Objective Response Sheet (ORs) by darkening the appropriate
+bubble （marked A,B,C,D) using HB pencil against the question number on the left hand side of the
+ORS.Each question has only one correct answer.In case you wish to change an answer, erase the
+old answer completely.More than one answer bubbled against a question will be treated as a wrong
+answer.
+6.
+Questions 1 through 20 are 1-mark questions and questions 21 through 85 are 2-mark questions.
+7.
+Questions71 through73is one set of common data questions,questions 74 and75 is another pair of
+common data questions.The question pairs（76,77）,（78,79),（80,81),（82,83)and （84,85) are
+questionswith linked answers.The answer to the second question of the above pairs will depend on
+the answer to the first question of thepair.If the first questionin the linked pair iswrongly answered
+or is un-attempted,then the answer to thesecond question in thepairwill not be evaluated.
+Un-attempted questions will carry zero marks.
+9.
+NEGATIVEMARKING:For Q.1 to Q.20,0.25markwill be deducted for each wronganswer.For
+Q.21 to Q.75,0.5 mark will be deducted for each wrong answer.For the pairs of questions with
+linked answers,there will be negative marks only for wrong answer to thefirst question,i.e.for Q.76,
+Q.78,Q.80,Q.82and Q.84,0.5markwill be deducted foreach wrong answer.There is nonegative
+markingforQ.77,Q.79,Q.81,Q.83and Q.85.
+10. Calculator without data connectivity is allowed in the examination hall.
+11. Charts,graph sheets and tables areNOT allowed in the examination hall.
+12.Rough work can be done on the question paper itself.Additional blank pages are given at the end of
+the question paperforrough work.
+EC
+1/28
+=== PAGE 2 ===
+2008
+MAIN PAPER-EC
+Q.1-Q.20 carry one mark each.
+Q.1
+P11
+P12
+All the four entriesofthe2x2matrixP=
+are nonzero,and one of its eigenvalues is
+P21
+P22
+zero.Which of the following statements is true?
+(A)PP22-P12P2=1
+(B)P11P22-P12P2=-1
+(C)PP22-P2P2=0
+(D)P1P22+P12P21=0
+Q.2
+The system of linear equations
+4x+2y=7
+2x+y=6
+has
+(A) a unique solution
+(B)no solution
+(C)an infinite number of solutions
+(D)exactly two distinct solutions
+Q.3
+The equation sin(z)=10 has
+(A)no real or complex solution
+(B) exactly two distinct complex solutions
+（C)a unique solution
+(D)an infinitenumber of complex solutions
+Q.4
+For real values of x,the minimum value of the function f（x)=exp（x)+exp(-x) is
+(A)2
+(B)1
+(C) 0.5
+(D) 0
+Q.5
+Which of the followingfunctions would have only odd powersof xin its Taylorseries expansion
+about the point x=0?
+(A) sin(x²)
+(B) sin(x²)
+(C) cos(x)
+(D) cos(x²
+Q.6
+dx(t)+3x(1)=0?
+Which of thefollowing is a solution to the differential equation
+1p
+(A)x（t)=3e-1
+(B)x（t)= 2e-31
+3
+(D)x（t）=3t²
+(C)x（t）=
+Q.7
+In the following graph,the number of trees (P) and the number of cut-sets (Q)are
+(1)
+(2)
+(3)
+(A)P=2，Q=2
+(B)P=2,Q=6
+(C)P=4,Q=6
+(D)P=4,Q=10
+EC
+2/28
+=== PAGE 3 ===
+2008
+MAIN PAPER-EC
+Q.8
+In the following circuit, the switch S is closed at t =O.The rate of change of current
+di
+0+)is
+1p
+given by
+i (t)
+RsIs
+(R+Rs)1s
+(A)0
+(B)
+(C)
+(D) 8
+L
+L
+Q.9
+The input and output of a continuous time system are respectively denoted by x(t) and y(t).Which
+of the followingdescriptions corresponds to a causal system?
+(A)y（t）=x（t-2)+x（t+4)
+(B)y(t)=(t-4）x(t+1)
+(C）y（t)=(t+4)x(t-1)
+(D）y(t）=(t+5）x(t+5)
+Q.10
+The impulseresponse h(t) ofa linear time-invariant continuous time system is described by
+h（t)=exp(at)u（t)+exp(Bt)u(-t),where u(t) denotes the unit step function,and a and βare real
+constants.This system is stable if
+(A)a is positive andβis positive
+(B)a isnegative and β isnegative
+(C)a is positive and β is negative
+(D)a isnegative andβispositive
+Q.1lThe pole-zeroplot given belowcorresponds to a
+(A) Low pass filter
+(B)High pass filter
+(C)Band pass filter
+(D) Notch filter
+EC
+3/28
+=== PAGE 4 ===
+2008
+MAINPAPER-EC
+Q.12
+Stepresponses of a set of three second-order underdamped systems all have the same percentage
+overshoot.Which of the following diagrams represents the polesof the three systems?
+(A)
+(B)
+jo
+jo
+X·X·X
+X·X·X·
+X·X·X
+·X·X·X.·
+(C)
+(D)
+jw
+Q.13
+Which of thefollowingisNOT associatedwithap-n junction?
+(A) Junction Capacitance
+(B) Charge Storage Capacitance
+(C) Depletion Capacitance
+(D) Channel Length Modulation
+Q.14
+Which of the following is true?
+(A) A silicon wafer heavily dopedwith boron is a p substrate
+(B)A siliconwafer lightly dopedwithboron is apsubstrate
+(C)A silicon wafer heavily doped with arsenic is a p substrate
+D)A silicon wafer lightly doped with arsenic is a psubstrate
+Q.15
+For a Hertz dipole antenna, the half power beam width (HPBW) in the E-plane is
+(A)360°
+(B)180°
+(C)90°
+(D)450
+Q.16 For static electric and magnetic fields in an inhomogeneous source-free medium,which of the
+followingrepresents the correct formof two ofMaxwell'sequations?
+(A)
+V·E=0
+(B)V·E=0
+(C)VxE=0
+(D)VxE=0
+VxB=0
+V·B=0
+VxB=0
+V·B=0
+EC
+4/28
+=== PAGE 5 ===
+2008
+MAINPAPER-EC
+Q.17
+In the following limiter circuit,an input voltage V=10sin100πt is applied.Assume that the diode
+drop is 0.7 Vwhen it is forward biased.The Zener breakdown voltage is 6.8V.
+1K
+D1
+D2V。
+ZZ
+6.8V
+Themaximum and minimum valuesof theoutputvoltagerespectively are
+(A)6.1V,-0.7V
+(B)0.7V,-7.5V
+(C)7.5V,-0.7V
+(D)7.5V,-7.5V
+Q.18
+A silicon wafer has 100 nm of oxide on it and is inserted in a furnace at a temperature above
+1000Cfor further oxidationin dry oxygen.Theoxidationrate
+(A) is independent of current oxide thickness and temperature
+(B)is independent of current oxide thickness but depends on temperature
+(C) slows down as theoxidegrows
+(D) is zero as the existing oxide prevents further oxidation
+Q.19
+The drain current of a MOSFET in saturation is given by I, =K(Ves -V)whereK is a constant.
+The magnitude of the transconductance gmis
+K(Vcs-V)²
+(A)
+VDs
+(B)2K(Vcs-V)
+K(Vcs-V)²
+(C)
+VGs-VDs
+(D)
+VGs
+Q.20
+Consider theamplitude modulated(AM) signal Acos @t+2cos@tcos@t.For demodulating
+the signal using envelope detector,the minimum value of Ashould be
+(A)2
+(B)1
+(C)0.5
+(D)0
+Q.21 toQ.75carry two marks each.
+Q.21 The Thevenin equivalent impedance Zh between thenodes P and Q in the following circuit is
+1H
+1F
+m
+1Q2
+10
+10V
+1A
+1
+s²+s+1
+(B)1+s+
+(A)1
+(C)2+s+
+(D)
+S
+S
+s²+2s+1
+EC
+5/28
+=== PAGE 6 ===
+2008
+MAINPAPER-EC
+Q.22The drivingpoint impedanceof the followingnetwork
+Z(s)
+R
+0.2s
+is given by Z(s)
+The componentvalues are
+s²+0.1s+2
+(A)L=5H,
+R=0.5Ω,
+C=0.1F
+（B）L=0.1H,R=0.5Q,C=5F
+(C)L=5H,
+R=2Ω,
+C=0.1F
+(D）L=0.1H,R=2Ω,
+C=5F
+Q.23
+Thecircuit shownin the figureisused to charge the capacitor C altermately from two current
+sources as indicated.The switches S1 and S2 are mechanically coupled and connected as follows:
+For2nT≤t<（2n+1)T，
+（n=0,1,2,..)
+S1 toPl andS2toP2.
+For（2n+1)T≤t<（2n+2)T，（n=0,1,2,.)
+S1 toQ1and S2toQ2.
+Q1
+P1
+Q2
+P2
+S1
+C
+0.50
+Ve(t)
+1F
+10
+Q
+1A
+1A
+Assume that the capacitor has zero initial charge. Given that u（t) is a unit step function, the
+voltage V(t) across the capacitor is given by
+∑(-1)"tu(t-nT)
+(A)
+(B)u（t)+2∑（-1)u(t-nT)
+n=0
+n=1
+(C)tu(t)+2∑（-1)(t-nT)u(t-nT)
+[(1-1z-1-s0+(1u-1)--s0(@)
+n=1
+n=0
+EC
+6/28
+=== PAGE 7 ===
+2008
+MAINPAPER-EC
+Q.24
+The probability density function(PDF) of a random variable X is as shown below.
+APDF
+-1
+0
+The corresponding cumulative distribution function(CDF) has the form
+(A)
+(B)
+CDF
+CDF
+电
+X
+(C)
+(D)
+CDF
+CDF
+Q.25
+The recursion relation to solvex=eusing Newton-Raphson method is
+(A)xn+1=e-x
+(B)xn+1=x-e#
+(C)xn+1=(1+x
+1+e-x
+x（1+x）-1
+(D)xn+1
+"a-“x
+Q.26
+Theresidue of the function f（z)=
+at z=2is
+(z+2）²（z-2）²
+(A)
+(B)
+(C)
+(D)
+1
+32
+16
+16
+32
+EC
+7/28
+=== PAGE 8 ===
+2008
+MAINPAPER-EC
+Q.27
+0
+Consider the matrix P
+The value ofe
+is
+-2
+-3
+2e-²-3e
+(A)
+(B)
+2e-2-2e-
+2e--4e-2
+3e-+2e-2
+5e
+2e-'-e
+(C)
+(D)
+2e-2-6e-
+4e
+-2e-1+2e-2
++2e
+Q.28 In the Taylor series expansion of exp（x)+ sin（x) about the point x=π,the coefficient of （x-π)²is
+(A)exp(π)
+(B)0.5exp（π)
+(C)exp（π）+1
+(D)exp（π)-1
+Q.29
+Px（x)=Mexp(-2|x）+Nexp(-3|xl) is the probability density function for the real random
+variable X,over the entire x axis.M and N are both positive real numbers.The equation relating M
+and Nis
+2
+(A)M+N=1
+(B)2M+-N=1
+3
+3
+(C)M+N=1
+(D)M+N=3
+Q.30
+The value of the integral of the function g（x,y)=4x+10yalong the straight line segment from
+thepoint (0,0) to the point (1,2)in thex-y plane is
+(A)33
+(B)35
+(C)40
+(D)56
+Q.31
+A linear,time-invariant,causal continuous time system hasarational transferfunctionwith simple
+poles at s =-2 ands=-4,and one simple zero at s=-1.A unit step u（t) is applied at the input of
+the system.At steady state,the output has constant value of 1.The impulse response of this system
+is
+(A)[exp(-2t)+exp（-4t)]u(t)
+(B)[-4exp(-2t)+12exp(-4t)-exp(-t)]u（t)
+(C)[-4exp(-2t)+12exp(-4t)]u（t)
+(D)[-0.5exp(-2t)+1.5exp(-4t)]u(t)
+Q.32The signalx（t)is describedby
+for-1≤t≤+1
+0
+otherwise
+Two of the angular frequencies at which itsFourier transform becomes zero are
+（A）π,2π
+（B)0.5π,1.5π
+(C)0,π
+（D)2π,2.5π
+Q.33
+A discrete time linear shift-invariant system has an impulse response h[n] with h[0]=1,h[1]=-1,
+zero otherwise.Thenumber ofnonzero samples in the output sequencey[n],and the value ofy[2]
+are,respectively
+(A)5,2
+(B)6,2
+(C) 6,1
+(D)5,3
+EC
+8/28
+=== PAGE 9 ===
+2008
+MAIN PAPER-EC
+Q.34
+Consider points P and Q in the x-y plane,with P=（1,0) and Q-(0,1).The line integral
+2(xdx+ydy) along the semicirclewith the line segmentPQ as its diameter
+(A)is-1
+(B)is0
+(C)is1
+(D) depends on the direction(clockwise or anti-clockwise) of the semicircle
+Q.35
+Let x（t) be the input and y(t) be the output of a continuous time system.Match the system properties
+P1,P2and P3with system relations R1,R2,R3,R4.
+Properties
+Relations
+R1:y（t)=t²x（t)
+Pl:Linear butNOT time-invariant
+R2:y(t)=t|x(t)
+P2:Time-invariantbutNOT linear
+P3:Linear and time-invariant
+R3:y（t)=1x（t)
+R4:y（t)=x（t-5)
+(A)(P1,R1),(P2,R3),(P3,R4)
+(B)(P1,R2),(P2,R3),(P3,R4)
+(C)(P1,R3),(P2,R1),(P3,R2)
+(D)(P1,R1),(P2,R2),(P3,R3)
+Q.36A memoryless source emits n symbols each with a probability p.The entropy of the source as a
+function ofn
+(A) increases as logn
+(B) decreases as log(1/n)
+(C)increases asn
+(D) increases as n logn
+Q.37
+ ()xe (xd ems d s
+DiscreteFourier Transform (DFT) pairs.The DFT Y(k)of the sequence
+r=0
+(A)x(k)²
+(B)
+(+)x()x)
+(D) 0
+9/28
+EC
+=== PAGE 10 ===
+2008
+MAINPAPER-EC
+Q.38
+Group I lists a set of four transfer functions. Group ll gives a list of possible step responses y(t).
+Match the step responseswith the corresponding transfer functions.
+GroupI
+25
+36
+36
+49
+P=
+R=
+s²+25
+s²+20s+36
+s²+12s+36
+s²+7s+49
+Group II
+1.
+2.
+y(t)
+3.
+4
+y(t)
+y(t)
+(A)P-3,Q-1,R-4,S-2
+（B）P-3,Q-2,R-4,S-1
+(C)P-2,Q-1,R-4,S-3
+(D)P-3,Q-4,R-1,S-2
+Q.39
+s+8
+A certain system has transfer function G（s)=
+where ais aparameter.Consider the
+s²+as-4
+standard negative unity feedbackconfiguration as shown below.
+G(s)
+Which of thefollowing statements is true?
+(A) The closed loop system is never stable for any value of a.
+（B)For some positive values ofa,the closed loop system is stable,but not for all positive values.
+(C)For all positive values of a,the closed loop system is stable.
+(D) The closed loop system is stable for all values of a,both positive and negative.
+EC
+10/28
+=== PAGE 11 ===
+2008
+MAINPAPER-EC
+Q.40A signal flow graph ofa system is given below.
+1/s
+1/s
+1/s
+The setofequations thatcorrespond to this signal flowgraph is
+xx
+β
+0
+x
+0
+dld
+u
+(A)
+y
+0
+x2
++
+0
+0
+u2
+x
+β
+0
+x3
+0
+1
+0
+x
+0
+0
+dld
+u
+(B)
+0
+-α
+-y
+x2
++
+0
+u2
+0
+β
+β
+x
+1
+0
+xx
+β
+0
+x
+a
+1
+0
+dld
+u
+(C)
+β
+y
+0
+x2
++
+0
+u2
+a
+y
+0
+x
+0
+0
+0
+β
+x
+0
+1
+dld
+u
+(D)
+y
+0
+a
+x2
++
+0
+0
+u2
+β
+0
+x3
+0
+Q.41
+10
+The number of open right half plane poles of G(s)=
+s+2s4+3s3+6s²+5s+3
+1S
+(A)0
+(B)1
+(C)2
+(D)3
+Q.42
+Themagnitude of frequency response of an underdamped second order system is5at O rad/sec
+10
+and peaks to
+at 5√2rad/sec.The transfer function of the system is
+√3
+500
+375
+(A)
+(B)
+s²+10s+100
+s²+5s+75
+720
+1125
+(C)
+(D)
+s²+12s+144
+s²+25s+225
+EC
+11/28
+=== PAGE 12 ===
+2008
+MAIN PAPER-EC
+Q.43
+Group I gives two possible choices for the impedance Z in the diagram. The circuit elements in Z
+V
+satisfy the condition RC>R,C.The transfer function
+represents a kind of controller.Match
+V
+the impedances in Group I with the types of controllers in Group Il.
+C
+Z
+R
+GroupI
+Group II
+Q.
+WM
+R2
+1.PID controller
+2.Leadcompensator
+R.
+3.Lagcompensator
+(A)Q-1,R-2
+(B)Q-1,R-3
+(C)Q-2,R-3
+(D)Q-3,R-2
+Q.44
+For the circuit shown in the followingfigure,transistors Ml andM2 are identical NMOs
+transistors.Assume that M2 isin saturation and the output isunloaded.
+VDD
+lbias
+V
+out
+M1
+M2
+The current Ix isrelated to Ibiasas
+(A)Ix=Ibias+Is
+(B) Ix=Ibias
+(D) Ix=Ibias
+V
+(C)Ix=Ibias-Is
+oul
+DD
+R
+EC
+12/28
+=== PAGE 13 ===
+2008
+MAINPAPER-EC
+Q.45
+Themeasured transconductancegmof an NMOS transistor operatingin thelinearregionisplotted
+against the gate voltage Vat a constant drain voltage Vp.Which of the following figures
+represents the expected dependence of gm on V?
+(A)
+(B)
+gm
+gm
+VG
+VG
+(C)
+(D)
+gm
+gm
+VG
+Q.46
+Consider the following circuit using an ideal OPAMP.The I-V characteristics of the diode is
+V
+described by the relationI=I
+whereV=25mV,Io=lμAandVis thevoltage across
+the diode (taken as positive for forward bias).
+D
+4K
+V=-1V
+100K
+For an input voltage V=-1 V,theoutput voltage Vis
+(A)OV
+(B)0.1V
+(C)0.7V
+(D)1.1V
+EC
+13/28
+=== PAGE 14 ===
+2008
+MAINPAPER-EC
+Q.47
+The OPAMP circuit shown above represents a
+(A)high pass filter
+(B) low pass filter
+(C) band pass filter
+(D) band reject filter
+Q.48
+Two identical NMOS transistorsM1 andM2 are connected as shownbelow.Vbiasischosen so that
+both transistors are in saturation.The equivalent gm of the pair is defined tobe
+1e
+out at constant
+av,
+Vout-
+no
+Vout
+Vbias
+M2
+M
+The equivalent gmof thepair is
+(A)thesum ofindividual gm'softhe transistors
+(B)theproductofindividual gm'sof the transistors
+(C)nearly equal to thegmofM1
+(D)nearly equal togm/goofM2
+Q.49An 8085executes the following instructions
+2710 LXI H,30A0H
+2713 DADH
+2714 PCHL
+All addresses and constants are in Hex.Let PC be the contents of the program counter and HL be
+the contents of the HLregister pair just after executingPCHL.
+Which of the followingstatements iscorrect
+（A)PC=2715H
+(B)PC=30A0H
+(C)PC=6140H
+(D）PC=6140H
+HL=30A0H
+HL=2715H
+HL=6140H
+HL=2715H
+EC
+14/28
+=== PAGE 15 ===
+2008
+MAIN PAPER-EC
+Q.50
+An astablemultivibrator circuit using IC555 timer is shown below.Assume that the circuit is
+oscillating steadily.
+9V
+30K
+4
+8
+(Reset) (Supply)
+6(Threshold)
+10K
+(Output) 3
+2(Trigger)
+(Gnd)
+(Discharge)
+1
+7
+12K
+01μF
+ThevoltageVcacross thecapacitor variesbetween
+(A)3Vto5V
+(B)3Vto6V
+(C)3.6Vto6V
+(D)3.6V to5V
+Q.51
+Silicon is doped with boron to a concentration of 4x10atoms/cm.Assume the intrinsic carrier
+tobe25mV at 300K.
+b
+Compared to undoped silicon,theFermi level of doped silicon
+(A)goesdownby0.13eV
+(B)goes up by 0.13eV
+(C)goesdownby0.427eV
+(D)goesupby0.427eV
+Q.52
+The cross sectionofaJFET is shown in the followingfigure.LetVbe-2V and let Vpbe theinitial
+pinch-off voltage.If the width Wis doubled(with other geometrical parameters and dopinglevels
+remaining the same),then theratio between the mutual transconductances of the initial and the
+modified JFET is
+Gate
+p*
+Sourcel
+W
+Drain
+n
+p+
+Gate
+V
+(B)
+21V
+(A)
+4
+1/（2V,)
+(C)
+√21V
+1=
+(D)
+1-（2/√V)
+√/(2v。)
+1-（1/（2√v）)
+EC
+15/28
+=== PAGE 16 ===
+2008
+MAIN PAPER-EC
+Q.53
+Consider the Schmidt trigger circuit shown below.
++15V
+10K
+10K
+w
+10K
+-15V
+A triangular wavewhichgoesfrom-12V to12Vis applied to the inverting input of the OPAMP.
+Assume that the output of the OPAMP swingsfrom+15V to-15V.Thevoltage at thenon-inverting
+inputswitchesbetween
+(A)-12Vand+12V
+(B)-7.5Vand+7.5V
+(C)-5Vand+5v
+(D)oVand5V
+Q.54The logic function implemented by the following circuit at the terminal OUT is
+PPA
+OUT
+P
+(A) PNORQ
+(B) PNANDQ
+(C)PORQ
+(D) PANDQ
+Q.55
+Consider the following assertions.
+S1:For Zener effect to occur,a very abrupt junction is required.
+S2:For quantum tunneling to occur,a verynarrow energy barrier isrequired.
+Which of thefollowingiscorrect?
+(A) Only S2 is true
+(B)S1and S2 areboth true butS2isnota reasonforS1
+(C) S1 and S2 are both true and S2 is a reason for S1
+(D)BothS1 and S2 arefalse
+Q.56
+The two numbersrepresentedin signed 2'scomplementform are
+P=11101101 and Q=11100110.IfQ is subtracted from P,thevalueobtained in signed 2’s
+complement form is
+(A)100000111
+(B)00000111
+(C)11111001
+(D）111111001
+EC
+16/28
+=== PAGE 17 ===
+2008
+MAIN PAPER-EC
+Q.57
+Which of the following Boolean Expressions correctly represents therelation between P,Q,R and
+M?
+P
+M
+R
+(A)M=(PORQ)XORR
+(B)M=(PANDQ)XORR
+(C)M=(PNORQ)XORR
+(D)M=（PXORQ)XORR
+Q.58
+For the circuit shown in the following figure,Lo-Iare inputs to the 4:1multiplexer.R (MSB） and
+S are control bits.
+4:1Mux
+Z
+P
+RS
+The output Z can be represented by
+(A)PQ+PQS+QRS
+(B)PQ+PQR+PQS
+(C)PQR+PQR+PQRS+QRS
+(D)PQR+PQRS+PQRS+QRS
+EC
+17/28
+=== PAGE 18 ===
+2008
+MAINPAPER-EC
+Q.59
+For each of the positive edge-triggered J-K flip flop used in the following figure, the propagation
+delay is△T.
+yo
+CLK
+K
+K
+CLK
+UL
+Which of the following waveforms correctly represents the output at Q?
+(A)
+2T
+t,+△T
+(B)
+4T
+t+2△T
+(C)
+Y2T
+t+2△T
+(D)
+4T
+Y
+t+△T
+EC
+18/28
+=== PAGE 19 ===
+MAINPAPER-EC
+2008
+Q.60
+For thecircuit shown in the figure,D has a transition from O to 1 after CLKchanges from 1 to0.
+Assume gate delays to be negligible.
+CLK
+0
+Which of the following statements is true?
+(A) Qgoes to 1 at the CLK transition and stays at 1.
+(B) Q goes to O at the CLK transition and stays at O.
+(C) Q goes to 1 at the CLK transition and goes toOwhen Dgoes to 1.
+(D)Qgoes to O at the CLK transition and goes to 1 when D goes to 1.
+Q.61
+A rectangular waveguide of internal dimensions (a =4 cm and b=3 cm) is to be operated in TE1
+mode.The minimum operating frequency is
+(B)6.0 GHz
+(C)5.0GHz
+(D)3.75GHz
+(A)6.25GHz
+Q.62
+One end ofa loss-less transmission line having the characteristic impedance of 75Q and length of
+lcm is short-circuited.At 3GHz,the input impedance at the other end of the transmission line is
+(B)Resistive
+(C) Capacitive
+(D)Inductive
+(A)0
+Q.63
+A uniform plane wave in the free space is normally incident on an infinitely thick dielectric slab
+(dielectric constant &=9).The magnitude of the reflection coefficient is
+(C)0.5
+(D) 0.8
+(A)0
+(B)0.3
+Q.64
+In the design ofa singlemode step index optical fiber close to upper cut-off,the single-mode
+operation isNOTpreserved if
+(A) radius as well as operating wavelength are halved
+(B) radius as well as operating wavelength are doubled
+（C)radius is halved and operating wavelength is doubled
+D) radius is doubled and operatingwavelength ishalved
+Q.65
+At 20 GHz,the gain of a parabolic dish antenna of 1 meter diameter and 70%efficiency is
+(B)25dB
+(C）35dB
+(D)45dB
+(A)15dB
+Q.66
+Noise with double-sided power spectral density of K over all frequencies ispassed through aRC
+low passfilter with3 dBcut-off frequency of f.Thenoise power at the filter output is
+(C)Kπf
+(D) 8
+(A)K
+(B)Kf
+19/28
+EC
+=== PAGE 20 ===
+2008
+MAINPAPER-EC
+Q.67
+Consider a Binary Symmetric Channel (BsC) with probability oferror being p.To transmit a bit,
+say 1,we transmit a sequence of three 1s.The receiver will interpret the received sequence to
+represent 1 if at least twobits are 1.The probability that the transmitted bit will be received in error
+is
+(A)p²+3p²(1-p)(B)p²
+(C)(1-p)²
+(d-1）d+d(a)
+Q.68
+Four messagesband limited toW,W,2W and3Wrespectively are tobemultiplexed usingTime
+Division Multiplexing(TDM).Theminimum bandwidth required for transmission of this TDM
+signal is
+(A)W
+(B)3W
+(C) 6W
+(D)7W
+Q.69
+Consider the frequency modulated signal10cos2πx10t+5sin（2π×1500t)+7.5sin（2πx1000t)]
+with carrier frequency of 10Hz.The modulation index is
+(A)12.5
+(B）10
+(C) 7.5
+(D)5
+Q.70
+The signalcos@t+0.5cos@tsin@tis
+(A)FMonly
+(B)AM only
+(C)bothAM andFM
+(D)neither AMnorFM
+Common Data Questions
+Common Data for Questions 71,72 and 73:
+A speech signal,band limited to4kHz andpeakvoltagevaryingbetween+5V and-5V,is sampledat the
+Nyquist rate.Each sample is quantized and represented by 8 bits.
+Q.71
+If the bits O and 1 are transmitted using bipolar pulses,theminimum bandwidth requiredfor
+distortion free transmission is
+(A)64kHz
+(B)32kHz
+(C)8kHz
+(D)4kHz
+Q.72
+Assuming the signal tobe uniformly distributed between itspeak to peakvalue,the signal to noise
+ratio at thequantizeroutput is
+(A)16dB
+(B)32dB
+(C)48dB
+(D) 64 dB
+Q.73The number of quantization levels required to reduce thequantizationnoise by a factor of4would
+be
+(A)1024
+(B)512
+(C)256
+(D)64
+EC
+20/28
+=== PAGE 21 ===
+2008
+MAINPAPER-EC
+CommonData for Questions 74and 75:
+The following series RLC circuit with zero initial conditions is excited by a unit impulse function （t)
+1H
+1Q
+mW
+8(t)
+Ve(t)
+1F
+Q.74For t>0,the output voltageV(t) is
+2
+(A)
+te
+(B)
+2
+3
+2
+(C)
+e
+COS
+(D)
+e
+3
+√3
+sin
+2
+Q.75For t>0,thevoltage across theresistor is
+]
+√3t
+(A)
+e
+(B)
+e
+cOS
+3
+2
+2
+√3
+√3t
+2
+(C)
+√3
+e
+sin
+(D)
+√3
+e
+cOS
+2
+2
+EC
+21/28
+=== PAGE 22 ===
+2008
+MAINPAPER-EC
+Linked Answer Questions:Q.76 to Q.85 carry two marks each.
+Statement for Linked Answer Questions 76 and 77:
+A two-port network shown below is excited by external dc sources.Thevoltages and the currents are
+measured withvoltmetersV,Vand ammetersA,A（all assumed to be ideal),as indicated.Under
+following switchconditions,thereadings obtained are:
+(i) S-Open,S-Closed
+A=0A,V=4.5V,V2=1.5V,A=1A
+(ii)S-Closed,S-Open
+A=4A,V=6V，
+V2=6V,A2=0A
+S1
++
+2
+Two Port
+6V
+1.5V
+Network
+2'
+Q.76The z-parameter matrix for thisnetwork is
+1.51.5
+1.54.5
+[1.54.5]
+4.51.5
+(A)
+(B)
+(C)
+(D)
+4.51.5
+1.54.5
+1.51.5
+1.54.5
+Q.77The h-parametermatrix for thisnetwork is
+-3
+-3
+3
+3
+(A)
+(B)
+(C)
+(D)
+0.67
+3
+0.67
+0.67
+-3-0.67
+Statement for Linked Answer Questions 78 and 79:
+In the following network,the switch is closed at t = O- and the sampling starts from t=0.The sampling
+frequency is10 Hz.
+S
+10uF
+X(z)
+(u)x
+Sampler
+5V
+(fs=10 Hz)
+z-transform
+200K
+Q.78
+The samples x(n)
+（n=0.,1,2.,.…….….)
+are given by
+(A) 5(1-e-0.05n)
+(B) 5e-0.05m
+(C) 5(1-e-sn)
+(D) 5e-5n
+Q.79
+The expression and theregion of convergence of thez-transform of the sampled signal are
+5z
+5z
+(A)
+2<e
+(B)
+|2/<e-0.05
+z-e
+s0o-0-z
+5z
+5z
+(C)
+(D)
+1a1>e-s
+z-e-005,|2/>e-0.05
+EC
+22/28
+=== PAGE 23 ===
+2008
+MAINPAPER-EC
+Statement for Linked Answer Questions 80 and 81:
+In the following transistor circuit,VBe=0.7V,r=25 mV/I,and β and all the capacitances arevery
+large.
+20K
+3K
+C2
+Cc1
+10K
+2.3K
+3K
+Q.80
+The value of DC current Ie is
+(A)1mA
+(B)2mA
+(C)5mA
+(D)10mA
+Q.81
+Themid-bandvoltagegainof the amplifieris approximately
+(A)-180
+(B)-120
+(C)-90
+(D) -60
+Statementfor Linked Answer Questions 82and 83:
+In the following circuit, the comparator output is logic“1” ifV,>V and is logic“O”otherwise.The D/A
+conversion is done asper therelation
+2"- bVolts,where b(MSB),b2,b and bo(LSB) are the counter outputs.
+DAC
+7=0
+The counter startsfrom the clear state.
+VDAC
+4bit D/A
+converter
+Binary
+2 Digit
++5V
+to
+LED
+Clr
+BCD
+Display
+4bit
+CIk
+UpCounter
+Vin=6.2V
+Clock
+Q.82
+The stable reading of the LED displays is
+(A)06
+(B)07
+(C)12
+(D）13
+Q.83
+Themagnitude of the error betweenVDac andVi at steady state in volts is
+(A)0.2
+(B)0.3
+(C)0.5
+(D) 1.0
+EC
+23/28
+=== PAGE 24 ===
+MAIN PAPER-EC
+2008
+Statement for Linked Answer Questions 84 and 85:
+The impulse response h(t) of a linear time-invariant continuous time system is given by
+h（t)= exp(-2t)u(t),where u(t) denotes the unit step function.
+Q.84
+The frequency response H(@) of this system in terms of angular frequency w,is given by H（@)=
+sin(@)
+j@
+1
+(C)
+(D)
+(A)
+(B)
+2+j@
+2+j@
+1+j2@
+Q.85
+The output of this system, to the sinusoidal input x（t)=2cos(2t) for all time t,is
+(B) 2-0.25 cos(2t-0.125π)
+(A)0
+(D) 2-05cos(2t-0.25π)
+(C)2-0.5cos(2t-0.125π)
+END OFTHEQUESTIONPAPER
+24/28
+EC

@@ -1,0 +1,1104 @@
+=== PAGE 1 ===
+Graduate Aptitude Test in Engineering 2017
+QuestionPaperName:
+Electronics and Communication Engineering 5th Feb 2017 session 2
+SubjectName:
+Electronics and Communication Engineering
+Duration:
+180
+Total Marks:
+100
+gtafre
+Organizing
+ Institute:
+Indian Institute of Technology Roorkee
+=== PAGE 2 ===
+Question Number : 1
+Correct : 1 Wrong : 0
+Therankof thematrix
+1
+0
+0
+0
+010
+1
+-1
+0
+0
+1
+00
+01
+0
+1
+0
+0
+0
+1
+is
+Question Number : 2
+Correct : 1 Wrong : -0.33
+Thegeneralsolutionofthedifferentialequation
+dy
++2
+-5y=0
+dx2
+dx
+in terms of arbitrary constantsK and Kis
+(A) Ke(-1+v6)x + K2e(-1-V6)x
+(B) Ke(-1+v8)x + K2e(-1-v8)x
+(C) Ke(-2+v6)x + K2e(-2-v6)x
+(D) Ke(-2+v8)x + K2e(-2-v8)x
+Question Number : 3
+Correct : 1 Wrong : 0
+The smaller angle（in degrees)between the planesx+y+z=1 and 2x-y+2z=0 is
+=== PAGE 3 ===
+Question Number : 4
+Correct : 1 Wrong :-0.33
+Theresiduesofafunction
+f(2)=(2z-4)(z+1)²
+are
+-1
+-1
+(A)
+(B)
+and
+and _1
+125
+125
+27
+125
+-1
+1
+1
+(C)
+and
+一
+(D)
+and
+27
+5
+125
+5
+Question Number : 5
+Correct : 1 Wrong : 0
+In the circuit shown,Vis a sinusoidal voltage source.The current Iis inphasewith voltageV.The
+amplitudeofvoltageacrossthecapacitor
+ratio
+1S
+amplitudeofvoltageacrosstheresistor
+5Ω
+5H
+5F
+Question Number : 6
+Correct : 1 Wrong : 0
+A connection ismadeconsistingofresistanceAin serieswith aparallelcombinationofresistances
+B and C.Threeresistorsofvalue10Ω,5Ω,2Qareprovided.Consider allpossiblepermutationsof
+the given resistors into the positions A,B,C,and identify the configurations with maximum
+possible overall resistance,and also the oneswith minimumpossible overall resistance.The ratio of
+maximumtominimumvaluesoftheresistances(up tosecond decimal place) is
+=== PAGE 4 ===
+Question Number : 7
+Correct : 1 Wrong : -0.33
+AnLTI systemwithunit sampleresponseh[n]=58[n]-78[n-1]+78[n-3]-58[n-4]
+isa
+(A) low-pass filter
+(B) high-pass filter
+(C) band-pass filter
+(D) band-stop filter
+Question Number : 8
+Correct : 1 Wrong : -0.33
+Theinput x(t) and the outputy(t) ofa continuous-time system arerelated as
+y(t)= Stx(u) du.
+The system is
+(A)linear and time-variant
+(B) linear and time-invariant
+(C)non-linear and time-variant
+(D)non-linear and time-invariant
+Question Number : 9
+Correct : 1 Wrong : -0.33
+Ann-channel enhancementmode MOSFETis biased atVgs>VrH and VDs>（Vgs-VrH),where
+Vgsis the gate-to-sourcevoltage,VDs is the drain-to-source voltage and Vrh is the threshold voltage.
+Consideringchannellengthmodulationeffecttobesignificant,theMOSFETbehavesasa
+(A)voltagesourcewithzero outputimpedance
+（B)voltagesourcewithnon-zerooutputimpedance
+(C)currentsourcewithfiniteoutputimpedance
+（D)currentsourcewithinfiniteoutputimpedance
+=== PAGE 5 ===
+QuestionNumber:10
+Correct : 1 Wrong : -0.33
+Annpnbipolarjunction transistor(BJT)is operatingin the activeregion.If thereversebiasacross
+thebase-collectorjunctionisincreased.then
+(A) the effective base width increases and common-emitter current gain increases
+(B) the effective base width increases and common-emitter current gain decreases
+(C)the effectivebasewidth decreases and common-emitter currentgain increases
+(D) the effective base width decreases and common-emitter current gain decreases
+QuestionNumber :11
+Correct : 1 Wrong : 0
+Consider ann-channel MOSFEThavingwidthW,lengthL.electronmobilityinthechannelμ,and
+oxide capacitance per unit area Cox.If gate-to-source voltage Vgs =O.7 V, drain-to-source voltage
+VDs = 0.1 V, (unCox) = 100 μA/V², threshold voltage VTH = 0.3 V and (W/L) = 50. then the
+transconductance gm (in mA/V) is
+Question Number : 12
+Correct : 1 Wrong : 0
+The output V。of the diode circuit shown in the figure is connected to an averagingDCvoltmeter.
+The reading on the DC voltmeter in Volts, neglecting the voltage drop across the diode, is
+10 sin wt
+1kQ
+f=50Hz
+=== PAGE 6 ===
+QuestionNumber :13
+Correct : 1 Wrong : -0.33
+In the figure,D1isarealsiliconpnjunctiondiodewithadropof 0.7Vunderforwardbias
+condition and D2 is a Zener diode with breakdown voltage of -6.8 V. The input Vin(t) is a periodic
+square wave of period T,whose one period is shown in the figure.
+Vin(t)
+10μF
++14V
+D1
+Vout(t)
+10Ω
+t(seconds)
+14V
+Assuming 10t<<T,whereis the time constant of the circuit,the maximum and minimum values
+oftheoutputwaveform arerespectively,
+(A) 7.5 V and -20.5 V
+(B) 6.1 V and -21.9 V
+(C) 7.5 Vand -21.2 V
+(D) 6.1Vand-22.6V
+=== PAGE 7 ===
+QuestionNumber :14
+Correct :1 Wrong : 0
+Consider thecircuit shown in the figure.Assume base-to-emittervoltageVBe=O.8Vand common-
+basecurrentgain (a) of the transistor is unity.
++18 V
+44 kQ
+4kQ
+16kQ
+2kΩ
+Thevalue of the collector-to-emittervoltageVce(in volt)is
+=== PAGE 8 ===
+QuestionNumber :15
+Correct : 1 Wrong : -0.33
+Forthecircuit shownin thefigure,P and Qare the inputs andYis the output.
+PMOS
+NMOS
+Thelogicimplemented by the circuitis
+(A) XNOR
+(B) XOR
+(C) NOR
+(D) OR
+=== PAGE 9 ===
+Question Number : 16
+Correct : 1 Wrong : -0.33
+Consider the circuit shown in the figure.
+MUX
+MUX
+F
+X
+TheBoolean expressionF implemented by the circuit is
+(A)XY Z +XY +YZ
+(B)xYZ+XZ+YZ
+(C)xYZ +xY +Yz
+Z +Zx + Zx(a)
+Question Number : 17
+Correct : 1 Wrong : -0.33
+In a DRAM,
+(A) periodic refreshing is not required
+(B) information is stored in a capacitor
+(C) information is stored in a latch
+(D) both read and write operations can be performed simultaneously
+=== PAGE 10 ===
+Question Number : 18
+Correct : 1 Wrong : 0
+For the system shown in the figure, Y(s)/X(s) =
+X(s)
+G(s)=2
+→Y (s)
+Question Number : 19
+Correct : 1 Wrong : 0
+Consider the state space realization
+[x(t)]
+01[x(t)]
+[x(0)]
+[x(0)]=10],
+[x2(t)]
+Lo
+-91[x2(t)]
+where u(t) denotes the unit step function. The value of lim
+x²(t)+x²(t)
+iS
+=== PAGE 11 ===
+Question Number : 20
+Correct : 1 Wrong : -0.33
+Which of the following statements is incorrect?
+(A) Lead compensator is used to reduce the settling time.
+(B) Lag compensator is used to reduce the steady state error.
+(C) Lead compensator may increase the order of a system.
+(D) Lag compensator always stabilizes an unstable system.
+Question Number : 21
+Correct : 1 Wrong : -0.33
+Which one of the following graphs shows the Shannon capacity (channel capacity) in bits of a
+memoryless binary symmetric channel with crossover probability p?
+(A)
+(B)
+capacity
+capacity
+(C)
+(D)
+capacity
+capacity
+p
+=== PAGE 12 ===
+Question Number : 22
+Correct : 1 Wrong : 0
+Consider the random process
+x(t)=U+Vt,
+whereUis azero-mean Gaussianrandomvariable andVis arandomvariableuniformly distributed
+between O and 2.Assume thatU andV arestatisticallyindependent.Themeanvalue of therandom
+processatt=2is
+Question Number : 23
+Correct : 1 Wrong : 0
+Asinusoidalmessagesignal isconverted to aPCM signal usingauniform quantizer.Therequired
+signal-to-quantizationnoise ratio(SQNR)at the output of the quantizer is40 dB.Theminimum
+numberofbitspersampleneededtoachievethedesiredSQNRis
+Question Number : 24
+Correct : 1 Wrong : -0.33
+Two conducting spheres S1 and S2ofradii d and b(b>a)respectively,areplacedfar apart and
+connectedbyalong.thinconductingwire.asshownin thefigure.
+S2
+S1
+Wire
+Radius a
+Radius b
+Forsome chargeplacedon thisstructure,thepotentialandsurface electricfield on Sl areVaand
+Ea,and thaton S2 areVand E,respectively.Then,which of the following is CORRECT?
+(A) Va=V and Ea<Eb
+(B)Va>Vband Ea>Eb
+(C)Va=Vand Ea>Eb
+(D)Va>Vand Ea=Eb
+=== PAGE 13 ===
+Question Number : 25
+Correct : 1 Wrong : 0
+Atwo-wiretransmissionlineterminatesin atelevisionset.TheVSWRmeasuredonthelineis5.8.
+Thepercentageofpowerthatisreflectedfrom thetelevisionsetis
+Question Number : 26
+Correct : 2 Wrong : -0.66
+Thevaluesoftheintegrals
+x-y
+dy
+dx
+(x + y)3
+and
+dx
+dy
+(x+y)3
+are
+A
+same and equal to 0.5
+same and equal to-0.5
+(C) 0.5 and - 0.5,respectively
+(D) - 0.5 and 0.5, respectively
+=== PAGE 14 ===
+Question Number : 27
+Correct : 2 Wrong : -0.66
+An integral I over a counterclockwise circle Cis given by
+z²-1
+ez dz.
+z2+1
+If Cisdefinedasz=3.then thevalueofIis
+(A)-πi sin(1)
+(B)-2πi sin(1)
+(C) -3πi sin(1)
+(D)-4πi sin(1)
+Question Number : 28
+Correct : 2 Wrong : -0.66
+If the vector function F = ax(3y - kz) + a(k2x -—2z) - a(k3y + z) is irrotational. then the
+valuesof the constantsk,kand k,respectively,are
+(A) 0.3,-2.5,0.5
+(B) 0.0, 3.0, 2.0
+(C) 0.3, 0.33. 0.5
+(D) 4.0, 3.0, 2.0
+Question Number : 29
+Correct : 2 Wrong : 0
+Passengerstryrepeatedlytogetaseatreservationin anytrainrunningbetweentwostationsuntil
+they aresuccessful.If thereis40%chance ofgettingreservation in any attemptbyapassenger,
+then the average number of attempts thatpassengersneed tomake toget a seatreserved is
+Question Number : 30
+Correct : 2 Wrong : 0
+The minimum value of the function f(x) =x(x² - 3) in the interval -100 ≤x ≤ 100 occurs at
+x=
+=== PAGE 15 ===
+Question Number : 31
+Correct : 2 Wrong : 0
+The switch in the circuit,shown in the figure,was openfor a long time and is closed att=0.
+i(t)
+10A
+2.5H
+The current i(t) (in ampere) at t =0.5 seconds is
+Question Number:32
+Correct : 2 Wrong : 0
+Consider the circuit shownin the figure.
+3io
+W
+10
+10 V
+10
+1Q
+1Q
+TheThevenin equivalentresistance(inQ) acrossP-Qis
+=== PAGE 16 ===
+Question Number : 33
+Correct : 2 Wrong : 0
+Consider an LTI system with magnitude response
+f
+Ifl≤20
+20
+[H(f)| =
+Ifl > 20
+andphaseresponse
+arg{H(f)}=-2f.
+If the input to the system is
+x(t) = 8 cos(20πt +=)
+）+16sin40πt+
++ 24cos(80πt+
+8
+then the average power of the output signal y(t) is
+Question Number : 34
+Correct : 2 Wrong : 0
+The transfer function of a causal LTI system is H（s)=1/s.If the input to the system is
+x(t) =[sin(t)/πt] u(t), where u(t) is a unit step function, the system output y(t) as t → ∞ is
+=== PAGE 17 ===
+Question Number: 35
+Correct : 2 Wrong : 0
+ConsidertheparallelcombinationoftwoLTIsystemsshowninthefigure.
+h(t)
+x(t)-
+>y(t)
+h2(t)
+The impulseresponses of thesystemsare
+h（t)=28（t+2)-38（t+1)
+h2(t)=8(t-2).
+If the input x(t) is a unit step signal. then the energy of y(t) is
+Question Number : 36
+Correct : 2 Wrong : 0
+A MOS capacitor is fabricated on p-type Si (Silicon) where the metal work function is 4.1 eV and
+electronaffinityof Si is4.0eV.Ec-E=0.9eV,where Ecand Eare theconductionband
+minimum and the Fermi energy levels of Si. respectively.Oxide E,=3.9,∈。= 8.85 x
+10-14 F/cm, oxide thickness tox = 0.1 μm and electronic charge q = 1.6 x 10-19 C. If the
+measured flatband voltage of this capacitor is-1 V,then the magnitude of thefixed charge at the
+oxide-semiconductorinterface,innC/cm²,is
+Question Number : 37
+Correct : 2 Wrong : 0
+For aparticularintensityofincidentlightona siliconpnjunction solar cell,thephotocurrent
+density () is 2.5 mA/cm² and the open-circuit voltage (Vo) is 0.451 V. Consider thermal voltage
+（V)tobe25mV.If theintensityof theincident lightisincreased by20 times,assuming that the
+temperatureremainsunchanged,V.c(involts)will be
+=== PAGE 18 ===
+QuestionNumber:38
+Correct : 2 Wrong :-0.66
+Two n-channel MOSFETs,T1 and T2,are identical in all respects except that the width of T2 is
+double thatof T1.Both thetransistors arebiasedin the saturationregion of operation,but thegate
+overdrivevoltage(Vgs-VrH)of T2 is double that of T1.where VGs andVrH are the gate-to-source
+voltage andthreshold voltage of the transistors,respectively.If the drain current and
+transconductance of T1 are Ipi and 9m1 respectively, the corresponding values of these two
+parametersfor T2 are
+(A) 8lpi and 29m1
+(B) 8lp1 and 4gm1
+(C) 4Ipi and 4gm1
+(D) 4Ipi and 2gm1
+Question Number : 39
+Correct : 2 Wrong : -0.66
+An abrupt pn junction (located at .x = 0) is uniformly doped on both p and n sides. The width of the
+depletion region is W and the electric field variation in the x-direction is E(x).Which of the
+following figures represents the electric field profile near the pn junction?
+(A)
+(B)
+E(x)
+E(x)
+n-side
+p-side
+n-side
+p-side
+(0.0)
+(0.0)
+X
+M
+(D)
+E(x)
+E(x)
+n-side
+p-side
+n-side
+p-side
+W
+W
+(0.0)
+(0,0)
+=== PAGE 19 ===
+Question Number : 40
+Correct : 2 Wrong : -0.66
+Assuming that transistorsMand Mareidentical andhavea thresholdvoltageof1 V,thestateof
+transistorsMiandM2arerespectively
+3V
+2.5 V-
+M2
+2V
+M
+(A) Saturation, Saturation
+(B) Linear. Linear
+(C) Linear, Saturation
+（D)Saturation,Linear
+QuestionNumber:41
+Correct : 2 Wrong : 0
+In the circuit shown,transistors Q and Q2 are biased at a collector current of 2.6 mA.Assuming
+that transistor currentgainsaresufficientlylarge toassumecollectorcurrentequalto emitter
+Vo/v.
+current and thermal voltage of 26 mV, the magnitude of voltage gain
+in the mid-band
+frequency range is
+(uptoseconddecimalplace).
+5V
+kQ
+B2
+-5V
+=== PAGE 20 ===
+QuestionNumber:42
+Correct :2 Wrong : 0
+In the voltage reference circuit shown in the figure, the op-amp is ideal and the transistors Q1.
+Q2....,Q2 areidenticalin all respectsand haveinfinitelylargevaluesof common-emittercurrent
+gain (β). The collector current (I) of the transistors is related to their base-emitter voltage (VBe) by
+the relation Ic=Is exp （VBe/V),where Is is the saturation current.Assume that the voltage Vp
+showninthefigureis 0.7Vand thethermalvoltageV=26mV.
+20k9
++15V
+20kQ
+oVout
+5k9
+-15V
+Q32
+TheoutputvoltageVout(involts)is
+=== PAGE 21 ===
+QuestionNumber:43
+Correct : 2 Wrong :0
+The state diagram of a finite state machine (FSM) designed to detect an overlapping sequence of
+threebits is shown in the figure.TheFSM has an input‘In’and an output‘Out'.The initial state of
+the FSMis So.
+In=0
+00
+Out=0
+In=1
+0=1mo
+In=1
+In=0
+01
+0=110
+Out=0
+S1
+In=0
+0=110
+10
+In=1
+0=110
+S2
+In=1
+In=0
+Out=1
+Out=0
+S3
+If theinputsequenceis10101101001101startingwiththeleft-mostbit.thenthenumberoftimes
+“Out’will be 1 is
+=== PAGE 22 ===
+Question Number : 44
+Correct : 2 Wrong : 0
+FigureI showsa4-bitripplecarry adderrealizedusingfull addersandFigureII showsthecircuitof
+a full-adder (FA). The propagation delay of the XOR, AND and OR gates in Figure II are 20 ns,
+15ns and 10ns.respectively.Assume all the inputs to the 4-bit adder are initially reset to 0.
+Y3
+X3
+Y2
+X2
+YX
+Yo
+Xo
+FA
+Z3
+FA
+Z2
+FA
+Z
+FA
+Figure I
+Figure II
+At t=0.the inputs to the 4-bit adder are changed toXX2XX=1100,YYYY=0100 andZ=1.
+The output of the ripple carry adder will be stable at t (in ns) =
+=== PAGE 23 ===
+Question Number : 45
+Correct : 2 Wrong : -0.66
+A programmable logic array (PLA) is shown in the figure.
+O
+RR
+R
+The Boolean functionF implemented is
+(A) PQR+PQR+PQR
+(B) (P+Q+R) (P+Q +R) (P+Q +R)
+(C) PQR+PQR+PQR
+(D) (P+Q+R)(P+Q+R)(P+Q+ R)
+=== PAGE 24 ===
+QuestionNumber:46
+Correct : 2 Wrong : 0
+A unityfeedbackcontrol systemischaracterizedby theopen-looptransferfunction
+2(s + 1)
+Thevalue ofkforwhich thesystem oscillates at 2rad/sis
+Question Number : 47
+Correct : 2 Wrong : -0.66
+Asecond-orderLTI system isdescribedbythefollowingstate equations,
+d
+x1(t)-x2(t)=0
+dt
+d
+dtx2(t)+2x(t)+3x2(t)=r(t)
+where xi(t) and x2(t) are the two state variables and r(t) denotes the input. The output c(t) = xi(t).
+The system is
+(A) undamped (oscillatory)
+(B) underdamped
+(C) critically damped
+(D) overdamped
+=== PAGE 25 ===
+Question Number : 48
+Correct : 2 Wrong : -0.66
+A unityfeedbackcontrolsystem ischaracterized bytheopen-looptransferfunction
+10K(s + 2)
+G(s) =
+s3+3s2+10
+The Nyquist path and the corresponding Nyquist plot of G(s) are shown in the figures below.
+j Im G
+j@
+?
+s-plane
+G(s)-plane
++joo
++j 5.43K
+Re
+R→∞
+j@
+=0Re G
+-K
+2K
++jo
+j5.43K
+-joo
+NyquistPathfor G(s)
+Nyquist Plot of G(s)
+If 0< K< 1, then the number of poles of the closed-loop transfer function that lie in the right-half
+of the s-plane is
+(A) 0
+(B) 1
+(C) 2
+(D)3
+Question Number : 49
+Correct : 2 Wrong : -0.66
+The signal x(t) = sin(14000πt), where t is in seconds, is sampled at a rate of 9000 samples per
+second. The sampled signal is the input to an ideal lowpass filter with frequency response H(f) as
+follows:
+If|≤12kHz
+H(f) =
+(0,
+If|> 12 kHz.
+What isthe number of sinusoids in the output and theirfrequencies inkHz?
+(A) Number = 1, frequency = 7
+(B)Number=3,frequencies=2,7,11
+(C)Number=2,frequencies=2,7
+(D)Number=2,frequencies=7,11
+=== PAGE 26 ===
+QuestionNumber:50
+Correct : 2 Wrong : 0
+The unmodulated carrier power in an AM transmitter is 5 kW. This cairier is modulated by a
+sinusoidal modulating signal. The maximum percentage of modulation is 50%. If it is reduced to
+40%, then themaximum unmodulated carrier power(inkW) that canbeusedwithout overloading
+the transmitteris
+Question Number : 51
+Correct : 2 Wrong : 0
+A modulating signal given by x(t)=5 sin(4πt103t-10πcos2π103t) V is fed toa phase
+modulator with phase deviation constant k, = 5 rad/V. If the carrier frequency is 20 kHz, the
+instantaneous frequency (in kHz) at t = 0.5 ms is
+QuestionNumber:52
+Correct : 2 Wrong : -0.66
+Considerabinarymemorylesschannel characterizedbythetransitionprobabilitydiagramshownin
+the figure.
+0.25
+00
+00
+0.25
+0.75
+10
+01
+0.75
+The channelis
+(A) lossless
+(B) noiseless
+(C) useless
+(D) deterministic
+=== PAGE 27 ===
+Question Number : 53
+Correct : 2 Wrong : 0
+An electron (q1) is moving in free space with velocity 10² m/s towards a stationary electron (q2) far
+away.Theclosestdistancethat thismovingelectrongets tothestationary electronbefore the
+repulsiveforcedivertsitspathis
+×10-8 m.
+[Given,mass of electron m = 9.11x10-31 kg. charge of electron e = -1.6x10-19 C, and permittivity
+80=(1/36π)×10-9F/m]
+Question Number : 54
+Correct : 2 Wrong : -0.66
+Standard air-filled rectangularwaveguidesof dimensions a=2.29 cm and b=1.02cm aredesigned
+forradar applications.It is desired that thesewaveguides operate only in the dominant TEiomode
+withtheoperatingfrequencyatleast25%abovethecutofffrequencyoftheTEiomodebutnot
+higher than 95% of the next higher cutoff frequency. The range°of the allowable operating
+frequencyfis
+(A)8.19 GHz≤f≤13.1GHz
+(B) 8.19.GHz≤f≤12.45 GHz
+(C) 6.55 GHz≤f≤13.1 GHz
+(D)1.64GHz≤f≤10.24GHz
+Question Number : 55
+Correct : 2 Wrong : 0
+Thepermittivity ofwater atopticalfrequenciesis1.75&o.It isfound that anisotropiclightsource at
+a distancedunderwater formsanilluminatedcircular area ofradius5m,as shownin thefigure.
+The critical angle is 0e.
+Air
+m
+Water
+Light
+Source
+Thevalueofd(in meter)is
+=== PAGE 28 ===
+Question Number : 56
+Correct : 1 Wrong : -0.33
+Theninth and the tenth of this month are Monday and Tuesday
+(A) figuratively
+(B) retrospectively
+(C) respectively
+(D) rightfully
+Question Number : 57
+Correct : 1 Wrong : -0.33
+Itis
+to read thisyear’s textbook
+the last year's.
+(A) easier. than
+(B)most easy.than
+（C)easier. from
+(D)
+easiest.from
+Question Number : 58
+Correct : 1 Wrong : -0.33
+Arulestatesthatin order todrinkbeer.onemustbeover18yearsold.In abar.there are 4people
+Pis 16yearsold.Qis 25years old,R is drinkingmilkshake and S is drinking a beer.Whatmust be
+checked toensurethattheruleisbeingfollowed?
+(A) OnlyP's drink
+(B) Only P’s drink and S's age
+(C) Only S's age
+(D) Only P's drink. Q's drink and S's age
+Question Number : 59
+Correct : 1 Wrong : -0.33
+FatimastartsfrompointP.goesNorthfor3km,and thenEastfor4kmtoreachpoint Q.Shethen
+turns tofacepoint P andgoes15kmin thatdirection.She thengoesNorthfor 6km.Howfar is she
+frompointP,and inwhich direction should shego toreachpointP?
+（A)8km,East
+(B) 12 km, North
+(C) 6 km, East
+(D) 10 km, North
+=== PAGE 29 ===
+Question Number : 60
+Correct : 1 Wrong : -0.33
+500students are takingoneormorecourses outof Chemistry,Physics,andMathematics.
+Registration recordsindicate course enrolment as follows:Chemistry(329),Physics(186)
+Mathematics(295).Chemistry andPhysics(83).Chemistry and Mathematics(217).andPhysics
+and Mathematics (63).How many students are taking all 3 subjects?
+(A)37
+(B)43
+(C) 47
+(D) 53
+Question Number : 61
+Correct : 2 Wrong : -0.66
+"If you are looking for a history of India. or for an account of the rise and fall of the British Raj. or
+forthereasonof thecleavingofthesubcontinentintotwomutuallyantagonisticpartsand the
+effectsthismutilationwill havein therespectivesections,andultimatelyonAsia,youwillnotfind
+it inthesepages:for thoughI havespent alifetime inthecountry.I lived toonear theseat of
+events,andwastoointimately associatedwiththe actors,togettheperspectiveneededforthe
+impartialrecordingofthesematters."
+Whichof thefollowingstatementsbestreflectstheauthor'sopinion?
+(A) An intimate association does not allow for the necessary perspective.
+（B)Mattersarerecordedwith animpartialperspective.
+(C)An intimate association offers an impaitial perspective.
+(D)Actorsaretypically associatedwith theimpartial recordingofmatters.
+Question Number : 62
+Correct : 2 Wrong : -0.66
+Each ofP,Q.R,S,W,X.Yand Zhasbeen marriedatmost once.XandYaremarried and have
+twochildrenPand Q.ZisthegrandfatherofthedaughterSofP.Further,ZandWaremarried and
+areparentsofR.Which oneof thefollowingmustnecessarilybeFALSE?
+(A)Xisthemother-in-lawofR
+(B)Pand Rarenotmarriedtoeachother
+(C) P is a son of X and Y
+(D)Q cannot be married to R
+Question Number : 63
+Correct : 2 Wrong : -0.66
+1200menand500womencanbuildabridgein2weeks.900menand250womenwilltake3
+weeks to build the same bridge.How many men will be needed to build the bridge in one week?
+(A) 3000
+(B) 3300
+(C) 3600
+(D) 3900
+=== PAGE 30 ===
+Question Number : 64
+Correct : 2 Wrong :-0.66
+Thenumber of 3-digitnumberssuch that thedigit1isnever to theimmediaterightof 2is
+(A) 781
+(B) 791
+(C) 881
+(D) 891
+Question Number : 65
+Correct : 2 Wrong : -0.66
+A contour line joins locations having the same height above the mean sea level.The following is a
+contourplotof ageographicalregion.Contourlinesareshown at 25mintervalsin thisplot.
+425
+550
+450
+550
+475
+2km
+Which of thefollowing is the steepestpath leavingfromP?
+(A) P to Q
+(B) Pto R
+(C) Pto S
+(D) Pto T
+=== PAGE 31 ===
+Q. No.
+Type
+Section
+Key
+Marks
+1
+NAT
+EC-2
+4 to 4
+1
+2
+MCQ
+EC-2
+A
+1
+3
+NAT
+EC-2
+54.0 to 55.0
+1
+4
+MCQ
+EC-2
+B
+1
+5
+NAT
+EC-2
+0.19 to 0.21
+1
+6
+NAT
+EC-2
+2.12 to 2.16
+1
+7
+MCQ
+EC-2
+C
+1
+8
+MCQ
+EC-2
+B
+1
+9
+MCQ
+EC-2
+C
+1
+10
+MCQ
+EC-2
+C
+1
+11
+NAT
+EC-2
+0.45 to 0.55
+1
+12
+NAT
+EC-2
+3.15 to 3.21
+1
+13
+MCQ
+EC-2
+A
+1
+14
+NAT
+EC-2
+5.5 to 6.5
+1
+15
+MCQ
+EC-2
+Mark to all
+1
+16
+MCQ
+EC-2
+B
+1
+17
+MCQ
+EC-2
+B
+1
+18
+NAT
+EC-2
+0.95 to 1.05
+1
+19
+NAT
+EC-2
+4.99 to 5.01
+1
+20
+MCQ
+EC-2
+D
+1
+21
+MCQ
+EC-2
+C
+1
+22
+NAT
+EC-2
+2.0 to 2.0
+1
+23
+NAT
+EC-2
+7 to 7
+1
+24
+MCQ
+EC-2
+C
+1
+25
+NAT
+EC-2
+48.0 to 51.0
+1
+26
+MCQ
+EC-2
+C
+2
+27
+MCQ
+EC-2
+D
+2
+28
+MCQ
+EC-2
+B
+2
+29
+NAT
+EC-2
+2.4 to 2.6
+2
+30
+NAT
+EC-2
+ -100.01 to -99.99
+2
+31
+NAT
+EC-2
+8.0 to 8.3
+2
+32
+NAT
+EC-2
+ -1.01 to -0.99
+2
+33
+NAT
+EC-2
+7.95 to 8.05
+2
+34
+NAT
+EC-2
+0.45 to 0.55
+2
+35
+NAT
+EC-2
+7.0 to 7.0
+2
+36
+NAT
+EC-2
+6.85 to 6.95
+2
+
+=== PAGE 32 ===
+37
+NAT
+EC-2
+0.51 to 0.62
+2
+38
+MCQ
+EC-2
+B
+2
+39
+MCQ
+EC-2
+A
+2
+40
+MCQ
+EC-2
+C
+2
+41
+NAT
+EC-2
+49.0 to 51.0
+2
+42
+NAT
+EC-2
+1.1 to 1.2
+2
+43
+NAT
+EC-2
+4 to 4
+2
+44
+NAT
+EC-2
+50.0 to 50.0
+2
+45
+MCQ
+EC-2
+C
+2
+46
+NAT
+EC-2
+0.74 to 0.76
+2
+47
+MCQ
+EC-2
+D
+2
+48
+MCQ
+EC-2
+C
+2
+49
+MCQ
+EC-2
+B
+2
+50
+NAT
+EC-2
+5.19 to 5.23
+2
+51
+NAT
+EC-2
+69.9 to 70.1
+2
+52
+MCQ
+EC-2
+C
+2
+53
+NAT
+EC-2
+4.55 to 5.55
+2
+54
+MCQ
+EC-2
+B
+2
+55
+NAT
+EC-2
+4.2 to 4.4
+2
+56
+MCQ
+GA
+C
+1
+57
+MCQ
+GA
+A
+1
+58
+MCQ
+GA
+B
+1
+59
+MCQ
+GA
+A
+1
+60
+MCQ
+GA
+D
+1
+61
+MCQ
+GA
+A
+2
+62
+MCQ
+GA
+D
+2
+63
+MCQ
+GA
+C
+2
+64
+MCQ
+GA
+C
+2
+65
+MCQ
+GA
+B
+2

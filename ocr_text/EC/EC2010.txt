@@ -1,0 +1,918 @@
+=== PAGE 1 ===
+2010
+EC : ELECTRONICS AND COMMUNICATION ENGINEERING
+Duration:ThrceHours
+Maximum Marks:100
+Read the following instructions carefully.
+1. This question paper contains 24 pages including blank pages for rough work. Please check all pages
+and report discrepancy, if any.
+2.
+Write your regisiration number, your name and name of the examination centre at the specified
+locations on the right half of the Oplical Response Shcct (ORS).
+3.
+Using HB pencil, darken the appropriate bubble under each digit of your registration number and the
+letters corresponding to your paper code.
+ 4.  All questions in this paper are of objeclive typc.
+5.
+Questions must be answered on the ORS by darkening the appropriate bubble (marked A, B. C. D)
+using HB pencil againsl the question number on the left hand side of the ORS. For each question
+darken the bubble of the correct answer. ln casc you wish to change an answer, erase the old
+answer completely. More than one answer bubbled againsl a queston will be trealed as an incorrect
+response.
+6.There arc a total of 65 queslions carrying 1(0 marks.
+7.
+a    5 - s  a -t   s - I s
+8.
+Questions Q.48 - Q.51 (2 pairs) are comnoa data questions and question pairs (Q.52, Q.53) and
+(Q.54, Q.55) are linked answer questions. The answer lo the second question of the linkcd answer
+evaluated.
+Questions Q.56 - Q.65 belong to general aptitude (GA). Questions Q.56 - Q.60 will carry I-mark
+page starting from page 15.
+I0). Un-attempted questions will carry zero marks.
+11. Wrong answers will carry NEGAT1vE marks. For Q.1 - Q.25 and Q.56 - Q.60, % mark will be
+deducted for each wTong answer. For Q.26 - Q.51 and Q.6l - Q.65. % mark will be deducted for each
+wrong answer. The question pairs (Q.52, Q.53),. and (Q.54. Q.55) are questicns with linked answers.
+There will be negative marks only for wrong answer to the first question of the linked answer qpeslion
+pair i.e. for Q.52 and Q.54. % mark will be deducted for each wrong answer. There is no negalive
+markingforQ-53andQ.55.
+12. Calculator (without data connectivity) is allowed in thc examination hall.
+I3. Charts, graph shecls or tables are NOT ailowed in the examination hall.
+14. Rough work can be done on the question paper itself. Additionally, blank pagcs are prorided at the
+end of the question paper for rough work.
+1/24
+=== PAGE 2 ===
+21)1
+Ec:
+Q.1 -- Q.25 carry one mark each.
+Q.1
+The eigenvalues of a skew-symmetric matrix are
+(A) always zero
+(B) always pure imaginary
+(C) either zero or pure imaginary
+(D) always real
+Q.2
+The trigonometric Fourier series for the waveform f(ry shown below contains
+-T
+3T
+T
+3T
+T
+2
+4
+2A
+(A) only cosine lerms and zero value for the dc component
+(B) only cosine terms and a positive value for the dc component
+(C) only cosine terms and a negative value for lhe de component
+(D) only sine lerms and a negative value for the dc component
+d'n(x)
+n(x)
+A function n(x) satisfies the differential cqualion
+0 where L is a constant. The
+Q.3
+dx'
+boundary conditions are: n(O)=K and n(oo) = 0. The solution to this equation is
+(A) n(x)= Kexp(x/ L)
+(B) n(x)=Kexp(-x/√L)
+(C) n(x)=K²exp(-x/ L)
+(D）n（x}=Kexp(-x/L)
+Q.4
+For the Iwo-port network shown below, the shorl-circuit admittance parameter matrix is
+0.50
+W
+2
+0.50>
+0.50
+2
+0.5
+(B)
+A
+-0.5
+1
+0.5
+4
+2
+(C')
+(D)
+0.5
+Q.5
+For a parallel RLC circuit, which one of thc foflowing statements is NOT correct?
+(A) The bandwidth of the circuit decreases if R is incrcased
+(B) The bandwidth of the circuit reimains sane if L is increased
+(C') At resonance, input impedance is a rcal quantity
+(D) At resonance, the magnitude of input impedance atlains its minimum value
+EC:
+2/24
+=== PAGE 3 ===
+241
+EC
+Q.6
+At room temperaturc. a possible valuc for the mobiliny of electrons in the inversion layer of a
+silicon n-channelMOSFETis
+(A) 450 cm²/V/-s
+(B) 1350 cm7/V-s
+(C) 1800 cm²/V-s
+(D) 3600 cm²/V-s
+Q.7
+Thin gale oxide in a CMOS process is preferably grown using
+(A)wetoxidation
+(B) dry oxidation
+(C) epitaxial deposition
+(D) ion inplantation
+Q.8
+In the silicon BJT circnit shown below, asstumc 1hat the emilter area of transistor Ql is half that of
+transistor Q2.
+R=9.3kQ
+10
+Q2
+(β=700)
+(β=715)
+-10V
+The value of current Lo is approximalely
+(A)0.5 mA
+(B)2mA
+(C) 9.3 mA
+(D) 15 mA
+Q.9
+The amplifier circuit shown below uses a silicon transistor. The capacitors Ce and Ce can be
+assumed to be short at signal frequency and the effect of output resistance I, can be ignored. If C:
+is disconnected from the circuit, which onc of the following statements is TRUE?
+Vco=9v
+Ac=2.7kQ
+Rg=800kΩ
+β=100
+IA
+1
+Ro
+Rg=0.3kΩ
+(A) The inpul resistance R, increases and the magnitude of voltage gain A、 decreases
+(B) The inpul resistance R, decreases and the magnitude of voltage gain A, increases
+(C) Both input resistance R, and the magnitudc of voltage gain A, decrease
+(D) Both input resistance R, and the magnitude of voltage gain A, increase
+3/24
+=== PAGE 4 ===
+2010
+EC
+Q.10
+Assuming the OP-AMP to be ideal. the vollage gain of the amplifier shown below is
+R1
+R,
+R,R,
+R+R,
+(A)-尽
+(B)-
+C
+(D)
+R,
+R,
+R
+R,
+Q.1l Match the logic gatcs in Column A with their equivalents in Column B.
+Column A
+Column B
+P
+R.
+3.
+S.
+(A) P-2,Q-4. R-1, S-3
+(B） P-4,Q-2,R-1,S-3
+(C)P-2.Q-4,R-3.S-1
+(D) P-4.Q-2, R-3, S-1
+Q.12  For the output F to be I in thc logic circuit shown, the input combination should be
+(A)A= 1.B= 1.C=0
+(B)A=1,B=0.C=0
+(C)A =0.B= 1.C=0
+(D)A=0.B=0.C=1
+EC
+4/24
+=== PAGE 5 ===
+201,
+EC.
+Q.I13 Iu the circuit shown. the device connccted to Y5 can have address in the range
+Aa
+A
+A9
+B
+A10
+C
+Y5
+To device
+chlp select
+74LS138
+3-to-日 deccder
+A11
+GZA
+A12-d
+A13
+G2B
+A14
+A15-
+IO/M
+G1
+VoC GND
+(A)20X0)-20FF
+(B)2D00-2DFF
+(C) 2E00-2EFF
+(D) FD00-FDFF
+Q.14
+Considcr the s-transforim X(z) = 5z² + 4z-' +3; 0 <|<| < ∞. The inverse z-lransform x[n] is
+(A)58[n+2]+3[n]+48|n-1]
+(B)58[n-2]+3[n]+48[n+1]
+(C)5u[n+2]+3u[n]+4u[n-1)
+(D)5u[n-2]+3u[n] +4u[n+↓]
+Q.15
+Two discrete time systems with impulse responses h:[n] = S[n - 1] and h[n] = 8[n - 2] are connected
+in cascade. The overall impulse response of thc cascaded system is
+(A)Sn-1]+8[n-2](B)8[n-4]
+(C) 8(n-3]
+(D) 8[n-1|6[n -2]
+Q.16  For an N-point FFT algorithm with N = 2". which one of the following statements is TRUE?
+(A) lt is not possible to construct a signal flow graph with both input and ouiput in normal order
+(B) Thc nunber of butterflies in the m" stage is N/m
+(C) ln-place coinputation requires storage of only 2N node data
+(D) ('omputation of a butterfly requires only one complex multiplication
+Q.17
+The IransferfunclianY(s)yR(s)of tbesystem shownis
+R(s)
+Y(~)
+$+1
+$÷1
+1
+2
+2
+(A)0
+(B)
+(C)
+(D)
+s+1
+1+ 5
+$+3
+FX'
+5.24
+=== PAGE 6 ===
+2010
+Y(s)
+Q.18A system with the transfer function
+- has an output y(t) = cos| 2t -
+for the input
+X(s)
++
+3
+signal x(t)=p cos
+元
+Then, the syslem parameter * p' is
+2
+√3
+(A) V3
+(B)
+(C) ∣
+√3
+(D)
+2
+Q.19 For the asymptotic Bode magnilude plot shown below, the system transfer function can be
+EP
+Magnitude(
+100:0
+10
+10
+1000
+10s +1
+100s +1
+100s
+0.1s +1
+(A)
+(B)
+(C)
+(D)
+0.1s +1
+0.1s +1
+t0s +1
+10s+k
+Q.20 Suppose that the modulating signal is mr(r)= Zcos(2πf) and the carrier signal is
+xc() = A.cos(Zz ft). Which one of the following is a conventional AM signal without
+over-modulation?
+(A) x(t)=Am(t)cos(2πft)
+(B) x(t)=A[1+m(t)]cos(2πf1)
+Ac
+(C) x() = A cos(2πft)+
+m(t)cos(2πf)
+4
+(D) x(t) =Acos(2πf)cos(2πft)+A sin(2πft)sin(2πf1).
+Q.21
+Consider an angle modulated signal x(t) = 6cos[2x×10°r + 2sin(8000zr) + 4cos(8000nt)] V.
+The average power of x(t) is
+(A) 10 W
+(B) 18 W
+(C) 20 W
+(D) 28 W
+Q.22
+If the scattering matrix[S]of a two port network is
+0.20°
+00676'0
+[s]=
+0.9290° 0.1290°
+thenthe nelworkis
+(A) lossless and reciprocal
+(B)losslessbutnotreciprocal
+(C) not lossless but reciproca)
+(D) neither lossless nor reciprocal
+Q.23
+A transmission line has a characteristic impedance of 50 Q and a resistance.of 0.1 Q/m. If the
+line is distortionless, the attenuation constant (in Np/m) is
+(A) 500
+(B)5
+((')0.014
+(D) 0.002
+EC'
+(/24
+=== PAGE 7 ===
+EC:
+Q.24
+(onsider the pulse shapc s(t) as shown. The inpulse response h(t)of the filter matchcd to this
+pulse is
+(A)
+(B)
+↑h(t)
+h(t)
+(C)
+(G)
+h(t)
+↑ht)
+2T
+Q.25  Thc electric field component of a time barmonic plane EM wave tiaveling in a nonmagnetic
+lossless dielectric medium has an amplitude of I V/m. If the relative permittivity of the medium is
+4. the magnitude of the time-average power densily vector (in W/m?) is
+1
+1
+1
+1
+(A)
+(B)
+(C)
+(D)
+30π
+209
+120π
+240π
+Q.26 - Q.55 carry two marks each.
+1
+Q.26 lf e = x',then y has a
+(A)maximumatX=e
+(B)minimumatx=e
+(C) maximum at x =e-l
+(D) minimum at x=e-l
+Q.27
+A fair coin is tossed independently four times. The probability of the event "the number of tines
+heads show up is more than the number of times taits show up' is
+1
+1
+1
+5
+(A)
+(B)
+(（')
+(D)
+16
+8
+4
+16
+EC
+=== PAGE 8 ===
+2010
+EC
+Q.28  If A'= xy a, + x² a, . then $A -d7 over the path shown in the figure is
+y
+0
+/3
+2/√3
+2
+(A) 0
+(B)
+(C) 1
+(D) 2√3
+1-22
+Q.29 The residucs of a complex function X(z) =
+at its poles are
+z(-1）(-2)
+and]
+(B)
+and --1
+2
+2
+3
+1
+3
+(C')
+pur[
+(D)
+-]and
+2
+2
+2
+2
+dy(x)
+Q.30
+Consider a differential equation
+ y(.x) =x with the initial condilion y(0)=0. Using
+x?
+Euler's first order method with a step size of 0.1 . the value of y(0.3) is
+(A)0.01
+(B) 0.031
+(C) 0.0631
+(D) 0.1
+3s+1
+Q.31
+Given f(t)=-l
+lim f(t)=I,then the value of K is
+s²+4s²+(K-3）s
+(A}1
+(B)2
+(C) 3
+(D) 4
+Q.32
+In the circuit shown, the switch S is open for a long tine and is closed at ! = 0. The current i(t)
+for!20is
+10.Ω
+S
+At=0
+1.5 A
+15 mH
+100
+(A) i(r) - 0.5 - 0.125e-100 A
+(B) i(t) = 1.5-0.125e-10o A
+(C) i(r) = 0.5 - 0.5-100 A
+(D) itt) = 0.375e-vc A
+EC
+8/24
+=== PAGE 9 ===
+2010
+EC
+Q.33The current I in the circuit shown is
+20 ml]
+YYY
+200v
+50μF
+=10²rad/s
+(A) -j1 A
+(B) j1 A
+(C) 0A
+(D) 20 A
+Q.34 In the circuit shown, the power supplied by the voltage source is
+1Ω
+1Q
+10 V
+A
+10
+(A) 0W
+(B) 5W
+(C)10W
+(D) 100 W
+Q.35
+[n a uniformly doped BIT, assume that N.. Nn and Ne are 1hc cmittcr, base and collector dopings in
+alutns/cm', rcspcctively. If the emiter injection efficiency of the BJT is close to unity, which one of
+the following conditions is TRUE?
+(A) Ne =Ng= Nc
+(B) N>>N and Ng>Nc
+(C) N = N and N < Nc
+(D)N<N<Nc
+Q.36
+Conpared to a p-n junction with NA = Np = 10/rem', which one of the following statements is
+'TRUE for a p-n junction with N = N, = Io/cn* ?
+(A) Reverse breakdown voltage is lower and depletion capacitance is lower
+(B) Reverse breakdown voltage is higher and deplelion capacitance is lower
+(C) Revcrsc breakdown voltage is lower and depletion capacitance is higher
+(D) Reverse breakdown voltage is higher and dcplction capacitance is higher
+Q.37
+Assuiming that all flip-flops are in reset condition initiully. the count sequence observed at Qx in the
+circuitshownis
+ntno
+D
+D
+D
+(A)(010111...
+(B)0001011..
+(C)0l0Jl!...
+(D) 0110101...
+EC
+924
+=== PAGE 10 ===
+2010
+EC
+Q.38
+The transfer characteristic for the precision rectificr circuit shown below is (assume ideal OP-AMP
+andpractical diodes)
++20V
+A
+D
+VO
+R
+D
+↑vo
+10
+(A)
+(B)
+-10
+-5
+0
+-10
+0l
+-5
+Vo
+(C)
+(D)
+10
++5
+0
++5
+Q.39The Boolean function realized by the logic circuit shown is
+1o
+4x1
+F(A,B,C,D)
+MUX
+S
+So
+A
+B
+(A)F = ∑m(0. 1,3,5.9. 10. 14)
+(B) F = ∑m(2. 3. 5. 7. 8. 12. 13)
+(C) F = Zm(1. 2. 4. 5. 11. 14. 15)
+(D) F = Lm(2. 3. 5. 7, 8. 9. 12)
+E
+1/24
+=== PAGE 11 ===
+2010
+EC
+Q.40
+ For the 8085 assembly language program given below, the content of the accumulator after the
+execution of theprogram is
+000E
+MVI A.45H
+3002
+MOV B,A
+3003
+STC
+3004
+CMC
+3005
+RAR
+3006
+XRA
+H00 (V)
+(B)45H
+(C) 67H
+(D) E7H
+Q.41 A continuous time LTI sysiem is described by
+d'y(t) . 
+dy(t)
+dx(1)
++3y（t）=2
++4x()
++4
+P
+p
+Assuming zero initial conditicns, the response y(t) of the above system for the input
+x(t) = e-u(t) is given by
+(A)(e-e”)u(r)
+(B)(e²-e-")u(t)
+(C)(e+e)u(t)
+(D) (e' +e²)n(t)
+Q.42 The transfer function of a discrete lime LTI systerm is given by
+3
+H(z)=
+4
+8
+Consider the following statemenls:
+S1: The system is stable and causal for ROC:]
+S2: The system is stable but not causal for ROC: z]
+4
+S3: The system is neither stable nor causal for ROC:
+4
+Which one of the following statements is valid?
+(A)Both Sl and S2are true
+(B)Both S2 and S3 are true
+(C) Both Sl and S3 are Irue
+(D) S1, S2 and S3 are all true
+sin(500πt)、sin(700πt)
+Q.43 The Nyquist sampling rale for the signal s(t) =
+is given by
+T
+(A) 400 Hz
+(B) 600 Hz
+(C) 1200 Hz
+(D)1400 Hz
+Q.44
+A unity negative feedback closcd loop system has a plant with the transfer function
+1
+G(s) =:
+and a controller G,(s) in the feedforward path. For a unit step input, the
+s²+2s+ 2
+transfer function of the controller thal gives minimum steady state error is
+I+s
+$+2
+(A) G,(s) =
+(B) G,(s) =
+s+2
+s+1
+2
+(I)) G,(s) =1+≤+3s
+(s+2)H(s+3)
+$
+EC
+11/24
+=== PAGE 12 ===
+2010
+EC
+Q.45
+X(t)is a stationary process with the power speciral density Sx(f) >0 for all f. The process is
+passed through a system shown beluw.
+X(t)
+Y(t)
+Delay =0.5 ms
+Let S,(f)be the power spectral density of Y(t). Which one of the following statements is
+correcr?
+(A) S(f)>0 for all f
+(B) S(f)=0 for|f> 1 kHz
+(C) Sy(f)=0 for f =nfo, f。=2 kHz. n any integcr
+(D) S,(f)=0 for f =(2n + 1)f。. J=I kHz. n uny integcr
+Q.46  A plane wave having the electic field component E, = 24 cos[3 x I10°: - βv)a. V/m and uraveling
+in free space is incident normally on a lossless medium with μ = f, and & = 9e。 which occupies
+the region y ≥ 0. The reflected magnctic field component is given by
+1
+1
+(A)
+cos(3×10 +y)a, A/m
+(B)
+cos(3×10*1+y)a, Am
+10π
+20π
+1
+cos(3x10°1 + y)a, A/m
+(C)
+(D)
+cos(3x10 + y)a, A/m
+20π
+10π
+Q.47
+In the circuit shown, all the Iransmission line sections are losslcss. The Voltage Standing Wave
+Ratio (VSWR)on the 60S2 line is
+Short
+Zo=30 Q
+38
+Zo=60 Ω
+Zo=30v2 Q
+Z=30 Ω
+24
+(A) 1.00
+(B) 1.64
+((') 2.50)
+(D) 3.00
+EC
+12/24
+=== PAGE 13 ===
+2010
+EC:
+Common Data Questions
+Common Data for Questions 48 and 49:
+Consider the common emitter amplifier shown below with the following circuit parameters:
+β = 100. gm= 0.3861 A/V, r,= 50, rx = 259 Ω, Rs = I kQ , Rg = 93 kΩ2, Rc = 250 Ω2, R,. = 1 kQ, C = cc and
+C = 4.7 μF.
++10V
+R
+C
+VR
+Q.48 The resislance seen by the source V, is
+(A)258 Ω
+(B) 1258 Q
+(C) 93 kΩ2
+(D)B
+Q.49
+The lower cut-off frequency due to C, is
+(A) 33.9 Hz
+(B) 27.1 Hz
+(C) 13.6 Hz
+(D) 16.9 Hz
+Common Data for Questions 50 and 51:
+The signal flow graph of a system is shown below.
+2
+1/s
+0.5
+U(S)1
+Y(s)
+Q.50The state variable representation of the system can be
+(A)
+(B)
+y=[0 0.5]x
+y=[0 0.5]x
+1
+X
+(C)
+(D)
+0
+y =[0.5 0.5]x
+y = [0.5 0.5]x
+Q.51The transfer function of the system is
+s+1
+s-L
+s+1
+s-1
+(A)
+(B)
++1
+(C)
+s²+s+1
+(D)
+s²+1
+s²+s+1
+Er:
+13/24
+=== PAGE 14 ===
+2010
+EC
+Linked Answer Quesiions
+Statement for Linked Answer Questions 52 and 53:
+The silicon sample with unit cross-sectional area shown below is in thermal equilibrium. The following
+informalion is given: T = 300 K. electronic charge = I.6 × 10-" C, therrnal voltage = 26 mV and electron
+mobility = 1350 cm²/V-s .
+V
+N= 10"/cm
+x=0
+x=1μm
+Q.52 The magnitude of the elecric field at x = 0.5 μm is
+(A}IkV/cm
+(B)5kV/cm
+(C) 10 kV/cm
+(D) 26 kV/cm
+Q.53
+The magnitude of the electron drift current density at x = 0.5 μm is
+(A) 2.16 x 10* A/cm²(B) 1.08 × 10* A/cm²(C) 4.32 × 10² A/cm²(D) 6.48 × 10² A/cm²
+Statement for Linked Answer Questions 54 and 55:
+Consider a bascband binary PAM receiver shown below. The additive channel noise n(t) is white with
+power spectral density Sx(f) = N。/2 = 10- w/Hz. The low-pass filter is ideal with unily gain and
+culoff frequency I MHz. Let Y, represent the random variable yf, ).
+Y =N
+if transmitted bit b, = 0
+Y = + N,if transmitted bit b, =↓
+where N, represents the noise sanple value. The noise sample has a probability density function.
+and threshold z is set lo a/2 = 10"V.
+[1 if y(,)2z
+LPF
+S/H
+0
+）if y()<z
+Sampling
+Threshold
+time
+?
+Receiver
+Q.54The value of the parameter α (in V') is
+(A) 10)4
+(B) 10?
+(C) 1.414 x 10-l0
+(D) 2 ×10 20
+Q.55
+T'he probability of bit error is
+(A) 0.5 xe-15
+(B) 0.5×
+(C)0.5×e
+(D) 0.5 × c10
+EC
+14/24
+=== PAGE 15 ===
+2UFLO
+F
+General Aptitude (GA) Questions
+Q.56 - Q.60 carry 0ne mark each.
+Q.56
+Which of the following options is the rloxest in meaming to the word belou:
+Circuitous
+(A) cyclic
+(B) indirect
+(C) confusing
+(D) crooked
+Q.57
+The question belorw consists of a pair of related words followed by four pairs of words. Select ihe
+pair thar best expresses the relation in rhe originat pair.
+Unemployed : Worker
+(A) fallow : land
+(B) wnaware : sleeper
+(C) wit : jester
+(D) renovated : house
+Q.58
+Choose the most appropriate word from rhe options given below to cormplete the folowing
+sentence:
+If we manage to
+our natural resources,we would lcave abetterplanet for
+our children.
+(A}uphold
+(B) restrain
+(C) cberish
+(D) conserve
+Q.59
+Choose the muox? uppropriate word from the options given below to conplete the foliowing
+sentence:
+His rather casual remarks on politlcs
+his lack of seriousness about the subject.
+(A) masked
+(B) belicd
+(C) betrayed
+(D) suppressed
+Q.60
+25 persons are in a room. 15 of them play hockey. 17 of them play football and 10 of thcm play
+both hockey and football. Then the number of persons playing neither hockey nor football is:
+(A)2
+(B) 17
+(C)13
+(D) 3
+Q.61 - Q.65 carry two marks each.
+Q.61Modern warfare has changed from large scale clashes of armies to suppression of civilian
+populations, Chemical agents that do tlicir work silently appear to be suited to such warfare;
+and regretfully, there exist people in military establishments who think that chemical agents
+are useful tools for their cause.
+Which of the fotfowingstatenients best sumx up themearing of the above passage:
+(A)Modern wurfare has resulted in civil strife.
+(B) Chemical agents are useful in modern warfare.
+(C) Usc of chcimical agents in warfare would be undcsirable.
+(D) People in military establishments like to use chcinical agents in war.
+E:
+15/24
+=== PAGE 16 ===
+0102
+EC
+Q.62
+If137+276=435howmuch is731+672?
+(A)534
+(B)1403
+(（）1623
+(D)1513
+Q.635 skilled workers can build a wall in 20 days: 8 semi-skilled workers can build a wall in 25 days:
+10 unskillcd workers can build a wali in 30 days. [f a team has 2 skilled. 6 semi-skilled and
+5 unskilled workers, how long will it take to build the wall?
+(A)20days
+(B) 18 days
+(C) 16 days
+(D)15 days
+Q.64
+Given digits 2. 2. 3, 3, 3, 4, 4, 4, 4 how many distinct 4 digit numbers greater than 3000 can be
+(A) 50
+(B)51
+(C) 52
+(D) 54
+Q-65
+Hari (H). Gita (G). [rfan (I) and Saira (S) are siblings (i.e. brothers and sisters). All were bom on
+I* January. The age difference belween any two successive siblings (that is born one affer another)
+is less than 3 years. Given the following facts:
+i.lari's age + Gita's age > Irfan's age + Saira's age.
+ii.
+The age difference belween Gita and Saira is l year. However, Gita is not the
+oldest and Saira is not the youngest.
+iii.
+There are no twins.
+In what order were thcy bon (oldest first)?
+(A) HSIG
+(B) SGHI
+(C) IGSH
+(D) IHSG
+END OF THE QUESTION PAPER
+Ec
+16/24
+=== PAGE 17 ===
+2010
+FC
+Space for Rough Work
+EC
+17/24
+=== PAGE 18 ===
+1c
+Space for Rough Work
+EC
+=== PAGE 19 ===
+201
+区
+Space for Rough Work
+以
+1/74
+=== PAGE 20 ===
+2111
+Space for Rough Work
+21/24
+=== PAGE 21 ===
+2040
+EC
+Space for Rough Work
+EC
+21,24
+=== PAGE 22 ===
+20)
+区
+Space for Rough Work
+=== PAGE 23 ===
+EC
+2010
+Space for Rough Work
+EC
+23/24
+=== PAGE 24 ===
+2010
+EC
+Space for Rough Work
+SFAL
+EC

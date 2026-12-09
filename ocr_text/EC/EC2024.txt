@@ -1,0 +1,1353 @@
+=== PAGE 1 ===
+GATE
+2024
+Electronics and Communication Engineering (EC)
+MiScBengaluru
+General Aptitude (GA)
+Q.1 -Q.5 Carry ONE markEach
+Q.1
+If ‘→′ denotes increasing order of intensity, then the meaning of the words
+[charm → enamor →> bewitch] is analogous to [bored →>
+→ weary].
+Which one of the given options is appropriate to fill the blank?
+(A)
+jaded
+(B)
+baffled
+(C)
+dead
+(D)
+worsted
+Page1of46
+Organizing Institute: lISc, Bengaluru
+=== PAGE 2 ===
+GATE
+2024
+Electronics and Communication Engineering (EC)
+HIScBengaluru
+Q.2
+P, Q, R, S, and T have launched a new startup. Two of them are siblings. The office
+of the startup has just three rooms. All of them agree that the siblings should not
+sharethesameroom.
+If S and Q are single children, and the room allocations shown below are acceptable
+to all,
+PR
+TS
+PQ
+RT
+S
+then, which one of the given options is the siblings?
+(A)
+P and T
+(B)
+P and S
+(C)
+T and Q
+(D)
+T and R
+Page 2 of 46
+OrganizingInstitute:lISc,Bengaluru
+=== PAGE 3 ===
+GATE
+2024
+Electronics and Communication Engineering (EC)
+IIScBengaluru
+Q.3
+Five years ago, the ratio of Aman's age to his father's age was 1:4, and five years
+from now, the ratio will be 2:5. What was his father's age when Aman was born?
+(A)
+28 years
+(B)
+30 years
+(C)
+35 years
+(D)
+32 years
+Q.4
+For a real number x > 1,
+1
+1
+1
+log2 x
+log3 x
+l0g4 x
+The value of x is
+(A)
+(B)
+12
+(C)
+24
+(D)
+36
+Page3 of 46
+OrganizingInstitute:lISc,Bengaluru
+=== PAGE 4 ===
+GATE
+2024
+Electronics and Communication Engineering (EC)
+lIScBengaluru
+Q.5
+The greatest prime factor of (3199 - 3196) is
+(A)
+13
+(B)
+17
+(C)
+3
+(D)
+11
+Page 4 of 46
+Organizing Institute: lISc, Bengaluru
+=== PAGE 5 ===
+GATE
+2024
+Electronics and Communication Engineering (EC)
+HIScBengaluru
+Q.6 -Q.10 Carry TWO marksEach
+Q.6
+Sequence the following sentences (P, Q, R, S) in a coherent passage:
+P:  Shifu's student exclaimed, "Why do you run since the bull is an illusion?""
+Q:  Shifu said, “Surely my running away from the bull is also an illusion."
+R: Shifu once proclaimed that all life is illusion.
+S:  One day, when a bull gave him chase, Shifu began running for his life.
+(A)
+SPRQ
+(B)
+SRPQ
+(C)
+RSPQ
+(D)
+RPQS
+Page 5 of 46
+Organizing Institute: lISc, Bengaluru
+=== PAGE 6 ===
+GATE
+2024
+Electronics and Communication Engineering (EC)
+lIScBengaluru
+Q.7
+Four identical cylindrical chalk-sticks, each of radius r = 0.5 cm and length
+l = 10 cm, are bound tightly together using a duct tape as shown in the following
+figure.
+The width of the duct tape is equal to the length of the chalk-stick. The area (in cm?)
+of the duct tape required to wrap the bundle of chalk-sticks once, is
+(A)
+20 (4 +π)
+(B)
+20 (8 + π)
+(C)
+10 (8 +π)
+(D)
+10 (4 +π)
+Page6of46
+Organizing Institute: lISc, Bengaluru
+=== PAGE 7 ===
+                               Electronics and Communication Engineering (EC) 
+Page 7 of 46 
+Organizing Institute: IISc, Bengaluru 
+Q.8 
+The bar chart shows the data for the percentage of population falling into different 
+categories based on Body Mass Index (BMI) in 2003 and 2023.  
+ 
+Based on the data provided, which one of the following options is INCORRECT?  
+ 
+ 
+(A) 
+The ratio of the percentage of population falling into overweight category to the 
+percentage of population falling into normal category has increased in 20 years. 
+(B) 
+The ratio of the percentage of population falling into underweight category to the 
+percentage of population falling into normal category has decreased in 20 years. 
+(C) 
+The ratio of the percentage of population falling into obese category to the 
+percentage of population falling into normal category has decreased in 20 years. 
+(D) 
+The percentage of population falling into normal category has decreased in 20 years. 
+ 
+ 
+ 
+ 
+ 
+ 
+0%
+5% 10% 15% 20% 25% 30% 35% 40% 45% 50% 55%
+Underweight
+Normal
+Overweight
+Obese
+Percentage of population
+2023
+2003
+
+=== PAGE 8 ===
+GATE
+2024
+Electronics and Communication Engineering (EC)
+IIScBengaluru
+Q.9
+Examples of mirror and water reflections are shown in the figures below:
+WATER
+REFLECTION
+MIRRORREFLECTION
+An object appears as the following image after first reflecting in a mirror and then
+reflecting on water.
+5.24
+The original object is
+(A)
+h2·5
+(B)
+2.5H
+15.2
+(C)
+(D)
+h·25
+Page 8 of 46
+Organizing Institute: lISc, Bengaluru
+=== PAGE 9 ===
+GATE
+2024
+Electronics and Communication Engineering (EC)
+liScBengaluru
+Q.10
+Two identical sheets A and B, of dimensions 24 cm × 16 cm, can be folded into
+half using two distinct operations, FO1 or FO2.
+In FO1, the axis of folding remains parallel to the initial long edge, and in FO2, the
+axis of folding remains parallel to the initial short edge.
+If sheet A is folded twice using FO1, and sheet B is folded twice using FO2, the
+ratio of the perimeters of the final shapes of A and B is
+(A)
+14:11
+(B)
+11:14
+(C)
+18:11
+(D)
+11:18
+Page 9 of 46
+Organizing Institute: lISc, Bengaluru
+=== PAGE 10 ===
+GATE
+2024
+Electronics and Communication Engineering (EC)
+IIScBengaluru
+Q.11 - Q.35 Carry ONE mark Each
+Q.11
+The general form of the complementary function of a differential equation is given
+by y(t) = (At + B)e-2" , where A and B are real constants determined by the initial
+condition. The corresponding differential equation is
+(A)
+-+4y= f(t)
+p
+p
+(B)
+d²y
++4y= f(t)
+P
+(C)
+d²
++2y= f(t)
+4p
+(D)
+d²y
++6y = f(t)
+p
+p
+Q.12
+In the context of Bode magnitude plots, 40 dB/decade is the same as
+(A)
+12dB/octave
+(B)
+6 dB/octave
+(C)
+20dB/octave
+(D)
+10 dB/octave
+Page 10 of 46
+Organizing Institute: lISc, Bengaluru
+=== PAGE 11 ===
+GATE
+2024
+Electronics and Communication Engineering (EC)
+IIScBengaluru
+6
+Q.13
+In the feedback control system shown in the figure below G(s) =
+s(s+ 1)(s+ 2)
+R(s)
+E(s)
+Y(s)
+G(s)
+R(s), Y(s), and E(s) are the Laplace transforms of r(t), y(t), and e(t) , respectively.
+If the input r(t)is a unit step function, then
+(A)
+lim e(t) = 0
+t→∞
+(B)
+lim e(t) =
+t→8
+3
+(C)
+lim e(t) =
+→8
+4
+(D)
+lim e(t) does not exist, e(t)is oscillatory
+t→∞
+Page 11 of 46
+Organizing Institute: lISc,Bengaluru
+=== PAGE 12 ===
+GATE
+2024
+Electronics and Communication Engineering (EC)
+IIScBengaluru
+Q.14
+A digital communication system transmits through a noiseless bandlimited channel
+[—-W W]. The received signal z(t) at the output of the receiving filter is given by
+z(t) = >b[n]x(t -nT) where b[n] are the symbols and x(t)is the overall system
+n
+response to a single symbol. The received signal is sampled at t = mT. The Fourier
+transform of x(t) is X(f). The Nyquist condition that X(f) must satisfy for zero
+intersymbol interference at the receiver is
+(A)
+(B)
+(C)
+∑ X(f +mT)=T
+m=-00
+(D)
+∑ x(f +mT)=
+m=
+Page 12 of 46
+Organizing Institute: lISc, Bengaluru
+=== PAGE 13 ===
+GATE
+2024
+Electronics and Communication Engineering (EC)
+IIScBengaluru
+Q.15
+Consider a lossless transmission line terminated with a short circuit as shown in the
+figure below. As one moves towards the generator from the load, the normalized
+impedances ZinA , ZinB , Zinc , and ZinD (indicated in the figure) are
+2/8
+入/8
+入/8
+入/8
+ZinD
+ZinC
+ZinB
+inA
+(A)
+ZinA= +1j Q, ZinB = 0o , ZinC = -1j Ω , ZinD =0
+(B)
+ZinA = 0o , ZinB= +0.4j Ω, Zinc= 0 , ZinD = +0.4j Ω
+(C)
+ZinA= -1j Ω , ZinB = 0, ZinC= +1j Q , ZinD= 00
+(D)
+ZinA = +0.4j Ω , ZinB= 00, Zinc = -0.4j Ω , ZinD = 0
+Page 13 of 46
+Organizing Institute: lISc, Bengaluru
+=== PAGE 14 ===
+GATE
+2024
+Electronics and Communication Engineering (EC)
+IIScBengaluru
+Q.16
+Let i and j be the unit vectors along x and y axes, respectively and let A be a
+positive constant. Which one of the following statements is true for the vector fields
+F = A(iy + jx) and F = A(iy - jx)?
+(A)
+Both F, and F, are electrostatic fields.
+(B)
+Only F is an electrostatic field.
+(C)
+Only F, is an electrostatic field.
+(D)
+Neither F, nor F, is an electrostatic field.
+Page 14of 46
+Organizing Institute: lISc, Bengaluru
+=== PAGE 15 ===
+GATE
+2024
+Electronics and Communication Engineering (EC)
+HIScBengaluru
+Q.17
+In the circuit below, assume that the long channel NMOS transistor is biased in
+saturation. The small signal trans-conductance of the transistor is gm . Neglect body
+effect, channel length modulation and intrinsic device capacitances. The small
+signal input impedance Z(jo) is
+Zin(j@) I
+(A)
+-8m
+C,C@²
+joC,
+joCL
+(B)
+C,C@²
+joC,  joC,
+(C)
+joC,
+joC,
+(D)
+C,C∞2
+ joC, + joC,
+Page15of46
+OrganizingInstitute:lISc,Bengaluru
+=== PAGE 16 ===
+GATE
+2024
+Electronics and Communication Engineering (EC)
+IIScBengaluru
+Q.18
+For the closed loop amplifier circuit shown below, the magnitude of open loop low
+frequency small signal voltage gain is 40. All the transistors are biased in saturation.
+The current source Iss is ideal. Neglect body effect, channel length modulation and
+intrinsic device capacitances. The closed loop low frequency small signal voltage
+n Vut (rounded off to thre decimal places) is
+gain
+Vin
+VDD
+Vout
+Vin
+Iss
+(A)
+0.976
+(B)
+1.000
+(C)
+1.025
+(D)
+0.488
+Page16of46
+Organizing Institute: lISc, Bengaluru
+=== PAGE 17 ===
+GATE
+2024
+Electronics and Communication Engineering (EC)
+IIScBengaluru
+Q.19
+For the Boolean function
+F(A,B,C,D) = ∑m(0,2,5,7,8,10,12,13,14,15),
+the essential prime implicants are
+(A)
+BD,BD
+(B)
+BD,AB
+(C)
+AB, BD
+(D)
+BD,BD,AB
+Q.20
+N
+A white Gaussian noise w(t) with zero mean and power spectral density
+2
+when applied to a first-order RC low pass filter produces an output n(t). At a
+particular time t = tk, the variance of the random variable n(tk) is
+(A)
+No
+4RC
+(B)
+No
+2RC
+(C)
+No
+RC
+(D)
+2N。
+RC
+Page 17of 46
+OrganizingInstitute:lISc,Bengaluru
+=== PAGE 18 ===
+GATE
+2024
+Electronics and Communication Engineering (EC)
+IIScBengaluru
+Q.21
+A causal and stable LTI system with impulse response h(t) produces an output y(t)
+for an input signal x(t). A signal x(0.5t) is applied to another causal and stable
+LTI system with impulse response h(0.5t). The resulting output is
+(A)
+2y(0.5t)
+(B)
+4y(0.5t)
+(C)
+0.25y(2t)
+(D)
+0.25y(0.25t)
+Page18of46
+Organizing Institute: lISc, Bengaluru
+=== PAGE 19 ===
+GATE
+2024
+Electronics and Communication Engineering (EC)
+HIScBengaluru
+Q.22
+For non-degenerately doped n-type silicon, which one of the following plots
+represents the temperature (T) dependence of free electron concentration (n)?
+(A)
+log(n)
+(cm-3)
+1/T (K-1)
+(B)
+log(n)
+(cm-3)
+1/T (K-1)
+(C)
+log(n)
+(cm-3)
+1/T (K-1)
+(D)
+log(n)
+(cm-3)
+1/T (K-1)
+Page19of46
+Organizing Institute: lISc,Bengaluru
+=== PAGE 20 ===
+GATE
+2024
+Electronics and Communication Engineering (EC)
+HIScBengaluru
+Q.23
+In the circuit shown, the n:1 step-down transformer and the diodes are ideal.
+The diodes have no voltage drop in forward biased condition. If the input voltage
+(in Volts) is V(t) = 10sinwt and the average value of load voltage V (t) (in Volts)
+is2.5/π,thevalueofnis
+n:1
+RL
+Vs(t)
+VL(t)
+D2
+(A)
+4
+(B)
+8
+(C)
+12
+(D)
+16
+Page 20 of 46
+OrganizingInstitute:lISc,Bengaluru
+=== PAGE 21 ===
+GATE
+2024
+Electronics and Communication Engineering (EC)
+IIScBengaluru
+Q.24
+For a causal discrete-time LTI system with transfer function
+2z2+3
+H(z)
+which of the following statements is/are true?
+(A)
+The system is stable.
+(B)
+The system is a minimum phase system.
+(C)
+The initial value of the impulse response is 2.
+(D)
+The final value of the impulse response is O.
+Page 21 of 46
+Organizing Institute: lISc, Bengaluru
+=== PAGE 22 ===
+GATE
+2024
+Electronics and Communication Engineering (EC)
+HIScBengaluru
+Q.25
+Let p(x, y,z,t) and u(x, y,z,t) represent density and velocity, respectively, at a
+point (x, y,z) and time t. Assume
+1e
+in space enclosed by the closed surface S and n be the outward unit normal of S
+i0=(nd)·△+
+Which of the following equations is/are equivalent to
+10
+(A)
+1e
+(B)
+dv =fou·nds
+1e
+(C)
+op
+V·(pu)dv
+Ot
+(D)
+op
+dv = (V·(pu) dv
+Ot
+Page 22 of 46
+Organizing Institute: lISc, Bengaluru
+=== PAGE 23 ===
+                               Electronics and Communication Engineering (EC) 
+Page 23 of 46 
+Organizing Institute: IISc, Bengaluru 
+Q.26 
+The free electron concentration profile n(x) in a doped semiconductor at equilibrium 
+is shown in the figure, where the points A, B, and C mark three different positions. 
+Which of the following statements is/are true? 
+ 
+ 
+(A) 
+For 𝑥 between B and C, the electron diffusion current is directed from C to B. 
+(B) 
+For 𝑥 between B and A, the electron drift current is directed from B to A.  
+(C) 
+For 𝑥 between B and C, the electric field is directed from B to C. 
+(D) 
+For 𝑥 between B and A, the electric field is directed from A to B. 
+ 
+ 
+Q.27 
+A machine has a 32-bit architecture with 1-word long instructions. It has 24 registers 
+and supports an instruction set of size 40. Each instruction has five distinct fields, 
+namely opcode, two source register identifiers, one destination register identifier, 
+and an immediate value. Assuming that the immediate operand is an unsigned 
+integer, its maximum value is ________.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+=== PAGE 24 ===
+GATE
+2024
+Electronics and Communication Engineering (EC)
+IIScBengaluru
+Q.28
+An amplitude modulator has output (in Volts)
+s(t) = Acos(400πt)+ Bcos(360πt) + Bcos(440πt).
+The carrier power normalized to 1Q resistance is 50 Watts. The ratio of the total
+sideband power to the total power is 1/9. The value of B (in Volts, rounded off to
+twodecimalplaces)is
+Q.29
+In a number system of base r, the equation x2 - 12x + 37 = 0 has x = 8 as one
+of its solutions. The value of r is
+Q.30
+Let IR and IR3 denote the set of real numbers and the three dimensional vector space
+over it, respectively. The value of α for which the set of vectors
+{[] [ ε][  ]}
+does not form a basis of R3 is
+Page24 of 46
+Organizing Institute: lISc, Bengaluru
+=== PAGE 25 ===
+GATE
+2024
+Electronics and Communication Engineering (EC)
+IIScBengaluru
+Q.31
+In the given circuit, the current Ix (in mA) is
+1000 Io
+≤1 kQ
+1 kQ
+1 kQ
+5mA
+2 mA
+Q.32
+ In the circuit given below, the switch S was kept open for a sufficiently long time
+and is closed at time t = O. The time constant (in seconds) of the circuit for t > 0
+is
+3H
+5 A
+2Ω
+Q.33
+Suppose X and Y are independent and identically distributed random variables that
+are distributed uniformly in the interval [O,1].The probability that X≥Y
+is
+Page25of46
+OrganizingInstitute:lISc,Bengaluru
+=== PAGE 26 ===
+GATE
+2024
+Electronics and Communication Engineering (EC)
+IIScBengaluru
+Q.34
+A source transmits symbols from an alphabet of size 16. The value of maximum
+achievable entropy (in bits) is
+Q.35
+As shown in the circuit, the initial voltage across the capacitor is 10 V, with the
+switch being open. The switch is then closed at t = O. The total energy dissipated
+in the ideal Zener diode (Vz = 5 V) after the switch is closed (in mJ, rounded off to
+threedecimal places)is
+10 kΩ
+10 μF
+V(0-) = 10 V
+Vz = 5 V
+Page 26of 46
+OrganizingInstitute:lISc,Bengaluru
+=== PAGE 27 ===
+GATE
+2024
+Electronics and Communication Engineering (EC)
+IIScBengaluru
+Q.36-Q.65CarryTWOmarksEach
+Q.36
+Consider the Earth to be a perfect sphere of radius R. Then the surface area of the
+region, enclosed by the 60°N latitude circle, that contains the north pole in its
+interioris
+(A)
+(2-√3)πR2
+(B)
+(V2 -1)πR2
+2
+(C)
+2πR²
+3
+(D)
+(2+√3)πR2
+8√2
+Page 27 of 46
+Organizing Institute: lISc, Bengaluru
+=== PAGE 28 ===
+GATE
+2024
+Electronics and Communication Engineering (EC)
+IIScBengaluru
+Q.37
+Consider a unity negative feedback control system with forward path gain
+K
+G(s) =
+as shown.
+(s + 1)(s + 2)(s + 3)
+R(s)
+Y(s)
+G(s)
+The impulse response of the closed-loop system decays faster than e-t if 
+(A)
+1≤K≤5
+(B)
+7≤K≤21
+(C)
+-4≤K≤-1
+(D)
+Page 28 of 46
+Organizing Institute: lISc,Bengaluru
+=== PAGE 29 ===
+GATE
+2024
+Electronics and Communication Engineering (EC)
+IIScBengaluru
+Q.38
+A satellite attitude control system, as shown below, has a plant with transfer
+1
+(∞+S)X
+function G(s)=
+cascaded with a compensator C(s) =
+,where K and α
+$+4
+are positive real constants.
+R(s)
+Y(s)
+C(s)
+G(s)
+In order for the closed-loop system to have poles at -1± j√3 , the value of α must
+be
+(A)
+0
+(B)
+(C)
+2
+(D)
+3
+Page 29 of 46
+OrganizingInstitute:lISc,Bengaluru
+=== PAGE 30 ===
+GATE
+2024
+Electronics and Communication Engineering (EC)
+lIScBengaluru
+2πx
+Q.39
+A uniform plane wave with electric field E(x) = A,a,e
+3  V/m is travelling in the
+air (relative permittivity，o. =land relative permeability,μ, =1） in the
++x direction (A, is a positive constant, a is the unit vector along the y axis). It is
+incident normally on an ideal electric conductor (conductivity, O = ∞ ） at x = 0.
+The position of the first null of the total magnetic field in the air (measured from
+x = 0, in metres) is
+(A)
+3
+4
+(B)
+3
+2
+(C)
+-6
+(D)
+-3
+Q.40
+A 4-bit priority encoder has inputs D3,D2, D1,and Do in descending order of
+priority. The two-bit output AB is generated as 00, 01, 10, and 11 corresponding to
+inputs D3, D2, D1, and Do, respectively. The Boolean expression of the output bit B
+is
+(A)
+D3 D2
+(B)
+D3D2 + D3 D
+(C)
+DD2 + D3 D1
+(D)
+D D1
+Page30of 46
+Organizing Institute: lISc, Bengaluru
+=== PAGE 31 ===
+GATE
+2024
+Electronics and Communication Engineering (EC)
+IIScBengaluru
+Q.41
+The propagation delay of the 2 x1 MUX shown in the circuit is 10 ns.
+Consider the propagation delay of the inverter as O ns.
+0
+2X1
+MUX
+IS
+If S is set to 1 then the output Y is
+(A)
+a squarewave of frequency10oMHz
+(B)
+a square wave of frequency 50 MHz
+(C)
+constantatO
+(D)
+constant at 1
+Page 31 of 46
+Organizing Institute: lISc, Bengaluru
+=== PAGE 32 ===
+GATE
+2024
+Electronics and Communication Engineering (EC)
+IIScBengaluru
+Q.42
+The sequence of states (QiQo） of the given synchronous sequential circuit is
+T1
+To
+Qo
+CLK
+(A)
+00 →10→11→00
+(B)
+001001001
+(C)
+01 →10 →11 →00 →01
+(D)
+00 → 01 → 10 → 00
+Page 32 of 46
+OrganizingInstitute:lISc,Bengaluru
+=== PAGE 33 ===
+GATE
+2024
+Electronics and Communication Engineering (EC)
+IIScBengaluru
+sin(πz)
+Q.43
+Let z be a complex variable. If f(z) =
+and C is the circle in the complex
+z²(z- 2)
+plane with |z| =3then ↑f(z)dz is 
+(A)
+(B)
+(C)
+(D)
+Page 33 of 46
+Organizing Institute: lISc, Bengaluru
+=== PAGE 34 ===
+GATE
+2024
+Electronics and Communication Engineering (EC)
+IIScBengaluru
+Q.44
+Consider two continuous time signals x(t) and y(t) as shown below
+y(t)
+x(t)
+-1
+0.5
+0
+0
+If X(f) denotes the Fourier transform of x(t), then the Fourier transform of y(t)
+is
+(A)
+-4X(4f)e-jnf
+(B)
+-4X(4f)e-j4πf
+(C)
+1
+x(f /4)e-jnf
+4
+(D)
+1
+x(f /4)e-j4πf
+Page 34 of 46
+Organizing Institute: lISc,Bengaluru
+=== PAGE 35 ===
+GATE
+2024
+Electronics and Communication Engineering (EC)
+MIScBengaluru
+Q.45
+A source transmits a symbol s,taken from {-4,0,4} with equal probability, over an
+additive white Gaussian noise channel. The received noisy symbol r is given by
+r = s+ w, where the noise w is zero mean with variance 4 and is independent of s.
+8
+-t2
+Using Q(x) =
+é 2 dt, the optimum symbol error probability is
+√2π
+(A)
+2-
+Q(2)
+3
+(B)
+4
+Q(1)
+3
+(C)
+2—
+Q(1)
+3
+(D)
+4
+Q(2)
+3
+Q.46
+A full scale sinusoidal signal is applied to a 10-bit ADC. The fundamental signal
+component in the ADC output has a normalized power of 1 W, and the total noise
+and distortion normalized power is 10 μW. The effective number of bits (rounded
+off to the nearest integer) of the ADC is
+(A)
+(B)
+8
+(C)
+9
+(D)
+10
+Page35of46
+Organizing Institute: lISc, Bengaluru
+=== PAGE 36 ===
+GATE
+2024
+Electronics and Communication Engineering (EC)
+IIScBengaluru
+Q.47
+The information bit sequence {1 1 1 0 1 0 1 0 1} is to be transmitted by encoding
+with Cyclic Redundancy Check 4 (CRC-4） code, for which the generator
+polynomial is C(x) = x4 + x + 1. The encoded sequence of bits is
+(A)
+{1110101011100}
+(B)
+{1110101011101}
+(C)
+{1110101011110}
+(D)
+{1110101010100}
+Q.48
+A continuous time signal x(t) = 2 cos(8πt + π/3) is sampled at a rate of 15 Hz.
+The sampled signal xs(t) when passed through an LTI system with impulse
+response
+(sin 2nπt
+h(t) =
+cos(38πt-π/2)
+πt
+produces an output x。(t). The expression for x。(t) is
+(A)
+15 sin(38πt +π/3)
+(B)
+15 sin(38πt -π/3)
+(C)
+15 cos(38πt -π/6)
+(D)
+15cos(38πt+π/6)
+Page 36 of 46
+Organizing Institute: lISc, Bengaluru
+=== PAGE 37 ===
+GATE
+2024
+Electronics and Communication Engineering (EC)
+MIScBengaluru
+Q.49
+The opamps in the circuit shown are ideal, but have saturation voltages of ±10 V.
+1 kQ
+W
++10 V
+1 mH
+Vo1
++10V
+OPA1
+OPA2
+-10V
+W
+-10V
+100kQ
+10kQ
+Assume that the initial inductor current is O A. The input voltage (V;) is a triangular
+signal with peak voltages of ±2 V and time period of 8 μs. Which one of the
+following statements is true?
+(A)
+Vo1 is delayed by 2 μs relative to Vi, and Vo2 is a triangular waveform.
+(B)
+Vo1 is not delayed relative to Vi, and Vo2 is a trapezoidal waveform.
+(C)
+Vo1 is not delayed relative to Vi, and Vo2 is a triangular waveform.
+(D)
+Vo1 is delayed by 1 μs relative to Vi, and Vo2 is a trapezoidal waveform.
+Page 37 of 46
+Organizing Institute: lISc, Bengaluru
+=== PAGE 38 ===
+GATE
+2024
+Electronics and Communication Engineering (EC)
+IIScBengaluru
+Q.50
+In the circuit below, the opamp is ideal.
+R1
+R
+R
+R
+If the circuit is to show sustained oscillations, the respective values of R1 and the
+corresponding frequency of oscillation are
+(A)
+29R and 1/(2πV6RC)
+(B)
+2R and 1/(2πRC)
+(C)
+29R and 1/(2πRC)
+(D)
+2R and 1/(2πV6RC)
+Page38of 46
+OrganizingInstitute:lISc,Bengaluru
+=== PAGE 39 ===
+GATE
+2024
+Electronics and Communication Engineering (EC)
+HIScBengaluru
+Q.51
+In the circuit shown below, the transistors M, and M ,are biased in saturation.
+Their small signal transconductances are 8m1 and 8m2 respectively. Neglect body
+effect, channel length modulation and intrinsic device capacitances.
+VDD
+out
+R
+Assuming that capacitor C, is a short circuit for AC analysis, the exact magnitude
+of small signal voltage gain
+Vout
+iS
+(A)
+8m2RD
+(B)
+8m2RD
+RB
++
+g ml
+RB+
++R,
+8ml
+(C)
+8m2RD
+RB + -
+8ml
+1
+RB+
+8ml
+(D)
+8m2RD
+m1
+1
++ R,
+gml
+Page39of46
+Organizing Institute: lISc, Bengaluru
+=== PAGE 40 ===
+                               Electronics and Communication Engineering (EC) 
+Page 40 of 46 
+Organizing Institute: IISc, Bengaluru 
+Q.52 
+Which of the following statements is/are true for a BJT with respect to its  
+DC current gain β? 
+ 
+ 
+(A) 
+Under high-level injection condition in forward active mode, β will decrease with 
+increase in the magnitude of collector current. 
+(B) 
+Under low-level injection condition in forward active mode, where the current at 
+the emitter-base junction is dominated by recombination-generation process, β 
+will decrease with increase in the magnitude of collector current. 
+(C) 
+β will be lower when the BJT is in saturation region compared to when it is in 
+active region. 
+(D) 
+A higher value of β will lead to a lower value of the collector-to-emitter 
+breakdown voltage. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+=== PAGE 41 ===
+GATE
+2024
+Electronics and Communication Engineering (EC)
+IIScBengaluru
+Q.53
+Consider a system S represented in state space as
+dx
+0
+-2
+x+
+dt
+-3
+0
+Which of the state space representations given below has/have the same transfer
+function as that of S?
+(A)
+dx
+0
+Q
+,y=[1 2]x
+p
+-3
+(B)
+dx
+0
+x+
+,y=[0 2]x
+dt
+2
+0
+(C)
+dx
+0
+,y=[1 1]x
+p
+0
+2
+(D)
+dx
+x+
+r,y=[1 2]x
+p
+0
+Page 41of 46
+Organizing Institute: lISc, Bengaluru
+=== PAGE 42 ===
+GATE
+2024
+Electronics and Communication Engineering (EC)
+IIScBengaluru
+Q.54
+Let F, F2, and F, be functions of (x, y,z) . Suppose that for every given pair of
+points A and B in space, the line integral {(Fdx + Fdy + F;dz) evaluates to the
+same value along any path C that starts at A and ends at B. Then which of the
+following is/are true?
+(A)
+For every closed path I , we have (Fdx + F,dy + F,dz) = 0 .
+(B)
+There exists a differentiable scalar function f (x, y, z) such that
+of
+of
+of
+Ox
+Oy
+Oz
+(C)
+OF.
+0F,
+OF3
+=0.
+Ox
+oy
+Oz
+(D)
+OF,
+0F2
+OF
+0F,
+OF2
+0F
+oy
+2e , 2e
+xe
+xe
+oy
+Page 42of 46
+Organizing Institute: lISc, Bengaluru
+=== PAGE 43 ===
+GATE
+2024
+Electronics and Communication Engineering (EC)
+IIScBengaluru
+k
+Q.55
+Consider the matrix
+where k is a positive real number. Which of the
+following vectors is/are eigenvector(s) of this matrix?
+(A)
+-√2/k
+(B)
+√21k
+(C)
+√2k
+(D)
+√2k
+Q.56
+The radian frequency value(s) for which the discrete time sinusoidal signal
+x[n] = A cos(Ωn + π /3) has a period of 40 is/are
+(A)
+0.15π
+(B)
+0.225π
+(C)
+0.3π
+(D)
+0.45π
+Page 43of 46
+Organizing Institute: lISc, Bengaluru
+=== PAGE 44 ===
+                               Electronics and Communication Engineering (EC) 
+Page 44 of 46 
+Organizing Institute: IISc, Bengaluru 
+Q.57 
+Let 
+0
+( )
+cos(2
+)
+X t
+A
+f t
+
+
+=
++
+ be a random process, where amplitude A and phase  
+are independent of each other, and  are uniformly distributed in the intervals [ 2,2]
+−
+ 
+and [0,2 ]
+, respectively. 
+( )
+X t is fed to an 8-bit uniform mid-rise type quantizer. 
+Given that the autocorrelation of 
+( )
+X t is 
+0
+2
+( )
+cos(2
+)
+3
+X
+R
+f
+
+
+
+=
+,  the signal to 
+quantization noise ratio (in dB, rounded off to two decimal places) at the output of 
+the quantizer is __________. 
+ 
+ 
+Q.58 
+A lossless transmission line with characteristic impedance Z0 = 50 Ω is terminated 
+with an unknown load. The magnitude of the reflection co-efficient is |
+|
+ = 0.6. 
+As one moves towards the generator from the load, the maximum value of the input 
+impedance magnitude looking towards the load (in Ω) is _______.   
+ 
+ 
+Q.59 
+The relationship between any N-length sequence 𝑥[𝑛] and its corresponding  
+N-point discrete Fourier transform 𝑋[𝑘] is defined as 
+                                          𝑋[𝑘] = ℱ{𝑥[𝑛]}. 
+Another sequence 𝑦[𝑛] is formed as below  
+                            𝑦[𝑛] = ℱ{ℱ{ℱ{ℱ{𝑥[𝑛]}}}} . 
+For the sequence 𝑥[𝑛] = {1, 2, 1, 3}, the value of 𝑌[0] is _______. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+=== PAGE 45 ===
+GATE
+2024
+Electronics and Communication Engineering (EC)
+IIScBengaluru
+Q.60
+For the two port network shown below, the value of the Y2; parameter (in Siemens)
+is
+2Ω
+4Q
+8V
+Q.61
+Consider a MOS capacitor made with p-type silicon. It has an oxide thickness of
+100 nm, a fixed positive oxide charge of 10-8 C/cm2 at the oxide-silicon interface,
+and a metal work function of 4.6 eV. Assume that the relative permittivity of the
+oxide is 4 and the absolute permittivity of free space is 8.85 x 10-14 F/cm.
+If the flatband voltage is O V, the work function of the p-type silicon (in eV, rounded
+off to two decimal places) is
+Q.62
+In the network shown below, maximum power is to be transferred to the load R.
+2Ω
+3Ω
+Vx+
+2Q
+50 V
+The value of R (in Q) is
+Page45of46
+Organizing Institute: lISc, Bengaluru
+=== PAGE 46 ===
+                               Electronics and Communication Engineering (EC) 
+Page 46 of 46 
+Organizing Institute: IISc, Bengaluru 
+Q.63 
+A non-degenerate n-type semiconductor has 5 % neutral dopant atoms.  
+Its Fermi level is located at 0.25 eV below the conduction band (𝐸𝐶) and the donor 
+energy level (𝐸𝐷) has a degeneracy of 2. Assuming the thermal voltage to be 20 mV, 
+the difference between 𝐸𝐶 and 𝐸𝐷 (in eV, rounded off to two decimal places)  
+is _________. 
+ 
+ 
+Q.64 
+An NMOS transistor operating in the linear region has 𝐼𝐷𝑆 of 5 μA at 𝑉𝐷𝑆 of 0.1 V. 
+Keeping 𝑉𝐺𝑆 constant, the 𝑉𝐷𝑆 is increased to 1.5 V.  
+Given that 𝜇𝑛𝐶𝑜𝑥
+𝑊
+𝐿= 50 μA/V2, the transconductance at the new operating point 
+(in μA/V, rounded off to two decimal places) is  ______. 
+ 
+ 
+Q.65 
+The photocurrent of a PN junction diode solar cell is 1 mA. The voltage 
+corresponding to its maximum power point is 0.3 V. If the thermal voltage is  
+30 mV, the reverse saturation current of the diode (in nA, rounded off to two decimal 
+places) is _____. 
+ 
+ 
+ 

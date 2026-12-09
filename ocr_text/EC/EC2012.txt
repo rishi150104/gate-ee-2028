@@ -1,0 +1,1203 @@
+=== PAGE 1 ===
+2012
+QuestionBookletCode—
+Duration: Three Hours
+MaximumMarks:100
+Readthefollowinginstructionscarefully.
+1.Do not open the seal of the Question Booklet until you are asked to do so by the invigilator.
+2. Take out the Optical Response Sheet (ORS) from this Question Booklet without breaking the seal
+and read the instructions printed on the ORS carefully. If you find that the Question Booklet Code
+printed at the right hand top corner of this page does not match with the Booklet Code on the ORS,
+exchange the booklet immediately with a new sealed Question Booklet.
+3. On the right half of the ORS, using ONLY a black ink ball point pen, (i) darken the bubble
+number and (i) write your registration number, your name and name of the examination centre and
+putyoursignature atthespecifiedlocation.
+4.
+This Question Booklet contains 20 pages including blank pages for rough work.After you are
+permitted to open the seal, please check all pages and report discrepancies, if any, to the invigilator.
+5.
+ There are a total of 65 questions carrying 100 marks. All these questions are of objective type. Each
+question has only one correct answer. Questions must be answered on the left hand side of the ORS
+by darkening the appropriate bubble (marked A, B, C, D) using ONLY a black ink ball point pen
+against the question number.For each question darken the bubble of the correct answer. More
+than one answer bubbled against a question will be treated as an incorrect response.
+6. Since bubbles darkened by the black ink ball point pen cannot be erased, candidates should darken
+the bubbles in the ORS very carefully.
+7.
+questions include two pairs of common data questions and two pairs of linked answer questions. The
+answer to the second question of the linked answer questions depends on the answer to the first
+the answer to the second question in the pair will not be evaluated.
+8.
+Questions Q.56-Q.65belong toGeneral Aptitude(GA)section and carrya total of 15marks
+Questions Q.56-Q.60 carry 1 mark each,and questions Q.61 -Q.65 carry 2 marks each.
+9.
+Unattempted questions will result in zero mark and wrong answers will result in NEGATIVE marks.
+For all 1 mark questions, 1% mark will be deducted for each wrong answer. For all 2 marks questions,
+/ mark will be deducted for each wrong answer. However, in the case of the linked answer question
+pair, there will be negative marks only for wrong answer to the first question and no negative marks
+for wrong answer to the second question.
+10. Calculator is allowed whereas charts, graph sheets or tables are NOT allowed in the examination hall.
+11. Rough work can be done on the question paper itself. Blank pages are provided at the end of the
+question paper for rough work.
+12. Before the start of the examination, write your name and registration number in the space provided
+below using a black ink ball point pen.
+Name
+RegistrationNumber
+EC
+EC-A
+1/20
+=== PAGE 2 ===
+2012
+ELECTRONICS&COMMN.ENGG.-EC
+Q. 1 - Q. 25 carry one mark each.
+Q.1
+The current i, through the base of a silicon npn transistor is 1. 0.1 cos(10000ot) mA. At 300 K,
+the r。 in the small signal model of the transistor is
+ibB
+C
+E
+(A）250Z
+(B)27.5 Z
+(C) 25 Z
+(D) 22.5 Z
+Q.2
+The power spectral density of a real process X(t) for positive frequencies is shown below. The
+values of E[x?(t)] and |E[X(t)], respectively, are
+Sx(@)
+↑400 ($ -10*)
+9
+1011
+∞ (10² rad/s)
+(A) 6000/π, 0
+(B) 6400/π,0
+(C) 6400/π, 20/(o√2)
+(D) 6000/π, 20/(0√2)
+Q.3
+In a baseband communications link, frequencies upto 3500 Hz are used for signaling. Using a
+raised cosine pulse with 75%excess bandwidth and for no inter-symbol interference,the maximum
+possible signaling rate in symbols per second is
+(A)1750
+(B)2625
+(C) 4000
+(D) 5250
+Q.4
+A plane wave propagating in air with E =(8ax . 6a, . 5a)ej(5t.3x04y) V/m is incident on a
+perfectly conducting slab positioned at x oO. The E field of the reflected wave is
+(A) (08ax 06a, 05a)ej(5t.3x. 4y) V/m
+(C)(08ax 06a, 05a)ej(≤r03x04y) V/m
+(D) (08ax . 6a, 05a)ej(5r03x04y) V/m
+Q.5
+The electric field of a uniform plane electromagnetic wave in free space, along the positive
+x direction, is given by E =10ti, . ja, eoj25x. The frequency and polarization of the wave,
+respectively, are
+(A）1.2 GHz and left circular
+(B）4 Hz and left circular
+(C)1.2 GHz and right circular
+(D) 4 Hz and right circular
+EC-A
+2/20
+=== PAGE 3 ===
+2012
+ELECTRONICS&COMMN.ENGG.-EC
+Q.6
+Consider the given circuit.
+CLK
+B
+In this circuit, the race around
+(A）does not occur
+(B）occurs when CLK =0
+(C) occurs when CLK = 1 and A = B = 1
+(D) occurs when CLK = 1 and A =B = 0
+Q.7
+input B. The number of combinations for which the output is logic 1, is
+(A) 4
+(B) 6
+(C) 8
+(D）10
+Q.8
+The i-v characteristics of the diode in the circuit given below are
+lv00.7
+A,vα0.7V
+500
+0A,v?0.7V
+1kZ
+10V
+The current in the circuit is
+(A)10 mA
+(B)9.3 mA
+(C) 6.67 mA
+(D) 6.2 mA
+Q.9
+In the following figure, C and C2 are ideal capacitors. C, has been charged to 12 V before the ideal
+switchS is closed at t =O.The current i(t)for all tis
+0=1
+C1
+i(t)
+(A）zero
+(B） a step function
+(C) an exponentially decaying function
+(D)an impulse function
+Q.10
+The average power delivered to an impedance (40 j3) Z#by a current 5cos(100ot . 100) A is
+(A) 44.2 W
+(B) 50W
+(C) 62.5 W
+(D)125 W
+1
+Q.11
+The unilateral Laplace transform of f(t) is
+.The unilateral Laplace transform of t f(t) is
+.s.1
+2s.1
+(A) 0
+S
+(B) 0
+(s². s. 1)2
+(s². s. 1)2
+S
+2s.1
+(C)
+(D)
+(s2 . s. 1)2
+(s2. s. 1)2
+EC-A
+3/20
+=== PAGE 4 ===
+2012
+ELECTRONICS&COMMN.ENGG.-EC
+Q.12
+With initial condition x(1) = O.5 , the solution of the differential equation,
+dx
+x=tis
+ip
+(B) x=t²0-
+(D) x=
+t
+(A) x=t0
+(C)
+2
+2
+2
+2
+Q.13The diodes and capacitors in the circuit shown are ideal. The voltage v(t) across the diode D1 is
+C1
+D2
+v(t)
++
+cos($ t)@
+D1
+C2
+(A) cos(St)01
+(B) sin(St)
+(C) 10 cos(5t)
+(D)10 sin(%t)
+Q.14In the circuit shown
+5 Volts
+(A) Y=AB.C
+(B) Y=(A.B)C
+(C) Y =(A. B)C
+(D) Y=AB. C
+Q.15
+A source alphabet consists of N symbols with the probability of the first two symbols being the
+same. A source encoder increases the probability of the first symbol by a small amount n and
+decreases that of the second by n. After encoding, the entropy of the source
+(A）increases
+(B）remains the same
+(C) increases only if N = 2
+(D） decreases
+Q.16
+A coaxial cable with an inner diameter of 1 mm and outer diameter of 2.4 mm is filled with a
+1009
+dielectric of relative permittivity 10.89. Given π =4od10°7 H/m, N =
+-F/m，the
+360
+characteristic impedance of the cable is
+(A）330Z
+(B）100Z
+(C) 143.3 Z
+(D) 43.4 Z
+Q.17
+The radiation pattern of an antenna in spherical co-ordinates is given by
+F(t)=cos;0∞∞/2
+The directivity of the antenna is
+(A) 10 dB
+(B)12.6 dB
+(C) 11.5 dB
+(D) 18 dB
+EC-A
+4/20
+=== PAGE 5 ===
+2012
+ELECTRONICS&COMMN.ENGG.-EC
+Q.18
+If x[n]= (1/3)"l 0(1/2)" u[n] , then the region of convergence (ROC) of its Z-transform in the
+Z-plane will be
+(A) ↓？|z|？3
+(B)↓？|z|？
+(C) ↓？|z|?3
+(D) ？
+Q.19
+ In the sum of products function f(X, Y, Z) =↓ (2, 3, 4, 5) , the prime implicants are
+(A) XY, XY
+(B) XY,XYZ,XYZ
+(C) xyz, xyz, xy
+(D) XYZ,XYZ, XY Z, xY Z
+Q.20A system with transfer function
+(s² . 9)(s. 2)
+G(s)=
+(s. 1)(s. 3)(s. 4)
+is excited by sin(& t). The steady-state output of the system is zero at
+(A）=1rad/s
+(B)=2rad/s
+(C) =3 rad/s
+(D) =4 rad/s
+Q.21
+ The impedance looking into nodes 1 and 2 in the given circuit is
+ib
+1kZ
+99ib
+100Z
+(A) 50Z
+(B)100 Z
+(C) 5 kZ
+(D) 10.1 kZ
+Q.22 In the circuit shown below, the current through the inductor is
+OA
+Zov
+1Z0V
+1Z0A
+01
+A
+(B)
+(D) O A
+1.
+Q.23
+Given
+f(z)=
+ If C is a counterclockwise path in the z-plane such that |z . 1|=1, the value of
+Z.1
+Z.3
+f(z)dz is
+20
+(A) -2
+(B) -1
+(C) 1
+(D) 2
+EC-A
+5/20
+=== PAGE 6 ===
+2012
+ELECTRONICS&COMMN.ENGG.-EC
+Q.24
+Two independent random variables X and Y are uniformly distributed in the interval [-1,1]. The
+probability that max[X, Y] is less than 1/2 is
+(A) 3/4
+(B) 9/16
+(C) 1/4
+(D) 2/3
+Q.25
+If x =√01, then the value of x* is
+(C) x
+(D) 1
+(A) e0o/2
+(B)e℃/2
+Q. 26 to Q. 55 carry two marks each.
+Q.26
+ The source of a silicon (n; = 10'0 per cm?) n-channel MOS transistor has an area of 1 sq μm and a
+depth of 1 μm. If the dopant density in the source is 10'9/cm?, the number of holes in the source
+region with the above volume is approximately
+(A) 10?
+(B)100
+(C) 10
+(D) 0
+Q.27
+ A BPSK scheme operating over an AWGN channel with noise power spectral density of No/2,
+2E
+2E
+uses equiprobable signals s;(t)=
+sin(Set) and s2(t)=0
+sin(St） over the symbol
+T
+T
+interval (0, T). If the local oscillator in a coherent receiver is ahead in phase by 45" with respect to
+the received signal, the probability of error in the resulting system is
+2E
+E
+E
+E
+(B)
+N
+2N
+4N
+Q.28A transmission line with a characteristic impedance of 100 Z#s used to match a 50 Z#ection to a
+200 Z#section. If the matching is to be done both at 429 MHz and 1 GHz, the length of the
+transmission line can be approximately
+(A) 82.5 cm
+(B) 1.05 m
+(C) 1.58 m
+(D) 1.75 m
+Q.29
+The input x(t) and output y(t) of a system are related as y(t) = Jx(@)cos(3o) do. The system is
+0
+(A） time-invariant and stable
+(B) stable and not time-invariant
+(C) time-invariant and not stable
+(D） not time-invariant and not stable
+Q.30
+The feedback system shown below oscillates at 2 rad/s when
+R(s) +
+K(s.1)
+Y(s)
+as².2s.1
+(A) K=2 and a =0.75
+(B) K= 3 and a = 0.75
+(C) K= 4 and a = 0.5
+(D) K =2 and a = 0.5
+Q.31
+The Fourier transform of a signal h(t) is H(j)= (2cos)(sin2 )/ . The value of h(0) is
+(A) 1/4
+(B)1/2
+(C) 1
+(D) 2
+EC-A
+6/20
+=== PAGE 7 ===
+2012
+ELECTRONICS&COMMN.ENGG.-EC
+Q.32The state variable description of an LTI system is given by
+0
+a
+0
+x2
+0
+0
+a2
+x2
+x3
+a3
+0
+0
+x3
+x
+0H=
+0,[x2
+x3
+where y is the output and u is the input. The system is controllable for
+(A) a,≈0, a2 =0,a3 ≈0
+(B) a =0,a2 =0,a ~0
+(C) a=0, a2 =0,a =0
+(D) a, ~0, a2 =0,a =0
+Q.33
+Assuming both the voltage sources are in phase, the value of R for which maximum power is
+transferredfromcircuitAtocircuitBis
+2Z
+-j1Z
+Circuit A
+Circuit B
+(A) 0.8 Z
+(B)1.4 Z
+(C) 2Z
+(D) 2.8 Z
+Q.34
+ Consider the differential equation
+d²y(t)
+2dy(t)
+dy
+y(t)=y(t) with y(t)l=oo = 02 and
+=0.
+dt2
+1p
+dtl=00
+is
+dt\=0
+(A)-2
+(B) -1
+(C) 0
+(D) 1
+Q.35
+The direction of vector A is radially outward from the origin, with |A|=kr"
+where r² = x² . y2 . z² and k is a constant. The value of n for which @^A =0 is
+(A)-2
+(B) 2
+(C) 1
+(D) 0
+Q.36
+A fair coin is tossed till a head appears for the first time. The probability that the number of
+required tosses is odd, is
+(A) 1/3
+(B)1/2
+(C) 2/3
+(D) 3/4
+EC-A
+7/20
+=== PAGE 8 ===
+2012
+ELECTRONICS&COMMN.ENGG.-EC
+Q.37
+In the CMOS circuit shown, electron and hole mobilities are equal, and M1 and M2 are equally
+sized. The device M1 is in the linear region if
+5V
+M1
+IVTpl=1V
+Vtn=1V
+M2
+(A) Vim < 1.875 V
+(B)1.875 V < Vin<3.125 V
+(C) Vin > 3.125 V
+(D) 0<Vin<5V
+Q.38
+A binary symmetric channel (BSC) has a transition probability of 1/8. If the binary transmit symbol
+X is such that P(X=0) = 9/10, then the probability of error for an optimum receiver will be
+(A) 7/80
+(B) 63/80
+(C) 9/10
+(D)1/10
+Q.39
+The signal m(t) as shown is applied both to a phase modulator (with k, as the phase constant) and
+a frequency modulator (with k f as the frequency constant) having the same carrier frequency.
+m(t)
+2
+2
+0
+2
+6
+8
+t (seconds)
+The ratio k,/k g (in rad/Hz) for the same maximum phase deviation is
+(A) 8π
+(B) 4π
+(C) 2π
+(D) π
+Q.40
+The magnetic field along the propagation direction inside a rectangular waveguide with the cross-
+section shown in the figure is
+H, = 3 cos(2.094a 10² x) cos(2.618a 10² y) cos(6.283a 101°t0 ε z)
+1.2 cm
+3cm
+X
+The phase velocity v, of the wave inside the waveguide satisfies
+(A) v, Ac
+(B) v,=c
+d0 ()
+(D) v, =0
+EC-A
+8/20
+=== PAGE 9 ===
+2012
+ELECTRONICS&COMMN.ENGG.-EC
+Q.41The circuit shown is a
+R2
+C
+R1
++5V
++
+Input
+indino
+5V
+(A) low pass filter with f3dB =
+rad/s
+(R, . R2)C
+1
+(B) high pass filter with f3dB
+rad/s
+R,C
+1
+(C）low pass filter with f3dB
+rad/s
+R,C
+1
+(D) high pass filter with f3dB =
+rad/s
+(R . R2)C
+Q.42 Let y[n] denote the convolution of h[n] and g[n], where h[n]=(1/2)" u[n] and g[n] is a causal
+sequence. If y[0] = 1 and y[1] = 1/2, then g[1] equals
+(A) 0
+(B)1/2
+(C) 1
+(D) 3/2
+Q.43
+The state transitiondiagramfor thelogiccircuit shown is
+2-1 MUX
+D
+Q
+X1
+CLK
+Q
+X0
+Select
+A
+A=1
+A=1
+(A)
+(B)
+0=0
+Q=1
+0=0
+Q=1
+A=0
+A=1
+A=0
+A=1
+A=1
+A=0
+A=0
+(C)
+(D)
+Q=0
+Q=1
+Q=0
+Q=1
+A=1
+A=0
+EC-A
+9/20
+=== PAGE 10 ===
+2012
+ELECTRONICS&COMMN.ENGG.-EC
+Q.44  The voltage gain A, of the circuit shown below is
+13.7 Volts
+12kZ
+100kZ
+ε=100
+10kZ
+(A) |A,|| 200
+(B)|A,||100
+(C) |A,| I 20
+(D) |A,| |10
+Q.45 If VA 0 VB =6 V, then Vc 0 V, is
+R
+VB R
+R
+-10V
+1Z
+R
++
+W
+Vc
+5V
+2A
+(A)-5V
+(B) 2V
+(C) 3 V
+(D) 6V
+Q.46 The maximum value of f(x) = x? 09x² . 24x. 5 in the interval [1, 6] is
+(A) 21
+(B) 25
+(C) 41
+(D) 46
+Q.47
+Given that
+L05
+03|
+0
+A=
+and
+the value of A3 is
+2
+0
+(A) 15 A + 12 I
+(B) 19 A +30 I
+(C)17 A + 15I
+(D) 17A +21I
+EC-A
+10/20
+=== PAGE 11 ===
+2012
+ELECTRONICS&COMMN.ENGG.-EC
+CommonData Questions
+CommonData for Questions 48 and 49:
+With 10 V dc connected at port A in the linear nonreciprocal two-port network shown below, the following
+wereobserved:
+(i)1 Z connected atportB draws a current of 3A
+(ii)2.5Z connected atportB draws a current of 2A
++
+A
+B
+Q.48
+With 10 V dc connected at port A, the current drawn by 7 Z connected at port B is
+(A) 3/7 A
+(B)5/7 A
+(C) 1 A
+(D) 9/7 A
+Q.49
+For the same network, with 6 V dc connected at port A,1 Z connected at port B draws 7/3 A.
+If 8 V dc is connected to port A, the open circuit voltage at port B is
+(A) 6V
+(B) 7V
+(C) 8 V
+(D) 9V
+Common Data for Questions 50 and 51:
+In the three dimensional view of a silicon n-channel MOS transistor shown below,y# 20 nm.The
+transistor is of width 1 πm. The depletion width formed at every p-n junction is 10 nm. The relative
+permittivities of Si and SiO2, respectively, are 11.7 and 3.9, and n = 8.9 ? 10-12 F/m.
+4πm
+G
+D
+1nm
+4πm
+0.2πm
+0.2πm
+S
+0.2πm
+p substrate
+0.2πm
+Q.50
+The gate-source overlap capacitance is approximately
+(A) 0.7fF
+(B) 0.7pF
+(C) 0.35 fF
+(D) 0.24 pF
+Q.51
+The source-body junction capacitance is approximately
+(A)2fF
+(B)7fF
+(C) 2 pF
+(D) 7 pF
+EC-A
+11/20
+=== PAGE 12 ===
+2012
+ELECTRONICS&COMMN.ENGG.-EC
+Linked Answer Questions
+StatementforLinkedAnswerQuestions52and53:
+An infinitely long uniform solid wire of radius a carries a uniform dc current of density J .
+Q.52
+The magnetic field at a distance r from the center of the wire is proportional to
+(A) rfor r < a and 1/r² for r > a
+(B) Ofor r < a and 1/r for r >a
+(C) rfor r < a and 1/r for r >a
+(D) Ofor r < a and 1/r² for r > a
+Q.53
+A hole of radius b (b < a) is now drilled along the length of the wire at a distance d from the center
+of the wire as shown below.
+D
+The magnetic field inside the hole is
+(A） uniform and depends only on d
+(B） uniform and depends only on b
+(C) uniform and depends on both b and d
+(D) non uniform
+StatementforLinkedAnswerQuestions54and55:
+The transfer function of a compensator is given as
+s.a
+G(s) = 
+s.b
+Q.54
+G(s) is a lead compensator if
+(A) a =l,b=2
+(B) a=3,b=2
+(C) a =-3,b=-1
+(D) a=3,b= 1
+Q.55
+The phase of the above lead compensator is maximum at
+(A) √2 rad/s
+(B)√3 rad/s
+(C) √6 rad/s
+(D) 1/√3 rad/s
+EC-A
+12/20
+=== PAGE 13 ===
+2012
+ELECTRONICS&COMMN.ENGG.-EC
+General Aptitude (GA) Questions(Compulsory)
+Q. 56 - Q. 60 carry one mark each.
+Q.56 If (1.001)1259 = 3.52 and (1.001)2062 = 7.85, then (1.001)3321 
+(A) 2.23
+(B)4.33
+(C) 11.37
+(D) 27.64
+Q.57
+Choose the most appropriate alternative from the options given below to complete the following
+sentence:
+If the tired soldier wanted to lie down, he _ the mattress out on the balcony.
+(A) should take
+(B) shall take
+(C)should have taken
+(D) will have taken
+Q.58
+Choose the most appropriate word from the options given below to complete the following
+sentence:
+Given the seriousness of the situation that he had to face, his __ was impressive.
+(A) beggary
+(B) nomenclature
+(C) jealousy
+(D) nonchalance
+Q.59 Which one of the following options is the closest in meaning to the word given below?
+Latitude
+(A) Eligibility
+(B) Freedom
+(C) Coercion
+(D) Meticulousness
+Q.60
+One of the parts (A, B, C, D) in the sentence given below contains an ERROR. Which one of the
+followingisINCORRECT?
+I requested that he should be given the driving test today instead of tomorrow.
+(A) requested that
+(B) should be given
+(C) the driving test
+(D) instead of tomorrow
+Q. 61 - Q. 65 carry two marks each.
+Q.61
+One of the legacies of the Roman legions was discipline. In the legions, military law prevailed
+and discipline was brutal. Discipline on the battlefield kept units obedient, intact and fighting,
+evenwhentheoddsandconditionswereagainstthem.
+Which one of the following statements best sums up the meaning of the above passage?
+adversecircumstances.
+(B) The legions were treated inhumanly as if the men were animals.
+(C) Discipline was the armies’ inheritance from their seniors.
+(D) The harsh discipline to which the legions were subjected to led to the odds and conditions being
+against them.
+EC-A
+13/20
+=== PAGE 14 ===
+2012
+ELECTRONICS&COMMN.ENGG.-EC
+Q.62
+Raju has 14 currency notes in his pocket consisting of only Rs. 20 notes and Rs. 10 notes. The total
+money value of the notes is Rs. 230. The number of Rs. 10 notes that Raju has is
+(A) 5
+(B)6
+(C) 9
+(D) 10
+Q.63
+There are eight bags of rice looking alike, seven of which have equal weight and one is slightly
+heavier. The weighing balance is of unlimited capacity. Using this balance, the minimum number
+of weighings required to identify the heavier bag is
+(A) 2
+(B)3
+(C) 4
+(D) 8
+Q.64
+The data given in the following table summarizes the monthly budget of an average household.
+Category
+Amount (Rs.)
+Food
+4000
+Clothing
+1200
+Rent
+2000
+Savings
+1500
+Otherexpenses
+1800
+The approximate percentage of the monthly budget NOT spent on savings is
+(A) 10%
+(B) 14%
+(C) 81%
+(D) 86%
+Q.65
+A and B are friends. They decide to meet between 1 PM and 2 PM on a given day. There is a
+condition that whoever arrives first will not wait for the other for more than 15 minutes. The
+(A) 1/4
+(B)1/16
+(C) 7/16
+(D) 9/16
+ENDOF THEQUESTIONPAPER
+EC-A
+14/20
+=== PAGE 15 ===
+GATE 2012 - Answer Key - Paper : EC
+Paper
+Question no.
+Code:A
+Code : B
+Code : C
+Code : D
+EC
+1
+C
+A
+D
+B
+EC
+2
+B
+A
+D
+A
+EC
+3
+C
+D
+B
+C
+EC
+4
+Marks to All
+Marks to All
+D
+C
+EC
+5
+A
+B
+D
+A
+EC
+9
+A
+C
+B
+C
+EC
+7
+B
+A
+A
+A
+EC
+8
+D
+C
+A
+C
+EC
+6
+D
+A
+MarkstoAll
+B
+EC
+10
+B
+C
+C
+Marks to All
+EC
+11
+D
+C
+B
+D
+EC
+12
+D
+B
+C
+A
+EC
+13
+A
+C
+A
+A
+EC
+14
+A
+A
+B
+D
+EC
+15
+D
+B
+C
+D
+EC
+16
+Marks to All
+C
+C
+B
+EC
+17
+B
+Marks toAll
+A
+D
+EC
+18
+C
+A
+C
+D
+EC
+19
+A
+A
+A
+B
+EC
+20
+C
+B
+C
+A
+EC
+21
+A
+D
+B
+A
+EC
+22
+C
+D
+Marks toAll
+MarkstoAll
+EC
+23
+C
+B
+D
+C
+EC
+24
+B
+D
+A
+B
+EC
+25
+A
+D
+A
+C
+EC
+26
+D
+A
+A
+B
+EC
+27
+B
+D
+C
+C
+EC
+28
+C
+B
+D
+A
+EC
+29
+D
+Marks to All
+A
+D
+EC
+30
+A
+B
+D
+D
+EC
+31
+C
+A
+C
+A
+EC
+32
+D
+D
+A
+B
+EC
+33
+A
+D
+D
+MarkstoAll
+EC
+34
+D
+A
+C
+B
+EC
+35
+A
+C
+B
+D
+EC
+36
+C
+B
+D
+A
+EC
+37
+A
+D
+B
+C
+EC
+38
+D
+B
+C
+A
+EC
+39
+B
+C
+A
+D
+EC
+40
+Marks to All
+D
+D
+A
+=== PAGE 16 ===
+GATE 2012 - Answer Key - Paper : EC
+Paper
+Question no.
+Code:A
+Code : B
+Code : C
+Code : D
+EC
+41
+B
+A
+D
+D
+EC
+42
+A
+C
+A
+C
+EC
+43
+D
+D
+B
+A
+EC
+44
+D
+A
+Marks to All
+D
+EC
+45
+A
+D
+B
+C
+EC
+46
+C
+A
+A
+B
+EC
+47
+B
+C
+D
+D
+EC
+48
+C
+C
+A
+B
+EC
+49
+C
+C
+B
+A
+EC
+50
+A
+B
+C
+C
+EC
+51
+B
+A
+C
+C
+EC
+52
+C
+A
+C
+A
+EC
+53
+A
+A
+A
+A
+EC
+54
+A
+C
+A
+C
+EC
+55
+A
+A
+A
+A
+EC
+56
+D
+A
+D
+B
+EC
+57
+A
+D
+B
+B
+EC
+58
+D
+B
+B
+D
+EC
+59
+B
+B
+D
+A
+EC
+60
+B
+D
+A
+D
+EC
+61
+A
+A
+A
+D
+EC
+62
+A
+A
+D
+C
+EC
+63
+A
+D
+C
+A
+EC
+64
+D
+C
+A
+A
+EC
+65
+C
+A
+A
+A

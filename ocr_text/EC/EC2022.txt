@@ -1,0 +1,1421 @@
+=== PAGE 1 ===
+GATE
+GraduateAptitudeTestinEngineering
+Organisedby
+IndianInstituteofTechnologyKharagpur
+GATE2022GeneralAptitude(GA)
+Q.1 - Q.5 Carry ONE mark each.
+Q.1
+Mr. X speaks
+Japanese
+Chinese.
+(A)
+neither / or
+(B)
+either / nor
+(C)
+neither / nor
+(D)
+also /but
+Q.2
+A sum of money is to be distributed among P, Q, R, and S in the
+proportion 5 : 2 : 4 : 3, respectively.
+If R gets  1000 more than S, what is the share of Q (in )?
+(A)
+500
+(B)
+1000
+(C)
+1500
+(D)
+2000
+Page 1
+=== PAGE 2 ===
+GATE
+GraduateAptitudeTestinEngineering
+Organisedby
+IndianInstituteofTechnologyKharagpur
+Q.3
+A trapezium has vertices marked as P, Q, R and S (in that order anticlockwise).
+The side PQ is parallel to side SR.
+Further, it is given that, PQ = 11 cm, QR = 4 cm, RS = 6 cm and SP = 3 cm.
+What is the shortest distance between PQ and SR (in cm)?
+(A)
+1.80
+(B)
+2.40
+(C)
+4.20
+(D)
+5.76
+Page 2
+=== PAGE 3 ===
+GATE
+GraduateAptitudeTestinEngineering
+Organisedby
+IndianInstituteofTechnologyKharagpur
+Q.4
+The figure shows a grid formed by a collection of unit squares. The unshaded
+unit square in the grid represents a hole.
+unit
+1unit
+What is the maximum number of squares without a “hole in the interior’ that
+can be formed within the 4 × 4 grid using the unit squares as building blocks?
+(A)
+15
+(B)
+20
+(C)
+21
+(D)
+26
+Page 3
+=== PAGE 4 ===
+GATE
+GraduateAptitudeTestinEngineering
+Organisedby
+IndianInstituteofTechnologyKharagpur
+Q.5
+An art gallery engages a security guard to ensure that the items displayed are
+protected. The diagram below represents the plan of the gallery where the
+boundary walls are opaque. The location the security guard posted is identified
+such that all the inner space (shaded region in the plan) of the gallery is within
+the line of sight of the security guard.
+If the security guard does not move around the posted location and has a 3600
+view, which one of the following correctly represents the set of ALL possible
+locations among the locations P, Q, R and S, where the security guard can be
+posted to watch over the entire inner space of the gallery.
+(A)P and Q
+(B)
+Q
+(C) 
+Q and S
+(D)R and S
+Page 4
+=== PAGE 5 ===
+ 
+ 
+                                                                                                                                         Page 5 
+ 
+ 
+Q. 6 – Q. 10  Carry TWO marks each. 
+ 
+ 
+ 
+Q.6 
+Mosquitoes pose a threat to human health. Controlling mosquitoes using 
+chemicals may have undesired consequences. In Florida, authorities have used 
+genetically modified mosquitoes to control the overall mosquito population. It 
+remains to be seen if this novel approach has unforeseen consequences.  
+Which one of the following is the correct logical inference based on the 
+information in the above passage? 
+(A)
+Using chemicals to kill mosquitoes is better than using genetically modified 
+mosquitoes because genetic engineering is dangerous 
+(B)
+Using genetically modified mosquitoes is better than using chemicals to kill 
+mosquitoes because they do not have any side effects 
+(C)
+Both using genetically modified mosquitoes and chemicals have undesired 
+consequences and can be dangerous 
+(D)
+Using chemicals to kill mosquitoes may have undesired consequences but it is 
+not clear if using genetically modified mosquitoes has any negative 
+consequence 
+ 
+ 
+ 
+ 
+
+=== PAGE 6 ===
+GATE
+GraduateAptitudeTestinEngineering
+Organisedby
+IndianInstituteofTechnologyKharagpur
+Consider the following inequalities.
+Q.7
+(i)
+2x-1>7
+(i)
+2x-9<1
+Which one of the following expressions below satisfies the above two
+inequalities?
+(A)x≤-4
+(B)
+-4<x≤ 4
+(C) |4<x< 5
+(D)|x≥ 5
+Q.8
+of a quadrilateral.
+What is the area enclosed by the quadrilateral?
+(A)
+4
+(B)4√2
+(C)
+8
+(D)8√2
+Page 6
+=== PAGE 7 ===
+GATE
+GraduateAptitudeTestinEngineering
+Organisedby
+IndianInstituteofTechnologyKharagpur
+Q.9
+In a class of five students P, Q, R, S and T, only one student is known to have
+copied in the exam. The disciplinary committee has investigated the situation
+and recorded the statements from the students as given below.
+Statement of P: R has copied in the exam.
+Statement of Q: S has copied in the exam.
+Statement of R: P did not copy in the exam.
+Statement of S: Only one of us is telling the truth.
+Statement of T: R is telling the truth.
+The investigating team had authentic information that S never lies.
+Based on the information given above, the person who has copied in the exam is
+(A)
+R
+(B)
+P
+(C)
+Q
+(D)
+T
+Page 7
+=== PAGE 8 ===
+ 
+ 
+                                                                                                                                         Page 8 
+ 
+ 
+ 
+Q.10 
+Consider the following square with the four corners and the 
+center marked as P, Q, R, S and T respectively. 
+Let X, Y and Z represent the following operations: 
+X: rotation of the square by 180 degree with respect to the 
+S-Q axis.  
+Y: rotation of the square by 180 degree with respect to the P-R axis.  
+Z: rotation of the square by 90 degree clockwise with respect to the axis 
+perpendicular, going into the screen and passing through the point T. 
+Consider the following three distinct sequences of operation (which are applied 
+in the left to right order). 
+(1) XYZZ 
+(2) XY 
+(3) ZZZZ 
+Which one of the following statements is correct as per the information 
+provided above?  
+(A)
+The sequence of operations (1) and (2) are equivalent 
+(B)
+The sequence of operations (1) and (3) are equivalent 
+(C)
+The sequence of operations (2) and (3) are equivalent 
+(D)
+The sequence of operations (1), (2) and (3) are equivalent 
+ 
+
+=== PAGE 9 ===
+GATE
+GraduateAptitudeTestinEngineering
+Organisedby
+IndianInstituteofTechnologyKharagpur
+GATE 2022 Electronics and Communications Engineering (EC)
+Q.11-Q.35CarryONE markEach
+Q.11
+Consider the two-dimensional vector field F(x, y) = x 7 + y J, where 7and J denote
+the unit vectors along the x-axis and the y-axis, respectively. A contour C in the x-
+y plane, as shown in the figure, is composed of two horizontal lines connected at the
+two ends by two semicircular arcs of unit radius. The contour is traversed in the
+counter-clockwise
+sense.
+The
+value of the closed   path integral
+F(x,y) · (dx i+ dy j)
+is
+y
+(0,2)
+(0, 0)
+(4,0)
+(A)
+0
+(B)
+1
+(C)
+8+2π
+(D)
+-1
+Page 9
+=== PAGE 10 ===
+GATE
+GraduateAptitudeTestinEngineering
+Organisedby
+IndianInstituteofTechnologyKharagpur
+GATE 2022 Electronics and Communications Engineering (EC)
+Q.12
+Consider a system of linear equations Ax = b, where
+1
+-√2
+31
+A
+b=
+1
+√2
+-3
+This system of equations admits
+(A)
+a unique solution for x
+(B)
+infinitely many solutions for x
+(C)
+no solutions for x
+(D)
+exactly two solutions for x
+Page 10
+=== PAGE 11 ===
+GATE
+GraduateAptitudeTestinEngineering
+Organisedby
+Indian InstituteofTechnologyKharagpur
+GATE 2022 Electronics and Communications Engineering (EC)
+Q.13
+The current I in the circuit shown is
+2kΩ
+2kΩ
+5V
+2kΩ
+10-3A
+(A)
+1.25 × 10-3A
+(B)
+0.75 × 10-3A
+(C)
+-0.5×10-3A
+(D)
+1.16 × 10-3A
+Page 11
+=== PAGE 12 ===
+GATE
+GraduateAptitudeTestinEngineering
+Organisedby
+IndianInstituteofTechnologyKharagpur
+GATE 2022 Electronics and Communications Engineering (EC)
+Q.14
+Consider the circuit shown in the figure. The current I flowing through the 10 Q
+resistoris
+1Ω
+2Ω
+10Ω
+3V
+2Ω
+1Ω
+3V
+(A)
+1A
+(B)
+0A
+(C)
+0.1 A
+(D)
+-0.1 A
+Page 12
+=== PAGE 13 ===
+GATE
+GraduateAptitudeTest inEngineering
+Organisedby
+Indian InstituteofTechnologyKharagpur
+GATE 2022 Electronics and Communications Engineering (EC)
+Q.15
+The Fourier transform X(iw) of the signal
+z(2+ 1)=()x
+t
+is
+(A)
+π
+we-lwl
+2j
+(B)
+π
+we-lwl
+2
+(C)
+π
+e-/@l
+2j
+(D)
+π
+2-|wl
+Page 13
+=== PAGE 14 ===
+GATE 2022 Electronics and Communications Engineering (EC) 
+Page 14 
+ 
+Q.16 
+Consider a long rectangular bar of direct bandgap p-type semiconductor. The 
+equilibrium hole density is 10ଵ଻ cm3 and the intrinsic carrier concentration is 
+10ଵ଴ cm3. Electron and hole diffusion lengths are 2 𝜇m and 1 𝜇m, respectively.  
+The left side of the bar (𝑥= 0) is uniformly illuminated with a laser having photon 
+energy greater than the bandgap of the semiconductor. Excess electron-hole pairs 
+are generated ONLY at 𝑥= 0 because of the laser. The steady state electron density 
+at 𝑥= 0 is 10ଵସ cm3 due to laser illumination. Under these conditions and ignoring 
+electric field, the closest approximation (among the given options) of the steady state 
+electron density at 𝑥= 2 𝜇m, is ___________ . 
+ 
+ 
+(A) 
+0.37 × 10ଵସcm3 
+(B) 
+0.63 × 10ଵଷcm3 
+(C) 
+3.7 × 10ଵସcm3 
+(D) 
+10ଷcm3 
+ 
+ 
+ 
+ 
+
+=== PAGE 15 ===
+GATE
+GraduateAptitudeTestinEngineering
+Organisedby
+IndianInstituteofTechnologyKharagpur
+GATE 2022 Electronics and Communications Engineering (EC)
+Q.17
+ In a non-degenerate bulk semiconductor with electron density n = 1016 cm-3, the
+value of Ec - EFn = 2o0 meV, where Ec and Ern denote the bottom of the
+conduction band energy and electron Fermi level energy, respectively. Assume
+thermal voltage as 26 meV and the intrinsic carrier concentration is 1010 cm-3. For
+n = 0.5 × 1016 cm-3, the closest approximation of the value of (Ec - Ern), among
+the given options, is
+(A)
+226 meV
+(B)
+174 meV
+(C)
+218 meV
+(D)
+182 meV
+Page 15
+=== PAGE 16 ===
+GATE
+GraduateAptitudeTestinEngineering
+Organisedby
+IndianInstituteofTechnologyKharagpur
+GATE 2022 Electronics and Communications Engineering (EC)
+Q.18
+Consider the CMOS circuit shown in the figure (substrates are connected to their
+respective sources). The gate width (W） to gate length (L) ratios
+=
+)of the
+per unit area. For the pMOSFET, the threshold voltage is -1 V and the mobility of
+cm2
+holes is 40 
+ . For the nMOSFET, the threshold voltage is 1 V and the mobility
+V.s
+of electrons is 300
+cm2
+-. The steady state output voltage V。 is
+V.s
+4V
+pMOSFET
+W
+nMOSFET
+(A)
+equal to O V
+(B)
+more than 2 V
+(C)
+less than 2 V
+(D)
+equal to 2 V
+Page 16
+=== PAGE 17 ===
+GATE
+GraduateAptitudeTestinEngineering
+Organisedby
+IndianInstituteofTechnologyKharagpur
+GATE 2022 Electronics and Communications Engineering (EC)
+Q.19
+Consider the 2-bit multiplexer (MUX) shown in the figure. For OUTPUT to be the
+XOR of C and D, the values for Ao, A1, A2, and A3 are
+0
+NPUT
+2
+OUTPUT
+3
+SELECT
+S1  So
+C
+D
+(A)
+Ao = 0, A1 = 0, A2 = 1, A3 = 1
+(B)
+Ao = 1, A1 = 0, A2 = 1, A3 = 0
+(C)
+Ao = 0, A1 = 1, A2 = 1, A3 = 0
+(D)
+Ao = 1, A1 = 1, A2 = 0, A3 = 0
+Page17
+=== PAGE 18 ===
+GATE
+GraduateAptitudeTestinEngineering
+Organisedby
+IndianInstituteofTechnologyKharagpur
+GATE 2022 Electronics and Communications Engineering (EC)
+Q.20
+The ideal long channel nMOSFET and pMOSFET devices shown in the circuits
+have threshold voltages of 1 V and -1 V, respectively. The MOSFET substrates are
+connected to their respective sources. Ignore leakage currents and assume that the
+capacitors are initially discharged. For the applied voltages as shown, the steady
+statevoltagesare
+5V
+-5V
+5V
+5V
+nMOSFET
+pMOSFET
+1μF
+1μF
+(A)
+V =5V,
+V2 =5 V
+(B)
+V = 5V,
+V2 = 4 V
+(C)
+V = 4 V,
+V2 = 5 V
+(D)
+V1 = 4 V,
+V2 =-5 V
+Page 18
+=== PAGE 19 ===
+GATE
+GraduateAptitudeTest inEngineering
+Organisedby
+IndianInstituteofTechnologyKharagpur
+GATE 2022 Electronics and Communications Engineering (EC)
+Q.21
+Consider a closed-loop control system with unity negative feedback and KG(s) in
+the forward path, where the gain K = 2. The complete Nyquist plot of the transfer
+function G(s) is shown in the figure. Note that the Nyquist contour has been chosen
+to have the clockwise sense. Assume G(s) has no poles on the closed right-half of
+the complex plane. The number of poles of the closed-loop transfer function in the
+closed right-half of the complex plane is
+Im G(s)
+Re G(s)
+0.4
+0.8
+(A)
+0
+(B)
+1
+(C)
+2
+(D)
+3
+Page 19
+=== PAGE 20 ===
+GATE
+GraduateAptitudeTestinEngineering
+Organisedby
+IndianInstituteofTechnologyKharagpur
+GATE 2022 Electronics and Communications Engineering (EC)
+Q.22
+The root-locus plot of a closed-loop system with unity negative feedback and
+transfer function KG(s) in the forward path is shown in the figure. Note that K is
+variedfromOtooo.
+Select the transfer function G(s) that results in the root-locus plot of the closed-loop
+system as shown in the figure.
+Im s
+36°
+Re s
+36°
+(0, 0)
+1.0
+(A)
+s(L+s)=(s)5
+1
+(B)
+1
+G(s) =
+s5+1
+(C)
+G(s) = (s + 1)6
+S-1
+(D)
+S+1
+= (s)5
+s6+1
+Page 20
+=== PAGE 21 ===
+GATE
+GraduateAptitudeTest inEngineering
+Organisedby
+IndianInstituteofTechnologyKharagpur
+GATE 2022 Electronics and Communications Engineering (EC)
+Q.23
+The frequency response H(f) of a linear time-invariant system has magnitude as
+shown in the figure.
+Statement I: The system is necessarily a pure delay system for inputs which are
+bandlimited to -α ≤ f ≤ α.
+Statement II: For any wide-sense stationary input process with power spectral
+density Sx(f), the output power spectral density Sr(f) obeys Sy(f) = Sx(f) for
+'
+Which one of the following combinations is true?
+[H(f)I
+0
+x-
+α
+f (Hz)
+(A)
+Statement Iis correct,Statement IIis correct
+(B)
+Statement Iis correct, Statement IIis incorrect
+(C)
+Statement Iis incorrect, Statement II is correct
+(D)
+StatementIis incorrect,Statement IIisincorrect
+Page 21
+=== PAGE 22 ===
+GATE
+GraduateAptitudeTestinEngineering
+Organisedby
+IndianInstituteofTechnologyKharagpur
+GATE 2022 Electronics and Communications Engineering (EC)
+Q.24
+In a circuit, there is a series connection of an ideal resistor and an ideal capacitor.
+The conduction current (in Amperes) through the resistor is 2sin(t + π/2).
+The displacement current (in Amperes) through the capacitor is
+(A)
+2sin(t)
+(B)
+2sin(t + π)
+(C)
+2sin(t + π/2)
+(D)
+0
+Page 22
+=== PAGE 23 ===
+GATE
+GraduateAptitudeTestinEngineering
+Organisedby
+IndianInstituteofTechnologyKharagpur
+GATE 2022 Electronics and Communications Engineering (EC)
+Q.25
+Consider the following partial differential equation (PDE)
+0²f(x,y)
+0² f(x,y)
+a
++b
+f(x, y),
+0x2
+0y2
+where a and b are distinct positive real numbers. Select the combination(s) of values
+ of the real parameters  and n such that f (x, y) = e(x+  ) is a solution of the
+given PDE.
+(A)
+(B)
+1
+=
+va'n=0
+(C)
+=0,n=0
+(D)
+1
+1
+Page 23
+=== PAGE 24 ===
+GATE
+GraduateAptitudeTestinEngineering
+Organisedby
+IndianInstituteofTechnologyKharagpur
+GATE 2022 Electronics and Communications Engineering (EC)
+Q.26
+An ideal OPAMP circuit with a sinusoidal input is shown in the figure. The 3 dB
+frequency is the frequency at which the magnitude of the voltage gain decreases by
+3 dB from the maximum value. Which of the options is/are correct?
+2 kΩ
+1 μF
++15 V
+1 kΩ
+-15V
+out
+(A)
+The circuit is a low pass filter.
+(B)
+The circuit is a high pass filter.
+(C)
+The 3 dB frequency is 1000 rad/s.
+(D)
+1000
+The 3 dB frequency is
+rad/s.
+3
+Page 24
+=== PAGE 25 ===
+GATE
+GraduateAptitudeTestinEngineering
+Organisedby
+IndianInstituteofTechnologyKharagpur
+GATE 2022 Electronics and Communications Engineering (EC)
+Q.27
+Select the Boolean function(s) equivalent to x + yz, where x, y, and z are Boolean
+variables, and + denotes logical OR operation.
+(A)
+x+z+xy
+(B)
+(x+y)(x + z)
+(C)
+x + xy + yz
+(D)
+x+xz+xy
+Q.28
+Select the correct statement(s) regarding CMOS implementation of NOT gates.
+(A)
+Noise Margin High (NMh) is always equal to the Noise Margin Low (NM),
+irrespective of the sizing of transistors.
+(B)
+Dynamic power consumption during switching is zero.
+(C)
+For a logical high input under steady state, the nMOSFET is in the linear regime of
+operation.
+(D)
+Mobility of electrons never influences the switching speed of the NOT gate.
+Page 25
+=== PAGE 26 ===
+GATE
+GraduateAptitudeTestinEngineering
+Organisedby
+IndianInstituteofTechnologyKharagpur
+GATE 2022 Electronics and Communications Engineering (EC)
+Q.29
+Let H(X) denote the entropy of a discrete random variable X taking K possible
+distinct real values. Which of the following statements is/are necessarily true?
+(A)
+H(X) ≤ log2 K bits
+(B)
+H(X) ≤ H(2X)
+(C)
+H(X) ≤ H(x2)
+(D)
+H(X) ≤ H(2x)
+Q.30
+Consider the following wave equation,
+0²f(x,t)
+02f(x,t)
+10000
+0t2
+0x2
+Which of the given options is/are solution(s) to the given wave equation?
+(A)
+f(x,t) = e-(x-100t)² + e-(x+100t)2
+(B)
+f(x,t) = e-(x-100t) + 0.5e-(x+1000t)
+(C)
+f(x,t) = e-(x-100t) + sin(x + 100t)
+(D)
+f(x,t) = ej100π(-100x+t) + ej100π(100x+t)
+Page 26
+=== PAGE 27 ===
+GATE
+GraduateAptitudeTestinEngineering
+Organisedby
+IndianInstituteofTechnologyKharagpur
+GATE 2022 Electronics and Communications Engineering (EC)
+Q.31
+The bar graph shows the frequency of the number of wickets taken in a match by a
+bowler in her career. For example, in 17 of her matches, the bowler has taken 5
+wickets each. The median number of wickets taken by the bowler in a match
+is
+(roundedofftoonedecimalplace).
+25
+20
+17
+7
+5
+3
+2
+1
+0
+1
+2
+3
+5
+6
+7
+8
+9
+10
+Numberofwicketsinamatch
+Page27
+=== PAGE 28 ===
+GATE
+GraduateAptitudeTestinEngineering
+Organisedby
+IndianInstituteofTechnologyKharagpur
+GATE 2022 Electronics and Communications Engineering (EC)
+Q.32
+A simple closed path C in the complex plane is shown in the figure. If
+22
+dz=-iπA,
+z2 - 1
+where i = √-1, then the value of A is
+(roundedofftotwodecimalplaces).
+Im(z)
+Re(z)
+(-1,0)
+(0,0)
+(1,0)
+Q.33
+Let x(t) = e-tu(t) and x2(t) = u(t) - u(t - 2), where u() denotes the unit step
+function.
+If y(t) denotes the convolution of x1(t) and x2(t), then lim y(t) =
+t→∞
+(rounded off to one decimal place).
+Page 28
+=== PAGE 29 ===
+GATE
+GraduateAptitudeTestinEngineering
+Organisedby
+IndianInstituteofTechnologyKharagpur
+GATE 2022 Electronics and Communications Engineering (EC)
+Q.34
+An ideal MOS capacitor (p-type semiconductor) is shown in the figure. The MOS
+capacitor is under strong inversion with Vg = 2 V. The corresponding inversion
+Cox = 1.7 μF/cm². For Vc = 4 V, the value of Qin is
+μC/cm² (rounded off
+toonedecimalplace).
+Metal
+Oxide
+Semiconductor
+个
+VG
+Q.35
+A symbol stream contains alternate QPSK and 16-QAM symbols. If symbols from
+this stream are transmitted at the rate of 1 mega-symbols per second, the raw
+(uncoded) data rate is
+mega-bits per second (rounded off to one decimal
+place).
+Page 29
+=== PAGE 30 ===
+GATE
+GraduateAptitudeTestinEngineering
+Organisedby
+Indian InstituteofTechnologyKharagpur
+GATE 2022 Electronics and Communications Engineering (EC)
+Q.36-Q.65CarryTWO marksEach
+Q.36
+The function f (x) = 8 loge x - x2 + 3 attains its minimum over the interval
+[1,e] at x =
+(Here loge x is the natural logarithm of x.)
+(A)
+2
+(B)
+1
+(C)
+e
+(D)
+1+e
+2
+Q.37
+Let α, β be two non-zero real numbers and v1, v2 be two non-zero real vectors of
+size 3×1. Suppose that v1 and v2 satisfy vv2 = 0, vTv1 = 1, and
+vZ v2 = 1. Let A be the 3 × 3 matrix given by:
+A = αvvT +βv2v2
+The eigenvalues of A are
+(A)
+0, α,β
+(B)
+O,α+β,α-β
+(C)
+g+∞
+0,
+√aβ
+2
+(D)
+0, 0, √α2 + β2
+Page 30
+=== PAGE 31 ===
+GATE
+GraduateAptitudeTest inEngineering
+Organisedby
+Indian InstituteofTechnologyKharagpur
+GATE 2022 Electronics and Communications Engineering (EC)
+Q.38
+For the circuit shown, the locus of the impedance Z(jw) is plotted as w increases
+from zero to infinity. The values of R1 and R2 are:
+R1
+(Z
+1.5
+z(jw)
+Im(
+0
+1
+2345
+Re(Z) kΩ
+(A)
+R1 = 2 kQ, R2 = 3 kΩ
+(B)
+R1 = 5 kΩ, R2 = 2 kΩ
+(C)
+R1 = 5kΩ, R2 = 2.5 kΩ
+(D)
+R1 = 2 kΩ, R2 = 5 kΩ
+Page 31
+=== PAGE 32 ===
+GATE
+GraduateAptitudeTest inEngineering
+Organisedby
+IndianInstituteofTechnologyKharagpur
+GATE 2022 Electronics and Communications Engineering (EC)
+Q.39
+Consider the circuit shown in the figure with input V(t) in volts. The sinusoidal
+steady state current I(t) flowing through the circuit is shown graphically (where t is
+inseconds).ThecircuitelementZcanbe
+I(t)
+>>
+t=π/4
+1Ω
+1
+V(t) = sin(t)
+√2
+I(t)
+Z
+OA....
+(A)
+a capacitor of 1 F
+(B)
+an inductor of 1 H
+(C)
+a capacitor of √3 F
+(D)
+an inductor of √3 H
+Page 32
+=== PAGE 33 ===
+GATE
+GraduateAptitudeTestinEngineering
+Organisedby
+IndianInstituteofTechnologyKharagpur
+GATE 2022 Electronics and Communications Engineering (EC)
+Q.40
+Consider an ideal long channel nMOSFET (enhancement-mode) with gate length
+10 μm and width 100 μm. The product of electron mobility (μn） and oxide
+       = x  ()  a d 
+-   [ - 7 =   -     
+source voltage Vps = 1 V (substrate connected to the source), the maximum value
+of the drain-to-source current is
+(A)
+40 mA
+(B)
+20 mA
+(C)
+15 mA
+(D)
+5 mA
+Page 33
+=== PAGE 34 ===
+GATE
+GraduateAptitudeTestinEngineering
+Organisedby
+IndianInstituteofTechnologyKharagpur
+GATE 2022 Electronics and Communications Engineering (EC)
+Q.41
+For the following circuit with an ideal OPAMP, the difference between the maximum
+and the minimum values of the capacitor voltage (V) is
+R
+Vc +
++15 V
+(mA)
+20
+12V
+LD
+10F
+R
+0
+VD (V)
+(A)
+15V
+(B)
+27V
+(C)
+13 V
+(D)
+14 V
+Page34
+=== PAGE 35 ===
+GATE
+GraduateAptitudeTestinEngineering
+Organisedby
+IndianInstituteofTechnologyKharagpur
+GATE 2022 Electronics and Communications Engineering (EC)
+Q.42
+A circuit with an ideal OPAMP is shown. The Bode plot for the magnitude (in dB)
+of the gain transfer function (Av(iw) = Vout (iw)/Vin(iw)) of the circuit is also
+provided (here, w is the angular frequency in rad/s). The values of R and C are
+ 20log10(IAv)
++15V
+15
+1kΩ
+12-
+6
+-15V
+9
+1kΩ
+3
+0
+1
+2
+3
+log10(@)
+(A)
+R =3kΩ,C =1μF
+(B)
+R =1 kΩ,C =3μF
+(C)
+R = 4kΩ,C = 1μF
+(D)
+R =3kΩ,C =2μF
+Page35
+=== PAGE 36 ===
+GATE
+GraduateAptitudeTestinEngineering
+Organisedby
+IndianInstituteofTechnologyKharagpur
+GATE 2022 Electronics and Communications Engineering (EC)
+Q.43
+For the circuit shown, the clock frequency is fo and the duty cycle is 25%. For the
+signal at the Q output of the Flip-Flop,
+2 Bit binary
+Flip-Flop
+Counter
+LSB
+J
+K
+MSB
+Clock
+(A)
+frequency is fo /4 and duty cycle is 50%
+(B)
+frequency is fo/4 and duty cycle is 25%
+(C)
+frequency is fo/2 and duty cycle is 50%
+(D)
+frequency is fo and duty cycle is 25%
+Page 36
+=== PAGE 37 ===
+GATE
+GraduateAptitudeTestinEngineering
+Organisedby
+IndianInstituteofTechnologyKharagpur
+GATE 2022 Electronics and Communications Engineering (EC)
+Q.44
+Consider an even polynomial p(s) given by
+p(s) = s4 + 5s2 + 4 + K ,
+where K is an unknown real parameter. The complete range of K for which p(s) has
+all its roots on the imaginary axis is
+(A)
+9
+(B)
+-3≤K≤
+9
+(C)
+5
+(D)
+O-
+Page37
+=== PAGE 38 ===
+GATE
+GraduateAptitudeTest inEngineering
+Organisedby
+Indian InstituteofTechnologyKharagpur
+GATE 2022 Electronics and Communications Engineering (EC)
+Q.45
+Consider the following series:
+8
+nd
+cn
+For which of the following combinations of c, d values does this series converge?
+(A)
+c = 1, d = -1
+(B)
+c =2,d =1
+(C)
+c =0.5,d=-10
+(D)
+c =1,d =-2
+Page 38
+=== PAGE 39 ===
+GATE
+GraduateAptitudeTestinEngineering
+Organisedby
+IndianInstituteofTechnologyKharagpur
+GATE 2022 Electronics and Communications Engineering (EC)
+Q.46
+The outputs of four systems (S1, S2, S3, and S4) corresponding to the input signal
+sin(t), for all time t, are shown in the figure.
+Based on the given information, which of the four systems is/are definitely NOT
+LTI (linear and time-invariant)?
+sin(t)
+S1
+>sin(-t)
+sin(t)
+> sin(t + 1)
+sin(t)
+S3
+> sin(2t)
+sin(t)
+> sin2(t)
+(A)
+S1
+(B)
+S2
+(C)
+S3
+(D)
+S4
+Page 39
+=== PAGE 40 ===
+GATE
+GraduateAptitudeTestinEngineering
+Organisedby
+IndianInstituteofTechnologyKharagpur
+GATE 2022 Electronics and Communications Engineering (EC)
+Q.47
+Select the CORRECT statement(s) regarding semiconductor devices.
+(A)
+Electrons and holes are of equal density in an intrinsic semiconductor at equilibrium.
+(B)
+Collector region is generally more heavily doped than Base region in a BJT.
+(C)
+Total current is spatially constant in a two terminal electronic device in dark under
+steadystatecondition.
+(D)
+Mobility of electrons always increases with temperature in Silicon beyond 300 K.
+Page 40
+=== PAGE 41 ===
+GATE
+GraduateAptitudeTestinEngineering
+Organisedby
+IndianInstituteofTechnologyKharagpur
+GATE 2022 Electronics and Communications Engineering (EC)
+Q.48
+A state transition diagram with states A,B,and C, and transition probabilities
+P1, P2, .,p7 is shown in the figure (e.g., P1 denotes the probability of transition from
+state A to B). For this state diagram, select the statement(s) which is/are universally
+true.
+B
+p
+(A)
+P2 + p3 = p5 + p6
+(B)
+P1 + P3 = P4 + p6
+(C)
+P1 + p4 + p = 1
+/(D)
+P2 + p5 + p7 = 1
+Page 41
+=== PAGE 42 ===
+GATE 2022 Electronics and Communications Engineering (EC) 
+Page 42 
+ 
+Q.49 Consider a Boolean gate (D) where the output 𝑌 is related to the inputs 𝐴 and 𝐵 as, 
+𝑌= 𝐴+ 𝐵ത, where + denotes logical OR operation. The Boolean inputs ‘0’ and ‘1’ 
+are also available separately. Using instances of only D gates and inputs ‘0’ and ‘1’, 
+__________ (select the correct option(s)). 
+(A) 
+NAND logic can be implemented  
+(B) 
+OR logic cannot be implemented 
+(C) 
+NOR logic can be implemented 
+(D) 
+AND logic cannot be implemented 
+ 
+ 
+Q.50 Two linear time-invariant systems with transfer functions 
+𝐺ଵ(𝑠) = 
+10
+𝑠ଶ+ 𝑠+ 1   and   𝐺ଶ(𝑠) = 
+10
+𝑠ଶ+ 𝑠√10 + 10
+ 
+have unit step responses 𝑦ଵ(𝑡) and 𝑦ଶ(𝑡), respectively. Which of the following 
+statements is/are true? 
+ 
+ 
+(A) 
+𝑦ଵ(𝑡) and 𝑦ଶ(𝑡) have the same percentage peak overshoot. 
+(B) 
+𝑦ଵ(𝑡) and 𝑦ଶ(𝑡) have the same steady-state value. 
+(C) 
+𝑦ଵ(𝑡) and 𝑦ଶ(𝑡) have the same damped frequency of oscillation. 
+(D) 
+𝑦ଵ(𝑡) and 𝑦ଶ(𝑡) have the same 2% settling time. 
+ 
+ 
+ 
+ 
+
+=== PAGE 43 ===
+GATE
+GraduateAptitudeTestinEngineering
+Organisedby
+IndianInstituteofTechnologyKharagpur
+GATE 2022 Electronics and Communications Engineering (EC)
+Q.51
+Consider an FM broadcast that employs the pre-emphasis filter with frequency
+response
+Hpe(w) = 1 + j@
+0m
+where wo = 104 rad/sec.
+For the network shown in the figure to act as a corresponding de-emphasis filter, the
+appropriate pair(s) of (R, C) values is/are
+R
+input
+output
+(A)
+R = 1 kΩ, C = 0.1 μF
+(B)
+R = 2kΩ,C = 1μF
+(C)
+R =1kΩ,C = 2 μF
+(D)
+R=2kΩ,C=0.5μF
+Page 43
+=== PAGE 44 ===
+GATE
+GraduateAptitudeTestinEngineering
+Organisedby
+IndianInstituteofTechnologyKharagpur
+GATE 2022 Electronics and Communications Engineering (EC)
+Q.52
+A waveguide consists of two infinite parallel plates (perfect conductors) at a
+separation of 10-4 cm, with air as the dielectric. Assume the speed of light in air to
+be 3 x 108 m/s. The frequency/frequencies of TM waves which can propagate in
+thiswaveguide is/are
+(A)
+6 × 1015 Hz
+(B)
+0.5 × 1012 Hz
+(C)
+8 × 1014 Hz
+(D)
+1 × 1013 Hz
+Page 44
+=== PAGE 45 ===
+GATE
+GraduateAptitudeTestinEngineering
+Organisedby
+IndianInstituteofTechnologyKharagpur
+GATE 2022 Electronics and Communications Engineering (EC)
+Q.53
+Thevalueof the integral
+3(x2 + y²)dxdy,
+where D is the shaded triangular region shown in the diagram, is
+(rounded off
+tothenearestinteger).
+y
+(4, 4)
+(0, 4)
+C
+(0,0)
+(0, -4)
+Page 45
+=== PAGE 46 ===
+GATE
+GraduateAptitudeTest inEngineering
+Organisedby
+IndianInstituteofTechnologyKharagpur
+GATE 2022 Electronics and Communications Engineering (EC)
+Q.54
+A linear 2-port network is shown in Fig. (a). An ideal DC voltage source of 10 V is
+connected across Port 1. A variable resistance R is connected across Port 2. As R is
+varied, the measured voltage and current at Port 2 is shown in Fig. (b) as a V2 versus
+-I2 plot. Note that for V2 = 5 V, I2 = 0 mA, and for V2 = 4 V, I2 = -4 mA.
+When the variable resistance R at Port 2 is replaced by the load shown in Fig. (c),
+the current I2 is
+mA(roundedofftoonedecimalplace).
+12
+A
+Network
+V
+10V
+B
+(a)
+V2
+5V
+1kΩ
+4V
+10V
+B
+4mA
+(b)
+(c)
+Page 46
+=== PAGE 47 ===
+GATE 2022 Electronics and Communications Engineering (EC) 
+Page 47 
+ 
+Q.55 For a vector 𝒙ഥ=ൣ𝑥[0], 𝑥[1], … , 𝑥[7]൧, the 8-point discrete Fourier transform (DFT) 
+is denoted by 𝑿ഥ= 𝐷𝐹𝑇(𝒙ഥ) =ൣ𝑋[0], 𝑋[1], … , 𝑋[7]൧, where  
+𝑋[𝑘] = ෍𝑥[𝑛] exp ൬−𝑗2𝜋
+8 𝑛𝑘൰
+଻
+௡ୀ଴
+. 
+Here, 𝑗= √−1. If 𝒙ഥ= [1, 0, 0, 0, 2, 0, 0, 0] and 𝒚ഥ= 𝐷𝐹𝑇൫𝐷𝐹𝑇(𝒙ഥ)൯, then the value 
+of 𝑦[0] is _________ (rounded off to one decimal place). 
+ 
+ 
+Q.56 A p-type semiconductor with zero electric field is under illumination (low level 
+injection) in steady state condition. Excess minority carrier density is zero at
+𝑥= ±2𝑙௡, where 𝑙௡= 10ିସ cm is the diffusion length of electrons. Assume 
+electronic charge, 𝑞= −1.6 × 10ିଵଽ C. The profiles of photo-generation rate of 
+carriers and the recombination rate of excess minority carriers (𝑅) are shown. Under 
+these conditions, the magnitude of the current density due to the photo-generated 
+electrons at 𝑥= +2𝑙௡  is _________ mA/cm2 (rounded off to two decimal places).
+ 
+ 
+ 
+ 
+ 
+ 
+
+=== PAGE 48 ===
+GATE
+GraduateAptitudeTestinEngineering
+Organisedby
+IndianInstituteofTechnologyKharagpur
+GATE 2022 Electronics and Communications Engineering (EC)
+Q.57
+A circuit and the characteristics of the diode (D) in it are shown. The ratio of the
+aVout is
+minimum to the maximum small signal voltage gain 
+(rounded
+aVin
+offtotwodecimalplaces).
+2kΩ
+2kΩ
+A
+m
+20
+in
+D
+10F
+2kΩ
+0
+0.7 VD (V)
+Q.58
+Consider the circuit shown with an ideal OPAMP. The output voltage Vo is
+V (rounded offto two decimal places).
+3R
+W
+R =1kΩ
++15 V
+R
+2R
+2R
+2R
+2R
+2R
+15V
++1.6 V
++1.6 V
+Page 48
+=== PAGE 49 ===
+GATE 2022 Electronics and Communications Engineering (EC) 
+Page 49 
+ 
+Q.59 Consider the circuit shown with an ideal long channel nMOSFET (enhancement-
+mode, substrate is connected to the source). The transistor is appropriately biased in 
+the saturation region with 𝑉ீீ
+ and 𝑉஽஽ such that it acts as a linear amplifier. 𝑣௜ is the 
+small-signal ac input voltage. 𝑣஺ and 𝑣஻ represent the small-signal voltages at the 
+nodes A and B, respectively. The value of  
+௩ಲ
+௩ಳ  is ________ (rounded off to one 
+decimal place). 
+ 
+ 
+ 
+ 
+Q.60 The block diagram of a closed-loop control system is shown in the figure. 𝑅(𝑠), 𝑌(𝑠), 
+and 𝐷(𝑠) are the Laplace transforms of the time-domain signals 𝑟(𝑡), 𝑦(𝑡), and 𝑑(𝑡), 
+respectively. Let the error signal be defined as 𝑒(𝑡) = 𝑟(𝑡) −𝑦(𝑡). Assuming the 
+reference input 𝑟(𝑡) = 0 for all 𝑡, the steady-state error 𝑒(∞), due to a unit step 
+disturbance 𝑑(𝑡), is  _________ (rounded off to two decimal places).  
+ 
+ 
+ 
+
+=== PAGE 50 ===
+GATE 2022 Electronics and Communications Engineering (EC) 
+Page 50 
+ 
+Q.61 The transition diagram of a discrete memoryless channel with three input symbols 
+and three output symbols is shown in the figure. The transition probabilities are as 
+marked. 
+The parameter 𝛼 lies in the interval [0.25, 1]. The value of 𝛼 for which the capacity 
+of this channel is maximized, is ________ (rounded off to two decimal places). 
+ 
+ 
+ 
+ 
+Q.62 Consider communication over a memoryless binary symmetric channel using a  
+(7, 4) Hamming code. Each transmitted bit is received correctly with probability
+(1 −𝜖), and flipped with probability 𝜖. For each codeword transmission, the receiver 
+performs minimum Hamming distance decoding, and correctly decodes the message 
+bits if and only if the channel introduces at most one bit error. 
+For 𝜖= 0.1, the probability that a transmitted codeword is decoded correctly is 
+_________ (rounded off to two decimal places). 
+ 
+ 
+ 
+ 
+ 
+ 
+
+=== PAGE 51 ===
+GATE 2022 Electronics and Communications Engineering (EC) 
+Page 51 
+ 
+Q.63 Consider a channel over which either symbol 𝑥஺ or symbol 𝑥஻ is transmitted. Let the 
+output of the channel 𝑌 be the input to a maximum likelihood (ML) detector at the 
+receiver. The conditional probability density functions for 𝑌 given 𝑥஺ and 𝑥஻ are: 
+𝑓௒|௫ಲ(𝑦) = 𝑒ି
+(௬ାଵ)𝑢(𝑦+ 1), 
+𝑓௒|௫ಳ(𝑦) = 𝑒(௬ିଵ)൫1 −𝑢(𝑦−1)൯, 
+where 𝑢(⋅) is the standard unit step function. The probability of symbol error for this 
+system is _________ (rounded off to two decimal places). 
+ 
+ 
+ 
+ 
+Q.64 Consider a real valued source whose samples are independent and identically 
+distributed random variables with the probability density function, 𝑓(𝑥), as shown in 
+the figure. 
+ 
+Consider a 1 bit quantizer that maps positive samples to value 𝛼 and others to value 
+𝛽. If 𝛼∗ and 𝛽∗ are the respective choices for 𝛼 and 𝛽 that minimize the mean square 
+quantization error, then (𝛼∗−𝛽∗) = _________ (rounded off to two decimal places).
+ 
+ 
+ 
+ 
+ 
+ 
+
+=== PAGE 52 ===
+GATE
+GraduateAptitudeTestinEngineering
+Organisedby
+IndianInstituteofTechnologyKharagpur
+GATE 2022 Electronics and Communications Engineering (EC)
+Q.65
+ In an electrostatic field, the electric displacement density vector, D, is given by
+D(x,y,z) = (x3 {+ y3 j+xy²k) C/m²,
+where i, J, k are the unit vectors along x-axis, y-axis, and z-axis, respectively.
+Consider a cubical region R centered at the origin with each side of length 1 m, and
+vertices at (±0.5 m,±0.5 m,±0.5 m). The electric charge enclosed within R is
+C(rounded offtotwo decimal places).
+Page52

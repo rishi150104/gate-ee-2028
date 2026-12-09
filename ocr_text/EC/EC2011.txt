@@ -1,0 +1,820 @@
+=== PAGE 1 ===
+QuestionBookletCode→
+A
+2011
+Duration:ThreeHours
+MaximumMarks:100
+Readthefollowinginstructionscarefully.
+1.Do not open the seal of the Question Booklet until you are asked to do so by the invigilator.
+2. Take out the Optical Response Sheet (ORS) from this Question Booklet without breaking the seal.
+match with the Booklet Code on the ORS, exchange the booklet immediately with a new sealed
+QuestionBooklet.
+3. Write your registration number, your name and name of the examination centre at the specified
+locations on the right half of the ORS. Also, using HB pencil, darken the appropriate bubble under
+each digit of your registration number and the letters corresponding to your test paper code (EC).
+4. Write your name and registration number in the space provided at the bottom of this page.
+5. This Booklet contains 20 pages including blank pages for rough work. After opening the seal at the
+specified time, please check all pages and report discrepancy, if any.
+6.
+There are a total of 65 questions carrying 100 marks. All these questions are of objective type.
+Questions must be answered on the left hand side of the ORS by darkening the appropriate bubble
+(marked A, B, C, D) using HB pencil against the question number. For each question darken the
+bubble of the correct answer. In case you wish to change an answer, erase the old answer
+completely. More than one answer bubbled against a question will be treated as an incorrect response.
+7.
+Questions Q.1 - Q.25 carry 1-mark each, and questions Q.26 -- Q.55 carry 2-marks each.
+8.
+    s   (  o  
+(Q.54, Q.55) are linked answer questions. The answer to the second question of the linked answer
+questions depends on the answer to the first question of the pair. If the first question in the linked pair
+is wrongly answered or.is unattempted, then the answer to the second question in the pair will not be
+evaluated.
+9.
+page 16.
+10. Unattempted questions will result in zero mark and wrong answers will result in NEGATIVE marks.
+For Q.1 - Q.25 and Q.56 -- Q.60, % mark will be deducted for each wrong answer. For Q.26 - Q.51
+and Q.61 - Q.65, % mark will be deducted for each wrong answer. The question pairs (Q.52, Q.53),
+        s     (  
+answer to the first question of the linked answer question pair, i.e. for Q.52 and Q.54, % mark will be
+deducted for each wrong answer. There is no negative marking for Q.53 and Q.55.
+11. Calculator is allowed whereas charts, graph sheets or tables are NOT allowed in the examination hall.
+12. Rough work can be done on the question paper itself. Additionally, blank pages are provided at the
+end of the question paper for rough work:
+Name
+Registration Number
+EC
+EC-A
+1/20
+=== PAGE 2 ===
+2011
+EC
+Q. 1 - Q. 25 carry one mark each.
+Q.1
+The modes in a rectangular waveguide are denoted by TEmn/TMmn where m and n are the eigen
+numbers along the larger and smaller dimensions of the waveguide respectively. Which one of the
+following statements is TRUE?
+(A) The TMio mode of the waveguide does not exist
+(B) The TEio mode of the waveguide does not exist
+(C) The TMio and the TEio modes both exist and have the same cut-off frequencies
+(D) The TMio and the TMoi modes both exist and have the same cut-off frequencies
+Q.2
+The Column-1 lists the attributes and the Column-2 lists the modulation systems. Match the
+attribute to the modulation system thatbest meets it.
+Column-1
+Column-2
+P.
+Power efficient transmission of signals
+I.
+ConventionalAM
+Q.
+Mostbandwidthefficienttransmission ofvoicesignals
+II.
+FM
+R.
+Simplest receiver structure
+III.
+VSB
+S.
+Bandwidth efficient transmission of signals with
+IV.
+SSB-SC
+significantdccomponent
+(A) P-IV, Q-II, R-I, S-III
+(B) P-II, Q-IV, R-I, S-III
+(C) P-III, Q-II, R-I, S-IV
+(D) P-II, Q-IV, R-III, S-I
+dy
+Q.3
+The differential equation 100-
+20-
+- + y = x(t) describes a system with an input x(t) and an
+dt2
+1p
+output y(t) . The system, which is initially relaxed, is excited by a unit step input. The output y(t)
+canberepresentedbythewaveform
+(A)
+(B)
+y(t)
+y(t)
+(C)
+(D)
+y(t)
+y(t)
+EC-A
+2/20
+=== PAGE 3 ===
+2011
+EC
+Q.4
+For the transfer function G(jo) = 5 + jw, the corresponding Nyquist plot for positive frequency has
+theform
+(A)
+(B)
+jw 4
+m!
+j5
+(C)
+(D)
+jw
+o!
+1/5
+1/5
+Q.5
+The trigonometricFourier series of an evenfunction does not have the
+(A) dc term
+(B) cosine terms
+(C) sine terms
+(D) odd harmonic terms
+Q.6
+When the output Y in the circuit below is “1", it implies that data has
+Data
+D
+Clock
+(A) changed from “O" to “1"
+(B) changed from “1" to “0"
+(C)changed in eitherdirection
+(D) not changed
+Q.7
+The logic function implemented by the circuit below is (ground implies a logic “0")
+4x1 MUX
+Lo
+I
+I2
+I3
+S
+P
+(A) F = AND(P.Q)
+(B) F = OR(P,Q)
+(C) F = XNOR(P,Q)
+(D) F = XOR(P,Q)
+EC-A
+3/20
+=== PAGE 4 ===
+2011
+EC
+Q.8
+The circuit below implements a filter between the input current i; and the output voltage vo. Assume
+that the opamp is ideal. The filter implemented is a
+L1
+R1
++
+(A) low pass filter
+(B) band pass filter
+(C) band stop filter
+(D) high pass filter
+Q.9
+A silicon PN junction is forward biased with a constant current at room temperature. When the
+temperature is increased by 10°C, the forward bias voltage across the PN junction
+(A) increases by 60 mV
+(B)decreasesby 60mV
+(C)increasesby25mV
+(D) decreasesby 25 mV
+Q.10In the circuit shown below, the Norton equivalent current in amperes with respect to the terminals
+P and Q is
+j30Ω
+16  0° A
+25Ω
+-j50Ω
+15Ω
+(A) 6.4 - j4.8
+(B) 6.56 - j7.87
+(C) 10 + j0
+(D) 16 + j0
+Q.11 In the circuit shown below, the value of R such that the power transferred to R is maximum is
+10Ω
+10Q
+10Q
+(A)5 Ω
+(B) 10 Q
+(C) 15 Ω
+(D) 20 Q
+EC-A
+4/20
+=== PAGE 5 ===
+EC
+2011
+-3z + 4
+Q.12Thevalue of the integral
+$
+dz where c is the circle |zl = 1 is given by
+(z² +4z+5)
+(A) 0
+(B) 1/10
+(C) 4/5
+(D) 1
+Q.13 A transmission line of characteristic impedance 50 Q is terminated by a 50 Q load. When excited
+by a sinusoidal voltage source at 10 GHz, the phase difference between two points spaced 2 mm
+apart on the line is found to be π/4 radians. The phase velocity of the wave along the line is
+(A) 0.8×10* m/ s
+(B) 1.2×10* m/ s
+(C) 1.6x10* m/ s
+(D) 3×10* m/ s
+by a point source in an infinite homogeneous and lossless medium. Re (P) denotes the real part of
+P, S denotes a spherical surface whose centre is at the point source, andn denotes the unit
+surface normal on S . Which of the following statements is TRUE?
+(A) Re (P) remains constant at any radial distance from the source
+(B) Re (P) increases with increasing radial distance from the source
+(C)fRe(P). n dS remains constant at any radial distance from the source
+S
+Q.15 An analog signal is band-limited to 4 kHz, sampled at the Nyquist rate and the samples are
+quantized into 4 levels. The quantized levels are assumed to be independent and equally probable.
+If we transmit two quantized samples per second, the information rate is
+(A) 1 bit/sec
+(B) 2 bits/sec
+(C) 3 bits/sec
+(D) 4 bits/sec
+Q.16 The root locus plot for a system is given below. The open loop transfer function corresponding to
+thisplot isgivenby
+jw
+-3
+2
+-1
+0
+s(s+1)
+(s +1)
+(A) G(s)H(s) = k-
+(B) G(s)H(s) = k-
+(s+ 2)(s +3)
+s(s+ 2)(s + 3)2
+1
+(s +1)
+(C) G(s)H(s) = k
+(D) G(s)H(s)=k -
+s(s -1)(s + 2)(s + 3)
+s(s+ 2)(s+ 3)
+EC-A
+5/20
+=== PAGE 6 ===
+2011
+EC
+Q.17 A system is defined by its impulse response h(n) = 2"u(n -- 2). The system is
+(A) stable and causal
+(B) causal but not stable
+(C) stable but not causal
+(D) unstable and noncausal
+Q.18 If the unit step response of a network is (1- e-α'), then its unit impulse response is
+(A) αe-α1
+(B) α-le-α1
+(C) (1-α-')e-α1
+(D) (1-α)e-αt
+Q.19 The output Y in the circuit below is always “1"when
+R
+(A) two or more of the inputs P, Q, R are “O"
+(B) two or more of the inputs P, Q, R are “"1"
+(C) any odd number of the inputs P, Q, R is “O"
+(D) any odd number of the inputs P, Q, R is “1"
+Q.20 In the circuit shown below, capacitors C and C2 are very large and are shorts at the input
+frequency. v; is a small signal input. The gain magnitude|v。/v;| at 10 Mrad/s is
+15V
+10μH
+2kQ
+1nF
+2.7V
+2kQ
+(A) maximum
+(B) minimum
+(C) unity
+(D) zero
+EC-A
+6/20
+=== PAGE 7 ===
+2011
+EC
+Q.21Drift current in semiconductors depends upon
+(A) only the electric field
+(B) only the carrier concentration gradient
+(C)both the electricfield and the carrier concentration
+(D) both the electric field and the carrier concentration gradient
+Q.22 A Zener diode, when used in voltage stabilization circuits, is biased in
+(A) reverse bias region below the breakdown voltage
+(B) reverse breakdown region
+(C) forward bias region
+(D) forward bias constant current mode
+Q.23  The circuit shown below is driven by a sinusoidal input v; = V,cos(t/RC) . The steady state output
+V。 is
+R
+(A) (V,/3) cos(t/RC)(B) (V,/3) sin(t/RC)
+(C) (V,/2) cos(t/RC)
+)(D) (V/2) sin(t/RC)
+Q.24 Consider a closed surface S surrounding a volume V. If F is the position vector of a point inside S,
+with n the unit normal on S, the value of the integral 5r .n dS is
+S
+(A) 3V
+(B) 5V
+(C) 10V
+(D) 15V
+dy
+=ky, y(0)=c is
+Q.25The solution of the differential equation
+dx
+(A) x = ce-ky
+(B) x = kecvy
+(D) y = ce
+-kr
+(C) y = ce'
+EC-A
+7/20
+=== PAGE 8 ===
+2011
+EC
+Q. 26 to Q. 55 carry two marks each.
+Q.26 The electric and magnetic fields for a TEM wave of frequency 14 GHz in a homogeneous medium
+of relative permittivity &, and relative permeability μ, = 1 are given by
+E =E,ei(or-280πy)u, V / m
+H =3ej(@or-280πy)αx A/ m
+Assuming the speed of light in free space to be 3 × 10* m/s, the intrinsic impedance of free space to
+be 120π, the relative permittivity &, of the medium and the electric field amplitude E, are
+(A) ε, =3, E, = 120π
+(B) ε, =3, E, =360π
+(C) ε, = 9, E,= 360π
+(D) ε, = 9, E, = 120π
+Q.27 A message signal m(t) = cos 2000πt + 4cos 4000πt modulates the carrier c(t) = cos 2π f. t
+where f. = 1 MHz to produce an AM signal. For demodulating the generated AM signal using an
+envelope detector, the time constant RC of the detector circuit should satisfy
+(A) 0.5 ms < RC < 1 ms
+(B) 1 μs << RC <0.5 ms
+(C) RC<< 1 μs
+(D) RC >> 0.5 ms
+Q.28 The block diagram of a system with one input u and two outputs yi and y2 is given below.
+1
+uo
+y1
+$+2
+2
+y2
+$+2
+A state space model of the above system in terms of the state vector x and the output
+vector y=[y  y2] is
+(A) x=[2]x+[1]u;
+y=[1 2]x
+[1]
+(B) x=[-2]x+[1]u;
+y
+2
+0
+(C) x:
+y=[ 2]x
+x
+0
+2
+0
+(D) :
+0
+Q.29 Two systems H,(z) and H2(z) are connected in cascade as shown below. The overall output y(n) is
+the same as the input x(n) with a one unit delay. The transfer function of the second system H2 (z) is
+1-0.4z-
+x(n)
+H,(z)=
+H(z)
+y(n)
+(1-0.6z-1
+(1-0.6z-l)
+(B) z(1-0.6z-)
+(1-0.4z-')
+(A)
+(D)
+z-′(1-0.4z-)
+(1-0.4z-')
+(1-0.6z-)
+z-'(1-0.6z-l)
+EC-A
+8/20
+=== PAGE 9 ===
+EC
+2011
+Q.30 An 8085 assembly language program is given below. Assume that the carry flag is initially unset.
+The content of the accumulator after the execution of theprogramis
+MVI A,07H
+RLC
+MOVB,A
+RLC
+RLC
+ADD B
+RRC
+(C) 23H
+(D) 15H
+(A) 8CH
+(B) 64H
+e pe o te o 'i 's are auns pn pi e yo  sug i jo sud xis s su r
+The last two points of the DFT are respectively
+(B) 0, 1+j3
+(C) 1+j3, 5
+(D) 1-j3, 5
+(A) 0, 1-j3
+Q.32 For the BJT Qi in the circuit shown below, β = oo, VBEon = 0.7V, VcEsat = O.7V. The switch is
+initially closed. At time t=O, the switch is opened. The time t at which Q leaves the active region is
+5V
+0.5mA
+-5V
+5uF
+t=
+4.3kQ
+-10V
+(B) 25 ms
+(C) 50 ms
+(D) 100 ms
+(A) 10 ms
+Q.33  In the circuit shown below, the network N is described by the following Y matrix:
+0.1 S
+-0.01S
+V2 is
+Y=
+The voltage gain
+0.01S
+0.1S
+V
+25Q
+100Q
+100 V
+N
+(B) -1/90
+(C) -1/99
+(D) -1/11
+(A) 1/90
+9/20
+EC-A
+=== PAGE 10 ===
+2011
+Q.34 In the circuit shown below, the initial charge on the capacitor is 2.5 mC, with the voltage polarity as
+EC
+indicated. The switch is closed at time t=O. The current i(t) at a time t after the switch is closed is
+i(t)
+10 Q
+100 V
+50 μF
+(A) i(t) = 15exp(-2x10’t) A
+(B) i(t) = 5exp(-2x10't) A
+(C) i(t) =10exp(-2x10't) A
+(D) i(t) = -5exp(-2x10²t) A
+Q.35 The system of equations
+x+y+z=6
+x + 4y + 6z = 20
+x + 4y+z=μ
+has NO solution for values of Λ and μ given by
+(A)=6,μ=20
+(B)=6,μ≠20
+(C)≠ 6,μ= 20
+(D)≠ 6, μ≠20
+Q.36 A fair dice is tossed two times. The probability that the second toss results in a value that is higher
+than the first toss is
+(A) 2/36
+(B) 2/6
+(C) 5/12
+(D) 1/2
+Q.37 A current sheet J = 10u, A/ m lies on the dielectric interface x = 0 between two dielectric media
+with &, =5, μ =lin Region-1 (x<0) and &2 =2, μ2 =2 in Region-2 (x>0). If the
+magnetic field in Region-1 at x = 0 is H, = 3ux + 30u, A/ m , the magnetic field in Region-2 at
+x=0tis
+x>0 (Region-2):&2 = 2,μ,2 = 2
+x
+x=0
+x<0 (Region-1): &r, = 5,μ, =1
+(A) H, =1.5u, +30u -10u, A/ m
+(B) H, =3ux+30u,-10u, A/m
+(C) H, =1.5ux +40u, A/ m
+(D) H,= 3ux+30u、+10u, A/ m
+EC-A
+10/20
+=== PAGE 11 ===
+2011
+EC
+Q.38 A transmission line of characteristic impedance 50 Q is terminated in a load impedance Zz. The
+VSWR of the line is measured as 5 and the first of the voltage maxima in the line is observed at a
+distance of X/4 from the load. The value of Z is
+(A) 10 Q
+(B) 250 Ω
+(C) (19.23 + j46.15) Q
+(D) (19.23- j46.15) Q
+Q.39 X(t) is a stationary random process with autocorrelation function Rx (t) = exp(-πt²). This
+process is passed through the system shown below. The power spectral density of the output
+process Y(t) is
+H(f)=j2πf
+X(t) -↓
+Y(t)
+(A) (4π² f² +1)exp(-π f²)
+(B) (4πt² f² -1)exp(-π f²)
+(C) (4π²f² +1)exp(-πf)
+(D) (4π² f² -1)exp(-π f)
+as shown in the figure below.Assume all states of the counter to be unset initially. The waveform
+whichrepresentstheD/AconverteroutputV。is
+Vref
+D/A
+Converter
+D2
+D1
+Do
+Q2
+Q1
+Qo
+Johnson
+Clock
+Counter
+（A）
+(B)
+(C)
+(D)
+EC-A
+11/20
+=== PAGE 12 ===
+2011
+EC
+Q.41 Two D flip-flops are connected as a synchronous counter that goes through the following Qs QA
+.·←00←0←10I00unbs
+The connections to the inputs DA and Dg are
+(A) DA =QB, DB =QA
+(B) DA =QA, D, =QB
+(C) DA =(QAQB +QAQB), DB = Qa
+(D) DA = (QAQB + QAQB), DB =Q
+Q.42 In the circuit shown below, for the MOS transistors, μnCox = 100 μA/V2 and the threshold voltage
+VT = 1 V. The voltage Vx at the source of the upper transistor is
+6V
+5V
+W/L=4
+W/L=1
+(A) 1 V
+(B)2 V
+(C) 3 V
+(D) 3.67 V
+Q.43 An input x(t) = exp(-2t)u(t) + 8(t-6) is applied to an LTI system with impulse response h(t) = u(t).
+The output is
+(A) [1 -exp(-2t)] u(t) + u(t+6)
+(B) [1 - exp(-2t)] u(t) + u(t-6)
+(C) 0.5[1 - exp(-2t)] u(t) + u(t+6)
+(D) 0.5[1 - exp(-2t)] u(t) + u(t-6)
+Q.44 For a BJT, the common-base current gain α = 0.98 and the collector base junction reverse bias
+saturation current Ico = O.6 μA. This BJT is connected in the common emitter mode and operated in
+the active region with a base drive current Ip = 20 μA. The collector current Ic for this mode of
+operation is
+(A) 0.98 mA
+(B) 0.99 mA
+(C) 1.0 mA
+(D) 1.01 mA
+2(s + 1)
+Q.45 If F(s)=L[f(t)]=
+then the initial and final values of f(t) are respectively
+s²+4s+7
+(A) 0, 2
+(B) 2, 0
+(C) 0, 2/7
+(D) 2/7, 0
+EC-A
+12/20
+=== PAGE 13 ===
+2011
+EC
+Q.46 ? In the circuit shown below, the current I is equal to
+j4Q
+-j4Ω
+6Ω
+140°V
+62
+6Q
+(A) 1.40° A
+(B) 2.0Z0° A
+(C) 2.80° A
+(D) 3.20°A
+Q.47 A numerical solution of the equation f(x)= x+√x -3 =0 can be obtained using Newton-
+Raphson method. If the starting value is x = 2 for the iteration, the value of x that is to be used in
+the next step is
+(A) 0.306
+(B) 0.739
+(C) 1.694
+(D) 2.306
+EC-A
+13/20
+=== PAGE 14 ===
+2011
+EC
+Common Data Questions
+Common Data for Questions 48 and 49:
+The channel resistance of an N-channel JFET shown in the figure below is 60O Qwhen the full channel
+thickness (tch) of 10 μm is available for conduction. The built-in voltage of the gate Pt N junction (Vbi)
+is -1 V. When the gate to source voltage (Vgs) is 0 V, the channel is depleted by 1 μm on each side due to
+the built-in voltage and hence the thickness available for conduction is only 8 μm.
++
+Gate
+VGs
+P+
+Source
+Drain
+N
+Lch
+P+
+Q.48 The channel resistance when Vgs = 0 V is
+(A) 480 Ω
+(B) 600 Ω
+(C) 750 Ω
+(D) 1000 Q
+Q.49 The channel resistance when Vgs = -3 V is
+(A) 360 Ω
+(B)917Q
+(C) 1000 Q
+(D) 3000 Ω
+Common Data for Questions 50 and 51:
+100
+The input-output transfer function of a plant H(s) =
+feedbackconfiguration as showninthefigurebelow.
+100
+r
+u
+H(s)=
+s(s+10)2
+plant
+Q.50 The signal flow graph that DOES NOT model the plant transfer function H(s) is
+(A)
+(B)
+-100
+1
+1/s
+1/s
+1/s
+100
+1/s
+1/s
+1/s
+100
+-10
+-10
+-20
+(C)
+-100
+(D)
+-100
+1/s
+1/s
+1/s
+100
+1/s
+1/s
+100
+1/s
+-20
+Q.51 The gain margin of the system under closed loop unity negative feedback is
+(A) O dB
+(B) 20 dB
+(C) 26 dB
+(D) 46 dB
+EC-A
+14/20
+=== PAGE 15 ===
+2011
+EC
+LinkedAnswerQuestions
+Statement for Linked Answer Questions 52and53:
+A four-phase and an eight-phase signal constellation are shown in the figure below.
+Q.52 For the constraint that the minimum distance between pairs of signal points be d for both
+constellations, the radii r and r, of the circles are
+(A) r = 0.707d, r2 = 2.782d
+(B) r = 0.707d, r =1.932d
+(C) r =0.707d, r =1.545d
+(D) r = 0.707d, r2 = 1.307d
+Q.53 Assuming high SNR and that all signals are equally probable, the additional average transmitted
+signal energy required by the 8-PSK signal to achieve the same error probability as the 4-PSK
+signal is
+(A) 11.90 dB
+(B) 8.73 dB
+(C) 6.79 dB
+(D) 5.33 dB
+Statement forLinkedAnswer Questions54 and55:
+In the circuit shown below, assume that the voltage drop across a forward biased diode is 0.7 V. The
+  =   (  =       =  =   
+9900Q
+12.7 V
+IDc + iac
+VDc + Vac
+Q.54The bias current Ipc through the diodes is
+(A) 1 mA
+(B) 1.28 mA
+(C) 1.5 mA
+(D) 2 mA
+Q.55The ac output voltage vac is
+(A) 0.25cos(@t) mV
+(B) lcos(@t)mV
+(C) 2cos(@t) mV
+(D) 22cos(@t) mV
+EC-A
+15/20
+=== PAGE 16 ===
+2011
+EC
+General Aptitude (GA) Questions
+Q. 56 - Q. 60 carry one mark each.
+Q.56The question below consists of a pair of related words followed by four pairs of words. Select the
+pair that best expresses the relation in the original pair:
+Gladiator : Arena
+(A) dancer : stage
+(B)commuter:train
+(C) teacher : classroom
+(D) lawyer : courtroom
+Q.57There are two candidates P and Q in an election. During the campaign, 40% of the voters promised
+to vote for P, and rest for Q. However, on the day of election 15% of the voters went back on their
+promise to vote for P and instead voted for Q. 25% of the voters went back on their promise to vote
+for Q and instead voted for P. Suppose, P lost by 2 votes, then what was the total number of voters?
+(A) 100
+(B) 110
+(C) 90
+(D) 95
+Q.58 Choose the most appropriate word from the options given below to complete the following
+sentence:
+Itwas herviewthat the country'sproblems hadbeen
+by foreign technocrats,
+so that to invite them to come backwould be counter-productive.
+(A)identified
+(B) ascertained
+(C) exacerbated
+(D) analysed
+Q.59
+Choose the word from the options given below that is most nearly opposite in meaning to the given
+word:
+Frequency
+(A) periodicity
+(B)rarity
+(C) gradualness
+(D) persistency
+Q.60 Choose the most appropriate word from the options given below to complete the following
+sentence:
+Under ethical guidelines recently adopted by the Indian Medical Association, human genes
+are to be manipulated only to correct diseases for which
+treatments are
+unsatisfactory.
+(A) similar
+(B) most
+(C) uncommon
+(D) available
+Q. 61 to Q. 65 carry two marks each.
+Q.61The horse has played a little known but very important role in the field of medicine.Horses
+were injected with toxins of diseases until their blood built up immunities. Then a serum was
+made from their blood. Serums to fight with diphtheria and tetanus were developed this way.
+It can be inferred from the passage, that horses were
+(A)given immunity to diseases
+(B)generally quiteimmunetodiseases
+(C) given medicines to fight toxins
+(D) given diphtheria and tetanus serums
+EC-A
+16/20
+=== PAGE 17 ===
+2011
+EC
+Q.62 The fuel consumed by a motorcycle during a journey while traveling at various speeds is indicated
+in the graph below.
+120
+06
+consumption
+perlitre)
+(kilometres
+60
+Fuel
+30
+0
+15
+30
+45
+60
+75
+06
+Speed
+(kilometres per hour)
+The distances covered during four laps of the journey are listed in the table below
+Distance
+Averagespeed
+Lap
+(kilometres)
+(kilometresperhour)
+P
+15
+15
+Q
+75
+45
+R
+40
+75
+S
+10
+10
+From the given data, we can conclude that the fuel consumed per kilometre was least during the lap
+(A) P
+(B) Q
+(C) R
+(D) S
+Q.63 Three friends, R, S and T shared toffee from a bowl. R took 1/3rd of the toffees, but returned four to
+the bowl. S took 1/4" of what was left but returned three toffees to the bowl. T took half of the
+remainder but returned two back into the bowl. If the bowl had 17 toffees left, how many toffees
+wereoriginallytherein thebowl?
+(A) 38
+(B) 31
+(C) 48
+(D)41
+Q.64 Given that f(y)=I y I / y, and q is any non-zero real number, the value of I f(q) - f(-q) ↓ is
+(A) 0
+(B)-1
+(C) 1
+(D)2
+Q.65 The sum of n terms of the series 4+44+444+.... is
+(A)(4/81) [10"+1 - 9n - 1]
+(B) (4/81) [10"-1 - 9n - 1]
+(C) (4/81) [10+1 - 9n - 10]
+(D) (4/81) [10" - 9n - 10]
+END OF THE QUESTIONPAPER
+EC-A
+17/20

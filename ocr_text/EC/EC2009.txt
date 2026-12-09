@@ -1,0 +1,832 @@
+=== PAGE 1 ===
+2009
+EC
+EC:ELECTRONICSAND COMMUNICATIONENGINEERING
+Duration:Three Hours
+MaximumMarks:100
+Read the following instructions carefully.
+This question paper contains 24 printed pages including pages for rough work. Please check all pages and
+report discrepancy,if any.
+Writeyour registration number,your name and name of the examination centre at the specified locations
+on therighthalf of the Optical ResponseSheet(ORS).
+3.Using HB pencil, darken the appropriate bubble under each digit of your registration number and the
+letters corresponding to your paper code.
+4.All questions in this paper are of objective type.
+5.
+Questions must be answered on Optical Response Sheet (ORS) by darkening the appropriate bubble
+（marked A,B,C,D)using HB pencil against the question number on the left hand side of the ORS.Each
+question has only one correct answer. In case you wish to change an answer,erase the old answer
+completely.More than one answer bubbled against a question will be treated as an incorrect response.
+6.
+There are a total of 60 questions carrying 100 marks. Questions 1 through 20 are 1-mark questions,
+questions 21 through 60 are 2-mark questions.
+7.
+Questions 51 through 56（3pairs) are common data questions and question pairs (57,58)and（59,60)are
+linked answer questions.The answer to the second question of the above 2 pairs depends on the answer
+to the first question of the pair. If the first question in the linked pair is wrongly answered or is
+un-attempted,then the answer to the second question in thepair will not be evaluated.
+8.
+Un-attempted questions will carry zero marks.
+9.
+Wrong answers will carryNEGATIVE marks.For Q.1 toQ.20,%mark will be deducted for each wrong
+answer.For Q.21 to Q.56,% mark will be deducted for each wrong answer.The question pairs
+（Q.57,Q.58),and (Q.59,Q.60) are questions with linked answers.There will benegative marks only for
+wrong answer to the first question of thelinked answer questionpair i.e.for Q.57 and Q.59,% markwill
+be deducted for eachwrong answer.There isnonegativemarking for Q.58and Q.60.
+10.Calculator(without data connectivity) is allowed in the examination hall.
+11.Charts,graph sheets or tables are NOT allowed in the examination hall.
+12.Rough work can be done on the question paper itself.Additionally,blank pages are given at the end of
+the questionpaper for roughwork.
+EC
+1/24
+=== PAGE 2 ===
+2009
+EC
+Q.1-Q.20 carry one mark each.
+Q.1
+The order of the differential equation
+is
+(A)1
+(B)2
+(C)3
+(D)4
+Q.2
+The Fourier series of a real periodic function has only
+P.
+cosine terms if it is even
+Q.
+sine terms if it iseven
+R.
+cosine terms if itisodd
+S.
+sine terms ifit is odd
+Which of the above statements are correct?
+(A)Pand S
+(B) Pand R
+(C) Qand S
+(D)Qand R
+Q.3
+A function is given by f(t) = sin²t + cos2t.Which of the following is true？
+(A) f has frequency components at 0 and 1/2π Hz
+(B) f has frequency components at O and 1/π Hz
+(C)f hasfrequency componentsat 1/2π and 1/π Hz
+(D) f has frequency components at 0,1/2π and 1/π Hz
+Q.4
+A fully charged mobile phone with a 12 V battery is good for a 10 minute talk-time.Assume that,
+during the talk-time,the battery delivers a constant current of 2 A and its voltage drops linearly from
+12V to 10 V as shown in the figure.Howmuch energy does the battery deliver during this talk-time？
+v(t)
+12V
+10V
+0
+10min
+(A)220J
+(B)12kJ
+(C)13.2kJ
+(D)14.4kJ
+Q.5
+In an n-type silicon crystal at room temperature,which of the following can have a concentration of
+4×10cm-3?
+(A) Silicon atoms
+(B)Holes
+(C) Dopant atoms
+(D)Valence electrons
+Q.6
+The full forms of the abbreviationsTTL and CMOsinreference to logicfamilies are
+(A) Triple Transistor Logic and ChipMetal OxideSemiconductor
+(B) Tristate Transistor Logic and ChipMetal Oxide Semiconductor
+(C)TransistorTransistor Logic and ComplementaryMetal OxideSemiconductor
+(D)Tristate Transistor Logic and Complementary Metal OxideSilicon
+EC
+2/24
+=== PAGE 3 ===
+2009
+EC
+Q.7
+TheRoCof Z-transform of thediscrete time sequence
+=(u）x
+u(n)-
+u(-n-1)
+is
+(A)
+<1<
+(B)|z1>
+(C)1z1<
+(D)2<1z1<3
+3
+2
+3
+Q.8
+Themagnitudeplot of a rational transfer function G(s)with real coefficients is shownbelow.
+Which of thefollowing compensatorshas such amagnitude plot?
+|G(o)
+20dB
+log@
+-40dB
+(A) Lead compensator
+(B)Lag compensator
+(C)PID compensator
+(D) Lead-lag compensator
+Q.9
+Awhite noiseprocessX（t)with two-sidedpower spectral density1x10-lo
+W/Hz is input to a filter
+whose magnitude squared response is shown below.
+x(t)
+|H()P
+Y(t)
+-10kHz
+10kHz
+The power of theoutput process Y(t)isgiven by
+(A)5x10-7W
+(B) 1x10-w
+(C)2x10-w
+(D)1x10-W
+Q.10
+Which of the following statements is true regarding the fundamental mode of the metallic waveguides
+shown?
+P:Coaxial
+Q:Cylindrical
+R:Rectangular
+(A) Only P hasno cutoff-frequency
+(B) Only Q has no cutoff-frequency
+(C) OnlyR hasno cutoff-frequency
+(D)All three have cut-off frequencies
+Q.11 A fair coin is tossed 10 times.What is the probability that ONLY the first two tosses will yield heads ?
+(A)
+(B)
+(C)
+(D)
+10
+EC
+3/24
+=== PAGE 4 ===
+2009
+EC
+Q.12
+If thepower spectral density of stationary random processis a sinc-squared function of frequency,the
+shape ofits autocorrelation is
+(A)
+(B)
+↑R（T)
+(C)
+(D)
+↑R（T)
+↑R（t)
+↑R（T)
+Q.13If f(z)=Co+cz,then.
+1+f(z)
+dz is given by
+unit
+Z
+circle
+(A)2πC
+(B)2π(1+c。)
+(C)2π jC
+(D) 2π j(1+c。)
+Q.14
+In the interconnection of ideal sources shown in the figure,it is known that the 60 V source is
+absorbing power.
+20V
+60V
+12A
+Which of thefollowingcan be thevalue of thecurrentsource I?
+(A)10A
+(B)13A
+(C)15A
+(D)18A
+Q.15Theratio of themobility to the diffusion coefficient in a semiconductor has the units
+(A)V-1
+(B) cm·V-1
+(C)V·cm-1
+(D)V·s
+Q.16
+In a microprocessor,the serviceroutine for a certain interrupt starts from afixed location of memory
+which cannot be externally set,but the interrupt can be delayed or rejected.Such an interrupt is
+(A)non-maskable and non-vectored
+(B) maskable and non-vectored
+(C)non-maskable and vectored
+(D)maskable and vectored
+EC
+4/24
+=== PAGE 5 ===
+2009
+EC
+V(s)
+Q.17 If the transfer function of the following network is
+V,(S)
+2+sCR
+R
+W
+Vi
+RL
+V。
+the value of the load resistance Ris
+(A)R/4
+(B)R/2
+(C) R
+(D)2R
+dx
+0
+Q.18
+Consider the system
+=Ax+Buwith A=
+andB
+where p and q are arbitrary real
+dt
+numbers.Which of the following statements about the controllability of the system is true?
+(A) The system iscompletely state controllable for anynonzero values of p andq
+(B) Only p=O and q=0result in controllability
+(C) The system is uncontrollable for all values of p and q
+(D)We cannot conclude about controllability from the given data
+Q.19
+For a message signal m（t)=cos(2π fmt)
+and carrier of frequency f which of the following
+represents a single side-band(SSB) signal?
+(A) cos(2πfmt）cos(2πft)
+(B) cos(2πft)
+(C) cos[2π(f+fm）t]
+(D）[1+cos（2πfmt]cos（2πft)
+Q.20
+Two infinitely long wires carrying current are as shown in the figure below. One wire is in the
+y-z plane and parallel to the y-axis. The other wire is in the x-y plane and parallel to the x-axis.Which
+components of the resulting magnetic field are non-zero at the origin?
+1A
+(A)x,y,z components
+(B) x,y components
+(C)y,z components
+(D) x,z components
+EC
+5/24
+=== PAGE 6 ===
+2009
+EC
+Q.21 to Q.60 carry two marks each.
+Q.21
+Consider two independent random variables X and Ywith identical distributions. The variables X and
+Y take values 0,1 and 2 with probabilities
+1
+1一
+and
+respectively.What is the conditional
+2
+4
+4
+probabilityP（x+Y=2|x-Y=0)？
+1
+(A)0
+(B)
+16
+(C)
+(D）1
+sinx
+Q.22 The Taylor series expansion of
+atx=πisgivenby
+x-π
+（x-π）
+(A)1+
+（x-π）
+(B)-1-
+3!
+3!
+（x-π）
+（x-π）
+(C)1-
+(D）-1+
+3!
+3!
+Q.23
+If a vector field V is related to another vector field A through V = V x A, which of the following is
+true ? Note: C and Screfer to any closed contour and any surface whose boundary is C.
+·()
+A·ds
+Sc
+·△=
+Sc
+·x△=·△x△(
+Sc
+·=·x△④
+$c
+Q.24Given that F（s) is the one-sided Laplace transform of f（t),the Laplace transform of f(t)dt is
+(B)F(s)
+(A) sF(s)-f(O)
+(C)
+F(T)dt
+[(0)-(s)]()
+S
+S
+EC
+6/24
+=== PAGE 7 ===
+EC
+2009
+Q.25Match each differential equation in Group I to its family of solution curves from Group II.
+GroupI
+Group II
+P.
+1.
+Circles
+dx
+X
+dy
+Q
+2.
+Straight lines
+dx
+x
+dy
+X
+R.
+3.
+Hyperbolas
+dx
+y
+dy
+S.
+dx
+y
+(B)P-1,Q-3,R-2,S-1（C)P-2,Q-1,R-3,S-3
+(D）P-3,Q-2,R-1,S-2
+(A)P-2,Q-3,R-3,S-1
+Q.26The eigen values of the followingmatrix are
+-1
+3
+5
+-3
+-1
+6
+0
+0
+3
+（A)3,3+5j,6-j
+(B)-6+5j,3+j,3-j
+（C)3+j,3-j,5+j
+(D）3,-1+3j,-1-3j
+Q.27
+An AC source of RMS voltage 20 V with internal impedance Z=(1+2j)Q feeds a load of
+impedance Z,=(7+4j) Q in thefigure below.The reactive power consumed by the load is
+Z,=(1+2j）Ω
+200°V
+Z=（7+4j）Ω
+(B)16VAR
+(C)28VAR
+(D) 32VAR
+(A)8VAR
+Q.28
+The switch in the circuit shown was on position a for a long time,and is moved to position b at
+timet=O.The current i(t) for t>O isgivenby
+10kQ
+D
+b
+-
+(）↑
+100V
+0.2uF
+5k2
+0.5μF
+10.3μF
+(B) 20e-1250ru(t)
+(A) 0.2e-125u(t)
+mA
+mA
+(C) 0.2e-1250ru(t)
+(D) 20e-1000 u(t)
+mA
+mA
+7/24
+EC
+=== PAGE 8 ===
+2009
+EC
+Q.29
+In the circuit shown,what value of R,maximizes the power delivered to R,?
+4Q
+W-
+4Ω
+4Ω
+W
+W
+-Vx+
+RL
+100V
+18
+(A)2.4Q
+(B)
+(C)4
+(D)6Ω
+3
+Q.30
+The time domain behavior of an RL circuit is represented by
+di
++Ri=V。(1+Be-Ri1L sint)u(t).
+dt
+For an initial current of i（O)
+,the steady state value of the current is givenby
+R
+V。
+2V。
+(A)
+(B)
+i(t)→
+R
+R
+V
+2V。
+(C)
+it)→
+(1+B)
+(D)
+it)→
+(1+B)
+R
+R
+Q.31 In the circuit below,the diode is ideal.The voltage Vis given by
++V-
+W
+W
+1Q
+1Q
+1A
+(A) min (V,1)
+(B) max (V,1)
+(C)min(-V,1)
+(D)max(-V,1)
+Q.32
+Consider the following two statements about the internal conditions in an n-channel MOSFET
+operating in the active region.
+S1:The inversion charge decreases from source to drain
+S2:The channel potential increases from source to drain
+Which of the following is correct ?
+(A)OnlyS2istrue
+(B) Both S1 and S2 are false.
+（C) Both S1 and S2 are true,but S2is not a reason for S1
+D)Both S1 and S2 are true,and S2 is areason for S1
+EC
+8/24
+=== PAGE 9 ===
+EC
+2009
+Q.33 In the following astable multivibrator circuit,which properties of v(t) depend on R？
+R1
+W
+vo(t)
+R3
+R2
+R4
+(A) Only the frequency
+(B) Only the amplitude
+(C)Both theamplitude and thefrequency
+(D)Neither the amplitudenor thefrequency
+Q.34
+In the circuit shown below,the op-amp is ideal,the transistor has VBe=0.6 V and β=150.Decide
+whether the feedback in the circuit is positive or negative and determine the voltage V at the output of
+the op-amp.
+10V
+5kQ
+1.4kQ
+(A)Positivefeedback,V=10V
+(B)
+Positive feedback,V=OV
+(C)Negative feedback,V=5V
+(D)Negative feedback,V=2V
+Q.35
+A small signal source v(t)=Acos 20t+ Bsin10°t is applied to a transistor amplifier as shown
+below.The transistor has β =150 and h=3kQ.Which expression best approximates v(t)?
+12V
+100kQ
+3k0
+vo(t)
+100nF
+100nF
+20k0
+9000
+10μF
+(A)v。(t)=-1500(Acos 20t + Bsin10°t)
+(B)v。(t)=-150（Acos20t+Bsin10°t
+(C)
+v(t)=-1500Bsin10°t
+(D)v。(t)=-150Bsin10°t
+9/24
+EC
+=== PAGE 10 ===
+2009
+EC
+Q.36If X=1 in the logic equation
+[x+z{+（z+x)}]{x+z（x+x)}=1,then
+(A)Y=Z
+(B)Y=z
+(C)Z=1
+(D)Z=0
+Q.37
+What are the minimum number of 2-to-1 multiplexers required to generate a 2-input AND gate and a
+2-input Ex-OR gate?
+(A)1and2
+(B)1and3
+(C) 1and1
+(D）2and2
+Q.38
+Refer to the NAND and NOR latches shown in the figure.The inputs (P,P) for both the latches are
+first made (0,1) and then,after a few seconds,made (1,1).The corresponding stable outputs （Q,Q)
+are
+(A) NAND:first (O,1) then (O,1)NOR:first (1,0) then (0,0)
+(B)NAND:first (1,0) then (1,0) NOR:first(1,0) then (1,0)
+(C)NAND:first(1,0) then(1,0)NOR:first(1,0) then (O,0)
+(D)NAND:first (1,0)then (1,1) NOR:first (0,1) then(0,1)
+Q.39
+What are the counting states (QQ) for the counter shown in the figure below?
+Q
+Q
+2
+Q2
+Clock
+JK Flip Flop
+JKFlipFlop
+K,
+21
+K2
+Q2
+(A)11,10,00,11,10,...
+（B)01,10,11,00,01....
+(C) 00,11,01,10,00....
+(D)01,10,00,01,10,.
+EC
+10/24
+=== PAGE 11 ===
+2009
+EC
+Q.40
+A system with transfer function H(z) has impulse response h() defined as h(2)=1,h(3)=-1 and
+h(k)=O otherwise. Consider the following statements.
+S1:H(z)is a low-pass filter.
+S2:H(z) is an FIR filter.
+Which of the following is correct?
+(A) Only S2 is true
+(B) Both S1and S2 are false
+（C) Both S1 and S2 are true,and S2is a reason for S1
+(D)BothS1 and S2are true,butS2isnot a reasonfor S1
+Q.41 Consider a system whose input x and output y are related by the equation
+y（t)={x（t-t)h（2t)dt,
+where h(t) is shown in the graph.
+Whichof the followingfour propertiesare
+h(t）
+possessed by the system?
+BIBO:Bounded input gives a bounded output.
+Causal: The system is causal.
+LP:The system is low pass.
+LTI:The system is linear and time-invariant.
+(A) Causal,LP
+(B)BIBO,LTI
+(C) BIBO,Causal,LTI
+(D) LP,LTI
+Q.42The 4-point Discrete FourierTransform（DFT)of a discrete time sequence{1,0,2,3}is
+（A）[0,-2+2j，2,-2-2j]
+（B）[2,2+2j,6,2-2j]
+（C）[6,1-3j,2,1+3j]
+(D）[6,-1+3j,0,-1-3j]
+s²-2s+2
+Q.43 The feedback configuration and the pole-zero locations of G（s)=
+are shown below.The
+s²+2s+2
+root locus for negative values of k,i.e.for -oo<k<O,has breakaway/ break-in points and angle of
+departure atpoleP(with respect to thepositivereal axis)equal to
+Im(s）↑
+k
+G(s)
+Re(s)
+XP
+(A) ±√2 and 0°
+(B)±√2 and 450
+(C) ±√3 and 0° 
+(D) ±√3 and 45°
+EC
+11/24
+=== PAGE 12 ===
+2009
+EC
+Q.44An LTI system having transfer function
+s²+1
+and input x（t) = sin（t+1) is in steady state.The
+s²+2s+1
+output is sampled at a rate @rad/s to obtain the final outputy(k)}.Which of the following is true？
+(A) y() is zero for all sampling frequencies w
+（B)y()is nonzero for all sampling frequencies w
+(C)y(）isnonzero for w>2,butzero for @<2
+(D)y(）iszero for @>2,butnonzero for @<2
+Q.45
+The unit step response of an under-damped second order system has steady state value of -2.Which
+one of the following transfer functionshas theseproperties?
+-2.24
+-3.82
+(A)
+s²+2.59s+1.12
+(B)
+s²+1.91s+1.91
+-2.24
+-3.82
+(C)
+2-2.59s+1.12
+(D)
+2-1.91s+1.91
+Q.46A discrete random variable X takes values from 1 to 5with probabilities as shown in the table.A
+student calculates the mean of X as3.5 and her teacher calculates thevariance of X as 1.5.Which of the
+following statements is true ?
+k
+1
+2
+3
+4
+5
+P(X=k)
+0.1
+0.2
+0.4
+0.2
+0.1
+(A) Both the student and the teacher are right
+(B) Both the student and the teacher are wrong
+(C) The student is wrong but the teacher isright
+(D) The student is right but the teacher is wrong
+Q.47Amessage signal given by
+cosw
+sinwt
+is amplitude-modulatedwith a carrier offrequency W togenerate
+s（t)=[1+m（t)]coswt
+What is the power efficiency achieved by this modulation scheme ?
+(A)
+8.33%
+(B)
+11.11%
+(C)
+20%
+(D)25%
+EC
+12/24
+=== PAGE 13 ===
+2009
+EC
+Q.48
+A communication channel with AWGN operating at a signal to noise ratio SNR>>1 and bandwidth B
+has capacity C.If the SNR is doubled keeping B constant,the resulting capacity Cis given by
+(A)C=2C
+(B)C2=C+B
+(C)C=C,+2B
+(D) C=C+0.3B
+Q.49Amagneticfield in airismeasured tobe
+B=B
+Whatcurrent distribution leads to thisfield?[Hint:The algebra is trivial in cylindrical coordinates.]
+B
+(A)=
+r≠0
+Mo
+B。
+(B) 7
+2
+r≠0
+uo
+x²+y2
+(C) 7 =0,r≠0
+B
+(D)  
+r≠0
+Mo
+Q.50
+A transmission line terminates in two branches,each of lengthA/4,as shown. The branches are
+terminated by 5oQ loads. The lines are lossless and have the characteristic impedances shown.
+Determine the impedance Z;as seen by the source.
+Z,=509
+入/4
+Z=100Ω
+Z=500
+Z=100Ω2
+Z,=50Ω2
+(A)200Ω
+(B)100Ω
+(C）50Ω
+(D)25Ω
+EC
+13/24
+=== PAGE 14 ===
+2009
+EC
+Common Data Questions
+Common Data for Questions51 and 52:
+Consider a silicon p-n junction at room temperature having the followingparameters:
+Doping on the n-side = 1 x 1017 cm-3
+Depletion width on the n-side =0.1 μm
+Depletion width on the p-side = 1.0 um
+Intrinsic carrier concentration=1.4x10cm3
+Thermalvoltage=26mV
+Permittivity of free space=8.85x10-14F·cm
+Dielectric constant of silicon =12
+Q.51The built-inpotential of the junction
+(A)is0.70V
+(B) is0.76V
+(C)is 0.82V
+(D) cannot be estimated from the data given
+Q.52The peak electric field in the device is
+(A) 0.15 MV·cm,directed from p-region ton-region
+(B)0.15MV·cm,directed from n-region to p-region
+(C)1.80 MV·cm,directed from p-region to n-region
+(D)1.80 MV·cm,directed from n-region to p-region
+Common Data for Questions 53 and 54:
+The Nyquist plot of a stable transfer function G（s)is shown in the figure.We are interested in the stability of
+the closed loop system in the feedback configuration shown.
+Im
+G(s)
+-1-0.5
+Re
+Q.53
+Which of the following statementsis true?
+(A) G(s) is an all-pass filter
+(B) G(s) has a zero in the right-half plane
+(C) G(s)is theimpedance ofapassive network
+(D) G(s) is marginally stable
+EC
+14/24
+=== PAGE 15 ===
+2009
+EC
+Q.54 The gain and phase margins of G(s) for closed loop stability are
+(A)6dBand180°
+(B)3dBand180°
+(C)6dBand90°
+(D)3dBand90°
+Common Data for Questions 55and 56:
+The amplitudeof a random signal is uniformly distributed between -5 V and5V.
+Q.55
+If the signal to quantization noise ratio required in uniformly quantizing the signal is 43.5 dB,the step
+size of the quantization is approximately
+(A)0.0333V
+(B)0.05V
+(C)0.0667V
+(D)0.10V
+Q.56
+If thepositivevalues of the signal areuniformly quantized with a step size of O.o5V,and thenegative
+values are uniformly quantizedwith a step size of O.1 V,the resulting signal to quantizationnoise ratio
+is approximately
+(A)46dB
+(B)43.8dB
+(C)42dB
+(D)40dB
+Linked Answer Questions
+Statement for Linked Answer Questions 57and 58:
+Consider the CMOs circuit shown,where the gate voltage V of then-MOSFET is increased from zero,while
+the gatevoltage of thep-MOSFET iskept constant at3V.Assume that,forboth transistors,themagnitude of
+the threshold voltage is 1V and the product of the transconductance parameter and the (W/L)ratio,i.e.the
+quantityμCax（W/L),is 1mA·V
+5V
+Q.57
+For small increase in Vbeyond 1 V,which of the following gives the correct description of theregion
+ofoperationofeachMOSFET?
+(A)Both the MOSFETsare in saturation region
+(B)Both theMOSFETs are in triode region
+(C)n-MOSFET is in triode and p-MOSFET isin saturationregion
+(D)n-MOSFET is in saturation andp-MOSFET is in triode region
+EC
+15/24
+=== PAGE 16 ===
+EC
+2009
+Q.58
+Estimate the output voltage V for Vg=1.5 V.[Hint:Use the appropriate current-voltage equation for
+eachMOSFET,basedon the answer toQ.57.]
+√3
+(B)4+
+(D)4+
+(A)
+(C)
+2
+2
+2
+Statement for Linked Answer Questions 59 and 60:
+Two products are sold from a vending machine,which has two push buttons P and P.When a button is
+pressed,the price of the corresponding product is displayed in a 7-segment display.
+If no buttons are pressed,O' is displayed,signifyingRs.O
+If only P is pressed,2’is displayed, signifyingRs. 2’
+If only P2 is pressed,‘5' is displayed, signifying‘Rs.5'
+If both Pand P2are pressed,‘E’is displayed, signifying‘Error
+The names of the segments in the7segment display,and the glow of the displayfor0,2’,5andE,are
+shownbelow.
+E
+2
+Q
+2
+5
+Consider
+(i)pushbutton pressed/not pressed is equivalent to logic1/0respectively,
+(ii) a segment glowing/not glowing in the display is equivalent to logic 1/0respectively.
+Q.59
+If segments a to g are considered as functions of P and P2,then which of the following is correct？
+(B)g=P+P,d=c+e
+(A)g=P+P2,d=c+e
+(D)g=P+P2,e=b+c
+(C)g=P+P，e=b+c
+Q.60
+What are the minimum numbers of NOT gates and 2-input OR gates required to design the logic of the
+driver for this 7-segment display?
+(B)2NOTand4OR
+(A)3NOT and4OR
+(D)2NOTand3OR
+(C)1NOT and3OR
+END OF THE QUESTIONPAPER
+16/24
+EC

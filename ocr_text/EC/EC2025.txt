@@ -1,0 +1,1509 @@
+=== PAGE 1 ===
+Electronics and Communication Engineering (EC)
+GATE2025
+General Aptitude
+Q.1-Q.5Carry ONEmarkEach
+Q.1
+Here are two analogous groups, Group-I and Group-II, that list words in their
+decreasing order of intensity. Identify the missing word in Group-II.
+Group-I:
+Abuse→Insult→Ridicule
+Group-II:
+→ Praise → Appreciate
+(A)
+Extol
+(B)
+Prize
+(C)
+Appropriate
+(D)
+Espouse
+Q.2
+Had I learnt acting as a child, I
+a famous film star.
+Select the most appropriate option to complete the above sentence.
+SATE-2025
+(A)
+will be
+(B)
+can be
+(C)
+am going to be
+Roor kee
+(D)
+could have been
+Organizing Institute: IIT Roorkee
+Page 1 of 52
+=== PAGE 2 ===
+Electronics and Communication Engineering (EC)
+GATE2025
+Q.3
+The 12 musical notes are given as C,c#,D,D#,E,F,F#,G,G#,A,A#,and B.
+frequency of the note C is 130.8 Hz, then the ratio of frequencies of notes F# and C
+is:
+(A)
+/2
+(B)
+√2
+(C)
+4V/2
+(D)
+2
+GATE2025
+IIT
+Roorkee
+OrganizingInstitute: IITRoorkee
+Page2of52
+=== PAGE 3 ===
+Electronics and Communication Engineering (EC)
+GATE2025
+Q.4
+The following figures show three curves generated using an iterative algorithm. The
+total length of the curve generated after ‘Iteration n’ is:
+Note: The figures shown are representative.
+Iteration O:
+Iteration 1:
+-3
+1
+Length of each segment:
+3
+1
+Iteration 2:
+Length of each segment:
+9
+(A)
+n
+5-3
+-2
+(B)
+513
+n
+GATE 2025
+(C)
+513
+2n
+TIT
+n(2n-1)
+Roorkee
+(D)
+3
+Organizing Institute: IIT Roorkee
+Page3 of 52
+=== PAGE 4 ===
+Electronics and Communication Engineering (EC)
+GATE2025
+Q.5
+|xl
+where x is a non-
+x
+zero real number?
+Note: The figures shown are representative.
+↑f(x)
+(A)
+(0,1)
+(0, -1)
+f(x)
+(B)
+(0,1)
+(0,-1)
+f(x)
+(C)
+(1,0)
+(-1,0)
+NTE 2025
+f(x)
+(D)
+(0,1)
+Roorkee
+(0, -1)
+Organizing Institute: IIT Roorkee
+Page 4 of 52
+=== PAGE 5 ===
+Electronics and Communication Engineering (EC)
+GATE2025
+Q.6 - Q.10 Carry TWO marks Each
+Q.6
+Identify the option that has the most appropriate sequence such that a coherent
+paragraph is formed:
+P. Over time, such adaptations lead to significant evolutionary changes with
+the potential to shape the development of new species.
+Q. In natural world, organisms constantly adapt to their environments in
+response to challenges and opportunities.
+R. This process of adaptation is driven by the principle of natural selection,
+where favorable traits increase an organism's chances of survival and
+reproduction.
+S. As environments change, organisms that can adapt their behavior, structure
+and physiology to such changes are more likely to survive.
+(A)
+P>Q→R→S
+(B)
+Q→S→R→P
+(C)
+R>S>Q→P
+(D)
+S→P→R>Q
+GATE 2025
+IIT
+Roorkee
+Organizing Institute: IIT Roorkee
+Page 5 of 52
+=== PAGE 6 ===
+Electronics and Communication Engineering (EC)
+GATE2025
+Q.7
+A stick of length one meter is broken at two locations at distances of b1 and b2 from
+the origin (O), as shown in the figure. Note that 0 < b1 < b2 < 1. Which one of the
+following is NOT a necessary condition for forming a triangle using the three
+pieces?
+Note: All lengths are in meter. The figure shown is representative.
+0
+b
+b2
+(A)
+b1 < 0.5
+(B)
+b2 > 0.5
+(C)
+b2 < b1 + 0.5
+(D)
+b + b2 <1
+GATE 2025
+IIT
+Roorkee
+OrganizingInstitute:IITRoorkee
+Page 6 of 52
+=== PAGE 7 ===
+Electronics and Communication Engineering (EC)
+GATE2025
+Q.8
+Eight students (P, Q, R, S, T, U, V, and W) are playing musical chairs. The figure
+indicates their order of position at the start of the game. They play the game by
+moving forward in a circle in the clockwise direction.
+After the 1s round, 4th student behind P leaves the game. After 2nd round, 5th student
+behind Q leaves the game. After 3rd round, 3rd student behind V leaves the game.
+After 4th round, 4th student behind U leaves the game. Who all are left in the game
+after the 4th round?
+Note: The figure shown is representative.
+P
+R
+S
+(A)
+P; T; Q; S
+V; P; T; Q
+ATE 2025
+(B)
+(C)
+W; R; Q; V
+(D)
+Q; T; V; W
+Roorkee
+OrganizingInstitute: IITRoorkee
+Page 7 of 52
+=== PAGE 8 ===
+Electronics and Communication Engineering (EC)
+GATE2025
+Q.9
+The table lists the top 5 nations according to the number of gold medals won in a
+tournament; also included are the number of silver and the bronze medals won by
+them. Based only on the data provided in the table, which one of the following
+statementsisINCORRECT?
+Nation
+Gold
+Silver
+Bronze
+USA
+40
+44
+41
+Canada
+39
+27
+24
+Japan
+20
+12
+13
+Australia
+17
+19
+16
+France
+16
+26
+22
+(A)
+France will occupy the third place if the list were made on the basis of the total
+number of medals won.
+(B)
+The order of the top two nations will not change even if the list is made on the basis
+ofthetotalnumberofmedalswon.
+(C)
+USA and Canada together have less than 50% of the medals awarded to the nations
+in the above table.
+(D)
+Canada has won twice as many total medals as Japan.
+SATE 2025
+IIT
+Roorkee
+OrganizingInstitute:IITRoorkee
+Page 8 of 52
+=== PAGE 9 ===
+Electronics and Communication Engineering (EC)
+GATE2025
+Q.10
+An organization allows its employees to work independently on consultancy
+projects but charges an overhead on the consulting fee. The overhead is 20% of the
+consulting fee, if the fee is up to  5,0o,ooo. For higher fees, the overhead is
+ 1,00,000 plus 10% of the amount by which the fee exceeds  5,00,000. The
+government charges a Goods and Services Tax of 18% on the total amount (the
+consulting fee plus the overhead). An employee of the organization charges this
+entire amount, i.e., the consulting fee, overhead, and tax, to the client. If the client
+cannot pay more than  10,00,0o0, what is the maximum consulting fee that the
+employeecancharge?
+(A)
+ 7,01,438
+(B)
+7,24,961
+(C)
+7,51,232
+(D)
+7,75,784
+GATE 2025
+IIT
+Roor kee
+OrganizingInstitute: IITRoorkee
+Page9of52
+=== PAGE 10 ===
+Electronics and Communication Engineering (EC)
+GATE2025
+Q.11-Q.35 Carry ONE markEach
+Q.11
+Consider the matrix A below:
+2
+3
+4
+5
+0
+6
+7
+8
+A=
+0
+0
+α
+β
+0
+0
+0
+For which of the following combinations of α, β, and , is the rank of A at least
+three?
+(i)
+α = 0 andβ =y ≠ 0.
+(ii)
+α=β=y=0.
+(ii)
+β = = 0 and α ≠ 0.
+(iv)
+α=β=y≠0.
+(A)
+Only (i), (iii), and (iv)
+(B)
+Only (iv)
+(C)
+Only (ii)
+(D)
+Only (i) and (ii)
+GATE 2025
+IIT
+Roorkee
+Organizing Institute: IIT Roorkee
+Page 10 of 52
+=== PAGE 11 ===
+Electronics and Communication Engineering (EC)
+GATE2025
+Q.12
+Consider the following series:
+(i) Z=1
+1
+1
+√
+Choose the correct option.
+(A)
+Only (ii) converges
+(B)
+Only (ii) and (iii) converge
+(C)
+Only (iii) converges
+(D)
+All three converge
+GATE 2025
+IIT
+Roorkee
+OrganizingInstitute: IIT Roorkee
+Page 11 of 52
+=== PAGE 12 ===
+Electronics and Communication Engineering (EC)
+GATE2025
+Q.13
+A pot contains two red balls and two blue balls. Two balls are drawn from this pot
+randomly without replacement.
+What is the probability that the two balls drawn have different colours?
+2/3
+(A)
+(B)
+1/3
+(C)
+1/2
+(D)
+GATE 2025
+IIT
+Roorkee
+OrganizingInstitute:IITRoorkee
+Page12of52
+=== PAGE 13 ===
+Electronics and Communication Engineering (EC)
+GATE2025
+Q.14
+Consider a frequency-modulated (FM) signal
+f(t) = Ac cos(2πfet + 3 sin(2πfit) + 4 sin(6πfit)),
+where Ac and fc are, respectively, the amplitude and frequency (in Hz) of the
+carrier waveform. The frequency fi is in Hz, and assume that f > 1o0f1.
+The peak frequency deviation of the FM signal in Hz is
+(A)
+15f1
+(B)
+12f1
+(C)
+4f1
+(D)
+2f1
+GATE2025
+IIT
+Roorkee
+OrganizingInstitute: IIT Roorkee
+Page13of52
+=== PAGE 14 ===
+Electronics and Communication Engineering (EC)
+GATE2025
+Q.15
+Consider an additive white Gaussian noise (AWGN) channel with bandwidth W
+No
+and noise power spectral density 
+Let Pav denote the average transmit power
+constraint.
+Which one of the following plots illustrates the dependence of the channel capacity
+C on the bandwidth W (keeping Pav and N。 fixed)?
+(A)
+(B)
+(C)
+GATE2025
+(D)
+IT
+Roorkee
+OrganizingInstitute:IITRoorkee
+Page 14 of 52
+=== PAGE 15 ===
+Electronics and Communication Engineering (EC)
+GATE2025
+Q.16
+The Nyquist plot of a system is given in the figure below. Let Wp, WQ, WR, and Ws
+be the positive frequencies at the points P, Q, R, and S, respectively.
+Which one of the following statements is TRUE?
+Imaginary axis
+0=m
+45°
+45°
+Real axis
+=0+
+GATE 2025
+(A)
+Ws is the gain crossover frequency and wp is the phase crossover frequency
+(B)
+(C)
+WQ is the gain crossover frequency and ws is the phase crossover frequency
+(D)
+Ws is the gain crossover frequency and wo is the phase crossover frequency
+OrganizingInstitute: IIT Roorkee
+Page15of52
+=== PAGE 16 ===
+Electronics and Communication Engineering (EC)
+GATE2025
+IITRoorkee
+Q.17
+Consider the discrete-time system below with input x[n] and output y[n]. In the
+figure, h1[n] and h2[n] denote the impulse responses of LTI Subsystems 1 and 2,
+respectively. Also, 8[n] is the unit impulse, and b > 0.
+Assuming h2[n] ≠ 8[n], the overall system (denoted by the dashed box) is
+x[n]
+h[n]
+h2[n]
++
+y[n]
+Subsystem 1
+Subsystem 2
+b 8[n]
+-b 8[n]
+(A)
+linear and time invariant
+(B)
+linear and time variant
+(C)
+nonlinear andtimeinvariant
+(D)
+nonlinear and time variant
+GATE 2025
+IIT
+Roor kee
+Organizing Institute: IIT Roorkee
+Page 16 of 52
+=== PAGE 17 ===
+Electronics and Communication Engineering (EC)
+GATE2025
+Q.18
+Consider a continuous-time, real-valued signal f(t) whose Fourier transform
+F(w) = ∫-, f(t) exp(-j wt) dt exists.
+Which one of the following statements is always TRUE?
+(A)
+IF(w)1 ≤ J If(t)1 dt
+(B)
+[F(w)1 > J If(t)1 dt
+(C)
+IF(w)| ≤ J-f(t) dt
+(D)
+p (+)° l(m)
+GATE 2025
+IIT
+Roorkee
+OrganizingInstitute: IIT Roorkee
+Page 17 of 52
+=== PAGE 18 ===
+Electronics and Communication Engineering (EC)
+GATE2025
+Q.19
+Consider a part of an electrical network as shown below. Some node voltages, and
+the current flowing through the 3Ω resistor are as indicated.
+The voltage (in Volts) at node X is
+1A
+IW30
+2Ω
+1Ω
+2Ω
+2Ω
+W
+W
+8V
+X
+20 /3
+(A)
+32/3
+(B)
+22/3
+(C)
+(D)
+2/3
+GATE 2025
+IIT
+Roorkee
+OrganizingInstitute:IIT Roorkee
+Page18of52
+=== PAGE 19 ===
+Electronics and Communication Engineering (EC)
+GATE2025
+Q.20
+Let ic, iL, and ir be the currents flowing through the capacitor, inductor, and
+resistor, respectively, in the circuit given below. The AC admittances are given in
+Siemens (S).
+Which one of the following is TRUE?
+1290°V
+-j0.1 S
+0.2 S
+j0.25 S
+(A)
+ic = 0.25180°A,iL = 0.10° A, iR = 0.290° A
+(B)
+ic=4180°A,iL=100°A,iR =590° A
+(C)
+ic = 0.25270° A, iL = 0.190° A, iR = 0.290° A
+(D)
+H 079 = " '4.047701 = ! 4 067 = °!
+IIT
+Roorkee
+Organizing Institute: IIT Roorkee
+Page19 of 52
+=== PAGE 20 ===
+Electronics and Communication Engineering (EC)
+GATE2025
+Q.21
+A simplified small-signal equivalent circuit of a BJT-based amplifier is given
+below.
+The small-signal voltage gain Vo/Vs (in V/V) is
+Rs
+91
+Vs o—W
+βib
+(A)
+-βRL
+Rs + rπ
+(B)
++βRL
+Rs
+(C)
+βRL
+Rs
+ATE.2025
+(D)
++βRL
+Rs + rπ
+IIT
+Roorkee
+Organizing Institute: IIT Roorkee
+Page 20of 52
+=== PAGE 21 ===
+Electronics and Communication Engineering (EC)
+GATE2025
+Q.22
+The ideal BJT in the circuit given below is biased in the active region with a β of
+100.
+If Ip is 10 μA, then Vce (in Volts, rounded off to two decimal places) is
+Vcc = 10 V
+5 kQ
+RB
+W
+3kQ
+(A)
+4.95
+(B)
+3.03
+C
+1.92
+GATE2025
+(D)
+3.73
+IIT
+Roorkee
+OrganizingInstitute:IITRoorkee
+Page21of52
+=== PAGE 22 ===
+Electronics and Communication Engineering (EC)
+GATE2025
+Q.23
+A 3-input majority logic gate has inputs X, Y, and Z. The output F of the gate is
+logic “1′ if two or more of the inputs are logic ‘1'. The output F is logic ^0' if two
+or more of the inputs are logic ^0'.
+Which one of the following options is a Boolean expression of the output F?
+(A)
+XY +YZ + ZX
+(B)
+XYZ
+(C)
+X+Y+Z
+(D)
+XYZ
+GATE 2025
+IIT
+Roorkee
+OrganizingInstitute: IITRoorkee
+Page22of52
+=== PAGE 23 ===
+Electronics and Communication Engineering (EC)
+GATE2025
+Q.24
+A full adder and an XOR gate are used to design a digital circuit with inputs X, Y,
+and Z, and output F, as shown below. The input Zis connected to the carry-in input
+ofthefull adder.
+If the input Zis set to logic‘1', then the circuit functions as
+with X and
+Y as inputs.
+full
+adder
+F
+(A)
+an adder
+(B)
+a subtractor
+(C)
+a multiplier
+(D)
+a binary to Gray code converter
+GATE 2025
+IIT
+Roorkee
+OrganizingInstitute:IITRoorkee
+Page 23 of 52
+=== PAGE 24 ===
+Electronics and Communication Engineering (EC)
+GATE2025
+Q.25
+Consider the function f: R → R, defined as
+f(x) = 2x3 - 3x2 - 12x + 1.
+Which of the following statements is/are correct?
+(Here, R is the set of real numbers.)
+(A)
+f has no global maximizer
+(B)
+f has no global minimizer
+(C)
+x = -1 is a local minimizer of f
+(D)
+x = 2 is a local maximizer of f
+GATE 2025
+IIT
+Roorkee
+OrganizingInstitute: IIT Roorkee
+Page 24of 52
+=== PAGE 25 ===
+Electronics and Communication Engineering (EC)
+GATE2025
+Q.26
+Consider the unity-negative-feedback system shown in Figure (i) below, where
+gain K ≥ 0. The root locus of this system is shown in Figure (ii) below.
+For what value(s) of K will the system in Figure (i) have a pole at -1 + j1?
+K
+G(s)
+R(s)
+Y(s)
+Figure (i)
+Imaginary axis
+-j1
+Real axis
+O Open loop zeros
+X Open loop poles
+Figure (ii)
+2025
+ATE
+(A)
+K= 5
+K= 1/5
+(B)
+(C)
+For no positive value of K
+(D)
+For all positive values of K
+OrganizingInstitute:IITRoorkee
+Page 25of 52
+=== PAGE 26 ===
+Electronics and Communication Engineering (EC)
+GATE2025
+Q.27
+Let x[n] be a discrete-time signal whose Z-transform is X(z).
+Which of the following statements is/are TRUE?
+(A)
+The discrete-time Fourier transform (DTFT) of x[n] always exists
+(B)
+The region of convergence (RoC) of X(z) contains neither poles nor zeros
+(C)
+The discrete-time Fourier transform (DTFT) exists if the region of convergence
+(RoC) contains the unit circle
+(D)
+If x[n] = α8[n], where 8[n] is the unit impulse and α is a scalar, then the
+region of convergence (RoC) is the entire Z-plane
+GATE 2025
+IIT
+Roorkee
+Organizing Institute: IIT Roorkee
+Page 26of 52
+=== PAGE 27 ===
+Electronics and Communication Engineering (EC)
+GATE2025
+Q.28
+Consider a message signal m(t) which is bandlimited to [-W, W], where W is in
+Hz. Consider the following two modulation schemes for the message signal:
+Double sideband-suppressed carrier (DSB-SC):
+fDsB(t) = Ac m(t) cos(2πfct)
+Amplitude modulation (AM):
+fAm(t) = Ac (1 +μ m(t)) cos(2πfct)
+Here, Ac and fc are the amplitude and frequency (in Hz) of the carrier, respectively.
+In the case of AM, μ denotes the modulation index.
+Consider the following statements:
+(i)
+An envelope detector can be used for demodulation in the DSB-SC
+scheme if m(t) > O for all t.
+(ii)
+An envelope detector can be used for demodulation in the AM scheme
+only if m(t) > O for all t.
+Which of the following options is/are correct?
+(A)
+(i) is TRUE
+(B)
+(i) is FALSE
+(C)
+(ii) is TRUE
+GATE 2025
+(D)
+(ii) is FALSE
+IIT
+Roorkee
+Organizing Institute: IIT Roorkee
+Page 27of 52
+=== PAGE 28 ===
+Electronics and Communication Engineering (EC)
+GATE2025
+IITRoorkee
+Q.29
+Which of the following statements is/are TRUE with respect to an ideal opamp?
+(A)
+It has an infinite input resistance
+(B)
+It has an infinite output resistance
+(C)
+It has an infinite open-loop differential gain
+(D)
+It has an infinite open-loop common-mode gain
+Q.30
+Which of the following statements is/are TRUE with respect to ideal MOSFET-
+based DC-coupled single-stage amplifiers having finite load resistors?
+(A)
+The common-gate amplifier has an infinite input resistance
+(B)
+The common-source amplifier has an infinite input resistance
+(C)
+The input and output voltages of the common-source amplifier are in phase
+(D)
+The input and output voltages of the common-drain amplifier are in phase
+2025
+GATE
+IIT
+Roorkee
+Organizing Institute: IIT Roorkee
+Page 28 of 52
+=== PAGE 29 ===
+Electronics and Communication Engineering (EC)
+GATE2025
+IITRoorkee
+Q.31
+Which of the following can be used as an n-type dopant for silicon?
+Select the correct option(s).
+(A)
+Arsenic
+(B)
+Boron
+(C)
+Gallium
+(D)
+Phosphorous
+Q.32
+The function y(t) satisfies
+t²y"(t) - 2ty'(t) + 2y(t) = 0,
+where y'(t) and y"(t) denote the first and second derivatives of y(t),
+respectively.
+Given y'(0) = 1 and y'(1) = -1, the maximum value of y(t) over [0,1] is
+(rounded offtotwodecimal places).
+Q.33
+The generator matrix of a (6,3) binary linear block code is given by
+0
+0
+1
+0
+0
+1
+0
+0
+1
+1
+0
+ The minimum Hamming distance dmin between codewords equals
+(answer
+in integer).
+OrganizingInstitute: IIT Roorkee
+Page 29 of 52
+=== PAGE 30 ===
+Electronics and Communication Engineering (EC)
+GATE2025
+Q.34
+All the components in the bandpass filter given below are ideal. The lower -3 dB
+frequency of the filter is 1 MHz.
+The upper -3 dB frequency (in MHz, rounded off to the nearest integer) is
+2R
+W
+0.1C
+R
+10C
+vo—W—IH
+Q.35
+A 4-bit weighted-resistor DAC with inputs b3, b2, b1, and bo (MSB to LSB) is
+designed using an ideal opamp, as shown below. The switches are closed when the
+corresponding input bits are logic ‘1' and open otherwise.
+When the input b3b2bibo changes from 1110 to 1101, the magnitude of the change
+in the output voltage Vo (in mV, rounded off to the nearest integer) is
+025
+VREF
+=27
+R
+2R
+4R
+8R
+R
+W
+b2
+b,
+Organizing Institute: IIT Roorkee
+Page30of 52
+=== PAGE 31 ===
+Electronics and Communication Engineering (EC)
+GATE2025
+Q.36 - Q.65 Carry TWO marks Each
+Q.36
+Let G(s) =
+1
+ be the transfer function of a second-order system. A controller
+10s2
+M(s) is connected to the system G(s) in the configuration shown below.
+Consider the following statements.
+(i) There exists no controller of the form M (s) =
+S
+number, such that the closed loop system is stable.
+(ii) There exists at least one controller of the form M (s) = Kp + sKp, where Kp
+and Kp are positive real numbers, such that the closed loop system is stable.
+Which one of the following options is correct?
+M(s)
+G(s)
+R(s)
+Y(s)
+(A)
+(i) is TRUE and (i) is FALSE
+(B)
+(i) is FALSE and (ii)is TRUE
+(C)
+Both (i) and (ii) are FALSE
+2025
+(D)
+Both (i) and (ii) are TRUE
+Roorkee
+Organizing Institute: IIT Roorkee
+Page 31 of 52
+=== PAGE 32 ===
+Electronics and Communication Engineering (EC)
+GATE2025
+Q.37
+Consider the polynomial p(s) = s5 + 7s4 + 3s3 - 33s2 + 2s - 40.Let
+(L, I, R) be defined as follows.
+L is the number of roots of p(s) with negative real parts.
+I is the number of roots of p(s) that are purely imaginary.
+R is the number of roots of p(s) with positive real parts.
+Which one of the following options is correct?
+(A)
+L = 2, I = 2,and R = 1
+(B)
+L = 3, I = 2,and R = 0
+(C)
+L = 1, I = 2,and R = 2
+(D)
+L = 0, I = 4,and R = 1
+GATE 2025
+IIT
+Roorkee
+OrganizingInstitute: IIT Roorkee
+Page 32of 52
+=== PAGE 33 ===
+Electronics and Communication Engineering (EC)
+GATE2025
+Q.38
+Consider a continuous-time finite-energy signal f(t) whose Fourier transform
+vanishes outside the frequency interval [-w c, we], where wc is in rad/sec.
+The signal f(t) is uniformly sampled to obtain y(t) = f(t) p(t). Here,
+8
+p(t) :
+8(t -T -nTs),
+n=
+8
+with 8(t) being the Dirac impulse, Ts > O, and T > 0. The sampled signal y(t)
+is passed through an ideal lowpass filter h(t) = WcTs
+sin (wct)
+with cutoff
+πwct
+frequency wc and passband gain Ts.
+The output of thefilter is given by
+(A)
+f(t) if Ts < π/Wc
+(B)
+f(t -T)if Ts <π/Wc
+(C)
+f(t -t)if Ts < 2π/wc
+(D)
+Tsf(t) if Ts < 2π/wc
+GATE 2025
+IIT
+Roor kee
+Organizing Institute: IIT Roorkee
+Page 33 of 52
+=== PAGE 34 ===
+Electronics and Communication Engineering (EC)
+GATE2025
+Q.39
+In the circuit below, M is an ideal AC voltmeter and M2 is an ideal AC ammeter.
+The source voltage (in Volts) is vs(t) = 100 cos(200t).
+What should be the value of the variable capacitor C such that the RMS readings
+on M1 and M2 are 25 V and 5 A, respectively?
+M2
+Linear
+5Ω
+Time
+M1
+Invariant
+Vs(t)
+Circuit
+H
+(A)
+25 μF
+(B)
+4μF
+(C)
+0.25 μF
+2025
+(D)
+Insufficient information to find C
+IIT
+Roorkee
+OrganizingInstitute:IITRoorkee
+Page 34 of 52
+=== PAGE 35 ===
+Electronics and Communication Engineering (EC)
+GATE2025
+Q.40
+The Z-parameter matrix of a two port network relates the port voltages and port
+currents asfollows:
+[]=z]
+The Z-parameter matrix (with each entry in Ohms) of the network shown below is
+20
+20
+2Ω
+V1
+V2
+[10/3
+2/3
+(A)
+[2/3
+10/3]
+2/3
+10/3]
+(B)
+[10/3
+TE-2025
+2/3
+(C)
+[10
+/
+[2
+10]
+[10/3
+Roorkee
+(D)
+1/3
+[1/3
+10/3]
+OrganizingInstitute:IIT Roorkee
+Page35of52
+=== PAGE 36 ===
+Electronics and Communication Engineering (EC)
+GATE2025
+Q.41
+A source transmits symbol S that takes values uniformly at random from the set
+{-2,0,2}. The receiver obtains Y = S + N, where N is a zero-mean Gaussian
+random variable independent of S. The receiver uses the maximum likelihood
+decoder to estimate the transmitted symbol S.
+Suppose the probability of symbol estimation error Pe is expressed as follows:
+Pe = α P(N > 1),
+where P(N > 1) denotes the probability that N exceeds 1.
+What is the value of α ?
+(A)
+1/3
+(B)
+1
+2/3
+(C)
+(D)
+3
+GATE2025
+IIT
+Roor kee
+Organizing Institute: IIT Roorkee
+Page36of 52
+=== PAGE 37 ===
+Electronics and Communication Engineering (EC)
+GATE2025
+Q.42
+Consider a real-valued random process
+N
+f(t)
+an p(t - nT),
+n=1
+where T > 0 and N is a positive integer. Here, p(t) = 1 for t E [0, 0.5T] and
+O otherwise. The coefficients an are pairwise independent, zero-mean unit-
+variancerandomvariables.
+Read the following statements about the random process and choose the correct
+option.
+(i)
+The mean of the process f(t) is independent of time t.
+(ii)
+The autocorrelation function E[ f (t)f (t + t)] is independent of
+time t for all t.
+(Here, E[·] is the expectation operation.)
+(A)
+(i) is TRUE and (i) is FALSE
+(B)
+Both (i) and (i) are TRUE
+(C)
+Both (i) and (i) are FALSE
+(D)
+(i) is FALSE and (i) is TRUE
+2025
+GATE
+IIT
+Roorkee
+Organizing Institute: IIT Roorkee
+Page 37 of 52
+=== PAGE 38 ===
+Electronics and Communication Engineering (EC)
+GATE2025
+Q.43
+The identical MOSFETs M1 and M2 in the circuit given below are ideal and biased
+in the saturation region. Mi and M2 have a transconductance 9m of 5 mS.
+The input signals (in Volts) are:
+V = 2.5 + 0.01 sin wt
+V2 = 2.5 - 0.01 sin wt
+The output signal V3 (in Volts) is
+VDD = 5 V
+1 kQ
+kQ
+M1
+M2
+0 V2
+2 mA
+TE 2025
+(A)
+3 + 0.05 sin wt
+(B)
+3 — 0.1 sin wt
+(C)
+4 + 0.1 sin wt
+Roorkee
+(D)
+4 - 0.05 sin wt
+Organizing Institute: IIT Roorkee
+Page 38 of 52
+=== PAGE 39 ===
+Electronics and Communication Engineering (EC)
+GATE2025
+Q.44
+A 10-bit analog-to-digital converter (ADC) has a sampling frequency of 1 MHz and
+a full scale voltage of 3.3 V.
+For an input sinusoidal signal with frequency 500 kHz, the maximum SNR (in dB,
+rounded off to two decimal places) and the data rate (in Mbps) at the output of the
+ADC are
+, respectively.
+(A)
+61.96 and 10
+(B)
+61.96 and 5
+(C)
+33.36 and 10
+(D)
+33.36 and 5
+GATE 2025
+IIT
+Roorkee
+Organizing Institute: IIT Roorkee
+Page 39 of 52
+=== PAGE 40 ===
+Electronics and Communication Engineering (EC)
+GATE2025
+Q.45
+A positive-edge-triggered sequential circuit is shown below. There are no timing
+violations in the circuit. Input P0 is set to logic “0’ and P1 is set to logic ‘1’ at all
+times. The timing diagram of the inputs SEL and S are also shown below.
+The sequence of output Y from time To to T3 is
+D
+O
+PO
+P1
+SEL
+SEL
+CLK
+CLK
+CLK
+SEL
+T
+T2
+(A)
+1011
+ATE 2025
+(B)
+0100
+(C)
+0010
+IT
+Roorkee
+(D)
+1101
+OrganizingInstitute:IITRoorkee
+Page40of52
+=== PAGE 41 ===
+Electronics and Communication Engineering (EC)
+GATE2025
+Q.46
+The intrinsic carrier concentration of a semiconductor is 2.5 × 1016 /m? at 300 K.
+If the electron and hole mobilities are 0.15 m2/Vs and 0.05 m2/Vs, respectively, then
+the intrinsic resistivity of the semiconductor (in kQ.m) at 300 K is
+(Charge of an electron e = 1.6 x 10-19 C.)
+(A)
+1.65
+(B)
+1.25
+(C)
+0.85
+(D)
+1.95
+GATE2025
+IIT
+Roorkee
+OrganizingInstitute: IITRoorkee
+Page41of52
+=== PAGE 42 ===
+Electronics and Communication Engineering (EC)
+GATE2025
+Q.47
+In the circuit shown, the identical transistors Q1 and Q2 are biased in the active
+region with β = 120. The Zener diode is in the breakdown region with Vz = 5 V
+and Iz = 25 mA.
+If IL = 12 mA and VEB1 = VEB2 = 0.7 V, then the values of R1 and R2 (in kQ,
+roundedofftoonedecimalplace)are
+_, respectively.
+20 V
++
+VEB2
+Q2
+EB1
+R
+R
+ILI
+(A)
+0.6 and 0.4
+ATE 2025
+(B)
+1.4 and 2.5
+(C)
+14.0 and 25.0
+(D)
+6.0 and 4.0
+Roorkee
+Organizing Institute: IIT Roorkee
+Page 42of 52
+=== PAGE 43 ===
+Electronics and Communication Engineering (EC)
+GATE2025
+Q.48
+The electron mobility μn in a non-degenerate germanium semiconductor at 300 K
+is 0.38 m2/Vs.
+The electron diffusivity Dn at 300 K (in cm²/s, rounded off to the nearest integer)
+is
+(Consider the Boltzmann constant kp = 1.38 x 10-23J/K and the charge of an
+electron e = 1.6 x 10-19 C.)
+(A)
+26
+(B)
+98
+(C)
+38
+(D)
+10
+GATE 2025
+IIT
+Roorkee
+Organizing Institute: IIT Roorkee
+Page 43 of 52
+=== PAGE 44 ===
+Electronics and Communication Engineering (EC)
+GATE2025
+Q.49
+A square metal sheet of 4 m × 4 m is placed on the x-y plane as shown in the figure
+below.
+If the surface charge density (in μC/m?) on the sheet is Ps (x, y) = 4lyl, then the
+total charge (in μC, rounded off to the nearest integer) on the sheet is
+y (m)
+(-2, 2)
+(2,2)
+x (m)
+(-2, -2)
+(2, -2)
+(A)
+16
+(B)
+85
+(C)
+64
+GATE2025
+(D)
+256
+Roorkee
+OrganizingInstitute:IITRoorkee
+Page44of52
+=== PAGE 45 ===
+Electronics and Communication Engineering (EC)
+GATE2025
+Q.50
+An electric field of 0.01 V/m is applied along the length of a copper wire of circular
+cross-section with diameter 1 mm. Copper has a conductivity of 5.8 × 107 S/m.
+The current (in Amperes, rounded off to two decimal places) flowing through the
+wire is
+(A)
+0.46
+(B)
+1.82
+(C)
+0.58
+(D)
+1.12
+Q.51
+Consider a non-negative function f (x) which is continuous and bounded over the
+interval [2, 8]. Let M and m denote, respectively, the maximum and the minimum
+values of f(x)over the interval.
+Among the combinations of α and β given below, choose the one(s) for which the
+inequality
+E 2025
+β ≤ J f(x) dx ≤α
+is guaranteed to hold.
+(A)
+β =5m, α = 7M
+Roorkee
+(B)
+β = 6m, α = 5M
+(C)
+β = 7m, α =6M
+(D)
+β=7m,α= 5M
+OrganizingInstitute:IITRoorkee
+Page 45 of 52
+=== PAGE 46 ===
+Electronics and Communication Engineering (EC)
+GATE2025
+IITRoorkee
+Q.52
+Which of the following statements involving contour integrals (evaluated counter-
+clockwise) on the unit circle C in the complex plane is/are TRUE?
+(A)
+$.e² dz = 0
+(B)
+Φ zn dz = O, where n is an even integer
+(C)
+.cosz dz ≠ 0
+(D)
+$ secz dz ≠ 0
+Q.53
+Consider a system where x1 (t), x2 (t), and x3 (t) are three internal state signals
+and u(t) is the input signal. The differential equations governing the system are
+given by
+[x1(t)
+0
+01
+[x1(t)
+d
+x2(t)
+-2
+0
+x2(t)
+u(t).
+[x3(t)
+Lo
+0
+TO
+[x3(t)
+Which of the following statements is/are TRUE?
+(A)
+The signals x1 (t), x2 (t), and x3 (t) are bounded for all bounded inputs
+(B)
+There exists a bounded input such that at least one of the signals x1 (t),
+x2 (t), and x3 (t) is unbounded
+(C)
+There exists a bounded input such that the signals x1 (t), x2 (t), and x3 (t) are
+unbounded
+(D)
+The signals x1 (t), x2 (t), and x3 (t) are unbounded for all bounded inputs
+Organizing Institute: IIT Roorkee
+Page 46 of 52
+=== PAGE 47 ===
+Electronics and Communication Engineering (EC)
+GATE2025
+Q.54
+The random variable X takes values in {1,0,1} with probabilities
+P(X = -1) = P(X = 1) = α and P(X = 0) = 1 - 2α, where 0 <α < 1/2.
+Let g(α) denote the entropy of X (in bits), parameterized by α.
+Which of the following statements is/are TRUE?
+(A)
+g(0.4) > g(0.3)
+(B)
+g(0.3) > g(0.4)
+(C)
+g(0.3) > g(0.25)
+(D)
+g(0.25) > g(0.3)
+Q.55
+Let f(t) be a periodic signal with fundamental period T。 > O. Consider the signal
+y(t) = f(at), where α > 1.
+The Fourier series expansions of f (t) and y(t) are given by
+8
+2Tkt
+8
+2π
+f(t)=
+<
+Z
+akt
+and y(t)
+dk
+To
+8-=2
+k=-00
+Which of the following statements is/are TRUE?
+Roorkee
+(A)
+Ck = dk for all k
+(B)
+y(t) is periodic with a fundamental period αTo
+(C)
+Ck = dk /α for all k
+(D)
+y(t) is periodic with a fundamental period To/a
+Organizing Institute: IIT Roorkee
+Page 47 of 52
+=== PAGE 48 ===
+Electronics and Communication Engineering (EC)
+GATE2025
+Q.56
+Consider a system represented by the block diagram shown below. Which of the
+following signal flow graphs represent(s) this system? Choose the correct option(s).
+G1
+R(s)
+Y(s)
+(A)
+R(s) o >
+O Y(s)
+1
+(B)
+R(s) o>
+0 Y(s)
+1
+G
+E.2025
+(C)
+G1
+R(s)o-
+0 Y(s)
+Roo
+(D)
+R(s)o→
+o Y(s)
+1
+OrganizingInstitute:IIT Roorkee
+Page48of52
+=== PAGE 49 ===
+Electronics and Communication Engineering (EC)
+GATE2025
+Q.57
+All the diodes in the circuit given below are ideal.
+Which of the following plots is/are correct when V1 (in Volts) is swept from -M to
+M?
+R
+(A)
+M
+(B)
+M+
+M
+-M
+TE 2025
+(C)
+MR
+-M
+M
+MR
+Roorkee
+(D)
+V
+M
+-M
+R
+Organizing Institute: IIT Roorkee
+Page 49of 52
+=== PAGE 50 ===
+Electronics and Communication Engineering (EC)
+GATE2025
+Q.58
+Two fair dice (with faces labeled 1,2,3,4,5,and 6) are rolled.Let the random
+variableX denote the sum of the outcomes obtained.
+The expectation of X is.
+(rounded off to two decimal places).
+Q.59
+Consider the vectors
+a=
+b =
+[3√2]
+For real-valued scalar variable x, the value of
+min Ilax - bll2
+x
+is
+(rounded off to two decimal places).
+[y1
+Il -ll2 denotes the Euclidean norm, i.e., for y =
+Ilyll2 = √y² + y2.
+y2l
+Q.60
+X and Y are Bernoulli random variables taking values in {O,1}. The joint
+probability mass function of the random variables is given by:
+P(X = 0,Y = 0) = 0.06
+P(X = 0, Y = 1) = 0.14
+P(X = 1, Y = 0) = 0.24
+P(X = 1, Y = 1) = 0.56
+The mutual information I(X; Y) is
+(rounded off to two decimal places).
+IIT
+Roorkee
+Organizing Institute: IIT Roorkee
+Page 50of 52
+=== PAGE 51 ===
+Electronics and Communication Engineering (EC)
+GATE2025
+Q.61
+The diode in the circuit shown below is ideal. The input voltage (in Volts) is given
+by V, = 10 sin 100rπtt, where time t is in seconds.
+The time duration (in ms, rounded off to two decimal places) for which the diode is
+forward biased during one period of the input is
+R
+W
+Q.62
+In the circuit shown below, the AND gate has a propagation delay of 1 ns. The edge-
+triggered flip-flops have a set-up time of 2 ns, a hold-time of O ns, and a clock-to-Q
+delay of 2 ns.
+The maximum clock frequency (in MHz, rounded off to the nearest integer) such
+that there are no setupviolations is
+025
+GAL
+CLK
+OrganizingInstitute:IITRoorkee
+Page 51 of 52
+=== PAGE 52 ===
+Electronics and Communication Engineering (EC)
+GATE2025
+Q.63
+An ideal p-n junction germanium diode has a reverse saturation current of 10 μA at
+300 K.
+The voltage (in Volts, rounded off to two decimal places) to be applied across the
+junction to get a forward bias current of 100 mA at 300K is
+(Consider the Boltzmann constant kp = 1.38 × 10-23 J/K and the charge of an
+electron e = 1.6 × 10-19 C.)
+Q.64
+A 50 Q lossless transmission line is terminated with a load Z of (50 - j75) Q.
+If the average incident power on the line is 10 mW, then the average power
+delivered to the load (in mW, rounded off to one decimal place) is
+Q.65
+Two resistors are connected in a circuit loop of area 5 m2, as shown in the figure
+below. The circuit loop is placed on the x-y plane.
+When a time-varying magnetic flux, with flux-density B(t) = 0.5t (in Tesla), is
+applied along the positive z-axis, the magnitude of current I (in Amperes, rounded
+off totwo decimal places)in theloopis
+2025
+2Q
+2Q
+Loop Area
+Z
+Roorkee
+OrganizingInstitute: IIT Roorkee
+Page 52 of 52

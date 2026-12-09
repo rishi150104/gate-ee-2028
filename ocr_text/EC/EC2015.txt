@@ -1,0 +1,2910 @@
+=== PAGE 1 ===
+SESSION - 1
+=== PAGE 2 ===
+Graduate Aptitude Test in Engineering
+Notations :
+1.Options shown in green color and with
+icon are correct.
+2.Options shown in red color and with  icon are incorrect.
+QuestionPaper Name:
+EC:ELECTRONICSANDCOMMUNICATIONENGINEERING31stJanShift1
+Number of Questions:
+65
+Total Marks:
+100.0
+General Aptitude
+Number of Questions:
+10
+Section Marks:
+15.0
+Q.1toQ.5carry1markeach&Q.6toQ.10carry2markseach.
+Question Number :1Question Type :MCQ
+Choose the most appropriate word from the options given below to complete the following
+sentence.
+Theprincipalpresented thechiefguestwith a
+as token of appreciation.
+(A)momento
+(B)memento
+（C)momentum
+(D) moment
+Options :
+1. ∞ A
+2.
+B
+3. × C
+口
+4.
+Question Number : 2 Question Type : MCQ
+Choose the appropriateword/phrase,out of thefour optionsgivenbelow,to complete thefollowing
+sentence:
+Frogs
+(A) croak
+(B) roar
+(C) hiss
+(D) patter
+Options :
+1.VA
+2. ∞ B
+3. x C
+4.D
+Question Number : 3 Question Type : MCQ
+=== PAGE 3 ===
+Choose thewordmostsimilarinmeaning to thegivenword:
+Educe
+(A) Exert
+(B) Educate
+(C) Extract
+(D)Extend
+Options :
+1. ∞ A
+2. ∞B
+3.Vc
+4.¥D
+Question Number : 4 Question Type : MCQ
+a-b
+a+b
+Operators,and→are defined by. ab=
+ab
+a+b
+Find the value of (66 6)→(66 6).
+(A)-2
+(B)-1
+(C) 1
+(D)2
+Options :
+1. ∞ A
+2. B
+3.Vc
+4.∞D
+Question Number : 5 Question Type : MCQ
+Iflogx(5/7)=-1/3, then the value of x is
+(A)343/125
+(B)125/343
+(C)-25/49
+(D) -49/25
+Options :
+1.VA
+2. B
+3. × c
+4.¥D
+Question Number : 6 Question Type : MCQ
+The following question presents a sentence, part of which is underlined. Beneath the sentence you
+findfourways ofphrasing theunderlinedpart.Following therequirements of thestandardwritten
+English,select the answer thatproduces themosteffective sentence.
+Tuberculosis,togetherwith its effects,ranksone of theleading causesof death inIndia.
+(A)1
+ranksasone oftheleadingcausesofdeath
+(B)
+rank as one of the leading causes of death
+(C)hastherankof one of theleadingcausesof death
+(D)are one of theleading causes of death
+=== PAGE 4 ===
+Options :
+1.VA
+2. ∞B
+3. xC
+4.D
+Question Number : 7 Question Type : MCQ
+Read thefollowingparagraph and choose the correct statement.
+Climatechangehasreduced humansecurity and threatenedhumanwell being.Anignoredreality
+of human progress is thathuman securitylargely dependsuponenvironmental security.Buton the
+contrary,human progress seems contradictory to environmental security.Tokeep upboth at the
+requiredlevelis achallenge tobe addressed byone andall.Oneofthewaystocurb theclimate
+changemaybesuitablescientificinnovations,while the othermaybe theGandhianperspectiveon
+small scaleprogresswithfocus on sustainability.
+(A)
+Human progressand security arepositively associatedwith environmental security.
+(B)
+Humanprogressiscontradictorytoenvironmentalsecurity.
+C
+Humansecurityiscontradictorytoenvironmentalsecurity.
+D
+Humanprogress dependsupon environmental security.
+Options :
+1.A
+2.VB
+3. ∞ C
+4.D
+Question Number :8 Question Type : NAT
+Fill in the missingvalue
+6
+5
+4
+4
+7
+7
+乙
+8
+1
+2
+4
+1
+5
+2
+3
+3
+CorrectAnswer:
+3
+Question Number :9QuestionType :MCQ
+=== PAGE 5 ===
+A cube of side3units is formed usinga setof smaller cubes of side 1 unit.Find theproportion of
+thenumberoffacesofthesmallercubesvisibletothosewhich areNOTvisible.
+(A)1:4
+(B)1:3
+(C)1: 2
+(D)2:3
+Options :
+1. x A
+2. ∞B
+√c
+4.D
+QuestionNumber:10QuestionType:MCQ
+HumptyDumpty sitsonawall every daywhilehavinglunch.Thewall sometimesbreaks.A person
+sittingon thewall falls if thewall breaks.
+Whichoneofthestatementsbelowislogicallyvalid and canbeinferredfromthe abovesentences?
+(A)HumptyDumpty always fallswhile havinglunch
+(B)HumptyDumptydoesnotfall sometimeswhilehavinglunch
+(C)HumptyDumptyneverfalls duringdinner
+(D)WhenHumpty Dumpty doesnot sit on thewall, thewall doesnot break
+Options :
+1.∞ A
+2.VB
+3. x C
+4.∞D
+Electronics and Communication Engineering
+Number ofQuestions:
+55
+Section Marks:
+85.0
+Q.11toQ.35carry1markeach&Q.36toQ.65carry2markseach.
+Question Number : 11 Question Type : NAT
+Considerasystem oflinearequations:
+x-2y+3z=-1,
+x-3y+4z=1,and
+-2x+4y-6z=k.
+Thevalue ofkforwhich the systemhasinfinitelymany solutionsis
+Correct Answer:
+QuestionNumber:12 Question Type :MCQ
+=== PAGE 6 ===
+A function f (x) = 1- x² + x² is defined in the closed interval [-1, 1]. The value of x , in the
+open interval (-1, 1) for which the mean value theorem is satisfied, is
+(A) -1/2
+(B) -1/3
+(C) 1/3
+(D) 1/2
+Options :
+1. ∞ A
+2.VB
+3. xC
+4.D
+Question Number : 13 Question Type : MCQ
+Suppose A and B are two independent events with probabilities P(A) # 0 and P(B) ≠ 0. Let A
+andBbetheircomplements.Whichoneof thefollowingstatementsisFALSE?
+(A)P(A∩B)=P(A)P(B)
+(B)P(A|B)=P(A)
+(C)P(AU B)=P(A)+P(B)
+(D)P(AnB) = P(A)P(B)
+Options :
+1. ∞ A
+2. B
+3.√c
+4.∞D
+Question Number : 14 Question Type : MCQ
+Letz=x+iybe a complexvariable.Consider that contourintegration isperformed along the unit
+circleinanticlockwisedirection.WhichoneofthefollowingstatementsisNOTTRUE?
+Z
+(A)The residue of
+atz=1is1/2
+(B) fc z²dz = 0
+dz=1
+C
+2πi
+Z
+(D)/ (complex conjugate of z) is an analytical function
+Options :
+1. ∞ A
+2.  B
+3. ×C
+4
+D
+Question Number : 15 Question Type : NAT
+=== PAGE 7 ===
+4
+1
+2
+Thevalueofpsuchthatthevector
+2
+isaneigenvectorof thematrix
+p
+2
+1
+1S
+L14
+-4
+10]
+Correct Answer :
+16.5 to 17.5
+Question Number : 16 Question Type : NAT
+In the circuit shown,at resonance, the amplitude of the sinusoidal voltage (inVolts) across the
+capacitoris
+4Q
+0.1mH
+mm
+10 cosot
+1μF
+(Volts)
+Correct Answer:
+24 to 26
+Question Number : 17 Question Type : NAT
+In thenetworkshownin thefigure,allresistors areidenticalwithR=3ooQ.Theresistance
+Rab(in Q)ofthenetwork is
+B
+R
+R=300Q
+R
+R
+Correct Answer :
+99.5 to 100.5
+Question Number : 18 Question Type : MCQ
+=== PAGE 8 ===
+Inthegivencircuit,thevalues ofVandVrespectively are
+4Ω
+5A
+4Ω
+4Q
+(A) 5V,25 V
+(B) 10 V, 30 V
+(C) 15 V,35 V
+(D) 0 V,20 V
+Options :
+A
+2. B
+3. ∞C
+4.
+Question Number :19 Question Type :MCQ
+Aregionofnegativedifferentialresistance isobservedin thecurrentvoltagecharacteristicsof a
+siliconPNjunctionif
+(A)both theP-regionand theN-region areheavilydoped
+(B) the N-region is heavily doped compared to the P-region
+(C) theP-region is heavily doped compared to theN-region
+(D) anintrinsic siliconregion is inserted between theP-region and theN-region
+Options :
+2.  B
+3. × C
+4.
+QuestionNumber:20QuestionType:NAT
+A silicon sample is uniformly doped with donor type impurities with a concentration of 10l6 /cm3.
+The electron and hole mobilities in the sample are 1200 cm2/V-s and 400 cm2/V-s respectively.
+Assume complete ionization of impurities. The charge of an electron is 1.6 x10-19 c. The resistivity
+of the sample(in Q-cm) is
+CorrectAnswer:
+0.50 to 0.54
+Question Number : 21 Question Type : MCQ
+=== PAGE 9 ===
+For the circuit with ideal diodes shown in the figure,the shape ofthe output (vout)for the given
+sinewaveinput(vin)willbe
+Vin
+Vout
+0.5T
+(A)
+(B)
+0.5T
+C
+(D)
+0.5T
+0.5T
+Options :
+1.∞A
+2.  B
+3.Vc
+4.D
+QuestionNumber:22QuestionType :NAT
+In the circuit shown below,theZener diode is ideal and the Zenervoltage is 6V.The output
+voltageV。(involts)is
+1kQ
+10V
+1kQ
+CorrectAnswer:
+QuestionNumber:23QuestionType:MCQ
+=== PAGE 10 ===
+In the circuit shown,the switch SWisthrown fromposition A topositionB at time t=0.The
+energy(inμuJ)takenfrom the3Vsourcetocharge the0.1 pFcapacitorfrom 0Vto3Vis
+120Q
+SW
+3V
+B
+Nt=0
+0.1 μF
+(A) 0.3
+(B) 0.45
+(C) 0.9
+(D)3
+Options :
+1. ∞ A
+2. B
+3.c
+4.D
+QuestionNumber:24QuestionType:MCQ
+In an 8085microprocessor, the shift registers which store the result of an addition and the overflow
+bit are, respectively
+(A)BandF
+(B) A and F
+(C) H and F
+(D)Aand C
+Options :
+1. ∞ A
+2
+B
+C
+口
+Question Number : 25 Question Type : NAT
+A 16 Kb (=16,384bit) memory array is designed as a square with an aspect ratio of one (number of
+rowsisequal tothenumber ofcolumns).Theminimumnumberof addresslinesneeded for the
+rowdecoderis
+CorrectAnswer:
+QuestionNumber:26QuestionType:NAT
+=== PAGE 11 ===
+Consider a fourbit D toAconverter.The analogvalue corresponding todigital signals ofvalues
+0000 and 0001 are 0 V and 0.0625 V respectively. The analog value (in Volts) corresponding to
+the digitalsignal 1111 is
+Correct Answer :
+0.93 to 0.94
+Question Number : 27 Question Type : MCQ
+The result of the convolution x(-t) * 8(-t - to) is
+(A)x(t+to)
+(B)x(t-to)
+(C) x(-t +to)
+(D) x(-t-to)
+Options :
+1. ∞ A
+2. ∞ B
+3. C
+Question Number : 28 Question Type : NAT
+The waveform of a periodic signal x(t) is shown in the figure.
+↑x(1)
+A signal g(t) is defined by g(t) = x
+The average power of g(t)is
+Correct Answer:
+Question Number : 29 Question Type :MCQ
+Negativefeedbackin a closed-loopcontrol systemDoEsNoT
+(A)reduce the overall gain
+(B)reduce bandwidth
+(C)improve disturbance rejection
+(D)reducesensitivitytoparametervariation
+Options :
+1. ∞ A
+2.VB
+=== PAGE 12 ===
+3. ∞C
+4.D
+QuestionNumber:30QuestionType:NAT
+K
+A unity negative feedbacksystem has the open-loop transferfunctionG(s)=
+The
+s(s+1)(s+3)
+value of the gain K (>0) at which the root locus crosses the imaginary axis is
+Correct Answer:
+12
+QuestionNumber:31QuestionType:MCQ
+10(s+1)
+The polar plot of the transfer function G(s) =
+for0≤<∞willbein the
+s+10
+(A) first quadrant
+(B)
+second quadrant
+(C)
+third quadrant
+(D) fourth quadrant
+Options :
+2. ∞B
+3. x C
+4.
+QuestionNumber:32QuestionType:MCQ
+A sinusoidal signal of 2 kHzfrequency is applied to a delta modulator. The sampling rate and
+step-size  of the delta modulator are 20,000 samples per second and 0.1 V, respectively.
+1
+1
+(A)
+(B)
+2π
+π
+2
+(C)
+(D) π
+π
+Options :
+1.
+A
+2. B
+3. xC
+4.¥D
+QuestionNumber:33QuestionType:MCQ
+=== PAGE 13 ===
+Consider the signals(t)=m(t)cos(2π ft)+m(t)sin(2π f.t)where m(t) denotes theHilbert
+transform of m(t) and the bandwidth of m(t) is very small compared to f. The signal s(t) is a
+(A) high-pass signal
+(B) low-pass signal
+(C) band-pass signal
+(D) double sideband suppressed carrier signal
+Options :
+1.∞A
+2.  B
+3.Vc
+4.∞D
+Question Number : 34 Question Type : MCQ
+Consider a straight, infinitely long, current carrying conductor lying on the z-axis. Which one of the
+following plots (in linear scale) qualitatively represents the dependence of H。 on r, where H is the
+magnitudeof the azimuthal componentof magneticfieldoutsidetheconductor andristheradial
+distancefromtheconductor?
+(A)
+(B)
+H
+Ho
+(C)
+(D)
+H
+H
+Options :
+1. ∞ A
+2. ∞B
+Vc
+4.¥D
+QuestionNumber:35QuestionType:NAT
+=== PAGE 14 ===
+The electric field component of a plane wave traveling in a lossless dielectric medium is given by
+E(z,t)=a,2cos|10°t-
+Z
+V/m. The wavelength (in m) for the wave is
+CorrectAnswer:
+8.85 to 8.92
+QuestionNumber:36QuestionType:MCQ
+d
+Thesolutionof thedifferential equation
++ y=0 with y(0)=y’(0)=1 is
+dt2
+ip
+(A) (2-t)er
+(B)(1+ 2t)e-t
+(C) (2+t)e-t
+(D) (1-2t)e'
+Options :
+1. ∞A
+2.
+√B
+3. ∞C
+4.D
+QuestionNumber:37QuestionType:MCQ
+A vector P is given by P = x²y ax - x²y2 ay - x²yz az . Which one of the following statements
+is TRUE?
+(A) P is solenoidal, but not irrotational
+(B) P is irrotational, but not solenoidal
+(C) P is neither solenoidal nor irrotational
+(D) Pis both solenoidal and irrotational
+Options :
+1.VA
+2. *B
+3. ×C
+4.D
+QuestionNumber:38QuestionType:MCQ
+=== PAGE 15 ===
+Which one of the following graphs describes the function f(x) = e-*(x2 + x + 1) ?
+(A)
+f(x)
+(B)
+f(x)
+(C)
+f(x)
+(D)
+f(x)
+Options :
+1. ∞ A
+2.VB
+3. ∞C
+4. D
+QuestionNumber:39QuestionType:NAT
+The maximum area (in square units) of a rectangle whose vertices lie on the ellipse x² + 4y² =1 is
+CorrectAnswer:
+0.95 to 1.05
+QuestionNumber:40QuestionType:MCQ
+The damping ratio of a series RLC circuit can be expressed as
+R?C
+2L
+R
+c
+2
+L
+(A)
+(B)
+(C)
+(D)
+R?C
+2L
+2
+RVC
+L
+Options :
+1. ∞A
+2. B
+3.c
+4.¥D
+Question Number : 41 Question Type : NAT
+=== PAGE 16 ===
+In the circuit shown,switch SWis closed at t=0.Assuming zero initial conditions,the value of
+v(t) (in Volts) at t = 1 sec is
+0=1
+3Q
+SW
+10V
+2Q
+F
+ve(t)
+6
+CorrectAnswer:
+2.48 to 2.58
+Question Number : 42 Question Type : NAT
+In the given circuit, the maximum power (in Watts) that canbe transferred to the load R is
+20
+00
+j2Q
+Correct Answer:
+1.6 to 1.7
+Question Number : 43 Question Type : NAT
+The built-in potential of an abrupt p-n junction is 0.75 V. If its junction capacitance (C) at a reverse
+bias(VR)of1.25Vis 5pF,thevalue of C(in pF) whenVR=7.25V is
+CorrectAnswer:
+2.4 to 2.6
+Question Number :44Question Type :NAT
+=== PAGE 17 ===
+A MOSFET in saturation has a drain current of 1 mA for Vps = 0.5 V. If the channel length
+modulation coefficient is 0.05 V', the output resistance (in kQ) of the MOSFET is
+Correct Answer :
+19 to 21
+Question Number : 45 Question Type :NAT
+For a silicon diodewithlongPand Nregions,the accepter and donorimpurity concentrations are
+1 × 10l7 cm² and 1 × 10l cm², respectively. The lifetimes of electrons in P region and holes in N
+region are both 100 μs. The electron and hole diffusion coefficients are 49 cm²/s and 36 cm²/s,
+respectively. Assume kT/q = 26 mV, the intrinsic carrier concentration is 1 × 10l0 cm, and
+density (in nA/cm²) injected fromP region to Nregion is
+CorrectAnswer:
+28 to 30
+Question Number : 46Question Type :MCQ
+The Boolean expression F(X, Y,Z) = XY Z + X Y Z+X Y Z + X Y Z converted into the canonical
+product of sum(POs)form is
+(A) (X+Y+Z)(X+Y+Z)(X+Y+Z)(X+Y+Z)
+(B) (X+Y+Z)(X+Y+Z)(X+Y+Z)(X+Y+Z)
+(C) (X+Y+Z)(X+Y+Z)(X+Y+Z)(X+Y+Z)
+(D) (X+Y+Z)(X+Y+Z)(X+Y+Z)(X+Y+Z)
+Options :
+1.VA
+2. ∞B
+3. ∞C
+4.D
+QuestionNumber:47QuestionType:NAT
+All the logic gates shown in the figure have a propagation delay of 20 ns. Let A = C = 0 and B = 1
+until time t = 0. At t =0, all the inputs flip (i.e., A = C = 1 and B = 0) and remain in that state. For
+t>0,outputZ=1foraduration(inns)of
+A
+B
+Correct Answer :
+40
+=== PAGE 18 ===
+QuestionNumber :48 Question Type :MCQ
+A 3-input majority gate is defined by the logic function M(a,b,c) = ab + bc + ca . Which one of
+the following gates is represented by the function M(M(a,b,c),M(a,b,),c) ?
+(A) 3-input NAND gate
+(B) 3-input XOR gate
+(C)3-inputNORgate
+(D)3-input XNORgate
+Options :
+1. ∞A
+2.VB
+3. ∞C
+4.D
+Question Number : 49 Question Type : MCQ
+For the NMOSFET in the circuit shown, the threshold voltage is Vth , where Vth > 0. The source
+voltageVssis variedfrom O toVpD.Neglecting the channel lengthmodulation,the drain current Ip
+as afunction ofVssisrepresented by
+VDD
+Q
+Vss
+(A)
+(B)
+↑ID
+Vss
+VDD-Vth
+Vtk
+(D)
+Vss
+VDD-Vth
+VDD-Vth
+Options :
+1.VA
+2.B
+3. ∞C
+4.D
+=== PAGE 19 ===
+Question Number : 50 Question Type : NAT
+In the circuit shown,assume that the opamp is ideal.The bridge output voltage Vo(in mV) for
+8=0.05is
+100Q
+w
+11
+250 (1+8) Q
+250 (1-8) Q
+W
+250 (1+8) Q
+250 (1-8) Q
+100Q
+50Ω
+CorrectAnswer:
+249 to 251
+QuestionNumber:51QuestionType:MCQ
+The circuit shown in thefigure has an ideal opamp.The oscillationfrequency and the condition to
+sustain the oscillations,respectively,are
+R
+R2
+Vout
+2R
+2C
+(A)
+1
+and R=R2
+(B)
+1
+and R=4R2
+CR
+CR
+1
+C
+and R=R2
+(D)
+andR1=4R2
+2CR
+2CR
+Options :
+1. ∞A
+2.  B
+3. ∞C
+=== PAGE 20 ===
+QuestionNumber:52QuestionType:NAT
+In thecircuitshown,I=80mAand I=4mA.TransistorsTand Tareidentical.Assume that the
+ ( )   =    go    0 n  17   9  1  
+CorrectAnswer:
+83.5 to 84.0
+Question Number : 53 Question Type : MCQ
+Two sequences [a, b, c]and [A, B, C] are related as,
+A
+B
+W
+W
+b
+where W, =e
+If another sequence [p, q, r] is derived as,
+0
+0
+A/3
+W
+W2
+0
+W2
+0
+B/3
+0
+0
+W
+C/3
+then the relationship between the sequences [p, q, r] and [a, b, c] is
+(A) [p,q,r]=[b,a,c]
+(B) [p,q,r]=[b,c,a]
+(C) [p,q,r]=[c,a,b]
+(D) [p,q,r]=[c,b,a]
+Options :
+1. ∞ A
+2. ∞B
+3.Vc
+4.D
+Question Number : 54 Question Type : MCQ
+=== PAGE 21 ===
+Forthediscrete-timesystem showninthefigure,thepolesofthesystemtransferfunction are
+located at
+x[m]
+Y[m]
+516
+Z-1
+1-2
+(A)2, 3
+(C)
+1
+1
+(D) 2,
+1
+B
+2
+3
+Options :
+1. ∞ A
+2. ∞B
+3.Vc
+4.¥D
+QuestionNumber:55QuestionType:MCQ
+Thepole-zerodiagram of a causal and stablediscrete-time system is shown in thefigure.The zero
+at the origin has multiplicity 4. The impulse response of the system is h[n]. If h[o] =1, we can
+conclude
+Im(2)
+个
+x
++0.5x
+>Re(2)
+-0.5
+0.5
++-0.5x
+(A) h[n]is real for all n
+(B)h[n]is purely imaginary for all n
+(C)h[n]isreal foronlyevenn
+(D) h[n] is purely imaginary for only odd n
+Options :
+1.
+A
+2.∞B
+C
+D
+QuestionNumber:56QuestionType:NAT
+=== PAGE 22 ===
+The open-loop transfer function of a plant in a unity feedback configuration is given as
+K(s +4)
+G(s)=
+.Thevalue ofthegainK(>0)forwhich-1+j2liesontheroot locus is
+(s+8)(s²-9)
+Correct Answer:
+25 to 26
+QuestionNumber:57QuestionType:NAT
+A leadcompensatornetworkincludes a parallel combination of R and Cin thefeed-forwardpath.If
+thevalue of RCis
+$+4
+Correct Answer:
+0.5
+QuestionNumber:58QuestionType:MCQ
+K,
+Aplanttransferfunctionisgiven asG(s)=
+Kp+-
+When the plant operates in a
+s(s+2)
+unityfeedbackconfiguration,the conditionfor the stability of theclosed loopsystem is
+K1
+(B) 2K, >Kp>0
+(C) 2K,<Kp
+(D) 2K, >Kp
+(A) Kp
+2
+Options :
+1.VA
+2.B
+3. x C
+4.D
+QuestionNumber:59QuestionType:NAT
+=== PAGE 23 ===
+The input Xto the Binary Symmetric Channel (BSC) shown in the figure is “1'with probability 0.8.
+The cross-over probability is 1/7. If the received bit Y= 0, the conditional probability that ‘1’ was
+transmittedis
+X
+6/7
+Y
+0
+P[X=0]=0.2
+1/7
+P[X=1]=0.8
+6/7
+CorrectAnswer:
+0.39 to 0.41
+Question Number : 60 Question Type : NAT
+ThetransmittedsignalinaGSMsystemisof20okHzbandwidthand8usersshareacommon
+bandwidth using TDMA. If at a given time 12 users are talking in a cell, the total bandwidth of the
+signalreceivedbythebasestationofthecellwill be atleast(inkHz)
+CorrectAnswer:
+400
+Question Number : 61 Question Type : NAT
+In the system shown in Figure (a), m(t) is a low-pass signal with bandwidth W Hz. The frequency
+response of the band-pass filter H(f)is shown in Figure (b).If it is desired that the output signal
+z(t)=10x(t),themaximum valueofW(inHz)shouldbestrictlylessthan
+H(f)
+x（t)=m(t)cos(2400πt)
+y(1)=10x()+x²(t)
+z(t)
+Amplifier
+Band-pass
+filter
+(a)
+H(f)
+-1700
+-700
+0
+700
+1700 f(Hz)
+(b)
+=== PAGE 24 ===
+CorrectAnswer:
+349 to 350
+QuestionNumber:62QuestionType:MCQ
+AsourceemitsbitOwithprobability
+and bit 1with probability
+The emittedbitsare
+3
+3
+communicatedtothereceiver.Thereceiver decidesforeitherOor1basedonthereceivedvalue
+R. It is given that the conditional density functions of R are as
+-3≤x≤1,
+-1≤x≤5,
+fRlo(r)=
+and
+fR1(r)=
+4
+6
+0.
+otherwise,
+0
+otherwise.
+The minimum decision error probability is
+(A) 0
+(B) 1/12
+(C) 1/9
+(D) 1/6
+Options :
+1.xA
+2.∞B
+3. ×C
+Question Number : 63 Question Type : MCQ
+The longitudinal component of themagneticfield inside an air-filled rectangularwaveguidemade
+ofaperfectelectricconductorisgivenbythefollowingexpression
+Hz(x,y,z,t) = 0.1 cos(25πx) cos(30.3 πy) cos(12π x 10°t -βz) (A/m)
+The cross-sectional dimensions of the waveguide are given as a = 0.08 m and b = 0.033 m. The
+modeofpropagationinsidethewaveguideis
+(A) TM2
+(B) TM21
+(C) TE21
+(D) TE12
+Options :
+1.∞A
+2.B
+3.Vc
+4.∞D
+QuestionNumber:64 QuestionType:NAT
+=== PAGE 25 ===
+The electric field intensity of a plane wave traveling in free space is given by the following
+expression
+E(x,t)=ay24π cos(wt-kox) (V/m)
+In this field,consider a square area 10 cm x10 cm on a plane x+y =1.The total time-averaged
+power(inmW)passingthroughthesquarearea is
+CorrectAnswer:
+53 to 54
+Question Number : 65 Question Type : NAT
+Consider a uniform plane wave with amplitude (Eo) of 10 V/m and 1.1 GHz frequency travelling in
+air, and incident normally on a dielectric medium with complex relative permittivity (e) and
+permeability (μur) as shown in the figure.
+Air
+Dielectric
+=120πΩ2
+μ,=1-j2
+e,=1-j2
+IEI=?
+10cm
+IE。l=10V/m
+Freq=1.1 GHz
+Themagnitude of the transmittedelectricfield component (inV/m)afterithastravelled a distance
+of10cminsidethedielectricregionis
+CorrectAnswer:
+0.08 to 0.12
+=== PAGE 26 ===
+SESSION - 2
+=== PAGE 27 ===
+Graduate Aptitude Test in Engineering
+Notations :
+1.Options shown in green color and with
+icon are correct.
+2.Options shown in red color and with  icon are incorrect.
+QuestionPaperName:
+EC:ELECTRONICSANDCOMMUNICATIONENGINEERING31stJanShift2
+NumberofQuestions:
+65
+Total Marks:
+100.0
+Wrong answer for MCQ will result in negative marks, (-1/3) for 1 mark Questions and (-2/3) for 2 marks Questions.
+General Aptitude
+Number ofQuestions:
+10
+Section Marks:
+15.0
+Q.1 to Q.5 carry 1 mark each & Q.6 to Q.10 carry 2 marks each.
+QuestionNumber:1QuestionType:MCQ
+Choose the appropriate word/phrase, out of the four options given below, to complete the following
+sentence:
+Dhoni,aswell as theother teammembersofIndian team
+presentontheoccasion
+(A)were
+(B) was
+(C) has
+(D) have
+Options :
+1. ∞A
+2.
+3. × C
+口
+4.
+QuestionNumber:2QuestionType:MCQ
+Choosethewordmostsimilarinmeaningto thegivenword:
+Awkward
+(A) Inept
+(B) Gracefiul
+(C) Suitable
+(D) Dreadfiul
+Options :
+1.VA
+2. B
+3. ∞C
+4.
+QuestionNumber:3QuestionType:MCQ
+=== PAGE 28 ===
+What is the adverb for the given word below?
+Misogynous
+(A)Misogynousness
+(B) Misogynity
+(C) Misogynously
+(D)Misogynous
+Options :
+1.∞A
+2.  B
+3. Vc
+4.
+QuestionNumber:4QuestionType:MCQ
+Anelectricbushasonboardinstrumentsthatreportthetotalelectricityconsumedsince thestartof
+the tripaswellas the totaldistance covered.Duringa singledayofoperationthebus travels on
+stretches M, N, O,and P, in that order. The cumulative distances travelled and the corresponding
+electricityconsumptionareshownintheTablebelow:
+Stretch
+Cumulative distance (km)
+Electricityused(kWh)
+M
+20
+12
+N
+45
+25
+0
+75
+45
+P
+100
+57
+Thestretchwheretheelectricityconsumptionperkmisminimumis
+(A) M
+(B) N
+(C) 0
+(D) P
+Options :
+1. ∞ A
+2.  B
+3. x C
+QuestionNumber:5QuestionType:MCQ
+Ram andRamesh appeared in an interviewfor twovacancies in thesame department.The
+probabilityofRamsselection is1/6and that of Ramesh is1/8.Whatistheprobabilitythatonly
+oneofthemwillbeselected?
+(A)47/48
+(B)
+1/4
+(C)
+13/48
+(D)
+35/48
+Options :
+1.∞ A
+2.VB
+3. ∞C
+4.D
+=== PAGE 29 ===
+Question Number : 6 Question Type : MCQ
+In the following sentence certain parts are underlined and marked P,Q,and R.One of theparts may
+containcertainerrorormaynot be acceptableinstandardwrittencommunication.Select thepart
+containinganerror.ChooseDasyouranswerifthereisnoerror.
+Thestudentcorrectedall theerrorsthattheinstructormarkedontheanswerbook
+P
+Q
+R
+(A) P
+(B) Q
+(C) R
+(D) NoError
+Options :
+1. ∞ A
+2.VB
+3. ×C
+4.D
+Question Number : 7 Question Type : MCQ
+Givenbelow aretwostatementsfollowed bytwoconclusions.Assumingthesestatementstobe
+true, decide which one logically follows.
+Statements:
+1.All film stars are playback singers.
+II.All film directors arefilm stars.
+Conclusions:
+I.All film directors are playback singers.
+I.Some film stars are film directors.
+(A) Only conclusionI follows.
+(B)
+OnlyconclusionIfollows.
+(C)
+NeitherconclusionInorIfollows.
+(D)Both conclusions I and II follow.
+Options :
+1. ∞A
+2. B
+3. ∞C
+Question Number : 8Question Type :NAT
+A tigeris501eapsofitsownbehind a deer.Thetigertakes51eapsperminute to thedeers 4.If the
+tiger and thedeercover8metreand5metreperleaprespectively,whatdistanceinmetreswill the
+tiger have torun before itcatches the deer?
+Correct Answer:
+800
+QuestionNumber:9QuestionType:MCQ
+=== PAGE 30 ===
+Ifa²+ b²+ c² = 1, then ab + bc + ac lies in the interval
+(A) [1, 2/3]
+(B)[-1/2,1]
+(C) [-1, 1/2]
+(D) [2,-4]
+Options :
+1.∞A
+2.√B
+3. ∞C
+4.¥D
+QuestionNumber:10QuestionType:MCQ
+Lamenting thegradual sideliningof the artsinschool curricula,agroupofprominentartistswrote
+to the Chief Minister last year, asking him to allocate more funds to support arts education in
+schools.However,nosuch increase hasbeen announced in thisyearsBudget.The artists expressed
+their deep anguish at their request not being approved, but many of them remain optimistic about
+funding in the future.
+Whichof thestatement(s)below is/arelogicallyvalidandcanbeinferredfrom theabove
+statements?
+()The artistsexpectedfundingfor the arts toincrease thisyear.
+(ii) The Chief Minister was receptive to the idea of increasing funding for the arts.
+(i) The Chief Minister is a prominent artist.
+(iv)Schoolsaregivinglessimportance to artseducationnowadays.
+(A) (iii) and (iv)
+(B) (①) and (iv)
+(C) ①). (i) and (iv)
+(D) ①) and (i)
+Options :
+1. ∞ A
+2.VB
+3. × C
+4.D
+Electronics and Communication Engineering
+Number of Questions:
+55
+Section Marks:
+85.0
+Q.11toQ.35carry1markeach&Q.36toQ.65carry2markseach.
+Question Number:11QuestionType:MCQ
+[1ifa≤t≤b
+The bilateral Laplace transform of a function f(t) =
+[o otherwise
+is
+a-b
+(q-D),a
+e
+bs
+(9-0)53
+(A)
+(B)
+(C)
+(D)
+S
+S
+S
+S
+Options :
+=== PAGE 31 ===
+1. ∞ A
+2. ∞B
+3. Vc
+4.D
+Question Number : 12 Question Type : MCQ
+Thevalueofxforwhich all theeigen-valuesofthematrixgivenbelowarerealis
+[10
+5+j
+4
+x
+20
+2
+4
+2
+-10]
+(A)5 +j
+(B)5-j
+(C) 1-5j
+(D)1+5j
+Options :
+1.∞ A
+2.
+B
+3. ×C
+4.D
+Question Number : 13 Question Type : NAT
+Let f(z) =
+az+b
+If f(z) =f(z2)for all z ≠ Z2,a =2,b =4 and c =5, then d should be
+cz+d
+equal to
+CorrectAnswer:
+9.9 to 10.1
+Question Number : 14 Question Type : MCQ
+dy
+1+cos2y
+Thegeneralsolution of thedifferential equation
+1S
+dx
+1-cos2x
+（A)tany-cotx=c（cisa constant)
+(B)tanx-coty=c（cisa constant)
+（C)tan y+cotx=c（cis a constant)
+(D)tanx+coty=c（cis a constant)
+Options :
+1. ∞ A
+2.  B
+3.Vc
+4.¥D
+Question Number : 15 Question Type : MCQ
+=== PAGE 32 ===
+Themagnitude andphase of the complexFourier series coefficients akof a periodic signal x(t) are
+shown in thefigure.Choose thecorrect statementfrom thefourchoicesgiven.Notation:Cis the
+set of complex numbers, R is the set of purely real numbers, and P is the set of purely imaginary
+numbers.
+-54-3-2-101234
+54-3-2
+34
+(A)x(t)ER
+(B)x(t) ∈ P
+(C)x(t) ∈ (C -R)
+(D) the information given isnot sufficient to draw any conclusion about x(t)
+Options :
+1.VA
+2.B
+3.
+c
+口
+Question Number : 16 Question Type : NAT
+Thevoltage(V)acrossthecapacitor(inVolts)inthenetworkshownis
+80V
+40V
+Vc
+W
+HE
+100V,50Hz
+CorrectAnswer:
+100
+QuestionNumber:17QuestionType:NAT
+=== PAGE 33 ===
+In the circuit shown,the average value of the voltage Vab (in Volts) in steady state condition is
+1kQ
+1μF
+1mH
+2kQ
+WM
+889
+1
+5πsin(5000t)
+5V
+ab
+Correct Answer:
+4.9 to 5.1
+QuestionNumber:18QuestionType:MCQ
+The 2-port admittance matrix of the circuit shown is given by
+50
+[0.3
+0.21
+(A)
+10.2
+0.3]
+5
+0.3
+30.4]
+(D)
+3.33
+[0.40.3]
+Options :
+1.VA
+2. ∞ B
+3. ∞C
+4.D
+QuestionNumber:19QuestionType:NAT
+An n-type silicon sample is uniformly illuminated with light which generates 102° electron-hole
+pairs per cmper second. The minority carrier lifetime in the sample is 1 ps. In the steady state, the
+hole concentration in the sample is approximately 10", where x is an integer. The value of x is
+CorrectAnswer:
+14
+=== PAGE 34 ===
+Question Number:20 Question Type :NAT
+Apiece of silicon is dopeduniformly with phosphorous with a doping concentration of
+10l%/cm?. The expected value of mobility versus doping concentration for silicon assuming full
+dopant ionization is shown below. The charge of an electron is 1.6 x10-19 C. The conductivity
+(inS cm-) of the silicon sample at 300 K is
+HoleandElectronMobilityinSiliconat300K
+1400
+Electron---Hole
+1200
+1000
+800
+Mobility
+600
+400
+200
+1.E+13
+1.E+141.E+15
+1.E+16
+1.E+17
+1.E+18
+1.E+19
+1.E+20
+DopingConcentration(cm·3)
+Correct Answer :
+1.8 to 2.0
+Question Number :21 Question Type :MCQ
+If the circuit shown has to function as a clamping circuit, then which one of the following
+conditionsshouldbesatisfiedforthesinusoidalsignalofperiod T?
+(A)RC<<T
+(B)RC =0.35 T
+(C) RC~ T
+(D) RC>>T
+Options :
+1. ∞ A
+2.  B
+=== PAGE 35 ===
+3.C
+QuestionNumber:22QuestionType:NAT
+In the circuit shown,Vo=Vo for switch SWin position A and Vo=Vos for SW in position B
+Assume that the opampisideal.Thevalueof
+1S
+1kQ
+5V
+1kQ
+MW
+1kQ
+B
+SW
+ikQ
+61V
+1kQ
+Correct Answer :
+1.5
+QuestionNumber:23QuestionType:NAT
+In the bistable circuit shown, the ideal opamp has saturation levels of ± 5 V. The value of R1 (in
+kQ)thatgives ahysteresiswidth of5o0mVis
+R=20kQ
+R
+Vout
+Vin
+Correct Answer:
+Question Number : 24 Question Type :MCQ
+=== PAGE 36 ===
+In the figure shown, the output Y is required to be Y =A B + C D. The gates G1 and G2 must be,
+respectively,
+G1
+G2
+(A) NOR, OR
+(B) OR, NAND
+(C) NAND, OR
+(D) AND, NAND
+Options :
+1.
+A
+2. B
+3. C
+4.D
+Question Number : 25 Question Type : MCQ
+Inan8085microprocessor,whichoneofthefollowinginstructionschangesthecontentofthe
+accumulator?
+(A) MOV B,M
+(B) PCHL
+(C) RNZ
+(D) SBI BEH
+Options :
+1. ∞A
+2.B
+3. C
+QuestionNumber:26QuestionType:NAT
+A mod-n counter using a synchronous binaryup-counter with synchronous clearinput is shown in
+thefigure.Thevalue ofnis
+4-Bit Binary
+QA
+QA
+Counter
+QB
+QB
+CLOCK-
+CLK
+Qc
+88
+CLEAR
+CorrectAnswer:
+QuestionNumber:27QuestionType:MCQ
+=== PAGE 37 ===
+Let the signal f（t)=O outside the interval[T,T2],where Tand Tare finite.Furthermore
+If(t)| < ∞o.The region of convergence (RoC) of the signal’s bilateral Laplace transform F(s) is
+(A) a parallel strip containing the jQ axis
+(B)aparallelstripnotcontainingthejQ axis
+(C) the entire s-plane
+(D) a half plane containing the jQ axis
+Options :
+1. ∞ A
+2. ∞ B
+3.√c
+4.D
+QuestionNumber:28QuestionType:NAT
+Two causal discrete-time signals x[n]and y[n] are related as y[n] = ≥"= x[m] .
+2
+If thez-transform ofy[n]is
+z(z-1)2 , the value of x[2] is 
+Correct Answer :
+0
+Question Number : 29 Question Type : MCQ
+By performing cascading and/or summing/differencing operations using transfer function blocks
+G(s) and G (s), one CANNOT realize a transfer function of the form
+(A) G(s)G,(s)
+G(s)
+(B)
+G2(s)
+(C) G,(s)
++G,(s)
+(D) G(s)
+G(s)
+G,(s)
+G,(s)
+Options :
+1. ∞A
+2.
+VB
+3. × C
+4.D
+QuestionNumber:30QuestionType:MCQ
+=== PAGE 38 ===
+C(s)
+For the signal flow graph shown in the figure, the value of
+1S
+R(s)
+H
+X
+X3
+1
+X4
+R(s)
+G
+X2
+G2
+G2
+X5
+G
+-H
+-H2
+G,G,G,G4
+(A)
+1-GG,H -G;G4H -G,G;H;+GG,G;GH,H2
+GG,G,G4
+(B)
+1+GGH+G;GH+G,G;H+GGG;G4HH2
+(C)
+1+GGH+G;GH+G,G;H+GGG;GHH
+(D)
+1-GG,H -G,GH-G,G;H, +G,G,G,GH,H
+Options :
+1. ∞A
+2.VB
+3. × c
+4.D
+Question Number : 31 Question Type : NAT
+K
+A unity negative feedback system has an open-loop transfer function G(s) =
+The gain K
+s(s+10)
+forthesystemtohaveadampingratioof 0.25is
+CorrectAnswer:
+400
+Question Number : 32 Question Type : NAT
+=== PAGE 39 ===
+AsinusoidalsignalofamplitudeA isquantizedbya uniform quantizer.Assume that thesignal
+utilizes all therepresentationlevels of thequantizer.If thesignal toquantizationnoiseratiois 31.8
+dB,thenumberoflevelsin thequantizeris
+Correct Answer:
+32
+QuestionNumber:33QuestionType:MCQ
+π
+The signal cos10πt+
+isideally sampled at a samplingfrequencyof 15Hz.Thesampled
+sin(πt)
+π
+signal is passed through afilterwithimpulse response
+cos40πt
+The filter
+πt
+2
+output is
+15
+15
+sin(πt)
+π
+π
+(A)
+cOS
+40πt
+(B)
+cos
+10πt+
+2
+2
+πt
+15
+π
+15
+sin(πt)
+C
+cOS
+10πt
+D
+coS
+40πt
+2
+2
+πt
+Options :
+1.
+A
+2. B
+3. ∞C
+4.D
+QuestionNumber:34QuestionType:NAT
+In a source free region invacuum,if the electrostaticpotential@=2x²+y²+cz²,thevalue
+ofconstantcmustbe
+Correct Answer:
+-3.1 to -2.9
+QuestionNumber:35QuestionType:MCQ
+=== PAGE 40 ===
+Theelectricfieldofa uniformplaneelectromagneticwaveis
+E = (ax + j4ay) exp[j(2π × 10′t - 0.2z)].
+The polarization of the wave is
+(A)righthanded circular
+(B) right handed elliptical
+(C)left handedcircular
+(D) left handed elliptical
+Options :
+1. ∞A
+2. ∞B
+3. × C
+Question Number:36QuestionType:MCQ
+dx
+Consider the differentialequation
+= 10 - 0.2x with initial condition x(0) =1. The response
+ip
+x(t) for t >0 is
+(A) 2-e-0.2t
+(B) 2-e0.2t
+(C) 50-49e-0.2t
+(D) 50-49e0.2r
+Options :
+1. ∞A
+2. B
+3.Vc
+4.
+Question Number : 37 Question Type : NAT
+sin(4πt)
+The value of the integral ∫ 12 cos(2πt)
+dt is
+4πt
+Correct Answer :
+QuestionNumber:38QuestionType:NAT
+IfC denotes the counterclockwise unit circle,the value of the contour integral
+1
+Re{z}dz
+2πjJc
+1S
+=== PAGE 41 ===
+Correct Answer:
+0.5
+QuestionNumber:39QuestionType:NAT
+LettherandomvariableXrepresentthenumberoftimesafaircoinneedstobetossed tilltwo
+consecutive heads appear for the first time.The expectation ofXis
+CorrectAnswer:
+1.5
+Question Number : 40 Question Type : MCQ
+AnLCtankcircuit consistsofanidealcapacitorCconnectedinparallelwith acoil ofinductance
+L having an internal resistance R. The resonant frequency of the tank circuit is
+C-L
+(A)
+(B)
+1-R2
+2π√LC
+2π√LC
+L
+1
+C
+(D)
+2π√LC
+R²C
+2π√LC
+L
+Options :
+1.∞ A
+2.VB
+3. ∞C
+4.D
+Question Number : 41 Question Type : NAT
+Inthecircuitshown,theNortonequivalentresistance（inQ)acrossterminalsa-bis
+2Ω
+2Q
+4Q
+Correct Answer :
+1.30 to 1.35
+=== PAGE 42 ===
+QuestionNumber:42QuestionType:NAT
+In the circuit shown,theinitial voltages across the capacitors Cand C are 1 V and 3V,
+respectively. The switch is closed at time t =O. The total energy dissipated (inJoules)in the
+resistorRuntilsteadystateisreached,is
+t=0
+R=10Q
++
+C=3F
+C2=1F
+CorrectAnswer:
+1.4 to 1.6
+Question Number :43 Question Type :NAT
+A dcvoltageof 1oVis applied across ann-typesiliconbar having a rectangular cross-section and a
+length of 1 cm as showninfigure.The donor doping concentrationNpand themobilityofelectrons
+U, are 1016 cm-3 and 1000 cm?V-ls', respectively. The average time (in μs) taken by the electrons
+tomovefromoneendofthebartootherendis
+10V
+n-Si
+CorrectAnswer:
+95 to 105
+Question Number : 44 Question Type:NAT
+InaMOScapacitorwithanoxidelayerthicknessof10nm,themaximumdepletionlayerthickness
+is 100 nm. The permittivities of the semiconductor and the oxide layer are & and Eox respectively
+MOScapacitoris
+CorrectAnswer:
+4.3 to 4.4
+QuestionNumber:45QuestionType:MCQ
+=== PAGE 43 ===
+The energy band diagram and theelectron density profile n(x)in a semiconductor are shown in
+xnb
+the figures. Assume that n(x) = 1015e ()
+cm?, with α = 0.1 V/cm and x expressed in cm.
+kT
+Given
+=0.026 V, Dn =36 cm²s-1,and
+kT
+Theelectroncurrentdensity(inA/cm²)at
+b
+q
+X=0is
+E(eV)
+log(n(x)
+Slope=-0.1eV/cm
+Ec
+Ev
+x=0
+X
+x=0
+(A) -4.4 x10-2
+(B)-2.2x10-2
+(C) 0
+(D) 2.2 x10-2
+Options :
+1. ∞A
+2. B
+3.Vc
+4.D
+QuestionNumber :46QuestionType :MCQ
+A function of BooleanvariablesX,Yand Zis expressedin terms ofthemin-terms as
+F(X,Y,Z)=∑(1,2,5,6,7)
+Which one of the product of sums given below is equal to the function F(X, Y, Z)?
+(A)
+(X+Y+Z)·(X+Y+Z)·(X+Y+Z)
+(B)
+(X+Y+Z)·(X+Y+Z)·(X+Y+Z)
+(C)
+(X+Y+Z)·(X+Y+Z)·(X+Y+Z)·(X+Y+Z)·(X+Y+Z)
+(D)
+(X+Y+Z)·(X+Y+Z)·(X+Y+Z)·(X+Y+Z)·(X+Y+Z)
+Options :
+1. ∞ A
+2.
+B
+3. ×C
+4.
+Question Number : 47 Question Type : MCQ
+=== PAGE 44 ===
+Thefigureshows abinary counterwithsynchronousclearinput.Withthedecodinglogicshown
+thecounterworksasa
+Binary
+Counter
+Q3
+Q2
+CLK
+Q
+CLR
+(A)mod-2counter
+(B)mod-4counter
+(C)mod-5 counter
+(D)mod-6counter
+Options :
+1.A
+2. ∞B
+3.Vc
+4.D
+Question Number : 48 Question Type : MCQ
+A 1-to-8 demultiplexer with data input Dm,address inputs So, S1, S2 (with So as the LSB) and
+Y to Y, as the eight demultiplexed outputs, is to be designed using two 2-to-4 decoders (with
+enable input E and address inputs Ao and A1) as shown in the figure. Din , So, S and S are to be
+connected to P, Q, R and S,but not necessarily in this order.The respective input connections to P,
+Q,R,and S terminals should be
+P
+TE
+1Y.
+Yo
+Q
+2-to-4
+Y
+Decoder 1Y.0
+R
+1Ao
+1Y2b
+S
+1A
+1Y;
+2E
+2Y
+Y4
+2-to-4
+2Y,
+Y
+Decoder
+2Ao
+2Y2
+2A1
+2Y;
+Y
+(A) S2, Din, So, S1
+(B) S1, Dn, So, S2
+(C) Din, So, S1, S2
+(D) Din, S2, So, S1
+Options :
+1. ∞ A
+2.∞B
+3. ∞C
+Question Number :49 Question Type : NAT
+=== PAGE 45 ===
+The diode in the circuit given below has Von = 0.7 V but is ideal otherwise. The current (in mA) in
+the4kQresistoris
+3kQ
+2kQ
+1kQ
+1mA
+4kQ
+6kQ
+Correct Answer:
+0.59 to 0.61
+QuestionNumber:50QuestionType:NAT
+Assuming that the opamp in the circuit shown below is ideal, the output voltage V。 (in volts)
+iS
+2kQ
+12V
+1kQ
+-12V
+1V
+Correct Answer:
+11 to 12
+Question Number : 51 Question Type : NAT
+=== PAGE 46 ===
+Forthevoltageregulatorcircuitshown,theinputvoltage（V)is20V±20%and theregulated
+outputvoltage(Vou)is10V.Assumetheopamp tobeideal.For a loadRdrawing200mA,the
+maximumpowerdissipationinQi(inWatts)is
+o Vout
+Vref
+R
+RL
+R=10kΩ
+CorrectAnswer:
+2.7 to2.9
+QuestionNumber:52QuestionType:NAT
+In the ac equivalent circuit shown, the twoBJTs arebiased in active region and have identical
+Ovout
+V'in
+CorrectAnswer:
+-1.1 to -0.9
+Question Number : 53 Question Type : MCQ
+=== PAGE 47 ===
+Input x(t)and outputy(t)of an LTI system are related by the differential equation
+y"(t)- y'(t)- 6y(t) = x(t). If the system is neither causal nor stable, the impulse response h(t) of
+the system is
+1
+e*u(-t)+-e-2u(-t)
+1
+1
+e²u(-t)+-e-2u(-t)
+1
+(A)
+一
+(B)
+5
+5
+5
+5
+1
+1
+1
+-2u(t)
+C
+u(-t)
+21
+u(t)
+u(-t)-
+e
+D
+5
+5
+Options :
+1. ∞ A
+2.VB
+3. xC
+4.D
+Question Number :54 Question Type : NAT
+Considertworealsequenceswithtime-originmarkedbytheboldvalue,
+x[n]={1,2,3,0}，x2[n]={1,3,2,1}
+Let X1(k) and X2(k) be 4-point DFTs of x1[n] and x2[n],respectively
+The value of x3[2] is
+Correct Answer :
+10.9 to 11.1
+Question Number : 55 Question Type : NAT
+Let x(t) = α s(t) + s(-t) with s(t) =βe-4tu(t), where u(t) is unit step function. If the bilateral
+Laplace transform of x(t)is
+16
+x(s)=-
+-4<Re{s}<4;
+s²-16
+then the value of β is
+Correct Answer :
+QuestionNumber:56QuestionType:MCQ
+=== PAGE 48 ===
+Thestatevariablerepresentationof asystemisgiven as
+0
+1
+x; x(0)=[]
+x=
+0
+y=[0
+1x
+The response y(t) is
+(A) sin(t)
+(B) 1-e'
+(C) 1-cos(t)
+(D) 。
+Options :
+1.∞ A
+2.B
+3. ∞C
+4.
+D
+Question Number : 57 Question Type :MCQ
+The output ofastandardsecond-order systemfor a unit stepinput isgiven as
+2
+π
+y(t)=1
+Thetransfer function of the system is
+√3
+6
+2
+1
+3
+4
+(A)
+(B)
+(C)
+(D)
+(s+2)(s+v3)
+s²+2s+1
+s²+2s+3
+s² + 2s+4
+Options :
+1.∞ A
+2. B
+3. ×C
+Question Number : 58 Question Type : NAT
+The transfer function of a mass-spring-damper system is given by
+1
+G(s) =
+Ms2+Bs+K
+The frequency response data for the system are given in the following table.
+@in rad/s
+[G(jw)|indB
+arg(G(j@)) in deg
+0.01
+-18.5
+-0.2
+0.1
+-18.5
+-1.3
+0.2
+-18.4
+-2.6
+1
+-16
+-16.9
+2
+-11.4
+-89.4
+3
+-21.5
+-151
+5
+-32.8
+-167
+10
+-45.3
+-174.5
+Theunitstepresponseofthesystem approachesasteadystatevalueof
+=== PAGE 49 ===
+CorrectAnswer:
+0.10 to 0.13
+QuestionNumber:59QuestionType:MCQ
+No
+A zeromeanwhite Gaussiannoisehavingpower spectral density
+ispassed through anLTI
+filter whose impulse response h(t)is shown in the figure. The variance of the filtered noise at
+t=4is
+h(t)
+2
+(A) A²N。
+3
+(B) A²N。
+3
+2
+4
+(C) A²N。
+AN。
+(D)
+2
+Options :
+1.
+A
+2.∞B
+3. ×C
+4.D
+Question Number : 60 Question Type : MCQ
+=== PAGE 50 ===
+[x]=i
+is an independent and identically distributed (i.i.d.) random process with X, equally
+likely to be +1 or -1.{Y}"
+is another random process obtained as Yn = Xn + 0.5 Xn-1. The
+autocorrelation functionof{Y}=
+,denoted by Ry[k], is
+(A)
+(B)
+[y]y
+[y]y
+1.25
+0.5
+0.5
+-3-2-10
+2
+k
+-3-2-1
+0
+1
+2
+3
+(C)
+(D)
+[y]-y
+1.25
+Ry[k]
+1.25
+0.5
+0.5
+0.25
+0.25
+0.25
+0.25
+-2-1012
+-2
+-1
+0
+2
+k
+3
+k
+Options :
+1. ∞A
+2.
+QuestionNumber : 61 Question Type :MCQ
+=== PAGE 51 ===
+Consider a binary, digital communication system which uses pulses g(t) and-g(t)for transmitting
+bits over an A WGN channel. If the receiver uses a matched filter, which one of the following
+pulseswill givetheminimum probability of biterror?
+g(t)4
+g(t)4
+(A)
+0
+(B)
+g(t)4
+g(t)4
+0
+(D)
+Options :
+1.VA
+2. ∞B
+3. xC
+4.
+Question Number:62QuestionType:MCQ
+Let X E {0,1} and Y E {0,1} be two independent binary random variables. If P(X = 0) = p
+(A) pq +(1-p)(1-q)
+(B) pq
+(C) p(1 -q)
+(D) 1- pq
+Options :
+1. ∞ A
+2.∞B
+3. ∞C
+Question Number : 63 Question Type : NAT
+An air-filled rectangular waveguide of internal dimensions a cm × b cm (a>b) has a cutoff
+frequency of 6 GHz for the dominant TEmode.For the same waveguide, if the cutoff frequency
+of the TMmode is 15 GHz, the cutoff frequency of theTEo mode in GHz is
+=== PAGE 52 ===
+Correct Answer:
+13.5 to 13.8
+QuestionNumber:64QuestionType:NAT
+currentsof frequency 3MHz and phaseshift of /2between them(the element at theoriginleadsin
+phase).If themaximum radiated E-field at thepoint Pin the x-yplane occurs at an azimuthal angle
+of60°,thedistanced（inmeters)betweentheantennasis
+60°
+OP>>d
+Correct Answer:
+49 to 51
+QuestionNumber:65QuestionType:MCQ
+The electric field of a plane wave propagating in a lossless non-magnetic medium is given by the
+following expression
+E(z,t) = ax 5 cos(2π x 10°t +βz)+ay 3 cos(2π× 10°t + βz -
+1
+2
+The type of thepolarization is
+(A)Right Hand Circular.
+(B) Left Hand Elliptical.
+(C) Right Hand Elliptical.
+(D) Linear.
+Options :
+1.∞A
+2.VB
+3. ∞C
+4.D
+=== PAGE 53 ===
+SESSION - 3
+=== PAGE 54 ===
+Graduate Aptitude Test in Engineering
+Notations :
+1.Options shown in green color and with
+icon are correct.
+2.Options shown in red color and with  icon are incorrect.
+QuestionPaper Name:
+EC:ELECTRONICSANDCOMMUNICATIONENGINEERING1stFebShift1
+Number ofQuestions:
+65
+Total Marks:
+100.0
+General Aptitude
+Number of Questions:
+10
+Section Marks:
+15.0
+Q.1 to Q.5 carry 1 mark each & Q.6 to Q.10 carry 2 marks each.
+QuestionNumber:1QuestionType:MCQ
+Choose the most appropriate word fom the options given below to complete the following
+sentence.
+Ifthe athletehadwanted tocomefirstin therace,he
+several hours every day.
+(A)should practise
+(B)should havepractised
+(C) practised
+(D) should be practising
+Options :
+1. ∞ A
+2.VB
+3. ∞C
+4.D
+QuestionNumber:2QuestionType:MCQ
+Choose themostsuitable oneword substituteforthefollowingexpression:
+Connotationofaroadorway
+(A)Pertinacious
+(B)Viaticum
+(C) Clandestine
+(D)Ravenous
+Options :
+1.A
+2.VB
+3. ∞C
+4.D
+Question Number : 3 Question Type : MCQ
+=== PAGE 55 ===
+Choosethecorrectverbtofillintheblankbelow:
+Let us
+(A) introvert
+(B) alternate
+(C) atheist
+(D) altruist
+Options :
+1. ∞ A
+2.VB
+3. ×C
+4.¥D
+Question Number : 4 Question Type : MCQ
+Find the missing sequence in the letter series below:
+A,CD,GHI,？,UVWXY
+(A) LMN
+(B) MNO
+(C) MNOP
+(D) NOPQ
+Options :
+1.∞A
+2. ∞ B
+3.
+√c
+4.D
+QuestionNumber:5QuestionType:MCQ
+Ifx>y>1,whichofthefollowingmustbetrue?
+i. ln x > Iny
+ii.ex>e"
+iii.y>x
+iv.cosx>cosy
+(A) (i) and (i)
+(B) (i) and (ii)
+(C) (iii) and (iv)
+(D) (i) and (iv)
+Options :
+1.
+2. ∞B
+3. ∞C
+4.D
+Question Number : 6 Question Type : MCQ
+Ram andShyamshared asecret andpromised toeachotherthatitwouldremainbetween them.
+Ram expressed himselfin one of thefollowingways asgivenin the choicesbelow.Identify the
+correctway asperstandard English.
+(A)Itwouldremainbetweenyou andme.
+(B)It would remain between I and you.
+(C)It would remain between you and I.
+(D)It would remain with me.
+Options :
+1.VA
+=== PAGE 56 ===
+2.∞B
+3. x C
+4.D
+QuestionNumber:7QuestionType:MCQ
+In thefollowing question,thefirstand thelast sentence of thepassage are in order andnumbered 1
+and 6.The rest of the passage is split into 4parts and numbered as 2,3,4,and5.These 4parts are
+not arrangedinproper order.Read thesentences and arrange them in a logical sequence tomake a
+passageandchoosethecorrectsequencefromthegiven options.
+1.
+OnDiwali, the family rises earlyin the morning.
+2.
+Thewholefamily,includingtheyoungand theoldenjoydoing this.
+3.
+Childrenletofffireworkslaterinthenightwith theirfriends.
+4.
+Atsunset,the lamps arelit and thefamilyperformsvariousrituals.
+5.
+Father,mother,and childrenvisitrelatives and exchange gifts and sweets.
+6.
+Houses look sopretty with lighted lamps all around.
+(A) 2.5,3,4
+(B)5,2,4,3
+(C) 3,5,4,2
+(D) 4,5,2.3
+Options :
+1. ∞A
+2.VB
+3. ×C
+4.
+QuestionNumber:8QuestionType:NAT
+Fromacircularsheetofpaperofradius30cmasectorof10%areaisremoved.Iftheremaining
+part is used tomake a conical surface,then theratio of theradius and heightofthe cone is
+CorrectAnswer:
+1.9 to 2.2
+Question Number : 9 Question Type : MCQ
+log tan 1 + log tan 2 + ......+ log tan 89° is....
+(A) 1
+(B) 1/√2
+(C) 0
+(D)-1
+Options :
+1. ∞A
+2. ∞ B
+3.Vc
+4.D
+QuestionNumber:10QuestionType:MCQ
+=== PAGE 57 ===
+Ms.Xwil1beinBagdografrom01/05/2014 to20/05/2014andfrom22/05/2014to31/05/2014.On
+themorningof21/05/2014,shewillreachKochiviaMumbai.
+Whichoneofthestatementsbelowislogicallyvalid andcanbeinferredfrom the abovesentences?
+(A) Ms. X will be in Kochi for one day, only in May.
+(B) Ms. X will be in Kochi for only one day in May.
+(C) Ms. X will be only in Kochi for one day in May.
+(D) Only Ms. X will be in Kochi for one day in May.
+Options :
+1.A
+2.VB
+3. × C
+4.D
+Electronics and Communication Engineering
+Number of Questions:
+55
+SectionMarks:
+85.0
+Q.11toQ.35carry1markeach&Q.36toQ.65carry2markseach.
+Question Number : 11 Question Type : MCQ
+1
+tanx
+ForA=
+the determinant of A' A-1 is
+-tanx
+1
+(A) sec²x
+(B)cos4x
+(C) 1
+(D) 。
+Options :
+1.xA
+2. ∞ B
+3.√c
+4.D
+Question Number:12QuestionType:MCQ
+The contour on the x-y plane, where the partial derivative of x² + y2 with respect to y is equal to
+thepartialderivativeof6y+4xwithrespect tox,is
+(A) y=2
+(B)x=2
+(C) x+y=4
+(D) x-y=0
+Options :
+1.√A
+2. ∞ B
+3. x C
+4.D
+Question Number : 13 Question Type : MCQ
+=== PAGE 58 ===
+If C is a circle of radius r with centre Zo, in the complex z-plane and if n is a non-zero integer, then
+dz
+(z-zo)n+1 equals
+(A) 2πnj
+(B) 0
+mj
+(C)
+(D)2πn
+2π
+Options :
+1.∞A
+2.
+B
+3. ×C
+4.¥D
+QuestionNumber :14 Question Type :NAT
+Consider the function g(t)=e'sin(2πt)u(t) whereu(t)is the unit step function. The area under
+g(t) is
+CorrectAnswer:
+0.14 to 0.16
+Question Number : 15 Question Type : NAT
+The value of
+1S
+CorrectAnswer:
+2
+QuestionNumber:16QuestionType:NAT
+For the circuit shown in the figure,theThevenin equivalent voltage (inVolts) across terminals a-b
+iS
+30
+a
+12V
+1A
+CorrectAnswer:
+10
+QuestionNumber:17QuestionType:NAT
+=== PAGE 59 ===
+In thecircuitshown,thevoltageVx(inVolts)is
+0.5Vx
+10Q
+W
+5A
+0.25Vx
+20Ω
+8Q
+CorrectAnswer:
+7.95 to 8.05
+Question Number :18 Question Type : NAT
+At very highfrequencies,thepeak outputvoltageVo(inVolts)is
+100 μF
+1kQ
+1kQ
+100μF
+1.0sin(wt) V
+1 kQ
+1 kQ
+100μF
+CorrectAnswer:
+0.49 to 0.51
+QuestionNumber:19QuestionType:MCQ
+Which one of the following processes is preferred to form the gate dielectric (SiO2) of MOSFETs ?
+(A) Sputtering
+(B)Molecular beam epitaxy
+(C)Wet oxidation
+(D) Dry oxidation
+=== PAGE 60 ===
+Options :
+1. ∞ A
+2. ∞ B
+3. × C
+Question Number : 20 Question Type : MCQ
+If thebase width in abipolarjunction transistor is doubled,which one of the following statements
+will beTRUE?
+(A)
+Current gain will increase.
+(B)
+Unity gainfrequencywill increase.
+(C)
+Emitter-base junctioncapacitancewill increase.
+(D)
+EarlyVoltage will increase.
+Options :
+1. ∞ A
+2. ∞B
+3. ×C
+Question Number : 21 Question Type : NAT
+In thecircuit shown inthefigure,theBJThas a currentgain(β)of50.For anemitter-base
+voltage Ves = 600 mV, the emitter-collector voltage Vec (in Volts) is
+3V
+60kΩ
+500Ω
+Correct Answer:
+QuestionNumber:22QuestionType:NAT
+In the circuit shown using an ideal opamp, the 3-dB cut-off frequency (in Hz) is
+10kQ
+10kQ
+ovo
+0.1 μF
+10kQ
+10kQ
+=== PAGE 61 ===
+Correct Answer:
+159 to160
+QuestionNumber:23 Question Type :NAT
+Inthe circuit shown,assume that diodesDand D2are ideal.In the steady state condition,the
+averagevoltageVab(inVolts)acrosstheO.5μFcapacitoris
+1μF
+50 sin (ot)
+0.5μF
+b
+a
+ab
+CorrectAnswer:
+100
+Question Number :24 QuestionType:MCQ
+The circuit shown consists of J-K flip-flops, each with an active low asynchronous reset (Ra input).
+The counter corresponding to this circuit is
+Clock-q
+K
+Rd
+K
+Rd
+K
+R
+(A) a modulo-5 binary up counter
+(B)amodulo-6binarydowncounter
+(C)amodulo-5binarydowncounter
+(D) a modulo-6 binary up counter
+Options :
+2.B
+3. xC
+QuestionNumber:25QuestionType:MCQ
+=== PAGE 62 ===
+In the circuit shown, diodes D , D2 and D; are ideal, and the inputs E,E2 and Eare “0 Vfor
+logic“0' and "10 V"for logic “1'. What logic gate does the circuit represent?
+kQ
+10V
+(A) 3-input OR gate
+(B)3-input NOR gate
+(C) 3-input AND gate
+(D)3-input XOR gate
+Options :
+1. ∞A
+2. ∞B
+3.Vc
+4.∞D
+Question Number : 26 Question Type : MCQ
+Which one of the following 8085 microprocessor programs correctly calculates the product of two
+8-bit numbers stored in registers B and C?
+(A)
+MVI A, 00H
+(B)
+MVIA, 00H
+JNZLOOP
+CMP C
+CMP C
+LOOP DCRB
+LOOP DCRB
+JNZLOOP
+HLT
+HLT
+MVI A,00H
+(D)
+MVIA,00H
+LOOP ADD C
+ADDC
+DCRB
+JNZLOOP
+JNZLOOP
+LOOP INRB
+HLT
+HLT
+Options :
+1. ∞ A
+2.∞B
+3.Vc
+4.D
+Question Number:27QuestionType:MCQ
+=== PAGE 63 ===
+Theimpulse response of anLTI system canbe obtained by
+(A) differentiating the unit rampresponse
+(B) differentiating the unit step response
+(C) integrating the unit ramp response
+(D) integrating the unit step response
+Options :
+1. ∞ A
+2.
+VB
+3. ×C
+4.D
+Question Number : 28 Question Type : MCQ
+Thecondition on thefilter coefficients thatresults in a null atzerofrequency is
+(A) α =α=0; α =-α3
+(B) α=α=1; α=-α
+(C) α=a=0; α=α2
+(D) α=α=0; α=α
+Options :
+1.VA
+2.B
+3. ×C
+4.∞D
+QuestionNumber:29QuestionType:NAT
+Consider the Bode plot shown in the figure.Assume that all the poles and zeros are real-valued.
+40dB
+40.dB/dec
+40B/dec
+0dB
+>Freq. (Hz)
+fL
+300
+900
+fH
+The value of fH -f (in Hz) is
+Correct Answer:
+8970
+QuestionNumber:30QuestionType:NAT
+=== PAGE 64 ===
+10
+The phase margin (in degrees) of the system G(s) = -
+iS
+s(s+10)
+Correct Answer:
+84.0 to 84.5
+Question Number : 31 Question Type : MCQ
+Thetransferfunctionofafirst-ordercontrollerisgiven as
+K(s +a)
+Gc(s) =
+s+b
+whereK,a and b arepositivereal numbers.Theconditionforthis controller to act as a phaselead
+compensatoris
+(A)a<b
+(B)a>b
+(C) K<ab
+(D) K>ab
+Options :
+1.VA
+2. ∞ B
+3. C
+4.
+QuestionNumber:32QuestionType:MCQ
+ThemodulationschemecommonlyusedfortransmissionfromGSMmobileterminalsis
+(A)4-QAM
+(B)16-PSK
+(C) Walsh-Hadamard orthogonal codes
+(D) Gaussian Minimum Shift Keying (GMSK)
+Options :
+1. ∞ A
+2. ∞B
+3. x C
+Question Number : 33 Question Type : MCQ
+Amessagesignal m(t)=Amsin(2πfmt)isused tomodulate thephaseofa carrierAcos(2πfet)toget
+themodulated signal y(t)=Accos(2nfet +m(t)).The bandwidth of y(t)
+（A)dependsonAmbutnotonfm
+(B) depends on fm but not on Am
+(C) depends on both Am and fm
+(D) does not depend on Am or fm
+Options :
+1. ∞ A
+=== PAGE 65 ===
+2.∞B
+3.c
+4.∞D
+Question Number : 34 Question Type : MCQ
+The directivity of an antenna array can be increased by adding more antenna elements, as a larger
+numberofelements
+(A)
+improves the radiation efficiency
+(B)
+increasestheeffective areaoftheantenna
+C
+resultsinabetterimpedancematching
+D
+allowsmorepowertobetransmitted bytheantenna
+Options :
+1. x A
+2.VB
+3. ∞ C
+4.¥D
+QuestionNumber:35QuestionType:MCQ
+A coaxial cable is made of two brass conductors. The spacing between the conductors is filled with
+elementmodelofasmall pieceof thiscablehavinglength△z?
+RAz/2L△z/2
+RAz/2 L△z/2
+R△z/2L△z/2
+RAz/2L△z/2
+ol>133
+o<L33
+GAZ
+CAZ
+CAZ
+△Z
+(B)
+A
+L△z/2
+LAz/2
+L△Z
+mm
+mm
+mm
+GAZ
+CAZ
+GAz
+CAZ
+Options :
+1. ∞ A
+2.VB
+3. x C
+4.D
+=== PAGE 66 ===
+QuestionNumber:36QuestionType:NAT
+The Newton-Raphson method is used to solve the equation f (x) = x² - 5x² + 6x - 8 = 0. Taking the
+initialguessasx=5,thesolutionobtainedattheendofthefirstiterationis
+CorrectAnswer:
+4.25 to 4.35
+QuestionNumber:37QuestionType:NAT
+A fair die with faces{1,2,3,4,5,6}is thrown repeatedly till3’is observedfor thefirst time.Let
+Xdenotethenumber oftimes thedieisthrown.The expectedvalueof Xis
+CorrectAnswer:
+6
+QuestionNumber:38QuestionType:NAT
+Considerthedifferentialequation
+d²x(t)
+dx(t)
++3
++ 2x(t) = 0.
+dt2
+dt
+Given x（0)=20 andx（1)=10/e,where e=2.718,the valueofx（2)is
+Correct Answer :
+0.83 to 0.88
+Question Number : 39 Question Type : NAT
+A vector field D = 2p² a, + z az exists inside a cylindrical region enclosed by the surfaces
+p =1, z =0 and z =5. Let Sbe the surface bounding this cylindrical region.The surface integral
+of this field on S ($s D. ds) is
+Correct Answer :
+78 to 79
+Question Number:40 Question Type : NAT
+=== PAGE 67 ===
+In the circuit shown,the current I flowing through the 50 Q resistor will be zeroif thevalue of
+capacitorC(inμF)is
+50Q
+1 mH
+1mH
+88
+88
+5π sin(5000t)
+ mH
+CorrectAnswer:
+20
+QuestionNumber :41Question Type :MCQ
+TheABCDparametersofthefollowing2-portnetwork are
+(5+j4)Q
+(5-j4)Q
+(2+j0)Q
+[3.5+j2
+20.5
+[3.5+j2
+30.5
+(A)
+(B)
+20.5
+3.5-j2]
+0.5
+3.5-j2]
+10
+2+j0]
+[7+j4
+0.5
+(C)
+(D)
+[2+jo
+10
+30.5
+7-j4]
+Options :
+1. ∞A
+2.VB
+3. ×C
+4.D
+QuestionNumber:42QuestionType:MCQ
+=== PAGE 68 ===
+Anetworkisdescribedbythestatemodelas
+x=2x1-x2+3u
+x2=-4x2-u
+y=3x1-2x2
+Y(s)
+The transferfunctionH(s)
+1S
+U(s)
+11s+35
+11s-35
+(A)
+(B)
+(s-2)(s+4)
+(s-2)(s+4)
+11s+38
+11s-38
+(C)
+(D)
+(s-2)(s+4)
+(s-2)（s+4)
+Options :
+1.√A
+2. ∞B
+3. ∞C
+4.
+Question Number : 43 Question Type : MCQ
+The electric field profile in the depletion region of a p-n junction in equilibrium is shown in the
+figure.WhichoneofthefollowingstatementsisNOTTRUE?
+E
+(V/cm)
+10+
+-0.1
+0
+0.5
+1.0
+X (μm)
+(A) The left side of the junction is n-type and the right side is p-type
+(C)The potential difference across the depletionregion is 7oo mV
+(D) If the p-type region has a doping concentration of 1ol5 cm*3, then the doping concentration in
+the n-type region will be 10*° cm
+Options :
+1. ∞ A
+2.∞B
+3.Vc
+4.D
+Question Number : 44 Question Type : NAT
+=== PAGE 69 ===
+ThecurrentinanenhancementmodeNMOStransistorbiasedinsaturationmodewasmeasuredto
+be1mAatadrain-sourcevoltageof5V.Whenthedrain-sourcevoltagewasincreasedto6V
+while keeping gate-source voltage same, the drain current increased to 1.02 mA.Assume that drain
+tosourcesaturationvoltageismuchsmaller than the applieddrain-sourcevoltage.Thechannel
+length modulation parameter  (in V-1) is
+Correct Answer :
+0.018 to 0.026
+QuestionNumber:45QuestionType:NAT
+An npn BJT having reverse saturation current I, = 10-15 A is biased in the forward active region
+with VBE
+E =700 mV. The thermal voltage(V)is 25 mV and the current gain (β) may vary from
+50 to150due tomanufacturingvariations.Themaximumemitter current(inμA) is
+Correct Answer :
+1465 to 1485
+QuestionNumber:46QuestionType:MCQ
+A threebitpseudorandomnumbergeneratoris shown.Initially thevalueofoutput
+Y=YYYisset to111.Thevalue ofoutputYafter threeclockcyclesis
+D2
+D
+Q：
+D。
+CLK
+(A) 000
+(B) 001
+(C) 010
+(D) 100
+Options :
+1. ∞ A
+2.B
+3. x C
+QuestionNumber:47QuestionType:MCQ
+=== PAGE 70 ===
+A universal logicgatecanimplement anyBooleanfunctionby connectingsufficientnumber of
+them appropriately. Three gates are shown.
+X
+F1=X+Y
+X
+X
+F2=X·Y
+F3=X+Y
+Gate 1
+Gate 2
+Gate 3
+Which one of the following statements is TRUE?
+(A) Gate 1 is a universal gate.
+(B)
+Gate2is auniversalgate
+(C)
+Gate3is a universalgate.
+D
+)None of thegatesshown is a universalgate.
+Options :
+1. ∞ A
+2.∞B
+3.Vc
+4.D
+QuestionNumber:48QuestionType:MCQ
+An SR latch isimplemented usingTTLgates as shown in the figure.The set and reset pulse inputs
+areprovidedusing thepush-buttonswitches.Itisobserved thatthecircuitfailstoworkasdesired.
+The SR latch can be made functional by changing
+Set
+5V
+Reset
+(A) NOR gates to NAND gates
+(B)inverters to buffers
+(C)NORgatestoNANDgatesandinverterstobuffers
+(D)5 Vtoground
+Options :
+1. ∞ A
+2.  B
+3. x C
+Question Number:49QuestionType:NAT
+=== PAGE 71 ===
+In the circuit shown, assume that the opamp is ideal.If the gain (v。/vn)is -12,the value of
+R (in kΩ)is
+10kQ
+10kQ
+10kQ
+R
+MM
+CorrectAnswer:
+QuestionNumber:50QuestionType:NAT
+In the circuit shown, both the enhancement mode NMOs transistors have the following
+characteristics: kn = μnCox(W /L) = 1 mA/V2; Vrn = 1V. Assume that the channel length
+modulation parameter is zero andbody is shorted to source.Theminimum supply voltage Vpn(in
+volts)needed toensurethattransistorMoperatesinsaturationmodeofoperationis
+M2
+2V
+M,
+CorrectAnswer:
+2.9 to 3.1
+QuestionNumber:51QuestionType:NAT
+=== PAGE 72 ===
+In the circuit shown, assume that the diodes D and D are ideal.The average value of voltage Vab
+(inVolts),acrossterminals‘a'andb'is
+10kQ
+6π sin(ot)
+WW
+Vab
+10 kQ
+20kQ
+CorrectAnswer:
+4.85 to 5.15
+Question Number :52Question Type :MCQ
+Supposex[n]is an absolutely summablediscrete-timesignal.Itsz-transformis arational function
+with twopoles and twozeroes.Thepoles are at z=±2j.Which one of the following statements is
+TRUE for the signal x[n]?
+(A)It is a finite duration signal.
+(B) It is a causal signal.
+(C) It is a non-causal signal.
+(D) It is a periodic signal.
+Options :
+1. xA
+2. B
+3.c
+4.D
+QuestionNumber:53QuestionType:MCQ
+=== PAGE 73 ===
+Arealization ofastablediscretetimesystem isshownin thefigure.If thesystemisexcited bya
+unitstepsequenceinputx[n],theresponsey[n]is
+x[n]->
+Z
+-5/3
+y[n]
+-2/9
+5/3
+u[n]-5]
+u[n]
+u[n]-3
+u[n]
+A
+3
+u[n]-5]
+u[n]
+u[n]-5]
+C
+u[n]
+3
+Options :
+1. ∞ A
+2. B
+3
+4.D
+QuestionNumber:54QuestionType:NAT
+Letx[n]=1+cos
+be a periodic signal with period 16.ItsDFS coefficients are defined by
+1
+15
+16
+8
+=0
+CorrectAnswer:
+0.48 to 0.52
+QuestionNumber:55QuestionType:NAT
+Consideracontinuous-timesignaldefined as
+sin (πt/2)
+x(t)=
+d(t - 10n)
+(πt/2)
+n=-xo
+where‘*’denotes the convolution operation and tis in seconds.The Nyquist sampling rate (in
+samples/sec)forx(t)is
+=== PAGE 74 ===
+Correct Answer :
+0.39 to 0.41
+Question Number :56Question Type :NAT
+The position control of a DC servo-motor is given in the figure. The values of the parameters are
+K, =1 N-m/A, R。 =1Q, L。= 0.1H, J = 5kg-m²,B =1 N-m/(rad/sec) and K, =1V/(rad/sec).
+The steady-state position response (in radians) due to unit impulse disturbance torque Ta is
+T(s)
+KT
+Va(s)
+(s)A
+R+Las
+JS+B
+K
+Correct Answer :
+-0.51 to -0.49
+QuestionNumber:57QuestionType:NAT
+For the system shown in the figure,s =-2.75lies on the root locus if K is
+Y(s)
+S+3
+K
+S+2
+10
+Correct Answer :
+0.29 to 0.31
+Question Number : 58 Question Type : NAT
+The characteristic equation of an LTI system is given by F(s) = s + 2s + 3s + 6s² - 4s - 8 = 0.
+Thenumber of roots that lie strictly in the left half s-plane is
+=== PAGE 75 ===
+Correct Answer :
+Question Number : 59 Question Type : NAT
+Two sequences x[n] and x2[n] have the same energy. Suppose x1[n] = α 0.5” u[n], where α is a
+positive real number and u[n] is the unit step sequence. Assume
+√1.5 for n = 0,1
+x2[n]=
+0
+otherwise.
+Thenthevalueofais
+Correct Answer :
+1.49 to 1.51
+QuestionNumber:60QuestionType:NAT
+Correct Answer :
+6
+QuestionNumber:61QuestionType:MCQ
+sin(πt/5)
+π
+sin(πt-)
+,centered
+πt/5
+4
+about f =-
+Hz,is
+2
+sin(πt/ 5)
+sin(πt/ 5)
+(A)
+(B)
+πt/5
+πt/5
+sin(πt /5)
+sin(πt/5)
+(C)
+(D)
+√2
+πt/5
+πt/5
+Options :
+1. ∞A
+2. ∞ B
+3.Vc
+4.
+Question Number : 62 Question Type : NAT
+=== PAGE 76 ===
+A random binary wave y(t) is given by
+y(t)=
+Xnp(t-nT-
+n=-
+where p(t) =u(t) -u(t -T), u(t) is the unit step function and Φ is an independent random
+variable with uniform distribution in[o,7]. The sequence {X,} consists of independent and
+identically distributed binary valuedrandom variables with P{x, =+1} =P{x,=-1}=0.5for
+each n.
+The value of the autocorrelation Ry () = E [y(t)y (t - )] equals
+CorrectAnswer:
+0.24 to 0.26
+QuestionNumber:63QuestionType:MCQ
+Considerthe3mlonglosslessair-filledtransmissionlineshowninthefigure.Ithasacharacteristic
+impedance of120πQ,is terminated by a short circuit,and is excitedwith afrequency of 37.5MHz.
+Whatisthenatureoftheinputimpedance(Zin)?
+Z=0
+Z
+3m
+(A) Open
+(B) Short
+(C) Inductive
+(D) Capacitive
+Options :
+1. ∞ A
+2.B
+3. xC
+Question Number :64 Question Type :NAT
+=== PAGE 77 ===
+A 200 m long transmission line having parameters shown in the figure is terminated into a load R,.
+The line is connected to a 4ooV source having source resistanceRs through a switch,which is
+closed at t =0.The transient response of the circuit at the input of the line (z=0) is also drawn in
+the figure.Thevalueof R,(inΩ)is
+V(0,t)
+100V
+Rs=150Ω
+R=50Ω
+R
+,eff = 2.25
+Vs=400V
+62.5V
+200m
+2.0
+t(μs)
+0=Z
+z=L
+Correct Answer :
+29 to 31
+QuestionNumber:65QuestionType:NAT
+A coaxialcapacitorofinnerradius1mm and outerradius5mm has a capacitanceperunit lengthof
+172pF/m.If the ratio of outer radius to inner radius is doubled,the capacitance per unit length
+(in pF/m) is
+Correct Answer :
+120.0 to 120.4
