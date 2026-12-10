@@ -3,6 +3,8 @@
 GATE EE 2028 study repo. `Strategy/` = plans and PYQ analysis, `EE/` = PYQ papers, `ocr_text/` = PYQ text + classification,
 `Lectures/<Subject>/<Lecture N>/` = one folder per lecture (videos stay local, never commit them).
 
+**Engineering Maths topic guides** ("do the same as limits", "next topic: X"): follow `Strategy/Topic_Guide_Workflow.md` exactly. Its topic log says what's done and what's next.
+
 If you were started with a specific task prompt (e.g. by `Lectures/pipeline.py`), just do that task and ignore the workflow below.
 
 ## Workflow: "process the new lectures"
