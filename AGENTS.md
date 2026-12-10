@@ -5,6 +5,8 @@ GATE EE 2028 study repo. `Strategy/` = plans and PYQ analysis, `EE/` = PYQ paper
 
 **Engineering Maths topic guides** ("do the same as limits", "next topic: X"): follow `Strategy/Topic_Guide_Workflow.md` exactly. Its topic log says what's done and what's next.
 
+**Practising a topic until every question is solvable** ("drill me on X", "practise X"): follow `Strategy/AI_Practice_Method.md`.
+
 If you were started with a specific task prompt (e.g. by `Lectures/pipeline.py`), just do that task and ignore the workflow below.
 
 ## Workflow: "process the new lectures"
