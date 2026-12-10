@@ -35,7 +35,7 @@ So, for each topic:
 | # | Topic | Questions file | Guide | Status | Notes |
 |---|---|---|---|---|---|
 | 1 | Limits | `EC_Limits_Questions.md` (EC only, older format) | `GATE_Limits_Complete_Guide.md` | Done 2026-12-09 | §9 has a short continuity section, to be moved out when Continuity is done. §14 says "answers below" but has no answers: fix this. |
-| 2 | Continuity | — | — | Next (agreed 2026-12-10) | Scope to confirm: continuity only / + differentiability / + mean value theorems |
+| 2 | Continuity | `Continuity_Questions.md` (EE + EC done; IN/ME/CE/CH waiting on OCR; CS waiting on full text) | — | In progress (started 2026-12-10) | Scope (student: "as per GATE syllabus, whole"): continuity, discontinuity types, differentiability, intermediate value theorem, Rolle/Lagrange/Cauchy MVT. EE 2010 Q.26 (sin t/t) accepted answer is "maximum", not "discontinuity": fix limits §9. CS: Examside strips formulas and GATE Overflow returns 403 to fetch; Chrome needs the student's approval |
 
 Planned order (from `GATE_EE_2028_Plan.md`, Nov 8–14 block): limits → continuity → differentiation → integration → partial fractions. Then follow the plan's later weeks: differential equations, matrices, Laplace, and so on.
 
@@ -49,7 +49,7 @@ Planned order (from `GATE_EE_2028_Plan.md`, Nov 8–14 block): limits → contin
 | `EC/`, `IN/`, `ME/`, `CE/`, `CH/` | Other branches' papers. CE has two sets in some years: `CE2026_1.pdf`, `CE2026_2.pdf` |
 | `ocr_text/EE<year>.txt` | EE paper text (already OCR'd) |
 | `ocr_text/EC/EC<year>.txt` | EC paper text (OCR'd on 2026-12-09) |
-| `ocr_text/scripts/ocr.py` | OCR script: `python ocr_text/scripts/ocr.py <pdf folder> <output folder>`. It needs `pymupdf` and `rapidocr_onnxruntime`, and skips files already done |
+| `ocr_text/scripts/ocr.py` | OCR script: `python ocr_text/scripts/ocr.py <pdf folder> <output folder>`. It needs `pymupdf` and `rapidocr_onnxruntime`, and skips files already done. **These libraries are not installed system-wide.** Make a venv in the scratchpad first: `uv venv --python 3.11 <dir>` then `uv pip install --python <dir>/Scripts/python.exe pymupdf rapidocr_onnxruntime sympy mpmath`. Scanned papers are slow (minutes each), so run the branches in parallel, one process per branch |
 | `Strategy/PYQ_Question_Bank_by_Topic.csv` | EE questions classified by subject/topic. Maths topics: Calculus, Linear Algebra, Probability & Statistics, Differential Equations, Complex Variables, Vector Calculus, Numerical Methods |
 | CS papers | **Not in the repo.** Use the Examside GATE CS past-paper lists on the web |
 
