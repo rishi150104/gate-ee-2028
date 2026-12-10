@@ -1,5 +1,7 @@
 # GATE EE 2028 – Study Plan
 
+> **Working with a 9:00–6:30 job and the 634-video course?** Follow `Video_Course_Plan.md` for weekly pace, practice and revision (about 30 h/week, 16 videos a week).
+
 **Start:** 1 Nov 2026 **Exam (expected):** early Feb 2028. Confirm the dates in the organising IIT's notice.
 **Time available:** about 66 weeks. **Assumed load:** 4 h on weekdays and 8 h on weekend days, about 35 h/week. Scale it up or down to fit your schedule.
 
