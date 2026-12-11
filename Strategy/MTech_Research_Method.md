@@ -2,7 +2,7 @@
 
 Student: B.E./B.Tech **Electrical Engineering (Electronics and Power)**, writing GATE EE in 2028. In CCMT (NITs) this is its own degree code, **T483**, not T131 (Electrical) or T129 (EEE): many NIT power programmes list T129/T131 but not T483, so always check T483 (or "any B.Tech", T999). For IITs check the brochure wording covers "Electrical".
 
-Order of work, per institute group (IITs done 2026-12-11, but eligibility was checked as "Electrical/EEE" and still needs rechecking for the exact degree; NITs done 2026-12-11 for T483):
+Order of work, per institute group (IITs, NITs and IIITs all done 2026-12-11 for the exact degree; IIT Kharagpur codes it EEP, CCMT codes it T483):
 1. **Eligibility:** every M.Tech course/specialisation the student can apply to with an EE/EEE degree **and** the GATE EE paper. Regular GATE route only.
 2. **Round-1 cutoff** for each eligible course: General/Open closing GATE score in round 1 (COAP for IITs, CCMT for NITs). If round 1 isn't published, give the closest figure and label exactly what it is.
 3. **Placements** for each eligible course: course level if it exists, else department, else whole institute (NIRF).
