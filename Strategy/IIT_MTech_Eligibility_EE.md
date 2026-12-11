@@ -1,4 +1,4 @@
-# IIT M.Tech programmes open to a B.Tech EE graduate with GATE EE
+# IIT M.Tech programmes open to a B.E./B.Tech Electrical Engineering (Electronics and Power) graduate with GATE EE
 
 Compiled 2026-12-11. Covers all 23 IITs, regular GATE/COAP M.Tech only (no sponsored, self-financed, executive, MS(R) or PhD).
 
@@ -11,6 +11,17 @@ Compiled 2026-12-11. Covers all 23 IITs, regular GATE/COAP M.Tech only (no spons
 - "Seen cutoff" is a GATE score for General category spotted while reading, kept for the cutoff task. It is not the round-1 COAP cutoff.
 - Sources are official unless marked **3rd-party copy**.
 
+## Degree recheck for "Electrical Engineering (Electronics and Power)" (2026-12-11)
+Every listed programme was rechecked against the official document's exact degree wording. No IIT document names "Electronics and Power" except IIT Kharagpur. Results:
+- **IIT Kharagpur has its own code for this degree: "Electrical Electronics and Power" = EEP**, separate from EE and EEE, and requires the GATE paper "appropriate to the discipline of their qualifying degree". 15 programmes list EEP by name. **5 do not: AE Aerospace, CR Cryogenic, MM1 Medical Imaging, MM2 Biomedical, MA Computer Sci & Data Processing**. These are now marked ❌. Ask KGP admissions whether to apply as EEP or EE.
+- **IIT Madras:** its only Electrical code is "Electrical and Electronics Engineering – EE"; plain "Electrical Engineering" isn't listed either, so every EE graduate uses this code. Low risk. The fallback code ZE ("Other disciplines", syllabus upload, possible test/interview) has **no row for MA1 and MM2**, so those two would close if your degree weren't accepted as EE.
+- **IIT Roorkee Communication Network & SP** (already ⚠️): degree wording is ECE "or its equivalent in relevant discipline" only.
+- **IIT Ropar Materials Engineering** (already ⚠️): its degree list leaves out Electrical entirely (affects any Electrical degree).
+- **Closed lists without "or equivalent"** that name "Electrical Engineering" (you fit, since your degree is an Electrical Engineering degree): IIT Indore Power Systems & PE, ISM Dhanbad's three Electrical programmes, IIT Palakkad (both), IIT Dharwad (all three EECE), IIT Jodhpur Drones.
+- **Upgraded to ✅** (wording now confirmed): IIT Hyderabad Medical Device Innovation, Photonics and ICME. BHU's ⚠️ rows are fine on the degree side (they name Electrical or "any branch"); they stay ⚠️ only because the GATE paper isn't named.
+- Everything else names "Electrical", "EE", "any engineering discipline", or "allied/equivalent/relevant" disciplines: no change.
+- Exact quotes come from the official documents linked in each IIT section below.
+
 ## Summary
 
 | IIT | ✅ | ⚠️ | Source quality |
@@ -19,10 +30,10 @@ Compiled 2026-12-11. Covers all 23 IITs, regular GATE/COAP M.Tech only (no spons
 | Delhi | 9 | 9 | Official 2026-27 (several programmes don't name GATE papers) |
 | Madras | 13 | 0 | Official 2026 |
 | Kanpur | 15 | 1 | Official 2026-27 |
-| Kharagpur | 20 | 0 | Official 2026-27 (via Wayback, site unreachable) |
+| Kharagpur | 15 | 0 | Official 2026-27 (via Wayback, site unreachable). 5 more ❌: your degree code EEP not listed |
 | Roorkee | 22 | 1 | Official 2026-27 |
 | Guwahati | 0 | 9 | Official Jul 2026 (never names degrees) |
-| Hyderabad | 13 | 4 | Official Jul 2026 |
+| Hyderabad | 16 | 1 | Official Jul 2026 |
 | BHU Varanasi | 4 | 6 | 3rd-party copy of official 2026-27, matches official 2025-26 |
 | ISM Dhanbad | 6 | 0 | Official portal (2026-27 cycle) |
 | Indore | 8 | 0 | Official (undated page, current) |
@@ -95,7 +106,7 @@ Sources: [Information brochure Sem I 2026-27](https://owncloud.iitd.ac.in/nextcl
 Not open: EEE Communication Systems (EC only), EET Computing & Intelligent Systems (CS/DA/EC), CSE, JID Instrument Technology (EE degree not listed). Photonics (OPP) gives no eligibility.
 
 ## IIT Madras (2026)
-Sources: [Information brochure 2026](https://mtechadm.iitm.ac.in/pdfs/Mtech_IB_2026.pdf), [2026 cutoffs](https://mtechadm.iitm.ac.in/pdfs/M.Tech.2026_Cutoff.pdf). No minimum marks for the GATE route; merit on GATE score. "Y" seats = with assistantship, "N" = without.
+Sources: [Information brochure 2026](https://mtechadm.iitm.ac.in/pdfs/Mtech_IB_2026.pdf), [2026 cutoffs](https://mtechadm.iitm.ac.in/pdfs/M.Tech.2026_Cutoff.pdf). No minimum marks for the GATE route; merit on GATE score. Apply under code EE ("Electrical and Electronics Engineering", IITM's only Electrical code); MA1 and MM2 have no fallback for other degrees. "Y" seats = with assistantship, "N" = without.
 
 | | Department | Programme | GATE papers | Notes |
 |---|---|---|---|---|
@@ -140,7 +151,7 @@ Sources: [institute eligibility](https://iitk.ac.in/doaa/pgadmission/eligibility
 Not open: RF & Microwaves (EC), Signal Processing, Comm & Networks (EC/DA/BM), Intelligent Systems, Mechanical, Chemical, MSE, Earth Sciences.
 
 ## IIT Kharagpur (2026-27, Joint M.Tech/PhD "JMP")
-Sources (Wayback copies of official files; the admission server was unreachable): [Eligibility 2026](http://web.archive.org/web/20260520163115/https://gateoffice.iitkgp.ac.in/jmp/d/docs/Eligibility_Criteria_2026.pdf), [JMP brochure 2026-27](http://web.archive.org/web/20260520172032/https://gateoffice.iitkgp.ac.in/jmp/d/docs/JMP_Brochure_2026_27.pdf). Min 60% / 6.5 CGPA. Must write the GATE paper matching your degree (EE for you). "Minor" = smaller seat quota for that paper.
+Sources (Wayback copies of official files; the admission server was unreachable): [Eligibility 2026](http://web.archive.org/web/20260520163115/https://gateoffice.iitkgp.ac.in/jmp/d/docs/Eligibility_Criteria_2026.pdf), [JMP brochure 2026-27](http://web.archive.org/web/20260520172032/https://gateoffice.iitkgp.ac.in/jmp/d/docs/JMP_Brochure_2026_27.pdf). Min 60% / 6.5 CGPA. Must write the GATE paper matching your degree (EE for you). "Minor" = smaller seat quota for that paper. **Your degree has its own KGP code, EEP ("Electrical Electronics and Power")**; each programme lists the degree codes it accepts.
 
 | | Department | Programme | EE quota | Selection |
 |---|---|---|---|---|
@@ -151,16 +162,16 @@ Sources (Wayback copies of official files; the admission server was unreachable)
 | ✅ | Electrical | EE5 Signal Processing & ML | Major EE 13 | GATE + interview |
 | ✅ | ATDC | AT2 Electric Transportation | Major EE 7 | GATE only |
 | ✅ | ATDC | AT3 Cyber Physical Systems | Major (IN, EE, EC) 7 | GATE + interview |
-| ✅ | Aerospace | AE Aerospace Engg | ME/EE/CE/AE 20 | GATE + interview |
-| ✅ | Cryogenic | CR Cryogenic Engg | Major 9 | GATE + interview |
+| ❌ | Aerospace | AE Aerospace Engg | ME/EE/CE/AE 20 | GATE + interview — **EEP not in its degree list** |
+| ❌ | Cryogenic | CR Cryogenic Engg | Major 9 | GATE + interview — **EEP not in its degree list** |
 | ✅ | AI | AI | Minor (EC, EE) 9 | GATE only |
-| ✅ | Medical Sci & Tech | MM1 Medical Imaging & Informatics | Major 10 | GATE only |
-| ✅ | Medical Sci & Tech | MM2 Biomedical Engg | Major 8 | GATE only |
+| ❌ | Medical Sci & Tech | MM1 Medical Imaging & Informatics | Major 10 | GATE only — **EEP not in its degree list** |
+| ❌ | Medical Sci & Tech | MM2 Biomedical Engg | Major 8 | GATE only — **EEP not in its degree list** |
 | ✅ | Reliability | RE1 Quality & Reliability Engg | Major 9 | GATE + interview |
 | ✅ | Energy Sci | ES Renewable Energy Technologies | Minor 5 | GATE only |
 | ✅ | Industrial & Systems | IM Industrial Engg & Mgmt | Minor 6 | GATE only |
 | ✅ | Industrial & Systems | IM1 OR & Data Analytics | Minor 5 | GATE only |
-| ✅ | Mathematics | MA Computer Sci & Data Processing | Minor 13 (shared) | GATE only |
+| ❌ | Mathematics | MA Computer Sci & Data Processing | Minor 13 (shared) | GATE only — **EEP not in its degree list** |
 | ✅ | Physics | PH3 Functional Materials & Devices | Minor 7 (shared) | GATE only |
 | ✅ | RMSoEE | RJ Tech Innovation & Entrepreneurship | Minor 1 | GATE + interview |
 | ✅ | Safety | SE Safety Engg & Analytics | Minor 3 | GATE only |
@@ -181,7 +192,7 @@ Source: [Information brochure 2026-27, Annexure 2](https://www.iitr.ac.in/Academ
 | ✅ | ECE | Microelectronics and VLSI | EC/PH/EE/IN | |
 | ✅ | ECE | Terahertz Communication & Sensing | EC/PH/EE/IN | |
 | ✅ | ECE | Semiconductor Technology | EC/PH/EE/IN | |
-| ⚠️ | ECE | Communication Network & Signal Processing | EC/EE/IN | Degree: "ECE or equivalent", EE not named |
+| ⚠️ | ECE | Communication Network & Signal Processing | EC/EE/IN | Degree: "ECE or its equivalent in relevant discipline", EE not named; leans not open |
 | ✅ | Hydro & Renewable | Renewable and Hydro Energy | incl. EE | |
 | ✅ | Hydro & Renewable | Env Mgmt of Rivers and Lakes | incl. EE | |
 | ✅ | Civil | Geospatial Engineering | EE in "other" pool | |
@@ -233,10 +244,10 @@ Sources: [PG eligibility Jul 2026](https://iith.ac.in/assets/files/brochures/202
 | ✅ | Interdisciplinary | IC & Microsystem Packaging | EE, EC, ME, IN, … | |
 | ✅ | Entrepreneurship | Techno-Entrepreneurship | incl. EE | |
 | ✅ | Multi-dept | Smart Mobility | incl. EE | TIH-funded |
-| ⚠️ | Medical Device Innovation | Medical Device Innovation | "respective discipline" | Test/interview |
-| ⚠️ | Physics | Photonics | "respective subjects" | |
+| ✅ | Medical Device Innovation | Medical Device Innovation | GATE "in the respective discipline" (EE for you); Electrical named | Test/interview |
+| ✅ | Physics | Photonics | GATE in "respective subjects" (EE for you); Electrical named | |
 | ⚠️ | Physics | QSSD | Not named | |
-| ⚠️ | MSME | Integrated Computational Materials Engg | Text unreadable in PDF | |
+| ✅ | MSME | Integrated Computational Materials Engg | incl. EE (revised brochure readable) | Electrical named |
 
 Not open: Communications, SP & Learning (EC only), CSE, Networks & InfoSec, Aero/Mechanical streams, Chemical, Civil, other Materials streams.
 
@@ -308,7 +319,7 @@ Sources: [programme-wise eligibility notice](https://www.iitrpr.ac.in/downloads/
 | ✅ | Biomedical | Biomedical Engineering | incl. EE | Min 60% / 6.5 |
 | ✅ | Chem/Met/Civil | E-Waste Resources Engg & Mgmt | incl. EE | |
 | ✅ | Drones Centre | Autonomous Systems & Drone Technology | incl. EE | Needs maths + programming courses |
-| ⚠️ | Metallurgy | Materials Engineering | incl. EE | EE degree not named |
+| ⚠️ | Metallurgy | Materials Engineering | incl. EE | Degree list (Metallurgy/Materials/Mech/…/Aerospace "or equivalent") leaves out Electrical |
 
 Not open: Communication & SP (EC only), Microelectronics & VLSI (ECE/CSE degree, EC only), CSE, AI, Civil, Mechanical.
 

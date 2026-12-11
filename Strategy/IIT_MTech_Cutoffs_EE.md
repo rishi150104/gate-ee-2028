@@ -192,16 +192,16 @@ One figure per programme, round not named. "Major"/"Minor" is the seat group the
 | EE5 Signal Processing & ML (Major) | 530 | 551 |
 | AT2 Electric Transportation (Major) | 534 | 452 |
 | AT3 Cyber Physical Systems (Major) | 580 | 617 |
-| AE Aerospace Engg | 444 | 544 |
-| CR Cryogenic Engg | 396 | 371 |
+| AE Aerospace Engg ❌ not open to your degree (EEP not listed) | 444 | 544 |
+| CR Cryogenic Engg ❌ not open to your degree (EEP not listed) | 396 | 371 |
 | AI (Minor) | 609 | 649 |
-| MM1 Medical Imaging & Informatics | 522 | 519 |
-| MM2 Biomedical Engg | 565 | 405 |
+| MM1 Medical Imaging & Informatics ❌ not open to your degree (EEP not listed) | 522 | 519 |
+| MM2 Biomedical Engg ❌ not open to your degree (EEP not listed) | 565 | 405 |
 | RE1 Quality & Reliability Engg | 533 | 596 |
 | ES Renewable Energy Tech (Minor) | 576 | 687 |
 | IM Industrial Engg & Mgmt (Minor) | 679 | 618 |
 | IM1 OR & Data Analytics (Minor) | 750 | 668 |
-| MA Computer Sci & Data Processing (Minor) | 567 | 553 |
+| MA Computer Sci & Data Processing (Minor) ❌ not open to your degree (EEP not listed) | 567 | 553 |
 | PH3 Functional Materials & Devices (Minor) | 514 | 448 |
 | RJ Tech Innovation & Entrepreneurship | no Minor-group figure | – |
 | SE Safety Engg & Analytics (Minor) | 819 | 486 |

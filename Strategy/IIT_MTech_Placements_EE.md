@@ -248,14 +248,14 @@ The only official figure is for all M.Tech together: 393/930 (42%) in 2024-25 an
 | EE5 Signal Processing & ML | 7/13 |
 | (EE department total) | 55/77 |
 | AT2 Electric Transportation | 4/4 |
-| AE Aerospace | 4/16 |
-| CR Cryogenic | 2/5 |
-| MM1 Medical Imaging | 3/6 |
-| MM2 Biomedical | 2/13 |
+| AE Aerospace ❌ not open to your degree (EEP not listed) | 4/16 |
+| CR Cryogenic ❌ not open to your degree (EEP not listed) | 2/5 |
+| MM1 Medical Imaging ❌ not open to your degree (EEP not listed) | 3/6 |
+| MM2 Biomedical ❌ not open to your degree (EEP not listed) | 2/13 |
 | RE1 Quality & Reliability | 6/10 |
 | ES Renewable Energy | 4/9 |
 | IM Industrial Engg & Mgmt | 5/11 |
-| MA Computer Sci & Data Processing | 20/27 |
+| MA Computer Sci & Data Processing ❌ not open to your degree (EEP not listed) | 20/27 |
 | PH3 Functional Materials | 5/16 |
 | RJ Tech Innovation | 3/5 |
 
