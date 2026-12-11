@@ -1,6 +1,6 @@
 # IIT M.Tech GATE cutoffs, General/Open category, for the programmes open to an EE graduate
 
-Compiled 2026-12-11. The programme list comes from [IIT_MTech_Eligibility_EE.md](IIT_MTech_Eligibility_EE.md).
+Compiled 2026-12-11. The programme list comes from [IIT_MTech_Eligibility_EE.md](IIT_MTech_Eligibility_EE.md). Placements: [IIT_MTech_Placements_EE.md](IIT_MTech_Placements_EE.md).
 
 **Most IITs do not publish a COAP round-1 cutoff.** Each number below is labelled with what it actually is. Only 7 IITs published a 2026 round-1 figure (ISM, Ropar, Mandi, Dharwad, Goa, Bhubaneswar, Jodhpur); Kanpur and Hyderabad have 2025 round-1 figures. Where there isn't one, this file gives the closest official figure:
 - **R1 2026**: closing (lowest offered) GATE score in COAP 2026 round 1. This is the figure that was asked for.
