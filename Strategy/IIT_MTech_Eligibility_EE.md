@@ -293,7 +293,7 @@ Sources: [official M.Tech admissions page](https://iitgn.ac.in/admissions/mtech)
 
 | | Department | Programme | Notes |
 |---|---|---|---|
-| ⚠️ | Electrical | M.Tech EE (Power Engg & Control Systems; Signal Processing & ML sub-specialisations) | Obvious fit, papers not published. [2025 COAP cutoff sheet](https://iitgn.ac.in/assets/pdfs/GATE_coap_cutoff.pdf): EE General 371 |
+| ⚠️ | Electrical | M.Tech EE (Power Engg & Control Systems; Signal Processing & ML sub-specialisations) | Obvious fit, papers not published. [2025 COAP cutoff sheet](https://iitgn.ac.in/assets/pdfs/GATE_coap_cutoff.pdf): EE General 526 |
 | ⚠️ | Electrical | Integrated Circuit Design & Technology | Papers not published |
 
 Other IITGN M.Tech programmes (AI, Biological, Chemical, Civil, CSE, Earth System Science, Materials, Mechanical, Maritime) may accept EE, but nothing official says so. Email admission@iitgn.ac.in to confirm.
@@ -446,4 +446,4 @@ Not open: CSE, Mechanical.
 - **VLSI and communication are often EC-only.** Even for EE graduates: IIT Madras EE1/EE3, IIT Kanpur RF and SPCN, IIT Kharagpur EC2–EC5, IIT BHU Electronics, IIT ISM Electronics, IIT Jammu (both EE M.Techs), IIT Ropar, IIT Patna and IIT Bhubaneswar chip design. Check the paper list, not just the department name.
 - **Power/drives/power-systems programmes are often EE-paper-only.** Your strongest, least crowded options are at most IITs.
 - **Interdisciplinary programmes** (energy, materials, biomedical, industrial engg, data science, robotics) widely accept GATE EE but often with a small seat quota for EE.
-- **Brochure minimum GATE scores are not admission cutoffs.** Real round-1 cutoffs come from COAP round data (next task).
+- **Brochure minimum GATE scores are not admission cutoffs.** For General/Open cutoffs, see [IIT_MTech_Cutoffs_EE.md](IIT_MTech_Cutoffs_EE.md).
