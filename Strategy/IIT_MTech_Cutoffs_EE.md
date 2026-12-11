@@ -315,6 +315,7 @@ IITGN uses a cumulative score (GATE plus academics), so it says these GATE figur
 | Smart Manufacturing | no data | New in 2026 |
 
 ### No official cutoffs published
-- **IIT Indore:** its only cutoff link (academic.iiti.ac.in:8443) never connected. Third-party sites disagree with each other (for example, 2025 Power Systems & Power Electronics R1 641 according to findmycollege, UNVERIFIED), so none are used here.
+- **IIT Kharagpur 2026 official file** (gateoffice.iitkgp.ac.in/jmp/d/docs/JMP2026_Cutoff.pdf): the server was unreachable on 2026-12-11, including from a normal browser.
+- **IIT Indore:** its only cutoff link (academic.iiti.ac.in:8443) never connected, including from a normal browser on 2026-12-11. Third-party sites disagree with each other (for example, 2025 Power Systems & Power Electronics R1 641 according to findmycollege, UNVERIFIED), so none are used here.
 - **IIT Patna:** the official site has seat matrices but no cutoffs; its 2025-26 cutoff link is dead.
 - **IIT Tirupati:** its cutoffs tab says "Will be updated soon".
