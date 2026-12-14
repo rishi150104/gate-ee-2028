@@ -1,0 +1,796 @@
+=== PAGE 1 ===
+2010
+LN
+IN:INSTRUMENTATIONENGINEERING
+rrorion: ThreeHours
+Maximum Murks:100
+Read the following instructions carefully.
+1. This question paper contains l6 pages including blank pages for rough work. Please check all pages
+and report discrepancy, if any.
+2.
+Write your registration number. your name and name of the examiaation centre at the specified
+locations on the right half of the Optical Response Sheet (ORS).
+lelters corresponding to your paper code.
+ All questions in this paper are of objective typc.
+5.
+Questions must be answered on the ORS by darkening the appropriate bubble (marked A, B, C, D)
+using HB pencil against the question number on the left hand side of the ORS. For each question
+darken the bubble of the correct answer. ln case you wish to change an answer, erase the old
+answer completely. More than one answcr bubbled against a question will be treated as an incorrect
+response,
+6.There are a total of 65 questions carrying 100 marks.
+7.（
+Questioas Q.1 - Q.25 will carry 1-mark cach, and queslions Q.26 - Q.55 will carry 2-marks each.
+8.
+ (' ') sed   sb   re (e )  - t n
+(Q.54, Q-55) are linked answer questions. ‘The answer 1o the second question of the linked answer
+S
+is wtongly answered or is un-attempted, then the answer to the sccond question in the pair will not be
+evaluated.
+9.
+Questions Q.56 - Q.65 belong to General Aptitude (GA). Questions Q.56 - Q.60 will carry 1-mark
+each, and questions Q.6l - Q.65 wil carry 2-marks each. The GA questions will begin on a fresh
+page starting from page 12.
+10. Un-attempted questions will carry zero marks.
+11. Wrong answers will carry NEGATIVE marks. For Q.1 - Q.25 and Q.56 - Q.60, % mark will be
+deduc1ed for each wrong answer. For Q.26 - Q.51 and Q.61 - Q.65, % mark will be deducted far each
+wrong answer. The question pairs (Q.52, Q.53). and (Q.54, Q.55) are questions with linked answers.
+There will be negative marks only for wrong answer to 1he firs1 question of the linked answer question
+pair i.e. for Q.52 and Q.54, % mark will be deducted for cach wrong answer. There is no negative
+marking forQ.53 and Q.55.
+I2. Calculator (without data connectivity) is allowed in the examination hall.
+13. Charts, graph sheeis or tables are NOT allowed in the examination hall.
+14. Rough work can be done on the question paper ilself. Additionaily, blank pages are provided at tht
+IN
+116
+=== PAGE 2 ===
+2010
+IN
+Q.1 - Q.25 carry one mark each.
+Q.1
+The infinite series f(x）=
+.oconvergcs to
+3！
+5!
+7!
+(A) cos[x)
+(B) sin(x)
+(C) sinh(.r)
+(D) et
+Q.2
+The diameters of looo0 ball bearings were measured. Jhe mean diameter and standard deviation
+wcre found to bc I0 mm and 0.05 mm fespectivcly. Assuming Gaussian distribution of
+measurcments, i1 can be cxpected that the number of 1measurements more than 10.15 mm will be
+(A)230
+(1)115
+(C)15
+(D) 2
+Q.3
+A person weighing 60 kg rcceives radialion energy of 0.3 ] over 1hc entire body. The dose of
+radiation absorbcd (in rad) is
+(A) 0.005 rad
+(B) 0.1 rad
+(C) 0.3 rad
+(D) 0.s rad
+Q.4
+(t) represenis the unit slep funclion. The Laplace transform of u(r -r) is
+1
+(A)
+(B）一
+(C)
+Js-2 ((①)
+-s
+$
+Q.5
+A measurement system with input r(/) and output y(?) is described by the differential equation
+世
+ + 5y = 8.x . The slalic sensilivity of the system is
+dr
+(A) 0.60
+(B) 1.60
+(C) 1.67
+(D) 2.67
+Q.6
+gage made of this metal is
+(A)0.65
+|()
+(C)1.35
+(D) 1.70
+Q.7
+Match the following :
+P.Radiation Pyromeler
+W.Angularvelocitymcasurement
+Q.Dall rube
+X. Vacuum pressure measurement
+R. Pirani gauge
+Y.Flow mcasurement
+S.Gyroscope
+Z. Temperature mcasurement
+(A) P-Z.Q-W,R-X.S-Y
+(B) P-Z., Q-Y, R-X.S-W
+(C) P.W,Q-X.R-Y.S-2
+(D) P-Z.Q-X, R-W, S-Y
+Q.8
+[n a pulse code modulated (Pr'M) sigaal sampled at f and cncoded inlo an n-bit code. the
+minimum bandwidih rcquired for faithful reconstruction is
+(A) 2nfs
+(B) nf,
+(C) nf,/2
+(D) fs
+Q.9
+A beam of unpolarized light is first passed through a linear polarizer and then through u quarter-
+wave plate. The emergent beanl is
+(A) unpolarized
+(B) linearly polarized
+(()circularly palarized
+(D) elliptically polarized
+IN
+216
+=== PAGE 3 ===
+2010
+Q.10
+)f(x). shown in the adjoining figure is represented by
+f(x) = ag + ZIa, cos(nx)+b, sin(nx)) . The value of ag is
+=1
+1.5
+1.0
+-2π
+-式
+2π
+3π
+(A)0
+(B) 7/2
+(C) π
+(D) 2π
+Q.11
+The PMMC ammeter A in the adjoining figure has a range of 0 to 3 mA. When switch Sl is
+opened, the pointer of the ammeter swings to the I mA mark, returms and settles at O.9 mA. The
+meter is
+S1
+1.8V
+1.8 kQ
+(A) crilically damped and has a coil resistance of 100 Ω2
+(B) criltically damped and has a coil resistance of 200 Ω2
+(C) under damped and has a coil resistance of 100 s2
+(D) under damped and has a coil resistancc of 200 Ω
+Q.12The open loop transfer function of a unity gain feedback system is given by:
+k(s+ 3)
+G(s)=
+(s+[)(s+2)
+The range of positive values of k for which the closed loop system will remain stable is:
+(A)l<k<3
+(B)0<k<10
+(C)5x8
+D)☆<B
+Q.13
+A real n x n matrix A = [ay; J is defined as follows:
+qy =i. ifi=j
+=0,otherwise
+The summation of all n eigenvalues of A is
+n(m+1)(2n+1)
+(A）m{+丨)/2
+(B)n(n-1)/2
+(C)
+(D) ²
+6
+IN
+316
+=== PAGE 4 ===
+2010
+LN
+Q.14
+The contour C in the adjoining figure is described by x² + y2 = 16.
++8
+p Ju onpa au,l.
+dz is
+ 0.5z -- 1.5j
+2 plane
+(Note: j = -1)
+(A)-2πj
+(B)2πj
+(C）4πj
+(D4j
+Q.15 ln tbe dc circuit shown in the adjoining figure. the node voltage V, at steady state is
+10μF
+2kΩ
+V,
+V2
+1k2
+20 μF
+(A)0V
+(B) 1 V
+(C) 2 V
+(D) 3V
+Q.16
+A l00 Ω, 1 W resistor and a 800 Ω. 2 W resistor are connected in series. The maximum dc voltage
+that can be applied continuously 1o 1he series circvit without exceeding the power limit af any of
+theresistorsis
+(A)90 V
+(B) 50 V
+(C)45V
+(D) 40 V
+Q.17
+The seismic mass of an accclcrometcr oscillates sinusoidally at 1o0 Hz with a maximum
+displacement of 10 mm from its mean position. The peak acceleration of the seismic mass is
+(A) 3947.84 m/s²
+(B) 3141.50 m/s²
+(C)314.15 m/s²
+(D) 100.00 m/s²
+Q.18
+In the ideal opamp circuit given in the udjoining figure, the value of R is varied from I k2 to
+100 kΩ. The gain G = (v/v,) will
+R
+10kΩ
+V
+10 kΩ
+(A)remain constant at+l
+(B) remain constant at -1
+(C) vary as -(R, /10,000)
+(D)vary as (1+R/10,000)
+Q.19
+A signal with frequency components 50 Hz, 100 1Iz. and 200 Hz only is saimpled at 150 sainples/s.
+The ideally reconstructed signal will have frequency component(s) of
+(A) 50 Hz. only
+(B)75 Hzonly
+(C) 50 Hz and 7S Hz
+(D) 50 Hz,75 Hz and 100 Hz
+416
+=== PAGE 5 ===
+2010
+IN
+Q.20
+The subroutine SBX given below is exccuted by an 8085 processor. The value in the accurmulator
+immediately after the execution of the subroutine will be:
+SBX:MVIA,99h
+ADIIIh
+MOV C,A
+RET
+(A) 00h
+(B)11h
+(C) 99h
+(D) AAh
+Q.21
+The integral
+8(-π/6)6sin(t)dt cvaluates to
+(A)6
+(B)3
+(C) 1.5
+(D) 0
+Q.22
+The deflection angle of the pointer of an ideal moving iron ammeter is 20° for 1.0 ampere dc
+curent. If a current of 3sin(3l4t) amperes is passed through the amumeter then the deflection
+angle is
+(A)0
+(B)42°
+(C) 60*
+(D) 90°
+Q.23
+An 8-bit DAC is interfaced with a microprocessor having I6 address lines (Ag ... A;5) as shown in
+the adjoining figure. A possible valid address for this DAC is
+do d
+A14
+2LINE
+DAC
+A:3
+to
+4LINE
+Analog
+output
+DECODER
+b
+CS
+Ass
+S2
+(A) 3000h
+(B)4FFFh
+(C) AFFFh
+(D) C000h
+Q.24
+H(z) is a discrete rational transfer function. To ensure that both H(z) and its inverse are stable its
+(A) poles must be inside the unit circle and zeros must be outside the unit circle.
+(B) poles and zeros must be inside the unit circle.
+(C) poles and zeros must be outside the unit circle.
+(D) poles must be outside the unit circle and thc zeros should be inside the unit circle.
+Q.25
+The output voltage of a transducer with an output resistance of Io kse is connected to an amplifier.
+The minimum input resistance of the amplifier so that the error in recording the transducer output
+does not exceed2% is
+(A)10 kΩ
+(B) 49 kΩ
+(C) 490 kΩ
+(D) 1.2 MΩ
+Q. 26 - Q.55 carry two marks each.
+Q.26 X and Y are non-zero square matrices of sizc n × n. If XY = Onxa then
+(A) [x| =0 and |Y| ≠0
+(B) [X| ≠0 and Y| = 0
+(C) |x =0 and |Y] =0
+(D) [x| ≠0 and |Y] +0
+IN
+5/6
+=== PAGE 6 ===
+2010
+IN
+dy
+Q.27
+Consider thedifferential cqualion-
++ y = e^ with y(0) = 1. The value of y(l) is
+dx
+(A)e+e-l
+(B）（e
+(（.）
+(D) 2(e-e-1)
+2
+2
+Q.28
+The electric charge density isn the region R: x² + y² ≤1, y≤0 is given as o(x, y) =1 C/m,
+where x and y are in melers. The total charge (in couloinb) contained in the region R is
+(A) 4π
+(B)2π
+(C) π/2
+(D) 0
+Sr
+Q.29
+The inpul x(r) and the corresponding output y(r) of a system are related by y(t) = f x(z)dt.
+05
+The syslem is
+(A)time invariant and causal
+(B)time invariantandnoncausal
+(C) time variant and noncausal
+(D) time vuriant and causal
+is implemented using
+I+d<~?
+Direct Form - I and Direct Farm - II realizalions of lR structure. The number of delay units
+required in Direct Form - I and Direct Form - 1I realizations are. rcspectively
+(A)6 and 6
+(B) 6 and 3
+(C) 3 and 3
+(D) 3and 2
+dv
+Q.31
+T'he velociy v (in m/s) of a moving mass. starting from resi, is given as
++.UsingEuler
+P
+forward differcnce method (alsu known as Cauchy-Euler method) with a step size of O.1 s. the
+velocity at 0.2 s evaluates to
+(A)0.01 m/s
+(B) 0.1 m/s
+(C)0.2 m/s
+(D)I m/s
+Q.32
+The rotor of the control transformcr of a synchro pair gives a maximum vollage of 1.0 V at a
+particular position of the rotor of 1he control transmiter. The transmiter rotor is now rotated by 300
+anticlockwise kceping thc traasformcr roior stationary. The transformer rotor voltage for this
+position is
+(A) 1.0V
+(B)0.866 V
+(C) 0.5 V
+(D)0 V
+Q.33
+The matched transistors Q1 and Q2 shawn in the adjoining figure have β = J00. Assuming the
+base-emitter voltages to be 0.7 V. the collector-cmiter voltage V, of the transistor Q2 is
++12V
++50 V
+10k5
+20 kΩ
+Q!
+(A) 33.9 V
+(B)27.8 V
+(()16.2 V
+(D) 0.7 V
+IN
+6/16
+=== PAGE 7 ===
+2010
+tN
+Q.34
+The volume of a cylinder is computed from measurements of its beight (h) and diameter (d). A set
+of several measurements of hcight has an averagc value ot 0.2 m and a standard deviation of I%.
+The average value cbtuined for thc diameter is 0.1 m and the standard devialion is I%. Assuming
+the errors in the mcasuremcnts of heiglhit and diameicr are uncorrelatcd, 1he standard devialion of
+the computedvolume is
+(A)1.00%
+(B) 1.73%
+(C)2.23%
+(D)2.41%
+Q.35
+A thermocouple based temperaturc measurement system is shown in the adjoining figure. Relevant
+thermocouple emf data (in mV) is given below, The cold junciion is kept at Oe℃. The temperature is
+30°C in the other parts of the sysiem. The emf V。 is measured to be 26.74 mV. The tempcralurc of
+the horliquid is
+Chromel
+Copper wire
+Copper wire
+Ho
+V
+liquid
+Conslanlan
+(onstantan wirc
+0℃（
+Copper wire
+Ternperature
+emfofChromel-Constuntan
+emfof Copper-Constantan
+01
+0.591
+0.391
+20°C
+1.192
+0.789
+30°C
+1.801
+.196
+370°℃
+26.549
+19.027
+380°℃
+27.345
+19.638
+(A)370.0 °C
+(B)372.4 °(
+(C) 376.6 °℃
+(D) 380.0 °℃
+Q.36
+A differential prcssure transmitter is used to measure the flow rate in a pipe. Due to aging. the
+sensitivity of the pressure lranstmitter is reduced by 5%. All other aspects of thc flow meler
+remaining constant, change in the scnsitivity of the flow measurement is
+(A)10.0%
+(B) 5.0%
+(C) 2.5%
+(D) 2.2%
+Q.37
+The asymptotic Bode magnilude plot of a tead neiwork with its pole and zero on the left half of the
+s-plane is shown in the adjcining figure. The frequency at which thc phase angle of the network is
+maximum(inrad/s)is
+dB
+<20 dB /dccade
+0.1
+0.5
+wrad/s
+(log scale)
+(A)
+3
+】
+（B）
+(C)
+(D>)
+20
+30
+20
+IN
+7,16
+=== PAGE 8 ===
+2010
+IN
+Q.38
+In an analog single channel cathode ray oscilloscope (CRO). the x and y sensitivities are set as
+I ms/div. and I V/div. respectively. The y-input is connected to a voltage signal
+4 cos (200m - 45°) V. The trigger sourcc is internal. level chosen is zero and the slope is positive.
+The display seen on the CRO screen is
+(A)
+(B)
+(C)
+(D)
+Q.39
+ A unit ramp input is applied to the syslem shown in the adjoining figure. The steady state error in
+ils output is
+2
+(5)2
+s(s + 1)
+(A)0
+(B)0.5
+(C) 1
+(D) 2
+Q.40 A unity feedback system has an open loop transfer function G(s) =
+k
+.Thevalueofkthat
+S(s+3}
+yields a damping ratio of 0.5 for the closed loop system is
+(A)1
+(B)3
+(C) 5
+(D) 9
+LN
+8/16
+=== PAGE 9 ===
+201
+IN
+Q.41
+A 4-bit successive approximation type ADC has a full scale value of I5 V. The sequence of the
+states, the SAR will traverse, for the conversion of an input of 8.15 V is
+(A)
+Slan
+100011100-101000001000
+End
+conversion
+Conversion
+(B)
+Siart
+10000100001000010000
+End
+cOersion
+Conversion
+(C)
+Start
+10000100011001111000
+comversion
+Conversion
+(D)
+Sart
+0000-00000000-1100-0010
+End
+Convetsion
+conkersion
+Q.42The logic gate circuitl shown in lhe adjoining figure realizes the function
+X
+(A) XOR
+(B) XNOR
+(C) Half adder
+(D) Full adder
+Q.43
+In an 8085 processor, the main program calls thc subroutine SUB1 given below. When the program
+returns to the main program afier executing SUBl. the value in the accumulator is
+Address
+Opcode Mnemonic
+2000
+3E 00
+SUB1: MVIA.00h
+2002
+CD0520
+CALL SUB2
+2005
+3C
+SUB2:INRA
+2006
+C9
+RET
+(A)00
+(B)01
+(C) 02
+(D)03
+Q.44
+Light coming our of an optical fibcr is incident on a plane perpendicular to the fiber axis and
+50 mm away from the end of the fiber. The light coming out creates a circular spot that can at most
+be of 20 mn diameter. Neglecting the diameter of the fiber, the numerical aperture of the fiber is.
+approximately.
+(A) 0.14
+(B)0.20
+(C) 0.34
+(D) 0.40
+Q.45
+A solution "P" is put in a spectrophotometcr cuvette of optical path length I cm. The transmitance
+is found to be lo%.Another solution "Q" has a tratsmittance of 40% under the same
+circumstances. If equal volumes of P and Q are mixed together, the transmittance of the resulting
+solution (assuming the constituents of P and Q do not react with each other) is, approximately.
+(A)15%
+(B) 20%
+(（)25%
+(D) 30%
+IN
+916
+=== PAGE 10 ===
+2010
+1N
+Q.46
+4-point DFT of a real discrete-time signal x[n] of length 4 is given by X[k]. n = 0, 1. 2. 3 and k = 0,
+1. 2. 3. It is given that X|0] = 5, x[1] = ↓+j1, X|2| = 0.5. x[3] and x[0] respectively are
+(A) 1 -j. 1.875
+(B) 1 -j, 1.500
+(() I + j. 1.875
+(D) 0.1 - j0.1, 1.500
+Q.47
+An aclive filter is shown in the adjoining figure. The dc gain and the 3 dB cut-off frequency of the
+filter respcctively, are, nearly
+C
+Rz
+R1
+R=15.9kQ,R2=159k2
+C, = 1.0 nF
+(A) 40 dB,3.14kHz
+(B)40 dB,1.00 kHz
+(C) 20 dB, 6.28 kHz
+(D)20 dB, 1.00 kHz
+Common Data Questions
+Common Data for Questions 48 and 49:
+A differential amplifier is constructed using an ideal opamp as shown in the adjoining figure. The values of
+R; and R, are 47 kΩ and 470 kΩ2 respectively.
+W
+R2
+R
+V2
+W
+R
+Q.48
+The input irmpedances seen looking into the terminals V, and V,, with respect lo ground.
+respectively are
+(A) 47 kΩ and 43 kΩ
+(B)47k2and 47kΩ
+(C)47 k92and 517kΩ
+(D) S17 kΩand 517kΩ
+Q.49
+V, and V, are connected to voitage sources having an open circuit output of +1 V each and intema)
+tesistances of 13 kQ and 3 kΩ2 respectively. The output voltage V。is
+(A)0V
+(B)0.15 V
+(C) 1.5 V
+(D) 10 V
+Coramon Data for Questions S0 and 51:
+A PMMC type ammeter has full scale current of 100 μA and a coil resistance of 100 Q.
+Q.50 The resistance required to convert the 100 μA ammcter into a IA full scale dc ammeter is
+(A)I0mfΩinserieswiththemeter
+(B) 10 mQ in parallel with the meter
+(C)Im in series with the meter
+(D) I mΩ in parallel with the meter
+IN
+101
+=== PAGE 11 ===
+20:0
+IN
+Q.51
+The above PMMC meter is connected in the circuit shown in the adjoining figure. The opamp is
+ideal. The voltage v(t) = 1.0 sin 314r V. Assuming the source impedance of v(t) to be zero, 1he
+ammeler will indicale a current of
+10kΩ
+v;(t)
+(A) 100μA
+(B) 70.7 μA
+(C) 63.7 μA
+(D) 31.8 μA
+Linked Auswer Questions
+StatementforLinkedAnswerQuestions52and53:
+A coil having an inductance (L) of 10 mH and resistance R is connected in series with an ideal I00 μF
+capacitor (C). When excited by a voltage source of value 10/2 cos (l00or) V, the series RLC circuin draws
+20 w of power.
+Q.52The value of the coil resislance R is
+(A)IΩ
+(B) 2Ω
+(C}4Ω
+(D)5Ω
+Q.53
+The Q factor of the coil al an angular frequency of 1oo0 rad/s is
+(A) 1
+(B)2
+(C) 4
+(D) 5
+SlatementforLinked AuswerQuestions54andS5:
+Consider a temperature measurement scheme shown in the adjoining figure. It uses an RTD whose
+resistance at 0°C is 100 Ω and temperature cocfficient of resistance (a) is 0.00392 / *C.
++10V
+10kS
+10kΩ
+Idea!
+Instrumentation
+Amplifier
+RTD
+100Ω2
+Q.54  The differential gain of the instrumentalion amplifier to achieve a voitage sensitivity of 10 mV/°C
+at 0°C. should be appraximately
+(A) 13.41
+(B)26.02
+(C) 57.53
+(D)90.14
+Q.55
+Thc RTD is placed in a hot water bath of tempcrature 10o*C. Based on the gain calculated in Q.54.
+the efror in the measured value of the temperature due to bridge aonlinearity is
+(A)-0.1°℃
+(B) ·0.4°C
+36'0-(.))
+(D) +1.2℃
+IN
+16
+=== PAGE 12 ===
+210
+[N
+General Aptitude (GA) Questions
+Q.56 - Q.60 carry one mark each.
+Q.56
+25 persons are in a room. 15 of theim play hockey、 17 of theim play football and I0 of them play
+both hoxkey and football. Then the nusnber of persons playing neither hockey nor football is:
+(A)2
+(B) 17
+(C)13
+(D) 3
+Q.57
+Choose she most appropriate word from the options given below to conpleie the fotlowing
+senienre:
+If we manage to
+our natural resources, we would leave a beller planet for
+our children.
+(A) uphold
+(B) restrain
+(C)cherish
+(D)conserve
+Q.58
+The qiuesrion below ronsisis of a pair of related words followed by forur pairs of words. Setect rhe
+pair thar best expresses the relalion in rhe original pair.
+Unemployed : Worker
+(A) failow : laad
+(B) unaware : sleeper
+(C) wit : jesler
+(D) renovaled : house
+Q.59
+Whichof shie foflowing options is the ciosest in meaning fo the word below:
+Cirruitous
+(A)cyclic
+(B)indirect
+(C) confusing
+(D) crooked
+Q.60
+Choose rhe most approprinte word fronr thie options given helow lo complere the following
+sentence:
+His rather casual remarks on politics
+his lack of seriouspess about the subjecl.
+(A) masked
+(B) belied
+(C) betrayed
+(D) suppressed
+Q.61 - Q.65 carry two marks each.
+Q.61
+Hari (H), Gita (G). Jrfan (1) and Saira (S) are siblings (i.c. brothcrs and sisiers). All were bom on
+I* January. The age differencc between any Iwo successive siblings (thal is borm one afier another)
+is less han3years.Given the following facts:
+i.
+Hari's age + Gita's age > Irfan's age + Saira's agc.
+ii.
+The uge difference helween Cita and Saira is I year. However, Gita is not the
+oldes1 and Saira is no! theyoungest.
+ii.Tlere are no twins.
+In whal order were they bon (oldest first )?
+(A}HSIG
+(B) SGH]
+()IGSH
+(D)HSG
+12/16
+=== PAGE 13 ===
+2010
+LN
+Q.62  5 skilled workers can build a wall in 20 days; 8 semi-skillcd workers can build a wall in 25 days;
+H0 unskilled workers can build a wall in 30 days. If a team has 2 skilled, 6 semi-skilled and
+5 unskilled workers, how long will it take to build the wall?
+(A) 20 days
+(B)18 days
+sAep 91()
+(D) 15 days
+Q.63
+Modern warfare has chauged from large scale clashes of armies to suppression of civilian
+populations. Chermical agents that do thcir work silently appear to be suited to such warfare;
+and regreifully, there exist people in military cstablishments who think that chemical agents
+are useful tools for their cause.
+Which ofthe fallowing statenenis best sums up the nleaning ofthe above passage:
+(A) Modem warfare has resulted in civil sirife.
+(B) Chemical agents are useful in modern warfare.
+(C) Use of chemical agenis in warfare would be undesirable.
+(D) People in military establishmcnis like to use chemical agcnts in war.
+Q.64
+Given digits 2, 2, 3, 3, 3, 4, 4, 4, 4 how many distinct 4 digil numbers greater than 3000 can be
+formed?
+(A) 50
+(B)51
+(C) 52
+(D) 54
+Q.65
+If137+276=435 how muchis 731+672?
+(A)534
+(B)1403
+(C) 1623
+(D) 1513
+END OF THE QUESTION PAPER
+N
+1316
+=== PAGE 14 ===
+2010
+IN
+Space for Rough Work
+1416
+=== PAGE 15 ===
+2010
+IN
+Space for Rough Work
+IN
+15/16
+=== PAGE 16 ===
+20:0
+IN
+Space for Rough Work
+SEAL
+LN
+161f

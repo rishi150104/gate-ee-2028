@@ -1,0 +1,2412 @@
+=== PAGE 1 ===
+2012                                                                                                                               INSTRUMENTATION ENGINEERING - IN                       
+ 
+IN 
+ 
+1/20
+IN : INSTRUMENTATION ENGINEERING 
+ 
+Duration: Three Hours 
+ 
+ 
+ 
+ 
+ 
+         
+ 
+          Maximum Marks: 100 
+Read the following instructions carefully. 
+ 
+1. Do not open the seal of the Question Booklet until you are asked to do so by the invigilator. 
+ 
+2. Take out the Optical Response Sheet (ORS) from this Question Booklet without breaking the seal 
+and read the instructions printed on the ORS carefully.   
+ 
+3. On the right half of the ORS, using ONLY a black ink ball point pen, (i) darken the bubble 
+corresponding to your test paper code and the appropriate bubble under each digit of your registration 
+number and (ii) write your registration number, your name and name of the examination centre and 
+put your signature at the specified location.  
+ 
+4. This Question Booklet contains 20 pages including blank pages for rough work. After you are 
+permitted to open the seal, please check all pages and report discrepancies, if any, to the invigilator. 
+ 
+5. There are a total of 65 questions carrying 100 marks. All these questions are of objective type. Each 
+question has only one correct answer. Questions must be answered on the left hand side of the ORS 
+by darkening the appropriate bubble (marked A, B, C, D) using ONLY a black ink ball point pen 
+against the question number. For each question darken the bubble of the correct answer. More 
+than one answer bubbled against a question will be treated as an incorrect response. 
+ 
+6. Since bubbles darkened by the black ink ball point pen cannot be erased, candidates should darken 
+the bubbles in the ORS very carefully. 
+ 
+7. Questions Q.1 – Q.25 carry 1 mark each. Questions Q.26 – Q.55 carry 2 marks each. The 2 marks 
+questions include two pairs of common data questions and two pairs of linked answer questions. The 
+answer to the second question of the linked answer questions depends on the answer to the first 
+question of the pair. If the first question in the linked pair is wrongly answered or is unattempted, then 
+the answer to the second question in the pair will not be evaluated. 
+ 
+8. Questions Q.56 – Q.65 belong to General Aptitude (GA) section and carry a total of 15 marks. 
+Questions Q.56 – Q.60 carry 1 mark each, and questions Q.61 – Q.65 carry 2 marks each.  
+ 
+ 
+9. Unattempted questions will result in zero mark and wrong answers will result in NEGATIVE marks.  
+For all 1 mark questions, ⅓ mark will be deducted for each wrong answer. For all 2 marks questions, 
+⅔ mark will be deducted for each wrong answer.  However, in the case of the linked answer question 
+pair, there will be negative marks only for wrong answer to the first question and no negative marks 
+for wrong answer to the second question.  
+ 
+10. Calculator is allowed whereas charts, graph sheets or tables are NOT allowed in the examination hall. 
+ 
+11. Rough work can be done on the question paper itself. Blank pages are provided at the end of the 
+question paper for rough work. 
+ 
+12. Before the start of the examination, write your name and registration number in the space provided 
+below using a black ink ball point pen. 
+ 
+Name 
+ 
+ 
+Registration Number 
+IN 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+=== PAGE 2 ===
+2012                                                                                                                               INSTRUMENTATION ENGINEERING - IN                     
+ 
+IN 
+2/20
+Q. 1 – Q. 25 carry one mark each. 
+Q.1  
+If 
+1
+
+
+x
+, then the value of 
+x
+x is 
+(A)  
+2
+/
+
+
+e
+ 
+(B)  
+2
+/
+
+e
+ 
+(C)  x 
+(D)  1 
+ 
+Q.2  
+With initial condition 
+5.0
+)1(
+
+x
+, the solution of the differential equation, 
+t
+x
+dt
+dx
+t
+
+
+ is 
+(A)  
+2
+1
+
+t
+x
+ 
+(B)  
+2
+1
+2 
+t
+x
+ 
+(C)  
+2
+2t
+x 
+ 
+(D)  
+2
+t
+x 
+ 
+ 
+Q.3  
+Two independent random variables X and Y are uniformly distributed in the interval [–1, 1]. The 
+probability that max[X, Y] is less than 
+2
+1
+ is 
+(A)  
+4
+3
+ 
+(B)  
+16
+9
+ 
+(C)  
+4
+1
+ 
+(D)  
+3
+2
+ 
+ 
+Q.4  
+The unilateral Laplace transform of  f (t) is 
+1
+1
+2
+
+s
+s
+. The unilateral Laplace transform of 
+)
+(t
+f
+t
+ is 
+(A)  
+2
+2
+)1
+(
+
+
+
+s
+s
+s
+ 
+(B)  
+2
+2
+)1
+(
+1
+2
+
+
+
+
+s
+s
+s
+ 
+(C)   
+2
+2
+)1
+(
+
+s
+s
+s
+ 
+(D)  
+2
+2
+)1
+(
+1
+2
+
+
+
+s
+s
+s
+ 
+ 
+Q.5  
+Given  
+3
+2
+1
+1
+)
+(
+
+
+
+
+z
+z
+z
+f
+. If C is a counterclockwise path in the z-plane such that 
+1
+1 
+
+z
+, the value of  
+C
+dz
+z
+f
+j
+)
+(
+2
+1
+
+ is 
+(A)  –2 
+(B)  –1 
+(C)  1 
+(D)   2 
+ 
+Q.6  
+The average power delivered to an impedance 
+)
+3
+4
+(
+j
+
+by a current 
+)
+100
+100
+(
+cos
+5
+
+t
+
+A is 
+(A)  44.2 W 
+(B)  50 W 
+(C)  62.5 W 
+(D)  125 W 
+ 
+Q.7  
+In the circuit shown below, the current through the inductor is 
+1  
+1  
+j1  
+- j1  
+A
+A
+V
++           -
+-        +
+V
+1
+0
+1
+0
+1
+0
+1
+0
+(A)  
+A
+1
+2
+j
+
+ 
+(B)  
+A
+1
+1
+j
+
+
+ 
+(C)  
+A
+1
+1
+j
+
+ 
+(D)  0 A 
+
+=== PAGE 3 ===
+2012                                                                                                                               INSTRUMENTATION ENGINEERING - IN                     
+ 
+IN 
+3/20
+Q.8 
+In the following figure, C1  and C2 are ideal capacitors. C1 has been charged to 12 V before the ideal 
+switch S is closed at t = 0. The current i(t) for all t is  
+ 
+C1
+t = 0
+C2
+i(t)
+S
+ 
+(A)  zero 
+ 
+(B)  a step function 
+(C)  an exponentially decaying function 
+(D)  an impulse function 
+ 
+Q.9 
+The impedance looking into nodes 1 and 2 in the given circuit is 
+ib
+99ib
+9k
+100
+1k
+1
+2
+ 
+(A)  50   
+(B)  100  
+(C)  5 k 
+(D)  10.1 k 
+ 
+Q.10 
+The i-v characteristics of the diode in the circuit given below are  
+                                            
+
+
+
+
+
+
+
+V
+7.0
+,
+A
+0
+V
+7.0
+,
+A
+500
+7.0
+v
+v
+v
+i
+  
+ The current in the circuit is 
++
+1k
+10V
+-
+i
++
+-
+v
+ 
+(A)  10 mA  
+(B)  9.3 mA  
+(C)  6.67 mA 
+(D)  6.2 mA 
+ 
+Q.11 
+A system with transfer function 
+                                                     
+)
+4
+()
+3
+()1
+(
+)
+2
+()
+9
+(
+)
+(
+2
+
+
+
+
+
+
+s
+s
+s
+s
+s
+s
+G
+  
+is excited by 
+)
+(
+sin
+t
+
+. The steady-state output of the system is zero at 
+(A)   
+rad/s
+1
+
+
+  
+(B)  
+rad/s
+2
+
+
+ 
+(C)   
+rad/s
+3
+
+
+ 
+(D)  
+rad/s
+4
+
+
+ 
+ 
+
+=== PAGE 4 ===
+2012                                                                                                                               INSTRUMENTATION ENGINEERING - IN                     
+ 
+IN 
+4/20
+Q.12 
+The output Y of a 2-bit comparator is logic 1 whenever the 2-bit input A is greater than the 2-bit 
+input B. The number of combinations for which the output is logic 1, is 
+(A)  4 
+(B)  6 
+(C)   8 
+(D)   10 
+ 
+Q.13 
+In the sum of products function 
+
+
+)
+5
+,4
+,3
+,2
+(
+)
+,
+,
+(
+Z
+Y
+X
+f
+, the prime implicants are 
+(A)  
+Y
+X
+Y
+X
+,
+ 
+(B)   
+Z
+Y
+X
+Z
+Y
+X
+Y
+X
+,
+,
+ 
+(C)  
+Y
+X
+Z
+Y
+X
+Z
+Y
+X
+,
+,
+ 
+(D)  
+Z
+Y
+X
+Z
+Y
+X
+Z
+Y
+X
+Z
+Y
+X
+,
+,
+,
+ 
+ 
+Q.14 
+Consider the given circuit. 
+A
+B
+CLK
+ 
+In this circuit, the race around 
+(A)  does not occur 
+(B)  occurs when CLK = 0 
+(C)  occurs when CLK = 1 and A = B = 1 
+(D)  occurs when CLK = 1 and A = B = 0 
+ 
+Q.15 
+If 
+]
+[
+)
+2
+/
+1(
+)
+3
+/
+1(
+]
+[
+n
+u
+n
+x
+n
+n 
+
+, then the region of convergence (ROC) of its Z-transform in the  
+Z-plane will be 
+(A)  
+3
+3
+1
+
+z
+ 
+(B)  
+2
+1
+3
+1
+
+z
+ 
+(C)  
+3
+2
+1
+
+z
+ 
+(D)  
+z
+
+3
+1
+ 
+ 
+Q.16 
+A capacitive motion transducer circuit is shown. The gap d between the parallel plates of the 
+capacitor is varied as 
+m
+)]
+1000
+(
+sin
+1.0
+1[
+10
+)
+(
+3
+t
+t
+d
+
+
+
+
+. If the value of the capacitance is 2pF at 
+ms
+0
+
+t
+, the output voltage 
+O
+V at 
+ms
+2
+
+t
+ is   
+1M
+5 Volts DC
+d
+VO
+Capacitive
+transducer
+ 
+(A)  
+mV
+2
+
+ 
+(B)   mV 
+(C)  
+2
+ mV 
+(D)  
+4
+ mV 
+ 
+ 
+Q.17 
+A psychrometric chart is used to determine 
+(A)  pH 
+(B)  Sound velocity in glasses 
+(C)  
+2
+CO concentration 
+(D)  Relative humidity 
+ 
+
+=== PAGE 5 ===
+2012                                                                                                                               INSTRUMENTATION ENGINEERING - IN                     
+ 
+IN 
+5/20
+Q.18 
+A strain gauge is attached on a cantilever beam as shown. If the base of the cantilever vibrates  
+according to the equation  
+t
+t
+t
+x
+2
+1
+sin
+sin
+)
+(
+
+
+
+, where 
+rad/s
+3
+,
+rad/s
+2
+2
+1
+
+
+
+
+, then the output 
+of the strain gauge is proportional to 
+x
+y
+Mass=0.001Kg
+Cantilever beam: 
+Stiffness=8N/m
+Damping=0.1Ns/m
+Strain gauge 
+Base
+ 
+(A)  x 
+(B)  dt
+dx 
+(C)  
+2
+2
+dt
+x
+d
+ 
+(D)  
+dt
+y
+x
+d
+)
+( 
+ 
+ 
+Q.19 
+The transfer function of a Zero-Order-Hold system with sampling interval T is  
+(A)  
+)
+1(
+1
+s
+T
+e
+s
+
+
+ 
+(B)  
+2)
+1(
+1
+s
+T
+e
+s
+
+
+ 
+(C)  
+s
+T
+e
+s
+
+1
+ 
+(D)  
+s
+T
+e
+s
+
+2
+1
+ 
+ 
+Q.20 
+An LED emitting at 1 m with a spectral width of 50 nm is used in a Michelson interferometer. To 
+obtain a sustained interference, the maximum optical path difference between the two arms of the 
+interferometer is  
+(A)  200 m 
+(B)  20 m 
+(C)  1 m 
+(D)  50 nm 
+ 
+Q.21 
+Light of wavelength 630 nm in vacuum, falling normally on a biological specimen of thickness  
+10 m, splits into two beams that are polarized at right angles. The refractive index of the tissue for 
+the two polarizations are 1.32 and 1.333. When the two beams emerge, they are out of phase by 
+(A)  0.13 
+(B)  74.3 
+(C)  90.0 
+(D)  128.6 
+ 
+Q.22 
+The responsivity of the PIN photodiode shown is 0.9 A/W. To obtain 
+out
+V
+ of –1 V for an incident 
+optical power of 1 mW, the value of R to be used is 
+R
+Vout
++5V
+-5V
+ 
+ 
+(A)  0.9  
+(B)  1.1  
+(C)  0.9 k 
+(D)  1.1 k 
+ 
+ 
+
+=== PAGE 6 ===
+2012                                                                                                                               INSTRUMENTATION ENGINEERING - IN                     
+ 
+IN 
+6/20
+Q.23 
+A periodic voltage waveform observed on an oscilloscope across a load is shown. A permanent 
+magnet moving coil (PMMC) meter connected across the same load reads 
+                  
+(A)  4 V 
+(B)  5 V 
+(C)  8 V 
+(D)  10 V 
+ 
+Q.24 
+For the circuit shown in the figure, the voltage and current expressions are        
+ 
+)
+3
+(
+sin
+)
+(
+sin
+)
+(
+3
+1
+t
+E
+t
+E
+t
+v
+
+
+
+
+ and 
+)
+5
+(
+sin
+)
+3
+(
+sin
+)
+(
+sin
+)
+(
+5
+3
+3
+1
+1
+t
+I
+t
+I
+t
+I
+t
+i
+
+
+
+
+
+
+
+
+
+
+.  
+The average power measured by the Wattmeter is  
++
+i(t)
+Load
+Wattmeter
+v(t)
+(A)  
+1
+1
+1
+cos
+2
+1
+
+I
+E
+  
+(B)  
+]
+cos
+cos
+[
+2
+1
+5
+1
+3
+3
+1
+1
+1
+1
+I
+E
+I
+E
+I
+E
+
+
+
+
+ 
+(C)  
+]
+cos
+cos
+[
+2
+1
+3
+3
+3
+1
+1
+1
+
+
+I
+E
+I
+E
+
+ 
+(D)  
+]
+cos
+cos
+[
+2
+1
+1
+1
+3
+1
+1
+1
+
+
+I
+E
+I
+E
+
+ 
+ 
+Q.25 
+The bridge method commonly used for finding mutual inductance is 
+(A)  Heaviside Campbell bridge 
+(B)  Schering bridge 
+(C)  De Sauty bridge 
+(D)  Wien bridge 
+ 
+Q. 26 to Q. 55 carry two marks each. 
+Q.26 
+A fair coin is tossed till a head appears for the first time. The probability that the number of 
+required tosses is odd, is 
+(A)  1/3 
+(B)  1/2  
+(C)  2/3   
+(D)  3/4   
+ 
+Q.27 
+Given that  
+ 
+
+
+
+
+
+
+
+0
+2
+3
+5
+A
+  and  
+,
+1
+0
+0
+1
+
+
+
+
+
+I
+ the value of 
+3
+A is 
+(A)  15 A + 12 I 
+(B)  19 A + 30 I 
+(C)  17 A + 15 I  
+(D)  17 A + 21 I  
+ 
+Q.28 
+The direction of vector A is radially outward from the origin, with 
+n
+r
+k
+
+A
+ where 
+2
+2
+2
+2
+z
+y
+x
+r
+
+
+
+ and k is a constant. The value of n for which 
+0
+A 
+
+
+ is 
+(A)  –2 
+(B)  2 
+(C)  1   
+(D)  0   
+10V 
+5V 
+v(t) 
+0 
+10 
+12 
+20 
+-5V 
+time (ms) 
+
+=== PAGE 7 ===
+2012                                                                                                                               INSTRUMENTATION ENGINEERING - IN                     
+ 
+IN 
+7/20
+Q.29 
+The maximum value of 
+5
+24
+9
+)
+(
+2
+3
+
+
+
+
+x
+x
+x
+x
+f
+ in the interval [1, 6] is 
+(A)  21 
+(B)  25 
+(C)  41 
+(D)  46 
+ 
+Q.30 
+Consider  the differential equation 
+ 
+ 
+)
+(
+)
+(
+)
+(
+2
+)
+(
+2
+2
+t
+t
+y
+dt
+t
+dy
+dt
+t
+y
+d
+
+
+
+
+ with 
+2
+)
+(
+0
+
+
+
+
+t
+t
+y
+ and  
+0
+0
+
+
+
+t
+dt
+dy
+.  
+The numerical value of  
+
+0
+t
+dt
+dy
+  is 
+(A)  –2 
+(B)  –1  
+(C)  0  
+(D)  1 
+ 
+Q.31 
+If  
+V,
+6
+V
+V
+B
+A
+
+
+ then 
+D
+C
+V
+V 
+ is 
+10 V
+2 
+R
+1 
+VA
+VB
+VC
+VD
+2 A
+5 V
++
+-
+R
+R
+R
+R
+R
+R
++
+-
+R
+ 
+(A)  –5 V 
+(B)  2 V 
+(C)  3 V 
+(D)  6 V 
+ 
+Q.32 
+Assuming both the voltage sources are in phase, the value of R for which maximum power is 
+transferred from circuit A to circuit B is 
+2 
+R
+Circuit A
++
+-
+Circuit B
++
+-
+10 V
+3 V
+- j1 
+ 
+(A)   0.8  
+(B)   1.4  
+(C)    2  
+(D)   2.8  
+ 
+Q.33 
+The voltage gain  
+v
+A of the circuit shown below is 
+vo
+13.7 Volts
+12k
+b=100
+100k
+10k
+vi
+C
+C
+ 
+(A)  
+200
+
+v
+A
+ 
+(B)  
+100
+
+v
+A
+ 
+(C)  
+20
+
+v
+A
+ 
+(D)  
+10
+
+v
+A
+ 
+
+=== PAGE 8 ===
+2012                                                                                                                               INSTRUMENTATION ENGINEERING - IN                     
+ 
+IN 
+8/20
+ 
+Q.34 
+The state variable description of an LTI system is given by 
+ 
+u
+x
+x
+x
+a
+a
+a
+x
+x
+x
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+1
+0
+0
+0
+0
+0
+0
+0
+0
+3
+2
+1
+3
+2
+1
+3
+2
+1
+
+
+
+ 
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+3
+2
+1
+0
+0
+1
+x
+x
+x
+y
+ 
+ 
+where y is the output and u is the input. The system is controllable for 
+(A)  
+0
+1 
+a
+, 
+0
+2 
+a
+, 
+0
+3 
+a
+ 
+(B)  
+0
+1 
+a
+, 
+0
+2 
+a
+, 
+0
+3 
+a
+ 
+(C)   
+0
+1 
+a
+, 
+0
+2 
+a
+, 
+0
+3 
+a
+ 
+(D)  
+0
+1 
+a
+, 
+0
+2 
+a
+, 
+0
+3 
+a
+ 
+ 
+ 
+Q.35 
+The state transition diagram for the logic circuit shown is  
+D
+Q
+CLK
+Select
+2-1 MUX
+X1
+X0
+Y
+A
+Q
+ 
+(A)
+      
+A=1
+A=0
+A=0
+A=1
+Q=1
+Q=0
+ 
+(B)
+      
+A=0
+A=1
+A=0
+A=1
+Q=1
+Q=0
+ 
+ 
+ 
+(C)
+A=0
+A=1
+A=1
+A=0
+Q=1
+Q=0
+(D)
+A=1
+A=0
+A=1
+A=0
+Q=1
+Q=0
+ 
+ 
+Q.36 
+The  Fourier transform of a signal h(t) is  
+
+
+
+
+/)
+2
+(sin
+)
+cos
+2
+(
+)
+(
+
+j
+H
+. The value of  h(0) is 
+(A)  1/4 
+(B)  1/2 
+(C)  1 
+(D)  2 
+ 
+ 
+Q.37 
+Let y[n] denote the convolution of h[n] and g[n], where 
+]
+[
+)
+2
+/
+1(
+]
+[
+n
+u
+n
+h
+n
+
+ and g[n] is a causal 
+sequence. If y[0] = 1 and y[1] = 1/2, then g[1] equals 
+(A)  0 
+(B)  1/2  
+(C)  1    
+(D)  3/2  
+ 
+
+=== PAGE 9 ===
+2012                                                                                                                               INSTRUMENTATION ENGINEERING - IN                     
+ 
+IN 
+9/20
+Q.38 
+The feedback system shown below oscillates at 2 rad/s when 
+R(s)
+Y(s)
++
+-
+1
+2
+)
+1
+(
+2
+3
+
+
+
+
+s
+as
+s
+s
+K
+ 
+(A)  K = 2 and  a = 0.75 
+(B)  K = 3 and  a = 0.75 
+(C)  K = 4 and  a = 0.5 
+(D)  K = 2 and  a = 0.5 
+ 
+Q.39 
+The circuit shown is a 
+-
++
++
++
+-
+-
++5V
+-5V
+Input
+Output
+C
+R1
+R2
+ 
+(A) low pass filter with f3dB =  
+C
+R
+R
+)
+(
+1
+2
+1 
+ rad/s 
+(B) high pass filter with f3dB = 
+C
+R1
+1
+ rad/s 
+(C) low pass filter with f3dB = 
+C
+R1
+1
+ rad/s 
+(D) high pass filter with f3dB =  
+C
+R
+R
+)
+(
+1
+2
+1 
+ rad/s 
+ 
+Q.40 
+The input x(t) and output y(t) of a system are related as 
+
+
+
+
+t
+d
+x
+t
+y
+
+
+
+)
+3
+(
+cos
+)
+(
+)
+(
+.  The system is 
+(A)  time-invariant and stable 
+(B)  stable and not time-invariant 
+(C)  time-invariant and not stable   
+(D)  not time-invariant and not stable 
+ 
+Q.41 
+A double convex lens is used to couple a laser beam of diameter 5 mm into an optical fiber with a 
+numerical aperture of 0.5. The minimum focal length of the lens that should be used in order to 
+focus the entire beam into the fiber is 
+(A)  1.44 mm 
+(B)  2.50 mm 
+(C)  4.33 mm 
+(D)  5.00 mm 
+ 
+Q.42 
+An analog voltmeter uses external multiplier settings. With a multiplier setting of  20 kit reads 
+440 V and with a multiplier setting of 80 kit reads 352 V. For a multiplier setting of 40 k the 
+voltmeter reads 
+(A)  371 V  
+(B)  383 V 
+(C)  394 V 
+(D)  406 V   
+ 
+Q.43 
+The open loop transfer function of a unity negative feedback control system is given by   
+)
+25
+()
+9
+(
+150
+)
+(
+
+
+
+s
+s
+s
+s
+G
+. The gain margin of the system is 
+(A)  10.8 dB  
+(B)  22.3 dB 
+(C)  34.1 dB 
+(D)  45.6 dB 
+
+=== PAGE 10 ===
+2012                                                                                                                               INSTRUMENTATION ENGINEERING - IN                     
+ 
+IN 
+10/20
+Q.44 
+A dynamometer arm makes contact with the piezoelectric load cell as shown. The g-constant of the 
+piezoelectric material is 
+Vm/N
+10
+50
+3
+
+
+ and the surface area of the load cell is 4 cm2. If a torque 
+Nm
+20
+
+
+ is applied to the dynamometer, the output voltage 
+O
+V of the load cell is  
+Torque τ
+0.5 m
+Load cell
+d= 1mm
+Area A=4cm2
+VO
+Dynamometer
+ 
+(A)  4 V 
+(B)  5 V 
+(C)  10 V 
+(D)  16 V 
+ 
+Q.45 
+Water (density: 1000 kgm–3) stored in a cylindrical drum of diameter 1 m is emptied through a 
+horizontal pipe of diameter 0.05 m. A pitot-static tube is placed inside the pipe facing the flow.  
+At the time when the difference between the stagnation and static pressures measured by the pitot-
+static tube is 10 kPa, the rate of reduction in water level in the drum is,   
+(A)  
+1
+ms
+5
+200
+1
+  
+(B)  
+1
+ms
+10
+75
+1
+  
+(C)  
+1
+ms
+10
+50
+1
+ 
+(D)  
+1
+ms
+5
+40
+1
+ 
+ 
+Q.46 
+A U-tube manometer of tube diameter D is filled with a liquid of zero viscosity. If the volume of 
+the liquid filled is V, the natural frequency of oscillations in the liquid level about its mean position, 
+due to small perturbations, is 
+(A)  
+V
+g
+D
+
+2
+2
+ 
+(B)  
+2
+2
+2
+D
+gV
+
+ 
+(C)  
+3
+/
+1
+2
+1
+V
+gD
+
+ 
+(D)  
+D
+g
+
+1
+ 
+ 
+Q.47 
+The open loop transfer function of a unity gain negative feedback control system is given by   
+)
+8
+()
+2
+(
+8
+4
+)
+(
+2
+
+
+
+
+
+s
+s
+s
+s
+s
+s
+G
+. The angle , at which the root locus approaches the zeros of the system, 
+satisfies 
+(A)  
+
+
+
+
+
+
+
+4
+1
+tan 1
+
+
+ 
+(B)  
+
+
+
+
+
+
+
+3
+1
+tan
+4
+3
+1
+
+
+ 
+(C)  
+
+
+
+
+
+
+
+4
+1
+tan
+2
+1
+
+
+ 
+(D)  
+
+
+
+
+
+
+
+3
+1
+tan
+4
+1
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+=== PAGE 11 ===
+2012                                                                                                                               INSTRUMENTATION ENGINEERING - IN                     
+ 
+IN 
+11/20
+Common Data Questions 
+Common Data for Questions 48 and 49:   
+ 
+With 10 V dc connected at port A in the linear nonreciprocal two-port network shown below, the following 
+were observed:  
+ 
+                      (i)  1  connected at port B draws a current of 3 A 
+                      (ii) 2.5  connected at port B draws a current of 2 A 
++
+-
+A
+B
+ 
+Q.48 
+With 10 V dc connected at port A, the current drawn by 7  connected at port B is  
+(A)  3/7 A 
+(B)  5/7 A 
+(C)  1 A 
+(D)  9/7 A 
+ 
+Q.49 
+For the same network, with 6 V dc connected at port A, 1  connected at port B draws 7/3 A. 
+If 8 V dc is connected to port A, the open circuit voltage at port B is 
+(A)  6 V 
+(B)  7 V 
+(C)  8 V 
+(D)  9 V 
+ 
+ 
+Common Data for Questions 50 and 51:   
+ 
+The deflection profile 
+)
+(x
+y
+ of a cantilever beam due to application of a point force F (in Newton), as a 
+function of distance x from its base, is given by 
+m
+3
+1
+001
+.0
+)
+(
+2
+
+
+
+
+
+x
+x
+F
+x
+y
+. The angular deformation  
+at the end of the cantilever is measured by reflecting a laser beam off a mirror M as shown in the figure. 
+M
+F
+1 m
+Laser
+Photodetector
+90°
+3 m
+x
+y(x)
+Cantilever 
+beam
+θ
+S
+ 
+Q.50 
+The translation S of the spot of laser light on the photodetector when a force of 
+N
+1
+
+F
+ is applied 
+to the cantilever is  
+(A)  1 mm   
+(B)  3 mm 
+(C)  6 mm 
+(D)  12 mm 
+ 
+Q.51 
+If linear variable differential transformers (LVDTs) are mounted at 
+m
+2
+1
+
+x
+  and 
+m
+4
+1
+
+x
+  on the 
+cantilever to measure the effect of time varying forces, the ratio of their outputs is 
+(A)  12/7 
+(B)  40/11 
+(C)  176/23 
+(D)  112/15 
+
+=== PAGE 12 ===
+2012                                                                                                                               INSTRUMENTATION ENGINEERING - IN                     
+ 
+IN 
+12/20
+Linked Answer Questions 
+Statement for Linked Answer Questions 52 and 53:   
+ 
+The transfer function of a compensator is given as 
+b
+s
+a
+s
+s
+Gc
+
+
+
+)
+(
+. 
+Q.52 
+)
+(s
+Gc
+is a lead compensator if  
+(A)  a =1, b = 2 
+(B)  a = 3, b = 2 
+(C)  a = –3, b = –1 
+(D)  a = 3, b = 1 
+ 
+Q.53 
+The phase of the above lead compensator is maximum at 
+(A)  
+2 rad/s 
+(B)  
+3 rad/s 
+(C)  
+6 rad/s 
+(D)  
+3
+/
+1
+ rad/s 
+ 
+ 
+Statement for Linked Answer Questions 54 and 55:   
+ 
+In the circuit shown, the three voltmeter readings are 
+V
+220
+1 
+V
+, 
+V
+122
+2 
+V
+, 
+V
+136
+3 
+V
+. 
+V3
+V1
+V2
+Load
+R
+RL
+X
+I
+ 
+Q.54 
+The power factor of the load is             
+(A)  0.45   
+(B)  0.50 
+(C)  0.55 
+(D)  0.60 
+ 
+Q.55 
+If 
+
+5
+L
+R
+, the approximate power consumption in the load is 
+(A)  700 W 
+(B)  750 W 
+(C)  800 W  
+(D)  850 W  
+ 
+ 
+ 
+
+=== PAGE 13 ===
+2012                                                                                                                               INSTRUMENTATION ENGINEERING - IN                     
+ 
+IN 
+13/20
+General Aptitude (GA) Questions (Compulsory) 
+Q. 56 – Q. 60 carry one mark each. 
+ 
+Q.56 
+Choose the most appropriate alternative from the options given below to complete the following 
+sentence: 
+If the tired soldier wanted to lie down, he ___ the mattress out on the balcony. 
+(A)  should take 
+(B)  shall take 
+(C)  should have taken  
+(D)  will have taken 
+ 
+Q.57 
+If (1.001)1259 = 3.52 and (1.001)2062 = 7.85, then (1.001)3321 =  
+(A)  2.23 
+(B)  4.33 
+(C)  11.37  
+(D)  27.64  
+ 
+Q.58 
+One of the parts (A, B, C, D) in the sentence given below contains an ERROR. Which one of the 
+following is INCORRECT? 
+ 
+I requested that he should be given the driving test today instead of tomorrow. 
+(A) requested that 
+(B) should be given 
+(C) the driving test 
+(D) instead of tomorrow 
+ 
+Q.59 
+Which one of the following options is the closest in meaning to the word given below? 
+ 
+Latitude 
+(A)  Eligibility 
+(B)  Freedom 
+(C)  Coercion 
+(D)  Meticulousness 
+ 
+Q.60 
+Choose the most appropriate word from the options given below to complete the following 
+sentence: 
+Given the seriousness of the situation that he had to face, his ___ was impressive. 
+(A)  beggary 
+(B)  nomenclature 
+(C)  jealousy 
+(D)  nonchalance 
+ 
+ 
+Q. 61 - Q. 65 carry two marks each. 
+Q.61 
+Raju has 14 currency notes in his pocket consisting of only Rs. 20 notes and Rs. 10 notes. The total 
+money value of the notes is Rs. 230. The number of  Rs. 10 notes that Raju has is 
+(A)  5 
+(B)  6  
+(C)  9   
+(D)  10   
+ 
+
+=== PAGE 14 ===
+2012                                                                                                                               INSTRUMENTATION ENGINEERING - IN                     
+ 
+IN 
+14/20
+Q.62 
+One of the legacies of the Roman legions was discipline. In the legions, military law prevailed 
+and discipline was brutal. Discipline on the battlefield kept units obedient, intact and fighting, 
+even when the odds and conditions were against them.  
+ 
+Which one of the following statements best sums up the meaning of the above passage? 
+(A)  Thorough regimentation was the main reason for the efficiency of the Roman legions even in  
+  adverse circumstances. 
+(B)  The legions were treated inhumanly as if the men were animals. 
+(C)  Discipline was the armies’ inheritance from their seniors. 
+(D)  The harsh discipline to which the legions were subjected to led to the odds and conditions being     
+  against them. 
+ 
+Q.63 
+A and B are friends. They decide to meet between 1 PM and 2 PM on a given day. There is a 
+condition that whoever arrives first will not wait for the other for more than 15 minutes. The 
+probability that they will meet on that day is 
+(A)  1/4  
+(B)  1/16 
+(C)  7/16 
+(D)  9/16  
+ 
+Q.64 
+The data given in the following table summarizes the monthly budget of an average household.  
+ 
+Category 
+Amount (Rs.) 
+Food 
+4000 
+Clothing 
+1200 
+Rent 
+2000 
+Savings 
+1500 
+Other expenses 
+1800 
+ 
+The approximate percentage of the monthly budget NOT spent on savings is 
+(A)  10% 
+(B)  14%  
+(C)  81%   
+(D)  86%  
+ 
+Q.65 
+There are eight bags of rice looking alike, seven of which have equal weight and one is slightly 
+heavier. The weighing balance is of unlimited capacity. Using this balance, the minimum number 
+of weighings required to identify the heavier bag is 
+(A)  2 
+(B)  3  
+(C)  4   
+(D)  8   
+ 
+ 
+ 
+ 
+END OF THE QUESTION PAPER 
+ 
+ 
+ 
+
+=== PAGE 15 ===
+Paper
+Question no. Key      
+Paper
+Question no. Key      
+IN 
+1
+A                        
+IN 
+46 A                        
+IN 
+2
+D                        
+IN 
+47 D                        
+IN 
+3
+B                        
+IN 
+48 C                        
+IN 
+4
+D                        
+IN 
+49 C                        
+IN 
+5
+C                        
+IN 
+50 C                        
+IN 
+6
+B                        
+IN 
+51 B                        
+IN 
+7
+C                        
+IN 
+52 A                        
+IN 
+8
+D                        
+IN 
+53 A                        
+IN 
+9
+A                        
+IN 
+54 A                        
+IN 
+10
+D                        
+IN 
+55 B                        
+IN 
+11
+C                        
+IN 
+56 A                        
+IN 
+12
+B                        
+IN 
+57 D                        
+IN 
+13
+A                        
+IN 
+58 B                        
+IN 
+14
+A                        
+IN 
+59 B                        
+IN 
+15
+C                        
+IN 
+60 D                        
+IN 
+16
+B                        
+IN 
+61 A                        
+IN 
+17
+D                        
+IN 
+62 A                        
+IN 
+18
+C                        
+IN 
+63 C                        
+IN 
+19
+A                        
+IN 
+64 D                        
+IN 
+20
+B                        
+IN 
+65 A                        
+IN 
+21
+B                        
+IN 
+22
+D                        
+IN 
+23
+A                        
+IN 
+24
+C                        
+IN 
+25
+A                        
+IN 
+26
+C                        
+IN 
+27
+B                        
+IN 
+28
+A                        
+IN 
+29
+C                        
+IN 
+30
+D                        
+IN 
+31
+A                        
+IN 
+32
+A                        
+IN 
+33
+D                        
+IN 
+34
+D                        
+IN 
+35
+D                        
+IN 
+36
+C                        
+IN 
+37
+A                        
+IN 
+38
+A                        
+IN 
+39
+B                        
+IN 
+40
+D                        
+IN 
+41
+Marks to All             
+IN 
+42
+Marks to All             
+IN 
+43
+C                        
+IN 
+44
+Marks to All             
+IN 
+45
+D                        
+GATE 2012 ‐ Answer Key ‐ Paper : IN

@@ -1,0 +1,1127 @@
+=== PAGE 1 ===
+GATE 2020
+IIT Delhi
+Organising Institute
+Graduate AptitudeTest in Engineering 2020
+Home
+Information Brochure
+GATEInternational
+Pre Examination
+Important Dates
+FAQs
+Contact Us
+IN:InstrumentationEngineering
+GA - General Aptitude
+Q1-Q5carryonemarkeach.
+Q.No. 1
+Heisknown forhisunscrupulousways.He always sheds
+tearstodeceivepeople
+(A)
+fox's
+(B)
+crocodile's
+(C)
+crocodile
+(D)
+fox
+Q.No. 2
+JofraArcher,theEnglandfastbowler,is
+than accurate.
+(A)
+more fast
+(B)
+faster
+(C)
+less fast
+(D)
+morefaster
+Q.No.3
+Select theword thatfits the analogy:
+Build:Building:Grow:
+(A)
+Grown
+(B)
+Grew
+(C)
+Growth
+(D)
+Growed
+Q.No. 4
+Idonotthinkyouknowthecasewellenoughtohaveopinions.Havingsaid that,Iagree
+withyour otherpoint.
+What does the phrase“having said that”mean in the given text?
+(A)
+asopposedtowhatIhavesaid
+(B)
+despitewhatIhavesaid
+(C)
+in additiontowhatIhavesaid
+(D)
+contrarytowhatIhavesaid
+Q.No.5
+Define [x] as the greatest integer less than or equal to x,for each x E (-oo,oo).If y = [x],
+then area under y for x ∈[1,4]is
+(A)
+1
+(B)
+3
+(C)
+(D)
+6
+Q6-Q10 carry two markseach.
+Q.No. 6
+Crowdfundingdealswithmobilisationoffundsforaprojectfromalargenumberof
+people,who would be willing to invest smaller amounts through web-based platforms in
+the project.
+Based on the above paragraph,which of thefollowing is correct about crowd funding?
+(A)
+Fundsraised throughunwillingcontributions onweb-basedplatforms.
+(B)
+Fundsraisedthroughlargecontributionsonweb-basedplatforms.
+=== PAGE 2 ===
+(C)
+Fundsraised throughcoercedcontributionsonweb-based platforms.
+(D)
+Fundsraised throughvoluntarycontributions onweb-basedplatforms.
+Q.No.7
+P,Q,Rand Saretobeuniquelycodedusingaandβ.IfPis coded asaaandQasaβ,then
+RandS,respectively,canbecodedas
+(A)
+βa and aβ
+(B)
+ββ and aa.
+(C)
+αβ and ββ
+(D)
+βa and ββ
+Q.No.8
+Thesumofthefirstn termsinthe sequence8,88,888,8888,...is
+(A)
+81
+(10n -1)
+80
+8
+(B)
+81
+(10n-1) -
+n
+80
+8
+(C)
+80
+(10n-1)+
+8
+n
+81
+6
+(D)
+80
+(10n -1)
+8
+n
+81
+9
+Q.No.9
+Select thegraph that schematicallyrepresentsBOTHy=xmandy=x1/mproperlyin the
+interval 0≤x≤1,forintegervaluesof m,wherem>1.
+(A)
+x1/m
+xml
+(B)
+xm
+1/m
+(C)
+tm
+x1/m
+(D)
+=== PAGE 3 ===
+x1/m
+xm
+1
+Q.No.10
+Thebargraphshowsthedataof thestudentswhoappearedandpassedinanexamination
+for four schools P, Q,R and S.The average of success rates (in percentage) of these four
+schoolsis
+PerformanceofSchoolsP,QRandS
+800
+AppearedPassed
+700
+700
+600
+Number ofstudents
+600
+500
+500
+455
+400
+400
+330
+300
+280
+240
+200
+100
+0
+SchoolP
+SchoolQ
+SchoolR
+Schools
+(A)
+58.5 %
+(B)
+58.8%
+(C)
+59.0%
+(D)
+59.3%
+IN: Instrumentation Engineering
+Q1 - Q25 carry one mark each.
+Q.No.1
+The unit vectors along the mutually perpendicular x, y and z axes are , j and k
+respectively. Consider the plane z = 0 and two vectors a and b on that plane
+such that a ≠ α b for any scalar α. A vector perpendicular to both a and b is
+(A)
+k
+(B)
+-
+(C)
+-
+(D)
+Q.No.2
+Consider the recursive equation Xn+1=Xn-h（F（Xn)-Xn）,with initial
+conditionX。=1 andh>0being avery smallvalued scalar.Thisrecursion
+numericallysolvestheordinarydifferentialequation
+(A)
+x=-F(x),x(0)=1
+(B)
+x=-F(x)+X,x(0)=1
+(C)
+x=F(x),x(0)=1
+(D)
+x=F(x)+X,x(0)=1
+Q.No.3
+=== PAGE 4 ===
+A set of linearequations isgiven in theformAx=b,whereAisa2x4matrix
+withrealnumberentriesandb≠0.Willitbepossibletosolveforxandobtain a
+unique solutionbymultiplyingbothleft andright sides of the equationbyAT
+（the super script T denotes the transpose)and inverting thematrixATA?Answer
+is
+(A)
+Yes,it is always possible toget a unique solutionfor any 2x4matrixA.
+(B)
+No,it is not possible toget a unique solutionfor any2x4matrix A.
+(C)
+Yes,can obtain a unique solution provided the matrixATA iswell conditioned
+(D)
+Yes,canobtaina uniquesolutionprovided thematrixAiswell conditioned
+Q.No.4
+Inthecircuitshownbelow,thesafemaximumvalueforthecurrentIis
+100Q,1W
+2Q,0.5W
+1Q,0.25W
+(A)
+1.0A
+(B)
+0.5A
+(C)
+0.1A
+(D)
+0.05A
+Q.No.5
+Adifferentiatorhasatransferfunctionwhose
+(A)
+phaseincreaseslinearlywithfrequency
+(B)
+magnituderemainsconstant
+(C)
+magnitudeincreases linearlywithfrequency
+(D)
+magnitudedecreaseslinearlywithfrequency
+Q.No. 6
+1+0.2s
+.The angular
+Aphaseleadnetworkhas thetransferfunctionG(s)=
+1+0.05s
+frequency atwhich themaximumphaseshiftforthenetwork occursis
+(A)
+10 rad/s
+(B)
+20 rad/s
+(C)
+100rad/s
+(D)
+200 rad/s
+Q.No.7
+IfthediodesinthecircuitshownareidealandthebreakdownvoltageVzofthe
+Zener diodeis5V,thepower dissipated in the100Qresistor(inwatts)is
+50Ω
+100Q
+Diode
+10sin(100πt)
+Zener
+Vz
+diode
+volts
+(A)
+0
+(B)
+1
+(C)
+25/100
+(D)
+225/100
+Q.No.8
+=== PAGE 5 ===
+Given f(A,B,C,D) =∑m(0,1,2,6,8,9,10,11) +∑d(3,7,14,15) is a Boolean
+function,where m represents min-terms and d represents don’t-cares.Theminimal
+sum ofproducts expressionforfis
+(A)
+f=AB+CB
+(B)
++
+(C)
+f=D+A
+(D)
+f=AB+CD
+Q.No.9
+AQmeterisbestsuitedforthemeasurementofthe
+(A)
+Qualityfactorofacapacitance.
+(B)
+Distributed capacitance of a coil.
+(C)
+Qualityfactor ofpiezoelectricsensor.
+(D)
+Turns-ratioofatransformer
+Q.No.10
+If IisthecurrentflowingthroughaHalleffectsensor andBisthemagneticflux
+densityperpendiculartothe direction of thecurrent(in theplaneof theHalleffect
+sensor),theHallvoltagegenerated is
+(A)
+Directlyproportional toIandinverselyproportionaltoB
+(B)
+Directlyproportional tobothIand B
+(C)
+InverselyproportionaltobothIandB
+(D)
+InverselyproportionaltoIanddirectlyproportionaltoB
+Q.No.11
+TheBoolean expressionfor theshadedregionsasshownin thefigureis
+B
+(A)
+(A+B)·(A+B)
+(B)
+(A+B)·(A+B)
+(C)
+(A+B)·(A+B)
+(D)
+(A+B)·(A+B)
+Q.No.12TheBoolean operationperformed by thefollowingcircuit at theoutput Ois
+4:1
+MSB
+LSB
+O=S,S。
+(A)
+(B)
+O=S,·S。
+(C)
+O=S,+S。
+(D)
+O=S,·S,
+Q.No.13
+=== PAGE 6 ===
+n=0,1,2,3,..
+ConsidertheSignal x[n]=sin(2πn)u[n],whereu[n]=
+10
+otherwise
+The period of this signal x[n] is
+(A)
+4
+(B)
+3
+(C)
+2
+(D)
+1
+Q.No.14
+Theclosedlooptransferfunctionof a controlsystemisgivenby
+C(s)=1
+For
+R(s)
+s+1°
+theinput r(t)=sin t,the steady state response c(t)is
+(A)
+1
+(B)
+1
+√2
+cost
+(C)
+1
+√2
+(D)
+2
+Q.No.15
+Let f(z) =
+center(-a,O)andradiusR>0evaluatedintheanti-clockwisedirectionis
+(A)
+0
+(B)
+2πi
+(C)
+-2πi
+(D)
+4πi
+Q.No.16
+Aplayer throws a ball at abasketkept at a distance.Theprobability that theball
+falls into the basket in a single attempt is O.1. The player attempts to throw the
+ball twice.Considering each attempt tobe independent, theprobability that this
+player puts the ball into the basket onlyin thesecond attempt(rounded off to two
+decimalplaces)is
+Q.No.17
+Assumingidealopamps,theoutputvoltageatVinthefigureshown(involts)
+is
+1kQ
+1kQ
+5kQ
+3kQ
+1kQ
+Q.No.18
+Three 400Qresistors are connectedin delta andpoweredbya 400V(rms),
+50Hz,balanced,symmetrical R-Y-Bsequence,three-phase three-wiremains.The
+rmsvalue of theline current(in amperes,roundedoff to onedecimalplace)
+is
+=== PAGE 7 ===
+Q.No.19
+Consider the signal x(t)=e-Itl.Let x(jw)=∫x(t)e-jwtdt be theFourier
+transform ofx(t).Thevalueofx(jo)is
+Q.No.20
+A second ordersystem has closed looppoles located at s=-3±j4.The time t at
+which themaximum value of the stepresponse occurs (in seconds,rounded off
+totwodecimalplaces)is
+Q.No. 21Assume that the opamp in the circuit shown is ideal.
+(inkΩ)is
+Ix
+8kQ
++
+Vx
+1kQ
+2kQ
+Q.No.22A sinusoid of 10 kHz is sampled at 15 k samples/s.The resulting signal is passed
+through an ideal low pass filter (LPF)with cut-off frequency of 25kHz.The
+maximumfrequency component at the outputof theLPF(inkHz)is
+Q.No.23A 200 mV full-scale dual-slope analog to digital converter (DS-ADC) has a
+reference voltage of 100 mV. The first integration time is set as 100 ms.The DS-
+ADC is operated in thecontinuous conversion mode.The conversion time of the
+DS-ADCforaninputvoltageof123.4mV（inms,roundedoff toonedecimal
+place) is
+Q.No.24
+The capacitance Cxof a capacitive type sensoris (10o0 x)pF,where xis the input
+tothe sensor.As shown in the figure,the sensor is excited by a voltage
+10 sin(100π t)V.The other terminalof the sensor is tied to theinput of a high
+inputimpedanceamplifierthroughashieldedcable,withshieldconnectedto
+ground.The cable capacitance is100 pF.Thepeak of the voltage VA at theinput
+of the amplifier when x=0.1 (in volts) is
+Cx
+Amplifier
+(highinputimpedance)
+Shieldedcable
+10sin(100πt)
+volts
+Q.No.25Two100Q resistors having tolerance 3%and 4% are connected in series.The
+effectivetoleranceoftheseriescombination(in%,roundedofftoonedecimal
+place) is
+=== PAGE 8 ===
+Q26-Q55carrytwomarkseach.
+Q.No. 26
+[1
+-1
+01
+Consider thematrixM=
+1
+-2
+OneoftheeigenvectorsofMis
+Lo
+-1
+1
+(A)
+(B)
+(C)
+-1
+(D)
+1
+Q.No.27
+Consider the differential equation
+dx
+=sin(x),with the initial conditionx(0)=0.
+dt
+Thesolutionto thisordinarydifferentialequationis
+(A)
+x(t)=0
+(B)
+x(t) = sin(t)
+(C)
+x(t)=cos(t)
+(D)
+x(t)=sin(t)-cos(t)
+Q.No.28
+A straight line drawn on an x-y plane intercepts thex-axis at -0.5 and the y-axis at 1.
+The equationthat describes thislineis
+(A)
+y=-0.5x+1
+(B)
+y=x-0.5
+(C)
+y=0.5x-1
+(D)
+y=2x+1
+Q.No.29
+Thelooptransferfunction ofanegativefeedbacksystemisG(s)H(s)=
+The
+s(s-2)
+Nyquistplotfortheabovesystem
+(A)
+encircles(-1+jo)point oncein theclockwisedirection
+(B)
+encircles(-1+jo)pointonceinthecounterclockwisedirection
+(C)
+does not encircle(-1+j0) point
+(D)
+encircles(-1+jo)pointtwiceinthecounterclockwisedirection
+Q.No.30
+I,I2 and Iin thefigurebelowaremeshcurrents.Thecorrectsetofmeshequations
+for these currents,in matrixform,is
+1Q
+1Ω
+(A)
+V1
+-1
+3
+V2
+-2
+-1
+3
+=== PAGE 9 ===
+(B)
+-1
+-1
+3
+-2
+-1
+(C)
+[-3
+-1
+-1
+3
+-2
+-1
+3
+(D)
+[1
+-1
+2
+-2
+-1
+3
+Q.No.31
+Consider the function f(x,y)=x²+ y².The minimum value the function attains on
+thelinex+y=1(roundedofftoonedecimalplace)is
+Q.No.32
+Consider twoidenticalbagsB1andB2eachcontaining10ballsofidenticalshapes
+and sizes.BagB1contains7Red and3Greenballs,whilebagB2contains3Red and
+7 Greenballs.Abagis picked at random and a ball is drawnfrom it,whichwasfound
+tobeRed.Theprobability that theRedball came frombagB1(roundedoff to one
+decimal place)is
+Q.No.33The rmsvalue of the phasor currentIin the circuit shown(in amperes) is
+100Q
+100mH
+2 100 cos(1000t)
+volts
+：10μF
+Q.No.34In the circuit shown,the rms value of thevoltage across the 100 Qresistor (in volts)
+is
+R
+400V
+300Ω
+100Q
+Balanced
+Symmetrical
+RYB
+300Ω
+300Ω
+Mains
+B
+Q.No.35
+Let g[n] =
+n=0
+1n=0,3,6,9.,.….
+andh[n]=
+n=±1,±2,±3,.
+LO
+otherwise
+Consider y[n]=h[n]g[n],where denotes the convolution operator.The value
+of y[2] is
+Q.No.36
+Thelooptransferfunctionofanegativefeedbacksystemisgivenby
+G(s)H(s) =
+K
+whereK>O.ThevalueofKatthebreakawaypointof the
+s(s+2)(s+6)
+rootlocusfortheabovesystem(roundedofftoonedecimalplace)is
+=== PAGE 10 ===
+Q.No.37
+The system shown in Fig. (a) has a time response y(t) to an input r(t) =10 u(t) as
+shown inFig.(b),u(t)being the unit step input.Both K,tare positive.The gain K of
+thesystemis
+K
+TS+1
+Fig. (a)
+y(t
+8
+0
+Fig. (b)
+Q.No.38
+Assuming that the opampused in the circuit shown is ideal,thereadingof the1 Hz
+bandwidth,permanent magnet movingcoil(PMMC)typevoltmeter(involts)is
+10kQ
+20k2
+2πsin(5000πt)
+Voltmeter
+volts
+Q.No.39
+If theopamps in thecircuit shown areideal andVx=0.5mV,the steady statevalueof
+Vo(involts,roundedofftotwodecimal places)is
+100nF
+20kQ
+M1000
+99.9kQ
+100Q
+Q.No.40
+=== PAGE 11 ===
+TwoT-flipflops are interconnected as shown in thefigure.The present state of the
+flip flops are: A = 1, B =1.The input x is given as 1, 0,1 in the next three clock
+cycles.The decimal equivalent of(ABy)2withA being theMSB and ybeing the LSB,
+afterthe3rdclockcycleis
+>clk
+TB
+>clk
+cik
+Q.No. 41The address lines A9...A2 of a 10 bit, 1.023 V full-scale digital to analog converter
+(DAC)is connected tothedatalinesD7toDoof an8-bitmicroprocessor,withA1and
+Ao of the DAC grounded. Now, D7...Do is changed from 1010 1010 to 1010 1011.
+Thecorrespondingchangein the outputof theDAC（inmV,roundedoff toone
+decimal place)is
+Q.No.42
+Therealpowerdrawnbyabalancedloadconnectedtoa400V,50Hz,balanced,
+symmetrical 3-phase, 3-wire,RYB sequence mains is measured using the two-
+wattmetermethod.WattmeterWisconnectedintheRlineandwattmeterW2is
+A.If thewattmeterW
+readszero,thereading onW2(inwatts)is
+Q.No.43A 6% digit timer-counter is set in the‘time period’mode of operation and the range is
+set as‘ns'.For an input signal, the timer-counter displays 100000o.With the same
+input signal,the timer-counteris changed to‘frequency’modeof operation and the
+range is set as‘Hz'.The displaywill show thenumber
+Q.No.44
+Thecircuit shownusesideal opamppoweredfrom asupplyVcc=5V.If thecharge
+qp generated by the piezoelectric sensor is of the form qp = 0.1 sin(10000πt) μC, the
+peak detector output after 10 cyclesof qp(involts,roundedoff to one decimal
+place) is
+100nF
+Vcc=5V
+PD
+Peakdetector
+10pF
+100pF
+qp
+(1/2)Vcc=2.5V
+Q.No.45
+=== PAGE 12 ===
+AmetallicstraingaugeofresistanceRxwithagaugefactorof 2isbondedtoa
+structuremade of a metalwithmodulus ofelasticity of 200 GN/m².Thevalue of Rx is
+1 kQwhennostressis applied.Rxis apart of a quarterbridgewith threeidentical
+fixed resistors of 1kQ each.Thebridge is excitedfrom a DCvoltage of 4V.The
+structure is subjected to a stress of 100 MN/m². Magnitude of the output of the bridge
+(inmV,roundedofftotwo decimalplaces)is
+Q.No.46
+Alaserbeamof10mmbeamdiameterisfocusedontoanopticalfibreusingathin
+biconvex lens as shown in the figure.The refractive index of the lens is 1.5. The
+refractiveindices of the core and cladding of thefibre are1.55 and 1.54 respectively.
+Theminimumvalueof thefocal lengthof thelenstoattain themaximum couplingto
+thefibre（inmm,roundedofftoonedecimalplace)is
+lens
+core
+cladding
+Afibre
+10mm
+Q.No.47As shownin thefigure,aslabof finite thickness with refractiveindexn2=1.5,has
+air(n=1) above andbelow it.Light of free space wavelength 600nmis incident
+normallyfromairasshown.ForadestructiveinterferencetobeobservedatR,the
+minimumvalueofthicknessoftheslabt(innm)is
+I
+R
+n=1
+n=1.5
+n=1
+Q.No.48
+Consider the finite sequenceX=(1,1,1).TheInverseDiscrete Fourier Transform
+(IDFT) of X is given as(x(0),x(1),x(2)).The value of x(2) is
+Q.No.49A circuit consisting of capacitors,DC voltage source and an amplifier having a
+voltage gain G=-5is shownin thefigure.The effective capacitance across thenodes
+A and B（inμF,roundedoff to one decimalplace)is
+2μF
+7μF
+4μF
+Gain,G
+D
+3uF
+B
+Q.No.50
+=== PAGE 13 ===
+Considerthefollowingstatevariableequations:
+x(t)=x(t)
+x(t)=-6x(t)-5x(t)
+The initial conditions arex(0)=0 and x2(0)=1.At t =1 second, the value of
+x2(1)(roundedofftotwodecimalplaces)is
+Q.No.51Assume the diodes in the circuit shown areideal.The current Ixflowing through the
+3kQresistor(inmA,roundedoff toonedecimal place)is
+2kQ
+o15V
+12Vo
+3kQ
+o10V
+6V
+K
+2kQ
+o5V
+Q.No.52A 1000/1A, 5VA,UPF bar-primary measuring current transformer has 1000
+secondary turns.The current transformer exhibits a ratio error of-0.1 % and a phase
+error of 3.438minutes when theprimarycurrentis1000A.At thisoperating
+condition,thermsvalue of themagnetization current of the current transformer(in
+amperes,roundedofftotwodecimalplaces)is
+Q.No.53
+Themutualinductancesbetween theprimary coil and thesecondarycoilsof a linear
+variable differential transformer (LVDT) shown in thefigure areMi and M2.Assume
+that the self-inductancesLsi and Ls2 remain constant and areindependent of x.When
+x=0,M=M2=Mo.When xis in the range±10mm,M1 and M2change linearly
+with x.At x =+10 mm or -10mm,the change in the magnitudes of Mi and M2 is
+0.25Mo.For a particular displacement x=D,thevoltage across thedetectorbecomes
+zerowhen|V2|=1.25|V1.Thevalueof D(inmm,roundedoff toone decimal
+place) is
+Core
+=Vs10
+Detector
+Vs2180°
+Q.No.54
+=== PAGE 14 ===
+In theMaxwell-Wienbridge shown,thedetector Dreadszerowhen C=100nFand
+R=100kQ.TheQfactorofthecoilis
+V2cos(1000 t)V
+Q.No.55
+s2
+phasemarginofthesystem(indegrees,roundedofftoonedecimal place)is
+Copyright:GATE2020,IIT Delhi
+=== PAGE 15 ===
+GATE2020
+IIT Delhi
+OrganisingInstitute
+Graduate Aptitude Test in Engineering 2020
+Home
+InformationBrochure
+GATE International
+Pre Examination
+Important Dates
+FAQs
+Contact Us
+Answer Key - IN: Instrumentation Engineering
+Q.No.
+Session
+Que.Type
+Sec.NameKey
+Marks
+1
+MCQ
+GA
+C
+1
+2
+1
+MCQ
+GA
+A
+1
+3
+1
+MCQ
+GA
+C
+1
+4
+1
+MCQ
+GA
+B
+1
+5
+1
+MCQ
+GA
+D
+1
+6
+1
+MCQ
+GA
+D
+2
+7
+1
+MCQ
+GA
+D
+2
+8
+1
+MCQ
+GA
+D
+2
+6
+1
+MCQ
+GA
+A
+2
+10
+1
+MCQ
+GA
+C
+2
+1
+1
+MCQ
+IN
+A
+1
+2
+1
+MCQ
+IN
+B
+1
+3
+1
+MCQ
+IN
+B
+1
+4
+1
+MCQ
+IN
+C
+1
+5
+1
+MCQ
+IN
+C
+1
+6
+1
+MCQ
+NI
+A
+1
+7
+1
+MCQ
+IN
+A
+1
+8
+1
+MCQ
+IN
+B
+1
+6
+1
+MCQ
+IN
+B
+1
+10
+1
+MCQ
+IN
+B
+1
+11
+1
+MCQ
+IN
+A
+1
+12
+1
+MCQ
+NI
+A
+1
+13
+1
+MCQ
+IN
+D
+1
+14
+1
+MCQ
+IN
+D
+1
+15
+1
+MCQ
+IN
+B
+1
+16
+1
+NAT
+IN
+0.09 to 0.09
+1
+17
+1
+NAT
+IN
+7 to 7
+1
+18
+1
+NAT
+IN
+1.7 to 1.8
+1
+19
+1
+NAT
+IN
+2 to 2
+1
+20 
+1
+NAT
+IN
+0.78 to 0.79
+1
+21
+NAT
+IN
+-4 to -4
+1
+22
+NAT
+IN
+25 to 25
+1
+23
+1
+NAT
+IN
+223.3 to 223.5
+1
+24
+1
+NAT
+IN
+5 to5
+1
+25
+1
+NAT
+IN
+2.5 to 2.5 OR 3.5 to 3.5
+26 
+1
+MCQ
+IN
+D
+2
+27
+1
+MCQ
+IN
+A
+2
+28
+1
+MCQ
+IN
+D
+2
+29
+1
+MCQ
+IN
+A
+2
+30
+1
+MCQ
+NI
+A
+2
+31
+1
+NAT
+IN
+0.5 to 0.5
+2
+32
+NAT
+IN
+0.7 to 0.7
+2
+33
+1
+NAT
+IN
+1 to 1
+2
+=== PAGE 16 ===
+34
+1
+NAT
+IN
+115 to 116
+2
+35
+1
+NAT
+IN
+0 to 0
+2
+36
+1
+NAT
+IN
+5.0 to 5.1
+2
+37
+1
+NAT
+IN
+4 to 4
+2
+38
+1
+NAT
+IN
+1 to 1
+2
+39
+1
+NAT
+IN
+0.45 to 0.55
+2
+40
+1
+NAT
+IN
+7 to 7
+2
+41
+1
+NAT
+IN
+3.5 to 4.5
+2
+42
+1
+NAT
+IN
+199 to 201
+2
+43
+1
+NAT
+IN
+999 to 1001
+2
+44
+1
+NAT
+IN
+3.4 to 3.6
+2
+45
+1
+NAT
+IN
+0.95 to 1.05
+2
+46
+1
+NAT
+IN
+27.5 to 28.5
+2
+47
+1
+NAT
+IN
+200 to 200
+2
+48
+1
+NAT
+IN
+0 to 0
+2
+49
+1
+NAT
+IN
+14.5 to 15.0
+2
+50
+1
+NAT
+IN
+ -0.13 to -0.11
+2
+51
+1
+NAT
+IN
+ 1.8 to 1.8
+2
+52
+1
+NAT
+IN
+0.95 to 1.05
+2
+53
+1
+NAT
+IN
+4.3 to 4.6
+2
+54
+1
+NAT
+IN
+10 to 10
+2
+55
+1
+NAT
+IN
+65.4 to 65.6
+2
+Copyright : GATE 2020, IIT Delhi

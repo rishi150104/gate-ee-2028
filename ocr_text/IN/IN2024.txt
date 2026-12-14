@@ -1,0 +1,1237 @@
+=== PAGE 1 ===
+GATE
+2024
+Instrumentation Engineering (IN)
+HIScBengaluru
+GeneralAptitude (GA)
+Q.1 - Q.5 Carry ONE mark Each
+Q.1
+If ‘→’ denotes increasing order of intensity, then the meaning of the words
+[drizzle →> rain —> downpour] is  analogous  to [
+→ quarrel →> feud].
+Which one of the given options is appropriate to fill the blank?
+(A)
+bicker
+(B)
+bog
+(C)
+dither
+(D)
+dodge
+Page 1 of43
+Organizing Institute: lISc Bengaluru
+=== PAGE 2 ===
+GATE
+2024
+Instrumentation Engineering (IN)
+HIScBengaluru
+Q.2
+Statements:
+1. All heroes are winners.
+2.All winners are lucky people.
+Inferences:
+I.  All lucky people are heroes.
+II. Some lucky people are heroes.
+Ill. Some winnersare heroes.
+Which of the above inferences can be logically deduced from statements 1 and 2?
+(A)
+Only I and II
+(B)
+Only II and IⅢI
+(C)
+Only I and IⅢI
+(D)
+Only IⅢI
+Page 2 of43
+OrganizingInstitute:llScBengaluru
+=== PAGE 3 ===
+GATE
+2024
+Instrumentation Engineering (IN)
+HIScBengaluru
+Q.3
+A student was supposed to multiply a positive real number p with another positive
+real number q. Instead, the student divided p by q. If the percentage error in the
+student's answer is 80%, the value of q is
+(A)
+5
+(B)
+√2
+(C)
+2
+(D)
+√5
+Q.4
+If the sum of the first 20 consecutive positive odd numbers is divided by 202, the
+result is
+(A)
+(B)
+20
+(C)
+2
+(D)
+1/2
+Page3of43
+OrganizingInstitute:lISc Bengaluru
+=== PAGE 4 ===
+GATE
+2024
+Instrumentation Engineering (IN)
+HIScBengaluru
+Q.5
+The ratio of the number of girls to boys in class VlI is the same as the ratio of the
+number of boys to girls in class IX. The total number of students (boys and girls) in
+classes VIlI and IX is 450 and 360, respectively. If the number of girls in classes
+VIlI and IX is the same, then the number of girls in each class is
+(A)
+150
+(B)
+200
+(C)
+250
+(D)
+175
+Page 4 of43
+OrganizingInstitute:llScBengaluru
+=== PAGE 5 ===
+GATE
+2024
+Instrumentation Engineering (IN)
+IIScBengaluru
+Q.6-Q.10 CarryTWOmarksEach
+Q.6
+In the given text, the blanks are numbered (i)-(iv). Select the best match for
+all the blanks.
+Yoko Roi stands
+(i
+as an authorfor standing
+(i)
+as an honorary
+(ii)
+her writings that stand
+(iv)
+fellow, after she stood
+the freedom of
+speech.
+(A)
+(i out
+(i down
+(i) in
+(iv) for
+(B)
+(i down
+(i out
+(ii) by
+(iv) in
+(C)
+(i down
+(i) out
+(i) for
+(iv) in
+(D)
+(i) out
+(i) down
+(ii) by
+(iv) for
+Page5 of43
+OrganizingInstitute:llScBengaluru
+=== PAGE 6 ===
+GATE
+2024
+Instrumentation Engineering (IN)
+HIScBengaluru
+Q.7
+Seven identical cylindrical chalk-sticks are fitted tightly  in a cylindrical  container.
+The figure below shows the arrangement of the chalk-sticks inside the cylinder.
+The length of the container is equal to the length of the chalk-sticks. The ratio of
+the occupied space to the empty space of the container is
+(A)
+5/2
+(B)
+7/2
+(C)
+9/2
+(D)
+3
+Page 6 of43
+OrganizingInstitute:llScBengaluru
+=== PAGE 7 ===
+ Instrumentation Engineering (IN) 
+Page 7 of 43 
+Organizing Institute: IISc Bengaluru 
+Q.8 
+The plot below shows the relationship between the mortality risk of cardiovascular 
+disease and the number of steps a person walks per day. Based on the data, which 
+one of the following options is true? 
+ 
+ 
+ 
+(A) 
+The risk reduction on increasing the steps/day from 0 to 10000 is less than the risk 
+reduction on increasing the steps/day from 10000 to 20000. 
+(B) 
+The risk reduction on increasing the steps/day from 0 to 5000 is less than the risk 
+reduction on increasing the steps/day from 15000 to 20000. 
+(C) 
+For any 5000 increment in steps/day the largest risk reduction occurs on going from 
+0 to 5000. 
+(D) 
+For any 5000 increment in steps/day the largest risk reduction occurs on going from 
+15000 to 20000. 
+ 
+ 
+ 
+ 
+ 
+ 
+0
+0.2
+0.4
+0.6
+0.8
+1
+0
+5000
+10000
+15000
+20000
+Mortality Risk of Cardiovascular Disease
+Steps/Day
+
+=== PAGE 8 ===
+GATE
+2024
+Instrumentation Engineering (IN)
+lIScBengaluru
+Q.9
+Five cubes of identical size and another smaller cube are assembled as shown in
+Figure A. If viewed from direction X, the planar image of the assembly appears as
+Figure B.
+Figure  A
+Figure B
+If viewed from direction Y, the planar image of the assembly  (Figure A) will
+appear as
+(A)
+(B)
+(C)
+(D)
+Page 8of43
+OrganizingInstitute:llScBengaluru
+=== PAGE 9 ===
+GATE
+2024
+Instrumentation Engineering (IN)
+HIScBengaluru
+Q.10
+Visualize a cube that is held with one of the four body diagonals aligned to the
+vertical axis. Rotate the cube about this axis such that its view remains unchanged.
+The magnitude of the minimum angle of rotation is
+(A)
+120°
+(B)
+60°
+(C)
+.06
+(D)
+180°
+Page 9 of43
+OrganizingInstitute:llScBengaluru
+=== PAGE 10 ===
+GATE
+2024
+Instrumentation Engineering (IN)
+IIScBengaluru
+Q.11-Q.35CarryONE markEach
+Q.11
+Let z = x + iy be a complex variable and z be its complex conjugate. The equation
+z² + z² = 2 represents a
+(A)
+parabola
+(B)
+hyperbola
+(C)
+ellipse
+(D)
+circle
+Q.12
+The pressure drop across a control valve is constant. The control valve with inherent
+characteristic has decreasing sensitivity.  If x represents the fraction of maximum
+stem position of the control valve, then the function f(x) representing the fraction
+of maximum flow is
+(A)
+αx-1, where α is constant
+(B)
+√x
+(C)
+x
+(D)
+七2
+Page 10of 43
+OrganizingInstitute:llScBengaluru
+=== PAGE 11 ===
+GATE
+2024
+Instrumentation Engineering (IN)
+HIScBengaluru
+Q.13
+A discrete-time sequence is given by x[n] = [1,2,3,4] for 0 ≤ n ≤ 3. The zero
+lag auto-correlationvalueof x[n] is
+(A)
+1
+(B)
+10
+(C)
+20
+(D)
+30
+Page 11 of 43
+OrganizingInstitute:llScBengaluru
+=== PAGE 12 ===
+GATE
+2024
+Instrumentation Engineering (IN)
+IIScBengaluru
+Q.14
+Match the following measuring devices with their principle of measurement.
+Measuring Device
+Principle of Measurement
+(P) Optical pyrometer
+(I) Variation in mutual inductance
+(Q) Thermocouple
+(l) Change in resistance
+(R) Strain gauge
+(III) Wavelength of radiated energy
+(S) Linear variable
+(IV) Electromotive force generated by two
+differential transformer
+dissimilar metals
+(A)
+(P) - (III), (Q) - (IV), (R) - (II), (S) - (I)
+(B)
+(P) - (IV), (Q) - (II), (R) - (II), (S) - (I)
+(C)
+(P) - (III), (Q) -(D), (R) -(IV), (S) - (II)
+(D)
+(P) - (II), (Q) - (IV), (R) - (I), (S) - (III)
+Page 12 of 43
+Organizing Institute:lIScBengaluru
+=== PAGE 13 ===
+GATE
+2024
+Instrumentation Engineering (IN)
+IIScBengaluru
+Q.15
+The capacitor shown in the figure has parallel plates, with each plate having an
+area A. The thickness of the dielectric materials are di and d2 and their relative
+permittivities are & and &2, respectively. Assume that the fringing field effects are
+negligible and εo is the permittivity of free space.
+MovablePlate
+Air
+81= 1
+Solid dielectric
+2
+Fixed Plate
+If d, is decreased by 8d1, the resultant capacitance becomes
+(A)
+Eo A
+d- 8d+
+d2
+E2
+(B)
+Eo A
+d1
+d2+
+E2
+(C)
+E0 A
+d1
+d2 - 8d2+
+E2
+(D)
+Eo A
+d2
+d,+8d+
+E2
+Page 13 of 43
+OrganizingInstitute:lIIScBengaluru
+=== PAGE 14 ===
+GATE
+2024
+Instrumentation Engineering (IN)
+HIScBengaluru
+Q.16
+Among the given options，the simplified form of the Boolean function
+F = (A + A.B) + A.(A + B).C is
+(A)
+A+B+C
+(B)
+A.B.C
+(C)
+B+ A.C
+(D)
+A+B.C
+Q.17
+Consider the state-space representation of a system
+x= Ax+Bu
+where x is the state vector, u is the input, A is the system matrix and B is the input
+matrix. Choose the matrix A from the following options such that the system has a
+pole at the origin.
+(A)
+0
+11
+[-2
+-3
+(B)
+1
+-1.5
+-2
+3
+(C)
+[1
+1.5 1
+[2
+-3
+(D)
+0
+11
+-2
+Page14 of 43
+Organizing Institute: lISc Bengaluru
+=== PAGE 15 ===
+GATE
+2024
+Instrumentation Engineering (IN)
+HIScBengaluru
+Q.18
+The sinusoidal transfer function corresponding to the polar plot shown in the figure,
+for T > 0, is
+Im
+w=0
+Re
+→8
+(A)
+1-jwT
+(B)
+1-jwT
+1+ jwT
+(C)
+1+ jwT
+(D)
+1
+1+ jwT
+Page15of43
+OrganizingInstitute:llScBengaluru
+=== PAGE 16 ===
+GATE
+2024
+Instrumentation Engineering (IN)
+HIScBengaluru
+Q.19
+A matrix M is constructed by stacking three column vectors v1, V2, V3 as
+M = [v1 V2 V3].
+Choose the set of vectors from the following options such that rank(M) = 3.
+(A)
+V1
+(B)
+v
+v
+0
+(C)
+v
+(D)
+01
+v1
+Page 16of 43
+Organizing Institute:lIISc Bengaluru
+=== PAGE 17 ===
+GATE
+2024
+Instrumentation Engineering (IN)
+IIScBengaluru
+Q.20
+The capacitance formed between two concentric spherical metal shells having radi
+x and y with y > x is
+Note: E is the permittivity of the medium between the shells.
+(A)
+4πE
+(B)
+4πE
+(C)
+4TE
+(D)
+4πE
+Q.21
+A linear transducer is calibrated for the ranges shown in the figure. The gain of the
+transducer is
+mA /°C (rounded off to two decimal places).
+Transducer
+50°C-150°
+Temperature
+Current
+4mA-20mA
+Sensor
+Transmitter
+Page 17 of 43
+Organizing Institute: lISc Bengaluru
+=== PAGE 18 ===
+GATE
+2024
+Instrumentation Engineering (IN)
+HIScBengaluru
+Q.22
+Consider a filter defined by the differenceequation
+y[n] - 0.5 y[n - 2] = ax[n - 4]
+where x[n] and y[n] represent the input and output, respectively. If the magnitude
+response of the filter at w =
+H ()= 0.5, the value of α is
+(rounded off to two decimal places).
+Q.23
+Consider the circuit shown in the figure.
+5V
+1.8 V
+T
+Vout
+CMOS
+Digital
+VREF
+Logic
+The CMOS digital logic circuit has infinite input impedance. Assume the opamp
+is ideal. A 1.8 V Zener diode with a minimum Zener current of 2 mA is used. The
+corresponding maximum value of resistance Rz is
+kQ.
+(rounded off to one decimal place).
+Page 18of 43
+OrganizingInstitute:llScBengaluru
+=== PAGE 19 ===
+GATE
+2024
+Instrumentation Engineering (IN)
+IIScBengaluru
+Q.24
+Figure shows an amplifier using an NMOS transistor. Assume that the transistor is
+in saturation with device parameters, μnCox = 250 μA/V2, threshold voltage
+VT = 0.65 V and W/L = 4. Ignore the channel length modulation effect. The drain
+current of the transistor  at the operating point is
+μA (rounded off to
+nearest integer).
+3.3V
+3.3kQ
+100kQ
+HoVout
+Clarge
+Clarge
+Q.25
+The number of complex  multiplications  required for computing a 16-point DFT
+using the decimation-in-time radix-2 FFT is
+(in integer).
+Q.26
+A 3 × 3 matrix P with all real elements has eigenvalues
+, 1, and -2. The value
+of |P-1| is
+(rounded off to nearest integer).
+Q.27
+The Nyquist sampling frequency for x(t) = 10 sin2 (200πt) is
+Hz
+(rounded off to nearest integer).
+Page 19 of 43
+Organizing Institute: lISc Bengaluru
+=== PAGE 20 ===
+ Instrumentation Engineering (IN) 
+Page 20 of 43 
+Organizing Institute: IISc Bengaluru 
+Q.28 
+The resistance of a 20 kΩ resistor is measured six consecutive times using an LCR 
+meter. The first five readings are 19 kΩ, 18 kΩ, 23 kΩ, 21 kΩ and 17 kΩ.  
+If the mean of the measurements and the true value are equal, the last reading 
+is ________ kΩ (rounded off to nearest integer). 
+ 
+ 
+Q.29 
+Consider the readout circuit of a piezoelectric sensor shown in the figure. 
+ 
+When the piezoelectric sensor generates a charge 𝑞𝑝, the resulting change in voltage 
+Vx is −2 V. Then the corresponding change in the voltage Vout is _____V (rounded 
+off to nearest integer).  
+Note: Assume all components are ideal. 
+ 
+ 
+Q.30 
+The voltage applied and the current drawn by a circuit are 
+𝑣(𝑡) = 95 + 200 cos(120𝜋𝑡) + 90 cos(360𝜋𝑡−60°) V 
+𝑖(𝑡) = 4 cos(120𝜋𝑡−60°) + 1.5 cos(240𝜋𝑡−75°) A 
+The average power absorbed by the circuit is __________W (rounded off to 
+nearest integer). 
+ 
+ 
+ 
+ 
+
+=== PAGE 21 ===
+GATE
+2024
+Instrumentation Engineering (IN)
+IIScBengaluru
+Q.31
+The current i(t) drawn by a circuit is given as
+i(t) = 4 + 30 cos(t) - 20 sin(t) + 15 cos(3t) - 10 sin(3t) A
+The root-mean-square  value of i(t) is
+A (rounded off to one decimal
+place).
+Q.32
+A linear potentiometer (0 - 10 kQ) is used to measure the water level as shown in
+the figure. The resistance between A and C varies linearly from 0 to 10 kQ for a
+change in water level from O to 20 cm. The sensor is excited using a DC voltage
+source, Vs = 10 V with an internal resistance, Rs = 200 Q. If Vout = 5 V, the water
+level is
+ cm (rounded off to one decimal place).
+B
+Float
+ater
+Page 21 of 43
+OrganizingInstitute:llScBengaluru
+=== PAGE 22 ===
+ Instrumentation Engineering (IN) 
+Page 22 of 43 
+Organizing Institute: IISc Bengaluru 
+Q.33 
+The switch in the following figure has been closed for a long time (𝑡< 0). It is 
+opened at 𝑡= 0 seconds. The value of 𝑑vc/𝑑𝑡 at 𝑡= 0+ is __________ V/s 
+(rounded off to nearest integer).  
+ 
+ 
+ 
+ 
+Q.34 
+Consider a system given by the following first order differential equation: 
+𝑑𝑦
+𝑑𝑡= 𝑦+ 2𝑡−𝑡2 
+where, 𝑦(0) = 1 and 0 ≤𝑡< ∞. Using a step size ℎ= 0.1 for the improved Euler 
+method, the value of 𝑦(𝑡) at 𝑡= 0.1 is _________ (rounded off to two decimal 
+places).  
+ 
+ 
+Q.35 
+Indian Premier League has divided the sixteen cricket teams into two equal pools: 
+Pool-A and Pool-B. Four teams of Pool-A have blue logo jerseys while the rest four 
+have red logo jerseys. Five teams of Pool-B have blue logo jerseys while the rest 
+three have red logo jerseys.  
+If one team from each pool reaches the final, the probability that one team has a 
+blue logo jersey and another has a red logo jersey is ________ (rounded off to one 
+decimal place). 
+ 
+ 
+ 
+ 
+ 
+ 
+
+=== PAGE 23 ===
+GATE
+2024
+Instrumentation Engineering (IN)
+HIScBengaluru
+Q.36-Q.65CarryTWOmarksEach
+Q.36
+A wire of circular cross section with radius a is shown in the figure. The current
+density is given by J = ks?, where k is a constant, s is the radial distance from the
+axis and O ≤ s ≤ a. The total current I in the wire is
+Axis
+(A)
+πka4
+2
+(B)
+2πka3
+3
+(C)
+πka3
+2
+(D)
+πka4
+4
+Page 23 of 43
+OrganizingInstitute:llScBengaluru
+=== PAGE 24 ===
+GATE
+2024
+Instrumentation Engineering (IN)
+IIScBengaluru
+Q.37
+The measured values from a flow instrument, whose range is between O and 2 flow
+units, are shown in the histogram. The systematic error (bias) and the maximum
+error (in flow units), respectively are
+True
+Value
+12
+Values
+Numberofoccurrence
+ofaparticularreading
+65432
+0.25
+0.350.360.370.380.39
+Q (flow units)
+(A)
+0.12 and 0.14
+(B)
+0.01 and 0.10
+(C)
+0.10 and 0.14
+(D)
+0.04 and 0.12
+Page24of 43
+OrganizingInstitute:llScBengaluru
+=== PAGE 25 ===
+GATE
+2024
+Instrumentation Engineering (IN)
+IIScBengaluru
+Q.38
+Consider a discrete-timesequence
+x[n] =
+{(0.2)n,
+uo
+10,
+otherwise
+The region of convergence of X(z), the z-transform of x[n], consists of
+(A)
+all values of z except z = 0.2
+(B)
+all values of z
+(C)
+all values of z except z = 0
+(D)
+all values of z except z = ∞o
+Page25 of 43
+OrganizingInstitute:lIIScBengaluru
+=== PAGE 26 ===
+GATE
+2024
+Instrumentation Engineering (IN)
+IIScBengaluru
+Q.39
+In the bridge circuit shown in the figure, under balanced condition, the values of R
+and C respectively,are
+1000 Q
+W
+500Q
+1000Q
+5 sin(5000t)V
+(A)
+1.010Qand19.802 μF
+(B)
+9.901 Q and 0.505 μF
+(C)
+19.802 Q and 1.01 μF
+(D)
+39.604 Q and 2.02 μF
+Page 26 of 43
+OrganizingInstitute:llScBengaluru
+=== PAGE 27 ===
+GATE
+2024
+Instrumentation Engineering (IN)
+IIScBengaluru
+Q.40
+Laplace transform of a signal x(t) is
+1
+x(s) = -
+s2 + 13s + 42
+Let u(t) be the unit step function. Choose the signal x(t) from the following options
+if the region of convergence is -7 < Re{s} < -6.
+(A)
+(4-)n--(4)ng--
+(B)
+-e-6tu(-t)-e-7tu(t)
+(C)
+e-6tu(t)-e-7tu(-t)
+(D)
+-e-6tu(-t)-e-7tu(-t)
+Page 27 of 43
+Organizing Institute: lIScBengaluru
+=== PAGE 28 ===
+GATE
+2024
+Instrumentation Engineering (IN)
+IIScBengaluru
+Q.41
+In the figure shown, both the opamps A1 and A2 are ideal, except that the opamp A1
+has an offset voltage (Vos) of 1 mV. For Vin = O V, the values of the output voltages
+Vout1 and Vout2, respectively, are
+R
+R
+OS
+outl
+-VEE
+opamp A1 R
+out2
+-VEE
+opamp A2
+(A)
+3 mV and -1 mV
+(B)
+1 mV and 0 mV
+(C)
+1 mV and -1 mV
+(D)
+2 mV and 0 mV
+Page 28 of 43
+OrganizingInstitute:llScBengaluru
+=== PAGE 29 ===
+GATE
+2024
+Instrumentation Engineering (IN)
+HIScBengaluru
+Q.42
+In the figure shown, the positive edge triggered D flip-flops are initially reset
+to Q = O. The logic gates and the multiplexers have no propagation delay. After
+reset, a train of clock pulses (CLK) are applied. The logic-states of the inputs DIN,
+S and the clock pulses are also shown in the figure. Assuming no timing violations,
+the sequence of output Y from the 3rd clock to the 5th clock, YY4Y5 is
+CLK
+CLK
+DIN
+(A)
+001
+(B)
+010
+(C)
+000
+(D)
+011
+Page 29of 43
+Organizing Institute: lISc Bengaluru
+=== PAGE 30 ===
+GATE
+2024
+Instrumentation Engineering (IN)
+HIScBengaluru
+Q.43
+In the figure shown, R = 1 kΩ and C = 0.1 μF. For a dc gain of -10, the 3 dB
+cut-off frequency (rounded off to one decimal place） is
+Assume the opamp is ideal.
+Rf
+R
+(A)
+159.1 Hz
+(B)
+1591.5 Hz
+(C)
+1750.7Hz
+(D)
+175.0 Hz
+Page30of 43
+Organizing Institute: lISc Bengaluru
+=== PAGE 31 ===
+GATE
+2024
+Instrumentation Engineering (IN)
+HIScBengaluru
+Q.44
+Consider the feedback control system shown in the figure. The steady-state error
+= lim (r(t) -y(t)) due to unit step reference r(t) is
+t→∞
+1
+y
+s(s + 1)
+K
+(A)
+K-1
+K
+(B)
+1
+-2
+(C)
+0
+(D)
+1-K
+K
+Page31of 43
+OrganizingInstitute:lIIScBengaluru
+=== PAGE 32 ===
+GATE
+2024
+Instrumentation Engineering (IN)
+HIScBengaluru
+Q.45
+The transfer function of a system is
+= ($)5
+s2 + 25Wns + w
+Choose the range of  and wn (in rad/s) from the following options such that the
+poles lie on the shaded region of the s-plane as shown in the figure.
+jo
+s-plane
+120°
+(A)
+and wn ≥ 2
+2
+(B)
+1
+N
+and wn ≥ 2
+(C)
+1
+and wn ≥V3
+2
+(D)
+1
+and wn ≥ V3
+Page 32 of 43
+OrganizingInstitute:llScBengaluru
+=== PAGE 33 ===
+GATE
+2024
+Instrumentation Engineering (IN)
+HIScBengaluru
+Q.46
+Let C be the closed curve in the xy-plane, traversed in the counterclockwise
+direction
+along
+the　boundaryof　the　rectangle
+with
+vertices
+at
+(0,0), (2,0), (2,1), (0,1). The value of the line integral
+(-ey dx + ex dy)
+is
+(A)
+e² + 2e -3
+(B)
+e2 -2e-3
+(C)
+e² +e-1
+(D)
+e² +e+1
+Page 33 of 43
+OrganizingInstitute:lIScBengaluru
+=== PAGE 34 ===
+GATE
+2024
+Instrumentation Engineering (IN)
+IIScBengaluru
+Q.47
+In the figure shown, assume
+ α is the phase angle between the load current and the load voltage
+·
+β is the phase angle by which pressure coil current lags the pressure coil
+voltageofthewattmeter
+y is the phase angle between currents in the pressure coil and the current
+coil of the wattmeter
+8 is the phase angle of the voltage transformer
+0 is the phase angle of the current transformer
+When the load has a lagging phase angle of α, which one of the following options
+is correct?
+Current
+Transformer
+Potential
+Transformer
+Single
+E
+ressure
+oon
+urrentcoil
+coil
+Phase
+Supply
+resistor
+Series
+W
+Wattmeter
+(A)
+α= -± ±θ-β
+(B)
+α= -y ± ±θ+ β
+(C)
+α= ± ±θ+β
+(D)
+α=±±θ-β
+Page 34 of 43
+OrganizingInstitute:llScBengaluru
+=== PAGE 35 ===
+GATE
+2024
+Instrumentation Engineering (IN)
+HIScBengaluru
+Q.48
+Consider an ultrasonic measurement system shown in the figure. The ultrasonic
+transmitter (T) sends a continuous wave signal x(t) = cos(2πft) volts towards an
+object whose vibration is modeled as m(t) = 0.5 sin(2πrft) volts. Neglecting the
+phase shift due to any other effect, the received signal at the receiver (R） is
+y(t) = cos(2ruft+β cos(2πf2t)) volts.
+Assuming the frequency sensitivity factor as 500 Hz/volt, f1 = 40 kHz, f2 = 1 kHz,
+the modulation index (β) and the frequency deviation in y(t), respectively, are
+Ultrasonic
+Transmitter
+Object
+x(t)
+R
+y(t)
+→
+m(t)
+Ultrasonic
+Receiver
+(A)
+0.25 and ± 250 Hz
+(B)
+0.5 and ± 500 Hz
+(C)
+1 and± 1000 Hz
+(D)
+0.75 and ± 1000 Hz
+Page 35 of 43
+OrganizingInstitute: lISc Bengaluru
+=== PAGE 36 ===
+GATE
+2024
+Instrumentation Engineering (IN)
+HIScBengaluru
+Q.49
+The complex functions f(z) = u(x,y) + i v(x, y) and f(z) = u(x,y) -i v(x,y)
+are both analytic in a given domain. Choose the correct option(s) from the
+following.
+(A)
+du
+dv
+dx
+dy
+(B)
+du
+dv
+≠0
+dy
+dx
+(C)
+df(z)
+=0
+dz
+(D)
+df(z)
+#0
+dz
+Q.50
+The readings recorded from a 20-psig pressure gauge are given in the Table. The
+regression line obtained for the data is y = 0.04 x + 10.32. The regression
+coefficient of determination, R? =
+(rounded off to three decimal
+places).
+x
+1
+2
+3
+4
+5
+y (psig)
+10.3
+10.5
+10.4
+10.5
+10.5
+Page36of 43
+Organizing Institute: lISc Bengaluru
+=== PAGE 37 ===
+GATE
+2024
+Instrumentation Engineering (IN)
+IIScBengaluru
+Q.51
+In the figure shown, R = 4.5 kQ, △R = 1.5 kQ, and INA is assumed to be ideal.
+The equivalent resistancebetween A and B is
+kQ (rounded off to nearest
+integer).
+R+△R
+INA
+R-△R
+R+△R
+B
+-VEE
+INA:Instrumentation
+Amplifier
+Q.52
+Consider the capacitive sensor circuit and its output voltage shown in the figure.
+The circuit is switched ON at t = O. Assuming the opamp to be ideal, the frequency
+of the output voltage V。 is
+kHz (rounded off to two decimal places).
+CapacitiveSensor
+C=100nF
+R=1kQ
+Vsat=+13V
++Vp
+0
+Vp
+Vsat =-13V
+10 kQ
+16 kQ
+Page 37of 43
+Organizing Institute:lIScBengaluru
+=== PAGE 38 ===
+GATE
+2024
+Instrumentation Engineering (IN)
+IIScBengaluru
+Q.53
+The 4-point DFTs of two sequences x[n] and y[n] are X[k] = [1,-j,1,j] and
+Y[k] = [1,3j, 1, -3j], respectively. Assuming z[n] represents the 4-point circular
+convolution of x[n] and y[n], the value of z[o] is
+(rounded off to
+nearest integer).
+Note: The DFT of a N-point sequence x[n] is defined as
+N-1
+-j2πnk
+x[k] =
+x[n]e
+N
+n=0
+Q.54
+Consider the figure shown. For zero deflection in the galvanometer, the required
+valueof resistor Rx is
+Q (rounded off to nearest integer).
+-Galvanometer
+40Ω
+60Ω
+40Ω
+60Ω
+Page38of 43
+Organizing Institute: lISc Bengaluru
+=== PAGE 39 ===
+GATE
+2024
+Instrumentation Engineering (IN)
+IIScBengaluru
+Q.55
+Consider a unity negative feedback system with its open-loop pole-zero map as
+shown in the figure. If the point s = jα, α > O, lies on the root locus, the value of
+αis
+(rounded off to nearest integer).
+Note: The poles are marked with x in the figure.
+jo
+s-plane
+Q.56
+A shielded cable with Cstray = 20 pF and Rwire = 10 Q is used to connect the inductive
+sensors as shown in the figure. The RMS value of Vout is
+V (rounded off to
+two decimal places).
+Note: Assume all components are ideal, and sensors are not magnetically coupled.
+Vs1=6sin(2000πt)V
+L=2mH
+Shieldedcable
+2Ω
+-VEE
+L2=4mH
++1
+Amplifier
+2Ω
+2Ω
+Vs2=-6sin(2000πt)V
+Page39of 43
+OrganizingInstitute:llScBengaluru
+=== PAGE 40 ===
+ Instrumentation Engineering (IN) 
+Page 40 of 43 
+Organizing Institute: IISc Bengaluru 
+Q.57 
+In the figure shown, the diode current is given by 𝐼𝐷= 𝐼𝑆 𝑒
+𝛼 𝑉𝐷
+𝑇. 𝑉𝐷 is the diode 
+voltage in volts, T is the absolute temperature in Kelvin, 𝛼= 1.16 × 104 K/V, and  
+𝐼𝑆 = 10−15 A is the saturation current. The dc current source, opamp and the 
+resistors are ideal, and are assumed to be temperature independent. The change in 
+the output voltage (Vout) per Kelvin change in temperature is ________ mV 
+(rounded off to one decimal place). 
+ 
+ 
+ 
+ 
+Q.58 
+An ADC has a full scale voltage of 1.4 V, resolution of 200 mV, and produces 
+binary output data. The input signal of the ADC has a bandwidth of 500 MHz, and 
+it samples the data at the Nyquist rate. The parallel data output is converted to a 
+serial bit stream using a parallel-to-serial converter. The data rate at the output of 
+the parallel-to-serial converter is _____ Gbps (rounded off to nearest integer). 
+ 
+ 
+ 
+ 
+
+=== PAGE 41 ===
+GATE
+2024
+Instrumentation Engineering (IN)
+IIScBengaluru
+Q.59
+In the circuit shown, assume the opamp is ideal and the initial charge on the
+capacitor is zero. The output voltage at time t = 2 ms is
+V (rounded off to
+one decimal place).
+12μF
+1kQ
+1ms2ms3ms
+VEE
+Q.60
+In the figure shown, Sw is a switch whose position changes from 1 to 0 when Vc
+changes from logic HIGH to LOW and vice versa. The bandwidth of the permanent
+magnet moving coil (PMMC) type voltmeter is 1 Hz. If Vsense = 2 sin(4000rt) V and
+Vref = 4 sin(2000πt) V, the voltmeter reading is
+V (rounded off to nearest
+integer).
+Note: Assume all components are ideal.
+V
+out
+V/M
+Amplifier
+PMMC
+voltmeter
+Comparator
+Page 41 of 43
+Organizing Institute:lIIScBengaluru
+=== PAGE 42 ===
+ Instrumentation Engineering (IN) 
+Page 42 of 43 
+Organizing Institute: IISc Bengaluru 
+Q.61 
+A 50 kVA transformer has an efficiency of 95% at full load and unity power factor. 
+Assume the core losses are negligible. The efficiency of the transformer at 75% of 
+the full load and 0.8 power factor is ________% (rounded off to one decimal 
+place).   
+ 
+ 
+Q.62 
+A three-phase squirrel-cage induction motor has a starting torque of 100% of the 
+full load torque and a maximum torque of 300% of the full load torque. Neglecting 
+the stator impedance, the slip at the maximum torque is ________% (rounded off 
+to two decimal places). 
+ 
+ 
+Q.63 
+Two magnetically coupled coils, when connected in series-aiding configuration, 
+have a total inductance 
+of 500 mH. When connected in series-opposing 
+configuration, the coils have a total inductance of 300 mH. If the self-inductance of 
+both the coils are equal, then the coupling coefficient is ________ (rounded off to 
+two decimal places). 
+ 
+ 
+Q.64 
+The solution of an ordinary differential equation 𝑦′′′ + 3𝑦′′ + 3𝑦′ + 𝑦= 30𝑒−𝑡 is  
+𝑦(𝑡) = (𝑐0 + 𝑐1𝑡−𝑐2𝑡2 + 𝑐3𝑡3)𝑒−𝑡 
+Given 𝑦(0) = 3, 𝑦′(0) = −3 and 𝑦′′(0) = −47, the value of (𝑐0 + 𝑐1 + 𝑐2 + 𝑐3) 
+is __________(rounded off to nearest integer). 
+Note: 𝑦′′′ = 𝑑3𝑦/𝑑𝑡3, 𝑦′′ = 𝑑2𝑦/𝑑𝑡2, 𝑦′ = 𝑑𝑦/𝑑𝑡 and 𝑐0, 𝑐1, 𝑐2, 𝑐3 are constants. 
+ 
+ 
+ 
+ 
+
+=== PAGE 43 ===
+GATE
+2024
+Instrumentation Engineering (IN)
+HIScBengaluru
+Q.65
+A random variable X has a probability density function
+x-as
+x≥0
+fx(x)=
+（0，
+otherwise
+The probability of X > 2 is
+(rounded off to three decimal places).
+Page 43of 43
+OrganizingInstitute:llScBengaluru

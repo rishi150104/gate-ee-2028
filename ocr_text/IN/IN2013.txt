@@ -1,0 +1,7152 @@
+=== PAGE 1 ===
+SESSION - 1
+=== PAGE 2 ===
+2013                                                                                                                           Question Booklet Code                                               
+ 
+IN-A 
+ 
+1/20
+IN : INSTRUMENTATION ENGINEERING 
+   
+Duration: Three Hours 
+                  Maximum Marks: 100  
+Read the following instructions carefully. 
+ 
+1. Do not open the seal of the Question Booklet until you are asked to do so by the invigilator. 
+2. Take out the Optical Response Sheet (ORS) from this Question Booklet without breaking the seal 
+and read the instructions printed on the ORS carefully. If you find that either: 
+a. 
+The Question Booklet Code printed at the right hand top corner of this page does not match with 
+the Question Booklet Code at the right hand top corner of the ORS or 
+b. 
+The Question Paper Code preceding the Registration number on the ORS is not IN,  
+            then exchange the booklet immediately with a new sealed Question Booklet.  
+3. On the right hand side of the ORS, using ONLY a black ink ballpoint pen, (i) darken the appropriate 
+bubble under each digit of your registration number and (ii) write your registration number, your 
+name and name of the examination centre and put your signature at the specified location.  
+4. This Question Booklet contains 20 pages including blank pages for rough work. After you are 
+permitted to open the seal, check all pages and report discrepancies, if any, to the invigilator. 
+5. There are a total of 65 questions carrying 100 marks. All these questions are of objective type. Each 
+question has only one correct answer. Questions must be answered on the left hand side of the ORS 
+by darkening the appropriate bubble (marked A, B, C, D) using ONLY a black ink ballpoint pen 
+against the question number. For each question darken the bubble of the correct answer. More 
+than one answer bubbled against a question will be treated as an incorrect response. 
+6. Since bubbles darkened by the black ink ballpoint pen cannot be erased, candidates should darken the 
+bubbles in the ORS very carefully. 
+7. Questions Q.1 – Q.25 carry 1 mark each. Questions Q.26 – Q.55 carry 2 marks each. The 2 marks 
+questions include two pairs of common data questions and two pairs of linked answer questions. The 
+answer to the second question of the linked answer questions depends on the answer to the first 
+question of the pair. If the first question in the linked pair is wrongly answered or is not attempted, 
+then the answer to the second question in the pair will not be evaluated. 
+8. Questions Q.56 – Q.65 belong to General Aptitude (GA) section and carry a total of 15 marks. 
+Questions Q.56 – Q.60 carry 1 mark each, and questions Q.61 – Q.65 carry 2 marks each. 
+9. Questions not attempted will result in zero mark and wrong answers will result in NEGATIVE 
+marks.  For all 1 mark questions, ⅓ mark will be deducted for each wrong answer. For all 2 marks 
+questions, ⅔ mark will be deducted for each wrong answer.  However, in the case of the linked 
+answer question pair, there will be negative marks only for wrong answer to the first question and no 
+negative marks for wrong answer to the second question.  
+10. Calculator is allowed whereas charts, graph sheets or tables are NOT allowed in the examination hall. 
+11. Rough work can be done on the Question Booklet itself. Blank pages are provided at the end of the 
+Question Booklet for rough work. 
+12. Before the start of the examination, write your name and registration number in the space provided 
+below using a black ink ballpoint pen. 
+Name 
+ 
+ 
+Registration Number 
+IN 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+A
+
+=== PAGE 3 ===
+2013                                                                                                                                         INSTRUMENTATION ENGG. - IN                    
+ 
+IN-A 
+2/20
+Q.1 to Q.25 carry one mark each. 
+Q.1
+The dimension of the  null space of the matrix 
+0
+1
+1
+1
+1
+0
+1
+0
+1
+−
+−
+−
+
+
+
+
+
+
+
+
+  is  
+(A) 0 
+(B) 1 
+(C)  2 
+(D)  3 
+ 
+Q.2
+If the A-matrix of the state space model of a SISO linear time invariant system is rank deficient, the 
+transfer function of the system must have
+(A) a pole with a positive real part 
+(B) a pole with a negative real part
+(C) a pole with a positive imaginary part 
+(D) a pole at the origin 
+ 
+Q.3
+Two systems with impulse responses 
+1( )
+h t and 
+2( )
+h t  are connected in cascade. Then the overall   
+impulse response of the cascaded system is given by
+(A) product of 
+1( )
+h t and 
+2( )
+h t 
+(B) sum of  
+1( )
+h t and
+2( )
+h t 
+(C) convolution of  
+1( )
+h t and 
+2( )
+h t 
+(D) subtraction of 
+2( )
+h t from 
+1( )
+h t 
+ 
+Q.4
+The complex function tanh ( )s is analytic over a region of the imaginary axis of the complex 
+s-plane if the following is TRUE everywhere in the region for all integers n 
+(A) 
+( )
+0
+Re s =
+ 
+(B) 
+( )
+Im s
+nπ
+≠
+ 
+(C) 
+( )
+3
+n
+Im s
+π
+≠
+ 
+(D) 
+(2
+1)
+( )
+2
+n
+Im s
+π
++
+≠
+ 
+ 
+Q.5
+For a vector E, which one of the following statements is NOT TRUE?  
+(A) If 
+0,
+∇⋅
+=
+E
+  E is called solenoidal. 
+(B) If 
+0,
+∇×
+=
+E
+ E is called conservative.  
+(C) If 
+0,
+∇×
+=
+E
+ E is called irrotational. 
+(D) If
+0,
+∇⋅
+=
+E
+ E is called irrotational. 
+ 
+Q.6
+For a periodic signal 
+)
+4
+/
+500
+(
+6
+300
+10
+100
+30
+)
+(
+π
++
++
++
+=
+t
+sin
+t
+cos
+t
+sin
+t
+v
+, the fundamental frequency in 
+rad/s is 
+(A) 100
+(B) 300
+(C) 500
+(D) 1500
+ 
+
+=== PAGE 4 ===
+2013                                                                                                                                         INSTRUMENTATION ENGG. - IN                    
+ 
+IN-A 
+3/20
+Q.7
+In the transistor circuit as shown  below, the value of resistance RE in kΩ  is approximately, 
+ 
+ 
++10 V
+RE
+Vout  
+1.5 kΩ
+0.1µF
+0.1µF
+I C = 2.0 mA
+VCE =5.0 V
+6kΩ
+15k Ω
+(A) 1.0  
+(B) 1.5 
+(C)  2.0  
+(D) 2.5  
+ 
+Q.8
+A source 
+( )
+cos100
+sv t
+V
+t
+π
+=
+ has an internal impedance of 4 + j3 Ω. If a purely resistive load  
+connected to this source has to extract the maximum power out of the source, its value in Ω  should be 
+(A) 3 
+(B) 4 
+(C) 5 
+(D) 7 
+ 
+Q.9
+Which one of the following statements is NOT TRUE for a continuous time causal and stable 
+LTI system? 
+(A) All the poles of the system must lie on the left side of the  jω axis. 
+(B) Zeros of the system can lie anywhere  in the s-plane. 
+(C) All the poles must lie within 
+1
+s =
+. 
+(D) All the roots of the characteristic equation must be located on the left side of the jω axis. 
+ 
+Q.10
+The operational amplifier shown in the circuit below has a slew rate of 
+.
+s
+/
+Volts
+8.0
+µ
+ The input 
+signal is 
+.)
+(
+sin
+25
+.0
+t
+ω
+ The maximum frequency of input  in kHz for which there is no distortion in 
+the output is 
+ 
+(A) 23.84  
+(B) 25.0  
+(C) 50.0 
+(D) 46.60  
+
+=== PAGE 5 ===
+2013                                                                                                                                         INSTRUMENTATION ENGG. - IN                    
+ 
+IN-A 
+4/20
+Q.11
+Assuming zero initial condition, the response 
+)
+(t
+y
+ of the system given below to a unit step input 
+)
+(t
+u
+ is 
+ 
+ 
+(A) 
+)
+(t
+u
+ 
+(B)  
+)
+(t
+u
+t
+ 
+(C)  
+)
+(
+2
+2
+t
+u
+t
+ 
+(D) 
+)
+(t
+u
+e t
+−
+ 
+ 
+Q.12
+The transfer function 
+)
+(
+)
+(
+1
+2
+s
+V
+s
+V
+ of the circuit shown below is 
+ 
+ 
+(A) 
+1
+1
+5.0
++
++
+s
+s
+ 
+(B) 
+2
+6
+3
++
++
+s
+s
+ 
+(C) 
+1
+2
++
++
+s
+s
+ 
+(D) 
+2
+1
++
++
+s
+s
+ 
+ 
+Q.13
+The type of the  partial differential equation 
+2
+2
+f
+f
+t
+x
+∂
+∂
+=
+∂
+∂
+  is 
+(A) Parabolic 
+(B) Elliptic  
+(C) Hyperbolic 
+(D) Nonlinear 
+ 
+Q.14
+The discrete-time transfer function 
+1
+1
+1
+2
+1
+0.5
+z
+z
+−
+−
+−
+−
+ is 
+(A) non-minimum phase and unstable. 
+(B) minimum phase and unstable.
+(C) minimum phase and stable. 
+(D) non-minimum phase and stable. 
+ 
+Q.15
+Match the following biomedical instrumentation techniques with their applications 
+ 
+P : Otoscopy 
+U : Respiratory volume measurement 
+Q : Ultrasound Technique 
+V : Ear diagnostics 
+R : Spirometry 
+W : Echo-cardiography 
+S : Thermodilution Technique 
+X : Heart volume measurement 
+(A) P-U, Q-V, R-X, S-W
+(B) P-V, Q-U, R-X, S-W
+(C) P-V, Q-W, R-U, S-X 
+(D) P-V, Q-W, R-X, S-U 
+Q.16
+A continuous random variable X has a probability density function
+,
+)
+(
+x
+e
+x
+f
+−
+=
+∞
+<
+< x
+0
+. Then 
+}
+1
+{
+>
+X
+P
+ is 
+(A) 0.368
+(B) 0.5
+(C) 0.632
+(D)  1.0
+
+=== PAGE 6 ===
+2013                                                                                                                                         INSTRUMENTATION ENGG. - IN                    
+ 
+IN-A 
+5/20
+ 
+Q.17
+A band-limited signal with a maximum frequency of 5 kHz is to be sampled. According to the 
+sampling theorem, the sampling frequency in kHz which is not valid is 
+(A) 5 
+(B) 12 
+(C) 15 
+(D) 20 
+ 
+Q.18
+The differential pressure transmitter of a flow meter using a venturi tube reads 2.5 × 105 Pa for a 
+flow rate of 0.5 m3/s. The approximate flow rate in m3/s for a differential pressure 0.9 × 105 Pa is 
+(A) 0.30
+(B) 0.18
+(C)  0.83
+(D)  0.60
+ 
+Q.19
+A bulb in a staircase has two switches, one switch being at the ground floor and the other one at the 
+first floor. The bulb can be turned ON and also can be turned OFF by any one of the switches 
+irrespective of the state of the other switch. The logic of switching of the bulb resembles 
+(A) an AND gate 
+(B) an OR gate 
+(C) an XOR gate   
+(D) a NAND gate   
+ 
+Q.20
+The impulse response of a system is 
+)
+(
+)
+(
+t
+u
+t
+t
+h
+=
+. For an input 
+,)1
+( −
+t
+u
+ the output is 
+(A) 
+)
+(
+2
+2
+t
+u
+t
+ 
+(B) 
+)1
+(
+2
+)1
+(
+−
+−
+t
+u
+t
+t
+  
+(C) 
+)1
+(
+2
+2)1
+(
+−
+−
+t
+u
+t
+ 
+(D) 
+)1
+(
+2
+1
+2
+−
+−
+t
+u
+t
+ 
+ 
+Q.21
+Consider a delta connection of resistors and its equivalent star connection as shown. If all elements 
+of the delta connection are scaled by a factor k, k> 0, the elements of the corresponding star 
+equivalent will be scaled by a factor of 
+RB
+RC
+Rb
+Ra
+Rc
+RA
+(A) k2 
+(B) k 
+(C) 1/k 
+(D) 
+k 
+ 
+Q.22
+An accelerometer has input range of 0 to 10g, natural frequency 30 Hz and mass 0.001 kg. The 
+range of the secondary displacement transducer in mm required to cover the input range is 
+(A) 0 to 2.76 
+(B) 0 to 9.81 
+(C)  0 to 11.20 
+(D)  0 to 52.10 
+ 
+Q.23
+In the circuit shown below what is the output voltage 
+)
+(
+out
+V
+in Volts if a silicon transistor Q and an 
+ideal op-amp are used? 
+ 
+(A) 
+15  
+(B) 
+0.7  
+(C)  0.7   
+(D)  15  
+ 
+
+=== PAGE 7 ===
+2013                                                                                                                                         INSTRUMENTATION ENGG. - IN                    
+ 
+IN-A 
+6/20
+Q.24
+In the feedback network shown below, if the feedback factor k is increased, then the  
+ 
+A0
+k
+vin
+vout
+v1+
++
++
++
++
+vf = kvout
+–
+–
+–
+–
+–
+ 
+(A) input impedance increases and output impedance decreases 
+(B) input impedance increases and output impedance also increases 
+(C) input impedance decreases and output impedance also decreases 
+(D) input impedance decreases and output impedance increases 
+ 
+Q.25
+The Bode plot of a transfer function 
+)
+(s
+G
+ is shown in the figure below.  
+Gain (dB)
+ 
+The gain (20 log
+( ) )
+G s
+ is 32 dB and –8 dB at 1 rad/s and 10 rad/s respectively. The phase is 
+negative for all ω. Then 
+)
+(s
+G
+ is 
+(A) 
+s
+8.
+39
+ 
+(B) 
+2
+8.
+39
+s
+ 
+(C)  s
+32 
+ 
+(D)  
+2
+32
+s
+ 
+ 
+
+=== PAGE 8 ===
+2013                                                                                                                                         INSTRUMENTATION ENGG. - IN                    
+ 
+IN-A 
+7/20
+Q.26 to Q.55 carry two marks each. 
+ 
+Q.26
+While numerically solving the differential equation  
+2
+2
+0,
+dy
+xy
+dx +
+=
+1
+)
+0
+(
+=
+y
+ using Euler’s predictor-
+corrector (improved Euler-Cauchy) method with a step size of 0.2, the value of y after the first step 
+is 
+(A) 1.00 
+(B) 1.03 
+(C) 0.97 
+(D) 0.96 
+ 
+Q.27
+One pair of eigenvectors corresponding to the two eigenvalues of the matrix 
+
+
+
+
+−
+0
+1
+1
+0
+ is 
+(A) 
+
+
+
+
+−
+
+
+
+
+−
+1
+,
+1
+j
+j
+ 
+(B) 
+
+
+
+−
+
+
+
+
+0
+1
+,
+1
+0
+ 
+(C)  
+
+
+
+
+
+
+
+
+1
+0
+,
+1
+j
+ 
+(D)  
+
+
+
+
+
+
+
+
+1
+,
+1
+j
+j
+ 
+ 
+Q.28
+The digital circuit shown below uses two negative edge-triggered D-flip-flops. Assuming initial 
+condition of Q1 and Q0 as zero, the output  Q1Q0  of this circuit is 
+D1
+Q1
+D0
+Q0
+Q0
+Q1
+clock
+D-Flip-flop
+D-Flip-flop
+(A) 00,01,10,11,00 …
+(B) 00,01,11,10,00 … 
+(C) 00,11,10,01,00 … 
+(D) 00,01,11,11,00 … 
+ 
+Q.29
+Considering the transformer to be ideal, the transmission parameter ‘A’ of the 2-port network 
+shown in the figure below is 
+1:2
+5Ω
+5Ω
+5Ω
+5Ω
+5Ω
+5Ω
+5Ω
+5Ω
+2Ω
+2Ω
+2Ω
+2Ω
+2Ω
+2Ω
+2Ω
+2Ω
+2
+2′2′2′2′
+V2
+I2
+1
+1′1′1′1′
+V1
+I1
+(A) 1.3 
+(B) 1.4 
+(C) 0.5 
+(D) 2.0 
+ 
+
+=== PAGE 9 ===
+2013                                                                                                                                         INSTRUMENTATION ENGG. - IN                    
+ 
+IN-A 
+8/20
+Q.30
+The following arrangement consists of an ideal transformer and an attenuator, which attenuates 
+by a factor of 0.8. An ac voltage
+1
+WX
+V
+= 100V is applied across WX to get an open circuit voltage 
+1
+YZ
+V
+ across YZ. Next, an ac voltage
+2
+YZ
+V
+= 100V is applied across YZ to get an open circuit 
+voltage
+2
+WX
+V
+across WX. Then, 
+1
+1
+/
+YZ
+WX
+V
+V
+, 
+2
+2
+/
+WX
+YZ
+V
+V
+   are respectively,  
+W
+X
+Y
+Z
+1:1.25
+(A) 125/100 and 80/100 
+(B) 100/100 and 80/100 
+(C) 100/100 and 100/100 
+(D) 80/100 and 80/100 
+ 
+Q.31
+The open-loop transfer function of a dc motor is given as 
+s
+s
+V
+s
+a
+10
+1
+10
+)
+(
+)
+(
++
+=
+ω
+. When connected in 
+feedback as shown below, the approximate value of 
+a
+K that will reduce the time constant of the 
+closed loop system by one hundred times as compared to that of the  open-loop system is  
+ 
+ 
+(A) 1 
+(B) 5 
+(C) 10 
+(D) 100 
+ 
+Q.32
+Two magnetically uncoupled inductive coils have Q factors q1 and q2 at the chosen operating 
+frequency. Their respective resistances are R1 and R2. When connected in series, the effective 
+Q factor of the series combination at the same operating frequency is 
+(A)  
+1
+2
+q
+q
++
+ 
+(B)  
+1
+2
+(1/
+)
+(1/
+)
+q
+q
++
+ 
+(C)  
+1
+1
+2
+2
+1
+2
+(
+) / ( 
+)
+q R
+q R
+R
+R
++
++
+ 
+(D)  
+1
+2
+2
+1
+1
+2
+(
+) / ( 
+)
+q R
+q R
+R
+R
++
++
+ 
+ 
+
+=== PAGE 10 ===
+2013                                                                                                                                         INSTRUMENTATION ENGG. - IN                    
+ 
+IN-A 
+9/20
+Q.33
+For the circuit shown below, the knee current of the ideal Zener diode is 10 mA. To maintain 5 V 
+across 
+,
+L
+R
+ the minimum value of the load resistor 
+L
+R in Ω and the minimum power rating of the 
+Zener diode in mW, respectively, are 
+  
+100 Ω 
+ILoad
+VZ = 5 V
+10 V
+RL
+(A) 125 and 125  
+(B) 125 and 250  
+(C) 250 and 125  
+(D) 250 and 250  
+ 
+Q.34
+The impulse response of a continuous time system is given by ( )
+(
+1)
+(
+3)
+h t
+t
+t
+δ
+δ
+=
+−
++
+−
+. The value 
+of the step response at  t = 2  is 
+(A)  0 
+(B)  1 
+(C)  2   
+(D)  3   
+ 
+Q.35
+Signals from fifteen thermocouples are multiplexed and each one is sampled once per second with a 
+16-bit ADC. The digital samples are converted by a parallel to serial converter to generate a serial 
+PCM  signal. This PCM signal is frequency modulated with FSK modulator with 1200 Hz as 1 and 
+960 Hz as 0. The minimum band allocation required for faithful reproduction of the signal by the 
+FSK receiver without considering noise is 
+(A) 840 Hz to 1320 Hz 
+(B) 960 Hz to 1200 Hz 
+(C) 1080 Hz to 1320 Hz 
+(D) 720 Hz to 1440 Hz 
+ 
+Q.36
+Three capacitors C1, C2 and C3 whose values are 10µF, 5µF, and 2µF respectively, have breakdown 
+voltages of 10V, 5V, and 2V respectively. For the interconnection shown below, the maximum safe 
+voltage in Volts that can be applied across the combination, and the corresponding total charge 
+in µC stored in the effective capacitance across the terminals are, respectively, 
+C3
+C1
+C2
+(A) 2.8 and 36 
+(B) 7 and  119 
+(C) 2.8 and  32 
+(D) 7 and  80 
+ 
+Q.37
+The maximum value of the solution 
+)
+(t
+y
+ of the differential equation 
+0
+)
+(
+)
+(
+=
++
+t
+y
+t
+y
+&&
+ with initial 
+conditions 
+1
+)
+0
+(
+=
+y&
+ and 
+,
+1
+)
+0
+(
+=
+y
+for 
+0
+≥
+t
+ is 
+(A) 1 
+(B) 2 
+(C)  π 
+(D)  
+2 
+
+=== PAGE 11 ===
+2013                                                                                                                                         INSTRUMENTATION ENGG. - IN                    
+ 
+IN-A 
+10/20
+Q.38
+The Laplace Transform representation of the triangular pulse shown below is 
+(A) 
+]
+1
+[
+1
+2
+2
+s
+e
+s
+−
++
+  
+(B) 
+]
+1
+[
+1
+2
+2
+s
+s
+e
+e
+s
+−
+−+
+−
+  
+(C)  
+2
+2
+1 [1
+2
+]
+s
+s
+e
+e
+s
+−
+−
+−
++
+ 
+(D)  
+]
+2
+1
+[
+1
+2
+2
+s
+s
+e
+e
+s
+−
+−+
+−
+ 
+ 
+Q.39
+In the circuit shown below, if the source voltage VS = 100∠53.13° Volts, then the Thevenin’s 
+equivalent voltage in Volts as seen by the load resistance RL is 
+ 
+Ω
+VS
+j4 Ω
+j6 Ω
+5Ω
+5Ω
+5Ω
+5Ω
+3Ω
+3Ω
+3Ω
+3Ω
+RL=10 
+10VL1
+j40I2
+I2
+I1
+VL1
+(A) 100∠90°  
+(B) 800∠0°  
+(C) 800∠90°  
+(D) 100∠60° 
+ 
+Q.40
+A signal 
+t
+t
+t
+t
+Vi
+π
+π
+π
+100000
+sin
+10
+4000
+sin
+10
+100
+sin
+10
+10
+)
+(
++
++
++
+=
+ is supplied to a filter circuit 
+(shown below) made up of ideal op-amps. The least attenuated frequency component in the output 
+will be  
+ 
+F
+0.1
+0.1
+0.1
+0.1µ
+Vi(t)
+750Ω
+750Ω
+750Ω
+750Ω
+F
+0.1
+0.1
+0.1
+0.1µ
+V0(t)
+1µF
+F
+0.1
+0.1
+0.1
+0.1µ
+1kΩ
+2kΩ
+(A) 0 Hz 
+(B) 50 Hz 
+(C) 2 kHz 
+(D) 50 kHz 
+ 
+
+=== PAGE 12 ===
+2013                                                                                                                                         INSTRUMENTATION ENGG. - IN                    
+ 
+IN-A 
+11/20
+Q.41
+The signal flow graph for a system is given below. The transfer function 
+)
+(
+)
+(
+s
+U
+s
+Y
+ for this system is 
+given as 
+(A) 
+2
+6
+5
+1
+2
++
++
++
+s
+s
+s
+ 
+(B) 
+2
+6
+1
+2
++
++
++
+s
+s
+s
+ 
+(C) 
+2
+4
+1
+2
++
++
++
+s
+s
+s
+ 
+(D) 
+2
+6
+5
+1
+2
++
++
+s
+s
+ 
+ 
+Q.42
+A voltage 
+t
+ω
+sin
+1000
+ Volts is applied across YZ. Assuming ideal diodes, the voltage measured 
+across WX in Volts, is  
+1kΩ
+_
++ 1kΩ
+W
+X
+Z
+Y
+(A) 
+t
+ω
+sin
+ 
+(B) 
+2
+/)
+sin
+(sin
+t
+t
+ω
+ω +
+ 
+(C) 
+2
+/)
+sin
+(sin
+t
+t
+ω
+ω −
+ 
+(D) 0 for all t 
+ 
+Q.43
+In the circuit shown below the op-amps are ideal. Then 
+out
+V
+in Volts is 
+ 
++15 V
+– 15 V
++
++15 V
+– 15 V
++
+1 kΩ 
+1 kΩ 
+1 kΩ 
+1 kΩ 
+1 kΩ 
++1 V
+– 2 V
+Vout
+–
+–
+ 
+(A) 4 
+(B) 6 
+(C)  8 
+(D)  10 
+ 
+
+=== PAGE 13 ===
+2013                                                                                                                                         INSTRUMENTATION ENGG. - IN                    
+ 
+IN-A 
+12/20
+Q.44
+In the circuit shown below, Q1 has negligible collector-to-emitter saturation voltage and the diode 
+drops negligible voltage across it under forward bias. If Vcc is +5 V, X and Y are digital signals 
+with 0 V as logic 0 and Vcc as logic 1, then the Boolean expression for Z is 
+(A) X Y 
+(B) 
+Y
+X
+ 
+(C) X Y 
+(D) XY 
+ 
+Q.45
+The circuit below incorporates a permanent magnet moving coil milli-ammeter of range 1 mA 
+having a series resistance of 10 kΩ. Assuming constant diode forward resistance of 50 Ω, a forward 
+diode drop of 0.7 V and infinite reverse diode resistance for each diode, the reading of the meter in 
+mA  is 
+Ω
+mA
+_
++
+Ω
+5V, 
+50Hz
+10k
+10k
+Vo
+(A) 0.45 
+(B) 0.5 
+(C) 0.7 
+(D) 0.9 
+ 
+Q.46
+Measurement of optical absorption of a solution is disturbed by the additional stray light falling at 
+the photo-detector. For estimation of the error caused by stray light the following data could be 
+obtained from controlled experiments. 
+ 
+Photo-detector output without solution and without stray light is 500 µW. 
+ 
+Photo-detector output without solution and with stray light is 600 µW. 
+ 
+Photo-detector output with solution and with stray light is 200 µW. 
+The percent error in computing absorption coefficient due to stray light is
+(A) 12.50
+(B) 31.66
+(C) 33.33
+(D) 94.98 
+ 
+Q.47
+Two ammeters 
+1A and 
+2
+A  measure the same current and provide readings 1I and 
+2I , respectively. 
+The ammeter errors can be characterized as independent zero mean Gaussian random variables of 
+standard deviations 
+1
+σ and 
+2,
+σ
+ respectively. The value of the current is computed as : 
+1
+2
+(1
+)
+I
+I
+I
+µ
+µ
+=
++
+−
+ 
+The value of µ which gives the lowest standard deviation of I is  
+(A)  
+2
+2
+2
+2
+1
+2
+σ
+σ
+σ
++
+ 
+(B)  
+2
+1
+2
+2
+1
+2
+σ
+σ
+σ
++
+ 
+(C)  
+2
+1
+2
+σ
+σ
+σ
++
+ 
+(D) 
+1
+1
+2
+σ
+σ
+σ
++
+ 
+
+=== PAGE 14 ===
+2013                                                                                                                                         INSTRUMENTATION ENGG. - IN                    
+ 
+IN-A 
+13/20
+Common Data Questions 
+Common Data for Questions 48 and 49:   
+ 
+A tungsten wire used in a constant current hot wire anemometer has the following parameters : 
+ 
+Resistance at 0° C is 10Ω, Surface area is 
+4
+2
+10
+m
+−
+,  Linear temperature coefficient of resistance of the 
+tungsten wire is 
+3
+4.8 10−
+×
+/°C, Convective heat transfer coefficient is 
+2
+25.2
+/
+W
+m /°C, flowing air 
+temperature is 30°C, wire current is 100 mA, mass-specific heat product is 
+5
+2.5 10
+J
+−
+×
+/°C 
+ 
+Q.48
+The thermal time constant of the hot wire under flowing air condition in ms  is  
+(A) 24.5 
+(B) 12.25 
+(C) 6.125 
+(D) 3.0625 
+ 
+Q.49
+At steady state, the resistance of the wire in Ω is 
+(A) 10.000 
+(B) 10.144 
+(C) 12.152  
+(D) 14.128 
+ 
+Common Data for Questions 50 and 51:   
+ 
+A piezo-electric force sensor, connected by a cable to a voltage amplifier, has the following parameters : 
+ 
+Crystal properties : Stiffness 
+9
+10 N/m, Damping ratio 0.01, Natural frequency 
+5
+10 rad/s, Force-to-Charge 
+sensitivity 
+9
+10−C/N, Capacitance 
+9
+10−F  with its loss angle assumed negligible 
+Cable properties : Capacitance 2 × 
+9
+10−F with its resistance assumed negligible 
+Amplifier properties : Input impedance 1 MΩ, Bandwidth 1MHz , Gain 3 
+Q.50
+The maximum frequency of a force signal in Hz below the natural frequency within its useful mid-
+band range of measurement, for which the gain amplitude is less than 1.05, approximately is, 
+(A) 35 
+(B) 350 
+(C) 3500 
+(D) 16 ×103 
+ 
+Q.51
+The minimum frequency of a force signal in Hz within its useful mid-band range of measurement, 
+for which the gain amplitude is more than 0.95, approximately is, 
+(A) 16
+(B) 160
+(C) 1600
+(D) 16 ×103
+ 
+
+=== PAGE 15 ===
+2013                                                                                                                                         INSTRUMENTATION ENGG. - IN                    
+ 
+IN-A 
+14/20
+Linked Answer Questions 
+ 
+Statement for Linked Answer Questions 52 and 53:   
+Consider a  plant with the transfer function
+( )
+(
+)
+3
+1
+1
+G s
+s
+=
++
+. Let 
+u
+K and 
+uT be the ultimate gain and 
+ultimate period corresponding to the frequency response based closed loop Ziegler-Nichols cycling 
+method, respectively. The Ziegler-Nichols tuning rule for a P-controller is given as :
+0.5
+u
+K
+K
+=
+. 
+Q.52
+The values of  
+u
+K
+and 
+uT , respectively, are 
+(A) 2
+2 and 2π 
+(B)  8 and 2π 
+(C) 8 and 2
+3
+π
+ 
+(D) 2
+2 and 2
+3
+π
+  
+ 
+Q.53
+The gain of the transfer function between the plant output and an additive load disturbance input of 
+frequency 2
+uT
+π
+ in closed loop with a P-controller designed according to the Ziegler-Nichols 
+tuning rule as given above is   
+(A)  –1.0 
+(B) 0.5 
+(C) 1.0 
+(D) 2.0 
+Statement for Linked Answer Questions 54 and 55:   
+ 
+A differential amplifier with signal terminals X,Y,Z is connected as shown in Fig. (a) below for CMRR 
+measurement where the differential amplifier has an additional constant offset voltage in the output. The 
+observations obtained are: when 
+0
+2 ,
+3
+iV
+V V
+mV
+=
+=
+, and when 
+0
+3 ,
+4
+.
+iV
+V V
+mV
+=
+=
+  
+ 
+               
+Fig. (a)                                                     Fig. (b) 
+Q.54
+Assuming its differential gain to be 10 and the op-amp to be otherwise ideal, the CMRR is  
+(A) 
+2
+10 
+(B) 
+3
+10 
+(C) 
+4
+10 
+(D) 
+5
+10 
+ 
+Q.55
+The differential amplifier is connected as shown in Fig. (b) above to a single strain gage bridge. 
+Let the strain gage resistance vary around its no-load resistance R by ±1%. Assume the input 
+impedance of the amplifier to be high compared to the equivalent source resistance of the bridge, 
+and the common mode characteristic to be as obtained above. The output voltage in mV varies 
+approximately from 
+(A) +128 to –128 
+(B) +128 to –122 
+(C) +122 to –122 
+(D) +99 to –101 
+
+=== PAGE 16 ===
+2013                                                                                                                                         INSTRUMENTATION ENGG. - IN                    
+ 
+IN-A 
+15/20
+General Aptitude (GA) Questions 
+Q.56 to Q.60 carry one mark each. 
+Q.56
+Statement: You can always give me a ring whenever you need. 
+Which one of the following is the best inference from the above statement?
+(A) Because I have a nice caller tune. 
+(B) Because I have a better telephone facility. 
+(C) Because a friend in need is a friend indeed.
+(D) Because you need not pay towards the telephone bills when you give me a ring. 
+ 
+Q.57
+Complete the sentence: 
+Dare _______________ mistakes. 
+(A) commit 
+(B) to commit 
+(C) committed  
+(D) committing  
+ 
+Q.58
+Choose the grammatically CORRECT sentence: 
+(A) Two and two add four. 
+(B) Two and two become four. 
+(C) Two and two are four. 
+(D) Two and two make four. 
+ 
+Q.59
+They were requested not to quarrel with others. 
+Which one of the following options is the closest in meaning to the word quarrel? 
+(A) make out
+(B) call out
+(C) dig out 
+(D) fall out 
+ 
+Q.60
+In the summer of 2012, in New Delhi, the mean temperature of Monday to Wednesday was 41°C 
+and of Tuesday to Thursday was 43°C. If the temperature on Thursday was 15% higher than that of 
+Monday, then the temperature in °C on Thursday was 
+(A) 40 
+(B) 43 
+(C) 46 
+(D) 49 
+Q.61 to Q.65 carry two marks each. 
+Q.61
+Find the sum to n terms of the series 10+84+ 734 + .....
+(A) (
+)
+1
+10
+1
+9
+9
++
++
+n
+ 
+(B) (
+)
+1
+8
+1
+9
+9
++
+−
+n
+ 
+(C) (
+)
+n
+n
++
+−
+8
+1
+9
+9
+ 
+(D) (
+)
+2
+8
+1
+9
+9
+n
+n
++
+−
+ 
+ 
+Q.62
+The set of values of p for which the roots of the equation 3x2+2x+p(p–1) = 0 are of opposite sign is 
+(A) (–∞, 0)
+(B) (0, 1)
+(C) (1, ∞)  
+(D) (0, ∞)  
+ 
+Q.63
+A car travels 8 km in the first quarter of an hour, 6 km in the second quarter and 16 km in the third 
+quarter. The average speed of the car in km per hour over the entire journey is  
+(A) 30  
+(B) 36  
+(C) 40  
+(D) 24  
+
+=== PAGE 17 ===
+2013                                                                                                                                         INSTRUMENTATION ENGG. - IN                    
+ 
+IN-A 
+16/20
+ 
+Q.64
+What is the chance that a leap year, selected at random, will contain 53 Saturdays? 
+(A) 2/7 
+(B) 3/7 
+(C) 1/7  
+(D) 5/7  
+ 
+Q.65
+Statement: There were different streams of freedom movements in colonial India carried out by the 
+moderates, liberals, radicals, socialists, and so on. 
+Which one of the following is the best inference from the above statement? 
+(A) The emergence of nationalism in colonial India led to our Independence.
+(B) Nationalism in India emerged in the context of colonialism.
+(C) Nationalism in India is homogeneous. 
+(D) Nationalism in India is heterogeneous. 
+ 
+ 
+END OF THE QUESTION PAPER 
+
+=== PAGE 18 ===
+SESSION - 2
+=== PAGE 19 ===
+2013                                                                                                                           Question Booklet Code                                               
+ 
+IN-B 
+ 
+1/20
+IN : INSTRUMENTATION ENGINEERING 
+   
+Duration: Three Hours 
+                  Maximum Marks: 100  
+Read the following instructions carefully. 
+ 
+1. Do not open the seal of the Question Booklet until you are asked to do so by the invigilator. 
+2. Take out the Optical Response Sheet (ORS) from this Question Booklet without breaking the seal 
+and read the instructions printed on the ORS carefully. If you find that either: 
+a. 
+The Question Booklet Code printed at the right hand top corner of this page does not match with 
+the Question Booklet Code at the right hand top corner of the ORS or 
+b. 
+The Question Paper Code preceding the Registration number on the ORS is not IN,  
+            then exchange the booklet immediately with a new sealed Question Booklet.  
+3. On the right hand side of the ORS, using ONLY a black ink ballpoint pen, (i) darken the appropriate 
+bubble under each digit of your registration number and (ii) write your registration number, your 
+name and name of the examination centre and put your signature at the specified location.  
+4. This Question Booklet contains 20 pages including blank pages for rough work. After you are 
+permitted to open the seal, check all pages and report discrepancies, if any, to the invigilator. 
+5. There are a total of 65 questions carrying 100 marks. All these questions are of objective type. Each 
+question has only one correct answer. Questions must be answered on the left hand side of the ORS 
+by darkening the appropriate bubble (marked A, B, C, D) using ONLY a black ink ballpoint pen 
+against the question number. For each question darken the bubble of the correct answer. More 
+than one answer bubbled against a question will be treated as an incorrect response. 
+6. Since bubbles darkened by the black ink ballpoint pen cannot be erased, candidates should darken the 
+bubbles in the ORS very carefully. 
+7. Questions Q.1 – Q.25 carry 1 mark each. Questions Q.26 – Q.55 carry 2 marks each. The 2 marks 
+questions include two pairs of common data questions and two pairs of linked answer questions. The 
+answer to the second question of the linked answer questions depends on the answer to the first 
+question of the pair. If the first question in the linked pair is wrongly answered or is not attempted, 
+then the answer to the second question in the pair will not be evaluated. 
+8. Questions Q.56 – Q.65 belong to General Aptitude (GA) section and carry a total of 15 marks. 
+Questions Q.56 – Q.60 carry 1 mark each, and questions Q.61 – Q.65 carry 2 marks each. 
+9. Questions not attempted will result in zero mark and wrong answers will result in NEGATIVE 
+marks.  For all 1 mark questions, ⅓ mark will be deducted for each wrong answer. For all 2 marks 
+questions, ⅔ mark will be deducted for each wrong answer.  However, in the case of the linked 
+answer question pair, there will be negative marks only for wrong answer to the first question and no 
+negative marks for wrong answer to the second question.  
+10. Calculator is allowed whereas charts, graph sheets or tables are NOT allowed in the examination hall. 
+11. Rough work can be done on the Question Booklet itself. Blank pages are provided at the end of the 
+Question Booklet for rough work. 
+12. Before the start of the examination, write your name and registration number in the space provided 
+below using a black ink ballpoint pen. 
+Name 
+ 
+ 
+Registration Number 
+IN 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+B
+
+=== PAGE 20 ===
+2013                                                                                                                                         INSTRUMENTATION ENGG. - IN                    
+ 
+IN-B 
+2/20
+Q.1 to Q.25 carry one mark each. 
+Q.1
+The discrete-time transfer function 
+1
+1
+1
+2
+1
+0.5
+z
+z
+−
+−
+−
+−
+ is 
+(A) non-minimum phase and unstable. 
+(B) minimum phase and unstable. 
+(C) minimum phase and stable.
+(D) non-minimum phase and stable. 
+ 
+Q.2
+The type of the  partial differential equation 
+2
+2
+f
+f
+t
+x
+∂
+∂
+=
+∂
+∂
+  is 
+(A) Parabolic 
+(B) Elliptic  
+(C) Hyperbolic 
+(D) Nonlinear 
+ 
+Q.3
+Match the following biomedical instrumentation techniques with their applications 
+ 
+P : Otoscopy
+U : Respiratory volume measurement
+Q : Ultrasound Technique 
+V : Ear diagnostics 
+R : Spirometry 
+W : Echo-cardiography 
+S : Thermodilution Technique 
+X : Heart volume measurement 
+(A) P-U, Q-V, R-X, S-W 
+(B) P-V, Q-U, R-X, S-W 
+(C) P-V, Q-W, R-U, S-X 
+(D) P-V, Q-W, R-X, S-U 
+ 
+Q.4
+A continuous random variable X has a probability density function
+,
+)
+(
+x
+e
+x
+f
+−
+=
+∞
+<
+< x
+0
+. Then 
+}
+1
+{
+>
+X
+P
+ is 
+(A) 0.368 
+(B) 0.5 
+(C) 0.632 
+(D)  1.0 
+ 
+Q.5
+A band-limited signal with a maximum frequency of 5 kHz is to be sampled. According to the 
+sampling theorem, the sampling frequency in kHz which is not valid is
+(A) 5 
+(B) 12 
+(C) 15 
+(D) 20 
+ 
+Q.6
+The differential pressure transmitter of a flow meter using a venturi tube reads 2.5 × 105 Pa for a 
+flow rate of 0.5 m3/s. The approximate flow rate in m3/s for a differential pressure 0.9 × 105 Pa is 
+(A) 0.30
+(B) 0.18
+(C)  0.83
+(D)  0.60
+ 
+Q.7
+A bulb in a staircase has two switches, one switch being at the ground floor and the other one at the 
+first floor. The bulb can be turned ON and also can be turned OFF by any one of the switches 
+irrespective of the state of the other switch. The logic of switching of the bulb resembles 
+(A) an AND gate 
+(B) an OR gate 
+(C) an XOR gate   
+(D) a NAND gate   
+ 
+Q.8
+The impulse response of a system is 
+)
+(
+)
+(
+t
+u
+t
+t
+h
+=
+. For an input 
+,)1
+( −
+t
+u
+ the output is 
+(A) 
+)
+(
+2
+2
+t
+u
+t
+ 
+(B) 
+)1
+(
+2
+)1
+(
+−
+−
+t
+u
+t
+t
+  
+(C) 
+)1
+(
+2
+2)1
+(
+−
+−
+t
+u
+t
+ 
+(D) 
+)1
+(
+2
+1
+2
+−
+−
+t
+u
+t
+ 
+ 
+
+=== PAGE 21 ===
+2013                                                                                                                                         INSTRUMENTATION ENGG. - IN                    
+ 
+IN-B 
+3/20
+Q.9
+Consider a delta connection of resistors and its equivalent star connection as shown. If all elements 
+of the delta connection are scaled by a factor k, k> 0, the elements of the corresponding star 
+equivalent will be scaled by a factor of 
+RB
+RC
+Rb
+Ra
+Rc
+RA
+(A) k2 
+(B) k 
+(C) 1/k 
+(D) 
+k 
+ 
+Q.10
+An accelerometer has input range of 0 to 10g, natural frequency 30 Hz and mass 0.001 kg. The 
+range of the secondary displacement transducer in mm required to cover the input range is  
+(A) 0 to 2.76
+(B) 0 to 9.81
+(C)  0 to 11.20
+(D)  0 to 52.10
+ 
+Q.11
+In the circuit shown below what is the output voltage 
+)
+(
+out
+V
+in Volts if a silicon transistor Q and an 
+ideal op-amp are used? 
+ 
+(A) 
+15  
+(B) 
+0.7  
+(C)  0.7   
+(D)  15  
+ 
+Q.12
+The Bode plot of a transfer function 
+)
+(s
+G
+ is shown in the figure below.  
+Gain (dB)
+ 
+The gain (20 log
+( ) )
+G s
+ is 32 dB and –8 dB at 1 rad/s and 10 rad/s respectively. The phase is 
+negative for all ω. Then 
+)
+(s
+G
+ is 
+(A) 
+s
+8.
+39
+ 
+(B) 
+2
+8.
+39
+s
+ 
+(C)  s
+32 
+ 
+(D)  
+2
+32
+s
+ 
+
+=== PAGE 22 ===
+2013                                                                                                                                         INSTRUMENTATION ENGG. - IN                    
+ 
+IN-B 
+4/20
+ 
+Q.13
+In the feedback network shown below, if the feedback factor k is increased, then the  
+ 
+(A) input impedance increases and output impedance decreases 
+(B) input impedance increases and output impedance also increases 
+(C) input impedance decreases and output impedance also decreases
+(D) input impedance decreases and output impedance increases 
+ 
+Q.14
+The dimension of the null space of the matrix 
+0
+1
+1
+1
+1
+0
+1
+0
+1
+−
+−
+−
+
+
+
+
+
+
+
+
+  is  
+(A) 0 
+(B) 1 
+(C)  2 
+(D)  3 
+Q.15
+If the A-matrix of the state space model of a SISO linear time invariant system is rank deficient, the 
+transfer function of the system must have 
+(A) a pole with a positive real part 
+(B) a pole with a negative real part 
+(C) a pole with a positive imaginary part 
+(D) a pole at the origin
+ 
+Q.16
+Two systems with impulse responses 
+1( )
+h t and 
+2( )
+h t  are connected in cascade. Then the overall   
+impulse response of the cascaded system is given by
+(A) product of 
+1( )
+h t and 
+2( )
+h t 
+(B) sum of  
+1( )
+h t and
+2( )
+h t 
+(C) convolution of  
+1( )
+h t and 
+2( )
+h t 
+(D) subtraction of 
+2( )
+h t from 
+1( )
+h t 
+ 
+Q.17
+The complex function tanh ( )s is analytic over a region of the imaginary axis of the complex 
+s-plane if the following is TRUE everywhere in the region for all integers n 
+(A) 
+( )
+0
+Re s =
+ 
+(B) 
+( )
+Im s
+nπ
+≠
+ 
+(C) 
+( )
+3
+n
+Im s
+π
+≠
+ 
+(D) 
+(2
+1)
+( )
+2
+n
+Im s
+π
++
+≠
+ 
+ 
+Q.18
+For a vector E, which one of the following statements is NOT TRUE? 
+(A) If 
+0,
+∇⋅
+=
+E
+  E is called solenoidal. 
+(B) If 
+0,
+∇×
+=
+E
+ E is called conservative.  
+(C) If 
+0,
+∇×
+=
+E
+ E is called irrotational. 
+(D) If
+0,
+∇⋅
+=
+E
+ E is called irrotational. 
+
+=== PAGE 23 ===
+2013                                                                                                                                         INSTRUMENTATION ENGG. - IN                    
+ 
+IN-B 
+5/20
+ 
+Q.19
+For a periodic signal 
+)
+4
+/
+500
+(
+6
+300
+10
+100
+30
+)
+(
+π
++
++
++
+=
+t
+sin
+t
+cos
+t
+sin
+t
+v
+, the fundamental frequency in 
+rad/s is 
+(A) 100
+(B) 300
+(C) 500
+(D) 1500
+ 
+Q.20
+In the transistor circuit as shown  below, the value of resistance RE in kΩ  is approximately, 
+ 
+ 
++10 V
+RE
+Vout  
+1.5 kΩ
+0.1µF
+0.1µF
+I C = 2.0 mA
+VCE =5.0 V
+6kΩ
+15k Ω
+(A) 1.0  
+(B) 1.5 
+(C)  2.0  
+(D) 2.5  
+ 
+Q.21
+A source 
+( )
+cos100
+sv t
+V
+t
+π
+=
+ has an internal impedance of 4 + j3 Ω. If a purely resistive load  
+connected to this source has to extract the maximum power out of the source, its value in Ω  should be 
+(A) 3
+(B) 4
+(C) 5
+(D) 7
+ 
+Q.22
+Which one of the following statements is NOT TRUE for a continuous time causal and stable 
+LTI system? 
+(A) All the poles of the system must lie on the left side of the  jω axis. 
+(B) Zeros of the system can lie anywhere  in the s-plane. 
+(C) All the poles must lie within 
+1
+s =
+. 
+(D) All the roots of the characteristic equation must be located on the left side of the jω axis. 
+ 
+
+=== PAGE 24 ===
+2013
+INSTRUMENTATIONENGG.-IN
+Q.23
+The operational amplifier shown in the circuit below has a slew rate of 0.8 Volts / μus. The input
+signal is 0.25 sin (ot). The maximum frequency of input in kHz for which there is no distortion in
+the output is
+470kQ
+>
+22kΩ
+0.25sinot
+(A) 23.84
+(B) 25.0
+(C) 50.0
+(D) 46.60
+Q.24
+Assuming zero initial condition, the response y(t) of the system given below to a unit step input
+u(t) is
+U(s)
+1
+Y(s)
+S
+(A) u(t)
+(B) tu(t)
+(C)
+2
+u(t)
+(D) e-t u(t)
+2
+V2(s)
+Q.25The transfer function
+ of the circuit shown below is
+V(s)
+100 μF
+16
++
+10 kQ
+V(s)
+V2(s)
+100 μF
+0.5s +1
+3s+ 6
+(A)
+(B)
+(C) S+2
+(D)$+1
+S+1
+$+2
+S +1
+$+2
+IN-B
+6/20
+=== PAGE 25 ===
+2013                                                                                                                                         INSTRUMENTATION ENGG. - IN                    
+ 
+IN-B 
+7/20
+Q.26 to Q.55 carry two marks each. 
+Q.26
+The maximum value of the solution 
+)
+(t
+y
+ of the differential equation 
+0
+)
+(
+)
+(
+=
++
+t
+y
+t
+y
+&&
+ with initial 
+conditions 
+1
+)
+0
+(
+=
+y&
+ and 
+,
+1
+)
+0
+(
+=
+y
+for 
+0
+≥
+t
+ is 
+(A) 1 
+(B) 2 
+(C)  π 
+(D)  
+2 
+ 
+Q.27
+The Laplace Transform representation of the triangular pulse shown below is
+(A) 
+]
+1
+[
+1
+2
+2
+s
+e
+s
+−
++
+  
+(B) 
+]
+1
+[
+1
+2
+2
+s
+s
+e
+e
+s
+−
+−+
+−
+  
+(C)  
+2
+2
+1 [1
+2
+]
+s
+s
+e
+e
+s
+−
+−
+−
++
+ 
+(D)  
+]
+2
+1
+[
+1
+2
+2
+s
+s
+e
+e
+s
+−
+−+
+−
+ 
+ 
+Q.28
+In the circuit shown below, if the source voltage VS = 100∠53.13° Volts, then the Thevenin’s 
+equivalent voltage in Volts as seen by the load resistance RL is 
+Ω
+VS
+j4 Ω
+j6 Ω
+5Ω
+5Ω
+5Ω
+5Ω
+3Ω
+3Ω
+3Ω
+3Ω
+RL=10 
+10VL1
+j40I2
+I2
+I1
+VL1
+(A) 100∠90°
+(B) 800∠0°
+(C) 800∠90°
+(D) 100∠60° 
+
+=== PAGE 26 ===
+2013                                                                                                                                         INSTRUMENTATION ENGG. - IN                    
+ 
+IN-B 
+8/20
+Q.29
+A signal 
+t
+t
+t
+t
+Vi
+π
+π
+π
+100000
+sin
+10
+4000
+sin
+10
+100
+sin
+10
+10
+)
+(
++
++
++
+=
+ is supplied to a filter circuit 
+(shown below) made up of ideal op-amps. The least attenuated frequency component in the output 
+will be  
+ 
+F
+0.1
+0.1
+0.1
+0.1µ
+Vi(t)
+750Ω
+750Ω
+750Ω
+750Ω
+F
+0.1
+0.1
+0.1
+0.1µ
+V0(t)
+1µF
+F
+0.1
+0.1
+0.1
+0.1µ
+1kΩ
+2kΩ
+(A) 0 Hz
+(B) 50 Hz
+(C) 2 kHz
+(D) 50 kHz
+ 
+Q.30
+The signal flow graph for a system is given below. The transfer function 
+)
+(
+)
+(
+s
+U
+s
+Y
+ for this system is 
+given as 
+(A) 
+2
+6
+5
+1
+2
++
++
++
+s
+s
+s
+ 
+(B) 
+2
+6
+1
+2
++
++
++
+s
+s
+s
+ 
+ 
+(C) 
+2
+4
+1
+2
++
++
++
+s
+s
+s
+ 
+(D) 
+2
+6
+5
+1
+2
++
++
+s
+s
+ 
+ 
+
+=== PAGE 27 ===
+2013
+INSTRUMENTATIONENGG.-IN
+Q.31 A voltage 1000 sin @t Volts is applied across YZ. Assuming ideal diodes, the voltage measured
+acrossWXinVolts,is
+1kQ
+w
+Xe
+1kQ
+(A) sin @t
+(B) (sin @t +|sin @t|)/2
+(C) (sin @t -|sin wt|)/2
+(D) O for all t
+Q.32In the circuit shown below the op-amps are ideal. Then Vout in Volts is
+1 kQ
+1 kQ
+-2Vo
+W
++15 V
++15
+Vout
+1 kQ
+- 15 V
++1
+1 kQ
+1 kQ
+(A) 4
+(B)6
+(C) 8
+(D) 10
+Q.33
+In the circuit shown below, Q has negligible collector-to-emitter saturation voltage and the diode
+drops negligible voltage across it under forward bias. If Vec is +5 V, X and Y are digital signals
+with O V as logic O and Vcc as logic 1, then the Boolean expression for Z is
++Vcc
+≤R1
+Z
+R2
+Xo
+Diode
+(A) XY
+(B) XY
+(C) xY
+(D) XY
+IN-B
+9/20
+=== PAGE 28 ===
+2013                                                                                                                                         INSTRUMENTATION ENGG. - IN                    
+ 
+IN-B 
+10/20
+ 
+Q.34
+The circuit below incorporates a permanent magnet moving coil milli-ammeter of range 1 mA  
+having a series resistance of 10 kΩ. Assuming constant diode forward resistance of 50 Ω, a forward 
+diode drop of 0.7 V and infinite reverse diode resistance for each diode, the reading of the meter in 
+mA  is 
+Ω
+mA
+_
++
+Ω
+5V, 
+50Hz
+10k
+10k
+Vo
+(A) 0.45 
+(B) 0.5 
+(C) 0.7 
+(D) 0.9 
+ 
+Q.35
+Two ammeters 
+1A and 
+2
+A  measure the same current and provide readings 1I and 
+2I , respectively. 
+The ammeter errors can be characterized as independent zero mean Gaussian random variables of 
+standard deviations 
+1
+σ and 
+2,
+σ
+ respectively. The value of the current is computed as : 
+1
+2
+(1
+)
+I
+I
+I
+µ
+µ
+=
++
+−
+ 
+The value of µ which gives the lowest standard deviation of I is  
+(A)  
+2
+2
+2
+2
+1
+2
+σ
+σ
+σ
++
+ 
+(B)  
+2
+1
+2
+2
+1
+2
+σ
+σ
+σ
++
+ 
+(C)  
+2
+1
+2
+σ
+σ
+σ
++
+ 
+(D) 
+1
+1
+2
+σ
+σ
+σ
++
+ 
+ 
+Q.36
+Measurement of optical absorption of a solution is disturbed by the additional stray light falling at 
+the photo-detector. For estimation of the error caused by stray light the following data could be 
+obtained from controlled experiments. 
+ 
+Photo-detector output without solution and without stray light is 500 µW. 
+ 
+Photo-detector output without solution and with stray light is 600 µW. 
+ 
+Photo-detector output with solution and with stray light is 200 µW. 
+The percent error in computing absorption coefficient due to stray light is 
+(A) 12.50 
+(B) 31.66 
+(C) 33.33 
+(D) 94.98  
+ 
+Q.37
+One pair of eigenvectors corresponding to the two eigenvalues of the matrix 
+
+
+
+
+−
+0
+1
+1
+0
+ is 
+(A) 
+
+
+
+
+−
+
+
+
+
+−
+1
+,
+1
+j
+j
+ 
+(B) 
+
+
+
+−
+
+
+
+
+0
+1
+,
+1
+0
+ 
+(C)  
+
+
+
+
+
+
+
+
+1
+0
+,
+1
+j
+ 
+(D)  
+
+
+
+
+
+
+
+
+1
+,
+1
+j
+j
+ 
+ 
+
+=== PAGE 29 ===
+2013                                                                                                                                         INSTRUMENTATION ENGG. - IN                    
+ 
+IN-B 
+11/20
+Q.38
+While numerically solving the differential equation  
+2
+2
+0,
+dy
+xy
+dx +
+=
+1
+)
+0
+(
+=
+y
+ using Euler’s predictor-
+corrector (improved Euler-Cauchy) method with a step size of 0.2, the value of y after the first step 
+is 
+(A) 1.00 
+(B) 1.03 
+(C) 0.97 
+(D) 0.96 
+ 
+Q.39
+The digital circuit shown below uses two negative edge-triggered D-flip-flops. Assuming initial 
+condition of Q1 and Q0 as zero, the output  Q1Q0  of this circuit is 
+D1
+Q1
+D0
+Q0
+Q0
+Q1
+clock
+D-Flip-flop
+D-Flip-flop
+(A) 00,01,10,11,00 … 
+(B) 00,01,11,10,00 … 
+(C) 00,11,10,01,00 …
+(D) 00,01,11,11,00 … 
+ 
+ 
+Q.40
+Considering the transformer to be ideal, the transmission parameter ‘A’ of the 2-port network 
+shown in the figure below is 
+1:2
+5Ω
+5Ω
+5Ω
+5Ω
+5Ω
+5Ω
+5Ω
+5Ω
+2Ω
+2Ω
+2Ω
+2Ω
+2Ω
+2Ω
+2Ω
+2Ω
+2
+2′2′2′2′
+V2
+I2
+1
+1′1′1′1′
+V1
+I1
+(A) 1.3 
+(B) 1.4 
+(C) 0.5 
+(D) 2.0 
+ 
+
+=== PAGE 30 ===
+2013                                                                                                                                         INSTRUMENTATION ENGG. - IN                    
+ 
+IN-B 
+12/20
+Q.41
+The following arrangement consists of an ideal transformer and an attenuator, which attenuates 
+by a factor of 0.8. An ac voltage
+1
+WX
+V
+= 100V is applied across WX to get an open circuit voltage 
+1
+YZ
+V
+ across YZ. Next, an ac voltage
+2
+YZ
+V
+= 100V is applied across YZ to get an open circuit 
+voltage
+2
+WX
+V
+across WX. Then, 
+1
+1
+/
+YZ
+WX
+V
+V
+, 
+2
+2
+/
+WX
+YZ
+V
+V
+   are respectively,  
+W
+X
+Y
+Z
+1:1.25
+(A) 125/100 and 80/100
+(B) 100/100 and 80/100
+(C) 100/100 and 100/100
+(D) 80/100 and 80/100
+ 
+Q.42
+The open-loop transfer function of a dc motor is given as 
+s
+s
+V
+s
+a
+10
+1
+10
+)
+(
+)
+(
++
+=
+ω
+. When connected in 
+feedback as shown below, the approximate value of 
+a
+K that will reduce the time constant of the 
+closed loop system by one hundred times as compared to that of the  open-loop system is  
+ 
+(A) 1
+(B) 5
+(C) 10
+(D) 100
+ 
+Q.43
+Two magnetically uncoupled inductive coils have Q factors q1 and q2 at the chosen operating 
+frequency. Their respective resistances are R1 and R2. When connected in series, the effective 
+Q factor of the series combination at the same operating frequency is
+(A)  
+1
+2
+q
+q
++
+ 
+(B)  
+1
+2
+(1/
+)
+(1/
+)
+q
+q
++
+ 
+(C)  
+1
+1
+2
+2
+1
+2
+(
+) / ( 
+)
+q R
+q R
+R
+R
++
++
+ 
+(D)  
+1
+2
+2
+1
+1
+2
+(
+) / ( 
+)
+q R
+q R
+R
+R
++
++
+ 
+ 
+Q.44
+For the circuit shown below, the knee current of the ideal Zener diode is 10 mA. To maintain 5 V 
+across 
+,
+L
+R
+ the minimum value of the load resistor 
+L
+R in Ω and the minimum power rating of the 
+Zener diode in mW, respectively, are 
+ 
+(A) 125 and 125 
+(B) 125 and 250 
+(C) 250 and 125 
+(D) 250 and 250 
+Q.45
+The impulse response of a continuous time system is given by ( )
+(
+1)
+(
+3)
+h t
+t
+t
+δ
+δ
+=
+−
++
+−
+. The value 
+of the step response at  t = 2  is 
+(A)  0
+(B)  1
+(C)  2  
+(D)  3  
+
+=== PAGE 31 ===
+2013                                                                                                                                         INSTRUMENTATION ENGG. - IN                    
+ 
+IN-B 
+13/20
+ 
+Q.46
+Signals from fifteen thermocouples are multiplexed and each one is sampled once per second with a 
+16-bit ADC. The digital samples are converted by a parallel to serial converter to generate a serial 
+PCM  signal. This PCM signal is frequency modulated with FSK modulator with 1200 Hz as 1 and 
+960 Hz as 0. The minimum band allocation required for faithful reproduction of the signal by the 
+FSK receiver without considering noise is 
+(A) 840 Hz to 1320 Hz 
+(B) 960 Hz to 1200 Hz 
+(C) 1080 Hz to 1320 Hz 
+(D) 720 Hz to 1440 Hz 
+ 
+Q.47
+Three capacitors C1, C2 and C3 whose values are 10µF, 5µF, and 2µF respectively, have breakdown 
+voltages of 10V, 5V, and 2V respectively. For the interconnection shown below, the maximum safe 
+voltage in Volts that can be applied across the combination, and the corresponding total charge 
+in µC stored in the effective capacitance across the terminals are, respectively, 
+C3
+C1
+C2
+(A) 2.8 and 36 
+(B) 7 and  119 
+(C) 2.8 and  32 
+(D) 7 and  80 
+Common Data Questions 
+Common Data for Questions 48 and 49:   
+ 
+A piezo-electric force sensor, connected by a cable to a voltage amplifier, has the following parameters : 
+Crystal properties : Stiffness 
+9
+10 N/m, Damping ratio 0.01, Natural frequency 
+5
+10 rad/s, Force-to-Charge 
+sensitivity 
+9
+10−C/N, Capacitance 
+9
+10−F  with its loss angle assumed negligible 
+Cable properties : Capacitance 2 × 
+9
+10−F with its resistance assumed negligible 
+Amplifier properties : Input impedance 1 MΩ, Bandwidth 1MHz , Gain 3 
+Q.48
+The maximum frequency of a force signal in Hz below the natural frequency within its useful mid-
+band range of measurement, for which the gain amplitude is less than 1.05, approximately is, 
+(A) 35 
+(B) 350 
+(C) 3500 
+(D) 16 ×103 
+ 
+Q.49
+The minimum frequency of a force signal in Hz within its useful mid-band range of measurement, 
+for which the gain amplitude is more than 0.95, approximately is, 
+(A) 16 
+(B) 160 
+(C) 1600 
+(D) 16 ×103
+  
+Common Data for Questions 50 and 51:   
+ 
+A tungsten wire used in a constant current hot wire anemometer has the following parameters : 
+Resistance at 0° C is 10Ω, Surface area is 
+4
+2
+10
+m
+−
+,  Linear temperature coefficient of resistance of the 
+tungsten wire is 
+3
+4.8 10−
+×
+/°C, Convective heat transfer coefficient is 
+2
+25.2
+/
+W
+m /°C, flowing air 
+temperature is 30°C, wire current is 100 mA, mass-specific heat product is 
+5
+2.5 10
+J
+−
+×
+/°C 
+Q.50
+The thermal time constant of the hot wire under flowing air condition in ms  is  
+(A) 24.5 
+(B) 12.25 
+(C) 6.125 
+(D) 3.0625 
+ 
+Q.51
+At steady state, the resistance of the wire in Ω is 
+(A) 10.000 
+(B) 10.144 
+(C) 12.152  
+(D) 14.128 
+
+=== PAGE 32 ===
+2013                                                                                                                                         INSTRUMENTATION ENGG. - IN                    
+ 
+IN-B 
+14/20
+Linked Answer Questions 
+Statement for Linked Answer Questions 52 and 53:  
+ 
+A differential amplifier with signal terminals X,Y,Z is connected as shown in Fig. (a) below for CMRR 
+measurement where the differential amplifier has an additional constant offset voltage in the output. The 
+observations obtained are: when 
+0
+2 ,
+3
+iV
+V V
+mV
+=
+=
+, and when 
+0
+3 ,
+4
+.
+iV
+V V
+mV
+=
+=
+  
+ 
+ 
+                             Fig. (a)                                                     Fig. (b) 
+ 
+Q.52
+Assuming its differential gain to be 10 and the op-amp to be otherwise ideal, the CMRR is  
+(A) 
+2
+10 
+(B) 
+3
+10 
+(C) 
+4
+10 
+(D) 
+5
+10 
+ 
+Q.53
+The differential amplifier is connected as shown in Fig. (b) above to a single strain gage bridge. 
+Let the strain gage resistance vary around its no-load resistance R by ±1%. Assume the input 
+impedance of the amplifier to be high compared to the equivalent source resistance of the bridge, 
+and the common mode characteristic to be as obtained above. The output voltage in mV varies 
+approximately from 
+(A) +128 to –128 
+(B) +128 to –122 
+(C) +122 to –122 
+(D) +99 to –101 
+ 
+Statement for Linked Answer Questions 54 and 55:   
+Consider a plant with the transfer function
+( )
+(
+)
+3
+1
+1
+G s
+s
+=
++
+. Let 
+u
+K and 
+uT be the ultimate gain and 
+ultimate period corresponding to the frequency response based closed loop Ziegler-Nichols cycling 
+method, respectively. The Ziegler-Nichols tuning rule for a P-controller is given as :
+0.5
+u
+K
+K
+=
+.  
+Q.54
+The values of  
+u
+K
+and 
+uT , respectively, are 
+(A) 2
+2 and 2π 
+(B)  8 and 2π 
+(C) 8 and 2
+3
+π
+ 
+(D) 2
+2 and 2
+3
+π
+  
+ 
+Q.55
+The gain of the transfer function between the plant output and an additive load disturbance input of 
+frequency 2
+uT
+π
+ in closed loop with a P-controller designed according to the Ziegler-Nichols 
+tuning rule as given above is   
+(A)  –1.0 
+(B) 0.5 
+(C) 1.0 
+(D) 2.0 
+
+=== PAGE 33 ===
+2013                                                                                                                                         INSTRUMENTATION ENGG. - IN                    
+ 
+IN-B 
+15/20
+General Aptitude (GA) Questions 
+Q.56 to Q.60 carry one mark each. 
+Q.56
+Choose the grammatically CORRECT sentence: 
+(A) Two and two add four. 
+(B) Two and two become four.
+(C) Two and two are four. 
+(D) Two and two make four. 
+ 
+Q.57
+Statement: You can always give me a ring whenever you need. 
+Which one of the following is the best inference from the above statement?
+(A) Because I have a nice caller tune. 
+(B) Because I have a better telephone facility. 
+(C) Because a friend in need is a friend indeed. 
+(D) Because you need not pay towards the telephone bills when you give me a ring.
+ 
+Q.58
+In the summer of 2012, in New Delhi, the mean temperature of Monday to Wednesday was 41°C 
+and of Tuesday to Thursday was 43°C. If the temperature on Thursday was 15% higher than that of 
+Monday, then the temperature in °C on Thursday was 
+(A) 40 
+(B) 43 
+(C) 46 
+(D) 49 
+ 
+Q.59
+Complete the sentence: 
+Dare _______________ mistakes.
+(A) commit 
+(B) to commit 
+(C) committed  
+(D) committing  
+ 
+Q.60
+They were requested not to quarrel with others. 
+Which one of the following options is the closest in meaning to the word quarrel? 
+(A) make out
+(B) call out
+(C) dig out 
+(D) fall out 
+ 
+ 
+Q.61 to Q.65 carry two marks each. 
+ 
+Q.61
+A car travels 8 km in the first quarter of an hour, 6 km in the second quarter and 16 km in the third 
+quarter. The average speed of the car in km per hour over the entire journey is 
+(A) 30  
+(B) 36  
+(C) 40  
+(D) 24  
+ 
+Q.62
+Find the sum to n terms of the series 10+84+ 734 + .....
+(A) (
+)
+1
+10
+1
+9
+9
++
++
+n
+ 
+(B) (
+)
+1
+8
+1
+9
+9
++
+−
+n
+ 
+(C) (
+)
+n
+n
++
+−
+8
+1
+9
+9
+ 
+(D) (
+)
+2
+8
+1
+9
+9
+n
+n
++
+−
+ 
+ 
+
+=== PAGE 34 ===
+2013                                                                                                                                         INSTRUMENTATION ENGG. - IN                    
+ 
+IN-B 
+16/20
+Q.63
+Statement: There were different streams of freedom movements in colonial India carried out by the 
+moderates, liberals, radicals, socialists, and so on. 
+Which one of the following is the best inference from the above statement? 
+(A) The emergence of nationalism in colonial India led to our Independence.
+(B) Nationalism in India emerged in the context of colonialism. 
+(C) Nationalism in India is homogeneous. 
+(D) Nationalism in India is heterogeneous. 
+ 
+Q.64
+The set of values of p for which the roots of the equation 3x2+2x+p(p–1) = 0 are of opposite sign is 
+(A) (–∞, 0) 
+(B) (0, 1) 
+(C) (1, ∞)   
+(D) (0, ∞)   
+ 
+Q.65
+What is the chance that a leap year, selected at random, will contain 53 Saturdays? 
+(A) 2/7 
+(B) 3/7 
+(C) 1/7  
+(D) 5/7  
+ 
+ 
+END OF THE QUESTION PAPER 
+
+=== PAGE 35 ===
+SESSION - 3
+=== PAGE 36 ===
+2013                                                                                                                           Question Booklet Code                                               
+ 
+IN-C 
+ 
+1/20
+IN : INSTRUMENTATION ENGINEERING 
+   
+Duration: Three Hours 
+                  Maximum Marks: 100  
+Read the following instructions carefully. 
+ 
+1. Do not open the seal of the Question Booklet until you are asked to do so by the invigilator. 
+2. Take out the Optical Response Sheet (ORS) from this Question Booklet without breaking the seal 
+and read the instructions printed on the ORS carefully. If you find that either: 
+a. 
+The Question Booklet Code printed at the right hand top corner of this page does not match with 
+the Question Booklet Code at the right hand top corner of the ORS or 
+b. 
+The Question Paper Code preceding the Registration number on the ORS is not IN,  
+            then exchange the booklet immediately with a new sealed Question Booklet.  
+3. On the right hand side of the ORS, using ONLY a black ink ballpoint pen, (i) darken the appropriate 
+bubble under each digit of your registration number and (ii) write your registration number, your 
+name and name of the examination centre and put your signature at the specified location.  
+4. This Question Booklet contains 20 pages including blank pages for rough work. After you are 
+permitted to open the seal, check all pages and report discrepancies, if any, to the invigilator. 
+5. There are a total of 65 questions carrying 100 marks. All these questions are of objective type. Each 
+question has only one correct answer. Questions must be answered on the left hand side of the ORS 
+by darkening the appropriate bubble (marked A, B, C, D) using ONLY a black ink ballpoint pen 
+against the question number. For each question darken the bubble of the correct answer. More 
+than one answer bubbled against a question will be treated as an incorrect response. 
+6. Since bubbles darkened by the black ink ballpoint pen cannot be erased, candidates should darken the 
+bubbles in the ORS very carefully. 
+7. Questions Q.1 – Q.25 carry 1 mark each. Questions Q.26 – Q.55 carry 2 marks each. The 2 marks 
+questions include two pairs of common data questions and two pairs of linked answer questions. The 
+answer to the second question of the linked answer questions depends on the answer to the first 
+question of the pair. If the first question in the linked pair is wrongly answered or is not attempted, 
+then the answer to the second question in the pair will not be evaluated. 
+8. Questions Q.56 – Q.65 belong to General Aptitude (GA) section and carry a total of 15 marks. 
+Questions Q.56 – Q.60 carry 1 mark each, and questions Q.61 – Q.65 carry 2 marks each. 
+9. Questions not attempted will result in zero mark and wrong answers will result in NEGATIVE 
+marks.  For all 1 mark questions, ⅓ mark will be deducted for each wrong answer. For all 2 marks 
+questions, ⅔ mark will be deducted for each wrong answer.  However, in the case of the linked 
+answer question pair, there will be negative marks only for wrong answer to the first question and no 
+negative marks for wrong answer to the second question.  
+10. Calculator is allowed whereas charts, graph sheets or tables are NOT allowed in the examination hall. 
+11. Rough work can be done on the Question Booklet itself. Blank pages are provided at the end of the 
+Question Booklet for rough work. 
+12. Before the start of the examination, write your name and registration number in the space provided 
+below using a black ink ballpoint pen. 
+Name 
+ 
+ 
+Registration Number 
+IN 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+C
+
+=== PAGE 37 ===
+2013
+INSTRUMENTATIONENGG.-IN
+Q.1 to Q.25 carry one mark each.
+V2(s)
+Q.1
+The transfer function
+of the circuit shown below is
+V(s)
+100 μF
+10 kQ
+V(s)
+V2(s)
+100 μF
+0.5 s + 1
+3s+6
+(A)
+(B)
+(C) S+2
+(D) $+1
+s+1
+$+2
+$+1
+S+2
+Assuming zero initial condition, the response y(t) of the system given below to a unit step input
+Q.2
+u(t) is
+U(s)
+1
+Y(s)
+S
+(A) u(t)
+(B) tu(t)
+(C)
+t2
+u(t)
+(D) e- u(t)
+2
+Q.3
+The operational amplifier shown in the circuit below has a slew rate of 0.8 Volts/ μs. The input
+signal is 0.25 sin (ot). The maximum frequency of input in kHz for which there is no distortion in
+the output is
+470kQ
+><>
+22kΩ
+0.25sinot
+(A) 23.84
+(B) 25.0
+(C) 50.0
+(D) 46.60
+IN-C
+2/20
+=== PAGE 38 ===
+2013                                                                                                                                         INSTRUMENTATION ENGG. - IN                    
+ 
+IN-C 
+3/20
+Q.4
+Which one of the following statements is NOT TRUE for a continuous time causal and stable 
+LTI system? 
+(A) All the poles of the system must lie on the left side of the  jω axis. 
+(B) Zeros of the system can lie anywhere  in the s-plane. 
+(C) All the poles must lie within 
+1
+s =
+. 
+(D) All the roots of the characteristic equation must be located on the left side of the jω axis. 
+ 
+Q.5
+A source 
+( )
+cos100
+sv t
+V
+t
+π
+=
+ has an internal impedance of 4 + j3 Ω. If a purely resistive load  
+connected to this source has to extract the maximum power out of the source, its value in Ω should be
+(A) 3 
+(B) 4 
+(C) 5 
+(D) 7 
+ 
+Q.6
+In the transistor circuit as shown  below, the value of resistance RE in kΩ  is approximately, 
+ 
+ 
++10 V
+RE
+Vout  
+1.5 kΩ
+0.1µF
+0.1µF
+I C = 2.0 mA
+VCE =5.0 V
+6kΩ
+15k Ω
+(A) 1.0  
+(B) 1.5 
+(C)  2.0  
+(D) 2.5  
+ 
+Q.7
+For a periodic signal 
+)
+4
+/
+500
+(
+6
+300
+10
+100
+30
+)
+(
+π
++
++
++
+=
+t
+sin
+t
+cos
+t
+sin
+t
+v
+, the fundamental frequency in 
+rad/s is 
+(A) 100
+(B) 300
+(C) 500
+(D) 1500
+ 
+Q.8
+For a vector E, which one of the following statements is NOT TRUE?  
+(A) If 
+0,
+∇⋅
+=
+E
+  E is called solenoidal. 
+(B) If 
+0,
+∇×
+=
+E
+ E is called conservative.  
+(C) If 
+0,
+∇×
+=
+E
+ E is called irrotational. 
+(D) If
+0,
+∇⋅
+=
+E
+ E is called irrotational. 
+ 
+Q.9
+The complex function tanh ( )s is analytic over a region of the imaginary axis of the complex 
+s-plane if the following is TRUE everywhere in the region for all integers n 
+(A) 
+( )
+0
+Re s =
+ 
+(B) 
+( )
+Im s
+nπ
+≠
+ 
+(C) 
+( )
+3
+n
+Im s
+π
+≠
+ 
+(D) 
+(2
+1)
+( )
+2
+n
+Im s
+π
++
+≠
+ 
+
+=== PAGE 39 ===
+2013                                                                                                                                         INSTRUMENTATION ENGG. - IN                    
+ 
+IN-C 
+4/20
+Q.10
+Two systems with impulse responses 
+1( )
+h t and 
+2( )
+h t  are connected in cascade. Then the overall   
+impulse response of the cascaded system is given by
+(A) product of 
+1( )
+h t and 
+2( )
+h t 
+(B) sum of  
+1( )
+h t and
+2( )
+h t 
+(C) convolution of  
+1( )
+h t and 
+2( )
+h t 
+(D) subtraction of 
+2( )
+h t from 
+1( )
+h t 
+ 
+Q.11
+If the A-matrix of the state space model of a SISO linear time invariant system is rank deficient, the 
+transfer function of the system must have 
+(A) a pole with a positive real part 
+(B) a pole with a negative real part
+(C) a pole with a positive imaginary part 
+(D) a pole at the origin 
+ 
+Q.12
+The dimension of the  null space of the matrix 
+0
+1
+1
+1
+1
+0
+1
+0
+1
+−
+−
+−
+
+
+
+
+
+
+
+
+  is  
+(A) 0 
+(B) 1 
+(C)  2 
+(D)  3 
+ 
+Q.13
+The Bode plot of a transfer function 
+)
+(s
+G
+ is shown in the figure below.  
+ 
+Gain (dB)
+ 
+The gain (20 log
+( ) )
+G s
+ is 32 dB and –8 dB at 1 rad/s and 10 rad/s respectively. The phase is 
+negative for all ω. Then 
+)
+(s
+G
+ is 
+(A) 
+s
+8.
+39
+ 
+(B) 
+2
+8.
+39
+s
+ 
+(C)  s
+32 
+ 
+(D)  
+2
+32
+s
+ 
+ 
+
+=== PAGE 40 ===
+2013                                                                                                                                         INSTRUMENTATION ENGG. - IN                    
+ 
+IN-C 
+5/20
+Q.14
+In the feedback network shown below, if the feedback factor k is increased, then the  
+ 
+ 
+(A) input impedance increases and output impedance decreases 
+(B) input impedance increases and output impedance also increases
+(C) input impedance decreases and output impedance also decreases 
+(D) input impedance decreases and output impedance increases 
+ 
+Q.15
+In the circuit shown below what is the output voltage 
+)
+(
+out
+V
+in Volts if a silicon transistor Q and an 
+ideal op-amp are used? 
+ 
+ 
+(A) 
+15  
+(B) 
+0.7  
+(C)  0.7   
+(D)  15  
+ 
+Q.16
+An accelerometer has input range of 0 to 10g, natural frequency 30 Hz and mass 0.001 kg. The 
+range of the secondary displacement transducer in mm required to cover the input range is  
+(A) 0 to 2.76 
+(B) 0 to 9.81 
+(C)  0 to 11.20 
+(D)  0 to 52.10 
+ 
+Q.17
+Consider a delta connection of resistors and its equivalent star connection as shown. If all elements 
+of the delta connection are scaled by a factor k, k> 0, the elements of the corresponding star 
+equivalent will be scaled by a factor of 
+RB
+RC
+Rb
+Ra
+Rc
+RA
+(A) k2 
+(B) k 
+(C) 1/k 
+(D) 
+k 
+ 
+
+=== PAGE 41 ===
+2013                                                                                                                                         INSTRUMENTATION ENGG. - IN                    
+ 
+IN-C 
+6/20
+Q.18
+The impulse response of a system is 
+)
+(
+)
+(
+t
+u
+t
+t
+h
+=
+. For an input 
+,)1
+( −
+t
+u
+ the output is 
+(A) 
+)
+(
+2
+2
+t
+u
+t
+ 
+(B) 
+)1
+(
+2
+)1
+(
+−
+−
+t
+u
+t
+t
+  
+(C) 
+)1
+(
+2
+2)1
+(
+−
+−
+t
+u
+t
+ 
+(D) 
+)1
+(
+2
+1
+2
+−
+−
+t
+u
+t
+ 
+ 
+Q.19
+A bulb in a staircase has two switches, one switch being at the ground floor and the other one at the 
+first floor. The bulb can be turned ON and also can be turned OFF by any one of the switches 
+irrespective of the state of the other switch. The logic of switching of the bulb resembles 
+(A) an AND gate
+(B) an OR gate
+(C) an XOR gate  
+(D) a NAND gate  
+ 
+Q.20
+The differential pressure transmitter of a flow meter using a venturi tube reads 2.5 × 105 Pa for a 
+flow rate of 0.5 m3/s. The approximate flow rate in m3/s for a differential pressure 0.9 × 105 Pa is 
+(A) 0.30
+(B) 0.18
+(C)  0.83
+(D)  0.60
+ 
+Q.21
+A band-limited signal with a maximum frequency of 5 kHz is to be sampled. According to the 
+sampling theorem, the sampling frequency in kHz which is not valid is 
+(A) 5 
+(B) 12 
+(C) 15 
+(D) 20 
+ 
+Q.22
+A continuous random variable X has a probability density function
+,
+)
+(
+x
+e
+x
+f
+−
+=
+∞
+<
+< x
+0
+. Then 
+}
+1
+{
+>
+X
+P
+ is 
+(A) 0.368 
+(B) 0.5 
+(C) 0.632 
+(D)  1.0 
+ 
+Q.23
+Match the following biomedical instrumentation techniques with their applications 
+ 
+P : Otoscopy
+U : Respiratory volume measurement
+Q : Ultrasound Technique
+V : Ear diagnostics
+R : Spirometry 
+W : Echo-cardiography 
+S : Thermodilution Technique 
+X : Heart volume measurement 
+(A) P-U, Q-V, R-X, S-W 
+(B) P-V, Q-U, R-X, S-W 
+(C) P-V, Q-W, R-U, S-X 
+(D) P-V, Q-W, R-X, S-U 
+ 
+Q.24
+The discrete-time transfer function 
+1
+1
+1
+2
+1
+0.5
+z
+z
+−
+−
+−
+−
+ is 
+(A) non-minimum phase and unstable. 
+(B) minimum phase and unstable. 
+(C) minimum phase and stable.
+(D) non-minimum phase and stable. 
+ 
+Q.25
+The type of the  partial differential equation 
+2
+2
+f
+f
+t
+x
+∂
+∂
+=
+∂
+∂
+  is 
+(A) Parabolic 
+(B) Elliptic  
+(C) Hyperbolic 
+(D) Nonlinear 
+ 
+
+=== PAGE 42 ===
+2013                                                                                                                                         INSTRUMENTATION ENGG. - IN                    
+ 
+IN-C 
+7/20
+Q.26 to Q.55 carry two marks each. 
+ 
+Q.26
+Three capacitors C1, C2 and C3 whose values are 10µF, 5µF, and 2µF respectively, have breakdown 
+voltages of 10V, 5V, and 2V respectively. For the interconnection shown below, the maximum safe 
+voltage in Volts that can be applied across the combination, and the corresponding total charge 
+in µC stored in the effective capacitance across the terminals are, respectively, 
+C3
+C1
+C2
+(A) 2.8 and 36 
+(B) 7 and  119 
+(C) 2.8 and  32 
+(D) 7 and  80 
+ 
+Q.27
+Signals from fifteen thermocouples are multiplexed and each one is sampled once per second with a 
+16-bit ADC. The digital samples are converted by a parallel to serial converter to generate a serial 
+PCM  signal. This PCM signal is frequency modulated with FSK modulator with 1200 Hz as 1 and 
+960 Hz as 0. The minimum band allocation required for faithful reproduction of the signal by the 
+FSK receiver without considering noise is 
+(A) 840 Hz to 1320 Hz 
+(B) 960 Hz to 1200 Hz 
+(C) 1080 Hz to 1320 Hz 
+(D) 720 Hz to 1440 Hz 
+ 
+Q.28
+The impulse response of a continuous time system is given by ( )
+(
+1)
+(
+3)
+h t
+t
+t
+δ
+δ
+=
+−
++
+−
+. The value 
+of the step response at  t = 2  is 
+(A)  0 
+(B)  1 
+(C)  2   
+(D)  3   
+ 
+Q.29
+For the circuit shown below, the knee current of the ideal Zener diode is 10 mA. To maintain 5 V 
+across 
+,
+L
+R
+ the minimum value of the load resistor 
+L
+R in Ω and the minimum power rating of the 
+Zener diode in mW, respectively, are 
+ 
+ 
+100 Ω 
+ILoad
+VZ = 5 V
+10 V
+RL
+ 
+ 
+(A) 125 and 125  
+(B) 125 and 250  
+(C) 250 and 125  
+(D) 250 and 250  
+
+=== PAGE 43 ===
+2013                                                                                                                                         INSTRUMENTATION ENGG. - IN                    
+ 
+IN-C 
+8/20
+ 
+Q.30
+Two magnetically uncoupled inductive coils have Q factors q1 and q2 at the chosen operating 
+frequency. Their respective resistances are R1 and R2. When connected in series, the effective 
+Q factor of the series combination at the same operating frequency is 
+(A)  
+1
+2
+q
+q
++
+ 
+(B)  
+1
+2
+(1/
+)
+(1/
+)
+q
+q
++
+ 
+(C)  
+1
+1
+2
+2
+1
+2
+(
+) / ( 
+)
+q R
+q R
+R
+R
++
++
+ 
+(D)  
+1
+2
+2
+1
+1
+2
+(
+) / ( 
+)
+q R
+q R
+R
+R
++
++
+ 
+ 
+Q.31
+The open-loop transfer function of a dc motor is given as 
+s
+s
+V
+s
+a
+10
+1
+10
+)
+(
+)
+(
++
+=
+ω
+. When connected in 
+feedback as shown below, the approximate value of 
+a
+K that will reduce the time constant of the 
+closed loop system by one hundred times as compared to that of the  open-loop system is  
+ 
+ 
+(A) 1 
+(B) 5 
+(C) 10 
+(D) 100 
+ 
+Q.32
+The following arrangement consists of an ideal transformer and an attenuator, which attenuates 
+by a factor of 0.8. An ac voltage
+1
+WX
+V
+= 100V is applied across WX to get an open circuit voltage 
+1
+YZ
+V
+ across YZ. Next, an ac voltage
+2
+YZ
+V
+= 100V is applied across YZ to get an open circuit 
+voltage
+2
+WX
+V
+across WX. Then, 
+1
+1
+/
+YZ
+WX
+V
+V
+, 
+2
+2
+/
+WX
+YZ
+V
+V
+   are respectively,  
+W
+X
+Y
+Z
+1:1.25
+(A) 125/100 and 80/100 
+(B) 100/100 and 80/100 
+(C) 100/100 and 100/100 
+(D) 80/100 and 80/100 
+ 
+Q.33
+Considering the transformer to be ideal, the transmission parameter ‘A’ of the 2-port network 
+shown in the figure below is 
+1:2
+5Ω
+5Ω
+5Ω
+5Ω
+5Ω
+5Ω
+5Ω
+5Ω
+2Ω
+2Ω
+2Ω
+2Ω
+2Ω
+2Ω
+2Ω
+2Ω
+2
+2′2′2′2′
+V2
+I2
+1
+1′1′1′1′
+V1
+I1
+(A) 1.3 
+(B) 1.4 
+(C) 0.5 
+(D) 2.0 
+
+=== PAGE 44 ===
+2013                                                                                                                                         INSTRUMENTATION ENGG. - IN                    
+ 
+IN-C 
+9/20
+Q.34
+The digital circuit shown below uses two negative edge-triggered D-flip-flops. Assuming initial 
+condition of Q1 and Q0 as zero, the output  Q1Q0  of this circuit is 
+D1
+Q1
+D0
+Q0
+Q0
+Q1
+clock
+D-Flip-flop
+D-Flip-flop
+(A) 00,01,10,11,00 … 
+(B) 00,01,11,10,00 … 
+(C) 00,11,10,01,00 … 
+(D) 00,01,11,11,00 …
+ 
+Q.35
+While numerically solving the differential equation  
+2
+2
+0,
+dy
+xy
+dx +
+=
+1
+)
+0
+(
+=
+y
+ using Euler’s predictor-
+corrector (improved Euler-Cauchy) method with a step size of 0.2, the value of y after the first step 
+is 
+(A) 1.00 
+(B) 1.03 
+(C) 0.97 
+(D) 0.96 
+ 
+Q.36
+One pair of eigenvectors corresponding to the two eigenvalues of the matrix 
+
+
+
+
+−
+0
+1
+1
+0
+ is 
+(A) 
+
+
+
+
+−
+
+
+
+
+−
+1
+,
+1
+j
+j
+ 
+(B) 
+
+
+
+−
+
+
+
+
+0
+1
+,
+1
+0
+ 
+(C)  
+
+
+
+
+
+
+
+
+1
+0
+,
+1
+j
+ 
+(D)  
+
+
+
+
+
+
+
+
+1
+,
+1
+j
+j
+ 
+ 
+Q.37
+Measurement of optical absorption of a solution is disturbed by the additional stray light falling at 
+the photo-detector. For estimation of the error caused by stray light the following data could be 
+obtained from controlled experiments. 
+ 
+Photo-detector output without solution and without stray light is 500 µW. 
+ 
+Photo-detector output without solution and with stray light is 600 µW. 
+ 
+Photo-detector output with solution and with stray light is 200 µW. 
+The percent error in computing absorption coefficient due to stray light is 
+(A) 12.50 
+(B) 31.66 
+(C) 33.33 
+(D) 94.98  
+ 
+Q.38
+Two ammeters 
+1
+A and 
+2
+A  measure the same current and provide readings 1I and 
+2I , respectively. 
+The ammeter errors can be characterized as independent zero mean Gaussian random variables of 
+standard deviations 
+1
+σ and 
+2,
+σ
+ respectively. The value of the current is computed as : 
+1
+2
+(1
+)
+I
+I
+I
+µ
+µ
+=
++
+−
+ 
+The value of µ which gives the lowest standard deviation of I is  
+(A)  
+2
+2
+2
+2
+1
+2
+σ
+σ
+σ
++
+ 
+(B)  
+2
+1
+2
+2
+1
+2
+σ
+σ
+σ
++
+ 
+(C)  
+2
+1
+2
+σ
+σ
+σ
++
+ 
+(D) 
+1
+1
+2
+σ
+σ
+σ
++
+ 
+
+=== PAGE 45 ===
+2013
+INSTRUMENTATIONENGG.-IN
+Q.39
+The circuit below incorporates a permanent magnet moving coil milli-ammeter of range 1 mA
+having a series resistance of 10 kQ. Assuming constant diode forward resistance of 50 Q, a forward
+diode drop of O.7 V and infinite reverse diode resistance for each diode, the reading of the meter in
+mA is
+10kΩ
+10kΩ
+5V,
+50Hz
+(A) 0.45
+(B) 0.5
+(C) 0.7
+(D) 0.9
+Q.40
+In the circuit shown below, Qi has negligible collector-to-emitter saturation voltage and the diode
+drops negligible voltage across it under forward bias. If Vec is +5 V, X and Y are digital signals
+with O V as logic O and Vcc as logic 1, then the Boolean expression for Z is
++Vcc
+≤R1
+Z
+R2
+Diode
+(B) XY
+(C) xY
+(D) XY
+(A) XY
+Q.41
+In the circuit shown below the op-amps are ideal. Then Vout in Volts is
+1kQ
+1kQ
+-2Vo一
++15 V
++15 V
+but
+1 kΩ
+-15V
++1 V
+1kQ
+1kQ
+(A) 4
+(B) 6
+(C) 8
+(D) 10
+IN-C
+10/20
+=== PAGE 46 ===
+2013                                                                                                                                         INSTRUMENTATION ENGG. - IN                    
+ 
+IN-C 
+11/20
+Q.42
+A voltage 
+t
+ω
+sin
+1000
+ Volts is applied across YZ. Assuming ideal diodes, the voltage measured 
+across WX in Volts, is  
+1kΩ
+_
++ 1kΩ
+W
+X
+Z
+Y
+(A) 
+t
+ω
+sin
+ 
+(B) 
+2
+/)
+sin
+(sin
+t
+t
+ω
+ω +
+ 
+(C) 
+2
+/)
+sin
+(sin
+t
+t
+ω
+ω −
+ 
+(D) 0 for all t 
+ 
+Q.43
+The signal flow graph for a system is given below. The transfer function 
+)
+(
+)
+(
+s
+U
+s
+Y
+ for this system is 
+given as 
+(A) 
+2
+6
+5
+1
+2
++
++
++
+s
+s
+s
+ 
+(B) 
+2
+6
+1
+2
++
++
++
+s
+s
+s
+ 
+(C) 
+2
+4
+1
+2
++
++
++
+s
+s
+s
+ 
+(D) 
+2
+6
+5
+1
+2
++
++
+s
+s
+ 
+ 
+
+=== PAGE 47 ===
+2013                                                                                                                                         INSTRUMENTATION ENGG. - IN                    
+ 
+IN-C 
+12/20
+Q.44
+A signal 
+t
+t
+t
+t
+Vi
+π
+π
+π
+100000
+sin
+10
+4000
+sin
+10
+100
+sin
+10
+10
+)
+(
++
++
++
+=
+ is supplied to a filter circuit 
+(shown below) made up of ideal op-amps. The least attenuated frequency component in the output 
+will be  
+ 
+F
+0.1
+0.1
+0.1
+0.1µ
+Vi(t)
+750Ω
+750Ω
+750Ω
+750Ω
+F
+0.1
+0.1
+0.1
+0.1µ
+V0(t)
+1µF
+F
+0.1
+0.1
+0.1
+0.1µ
+1kΩ
+2kΩ
+(A) 0 Hz 
+(B) 50 Hz 
+(C) 2 kHz 
+(D) 50 kHz 
+ 
+Q.45
+In the circuit shown below, if the source voltage VS = 100∠53.13° Volts, then the Thevenin’s 
+equivalent voltage in Volts as seen by the load resistance RL is 
+ 
+Ω
+VS
+j4 Ω
+j6 Ω
+5Ω
+5Ω
+5Ω
+5Ω
+3Ω
+3Ω
+3Ω
+3Ω
+RL=10 
+10VL1
+j40I2
+I2
+I1
+VL1
+(A) 100∠90°  
+(B) 800∠0°  
+(C) 800∠90°  
+(D) 100∠60° 
+ 
+Q.46
+The Laplace Transform representation of the triangular pulse shown below is 
+(A) 
+]
+1
+[
+1
+2
+2
+s
+e
+s
+−
++
+  
+(B) 
+]
+1
+[
+1
+2
+2
+s
+s
+e
+e
+s
+−
+−+
+−
+  
+(C)  
+2
+2
+1 [1
+2
+]
+s
+s
+e
+e
+s
+−
+−
+−
++
+ 
+(D)  
+]
+2
+1
+[
+1
+2
+2
+s
+s
+e
+e
+s
+−
+−+
+−
+ 
+ 
+Q.47
+The maximum value of the solution 
+)
+(t
+y
+ of the differential equation 
+0
+)
+(
+)
+(
+=
++
+t
+y
+t
+y
+&&
+ with initial 
+conditions 
+1
+)
+0
+(
+=
+y&
+ and 
+,
+1
+)
+0
+(
+=
+y
+for 
+0
+≥
+t
+ is 
+(A) 1 
+(B) 2 
+(C)  π 
+(D)  
+2 
+
+=== PAGE 48 ===
+2013                                                                                                                                         INSTRUMENTATION ENGG. - IN                    
+ 
+IN-C 
+13/20
+Common Data Questions 
+Common Data for Questions 48 and 49:   
+ 
+A tungsten wire used in a constant current hot wire anemometer has the following parameters : 
+ 
+Resistance at 0° C is 10Ω, Surface area is 
+4
+2
+10
+m
+−
+,  Linear temperature coefficient of resistance of the 
+tungsten wire is 
+3
+4.8 10−
+×
+/°C, Convective heat transfer coefficient is 
+2
+25.2
+/
+W
+m /°C, flowing air 
+temperature is 30°C, wire current is 100 mA, mass-specific heat product is 
+5
+2.5 10
+J
+−
+×
+/°C 
+ 
+Q.48
+At steady state, the resistance of the wire in Ω is 
+(A) 10.000 
+(B) 10.144 
+(C) 12.152  
+(D) 14.128 
+ 
+Q.49
+The thermal time constant of the hot wire under flowing air condition in ms  is  
+(A) 24.5 
+(B) 12.25 
+(C) 6.125 
+(D) 3.0625 
+ 
+Common Data for Questions 50 and 51:   
+ 
+A piezo-electric force sensor, connected by a cable to a voltage amplifier, has the following parameters : 
+ 
+Crystal properties : Stiffness 
+9
+10 N/m, Damping ratio 0.01, Natural frequency 
+5
+10 rad/s, Force-to-Charge 
+sensitivity 
+9
+10−C/N, Capacitance 
+9
+10−F  with its loss angle assumed negligible 
+Cable properties : Capacitance 2 × 
+9
+10−F with its resistance assumed negligible 
+Amplifier properties : Input impedance 1 MΩ, Bandwidth 1MHz , Gain 3 
+Q.50
+The minimum frequency of a force signal in Hz within its useful mid-band range of measurement, 
+for which the gain amplitude is more than 0.95, approximately is, 
+(A) 16 
+(B) 160 
+(C) 1600 
+(D) 16 ×103
+ 
+Q.51
+The maximum frequency of a force signal in Hz below the natural frequency within its useful mid-
+band range of measurement, for which the gain amplitude is less than 1.05, approximately is, 
+(A) 35
+(B) 350
+(C) 3500
+(D) 16 ×103
+ 
+
+=== PAGE 49 ===
+2013                                                                                                                                         INSTRUMENTATION ENGG. - IN                    
+ 
+IN-C 
+14/20
+Linked Answer Questions 
+Statement for Linked Answer Questions 52 and 53:  
+ 
+A differential amplifier with signal terminals X,Y,Z is connected as shown in Fig. (a) below for CMRR 
+measurement where the differential amplifier has an additional constant offset voltage in the output. The 
+observations obtained are: when 
+0
+2 ,
+3
+iV
+V V
+mV
+=
+=
+, and when 
+0
+3 ,
+4
+.
+iV
+V V
+mV
+=
+=
+  
+ 
+ 
+                               Fig. (a)                                                     Fig. (b) 
+ 
+Q.52
+Assuming its differential gain to be 10 and the op-amp to be otherwise ideal, the CMRR is  
+(A) 
+2
+10 
+(B) 
+3
+10 
+(C) 
+4
+10 
+(D) 
+5
+10 
+ 
+Q.53
+The differential amplifier is connected as shown in Fig. (b) above to a single strain gage bridge. 
+Let the strain gage resistance vary around its no-load resistance R by ±1%. Assume the input 
+impedance of the amplifier to be high compared to the equivalent source resistance of the bridge, 
+and the common mode characteristic to be as obtained above. The output voltage in mV varies 
+approximately from 
+(A) +128 to –128 
+(B) +128 to –122 
+(C) +122 to –122 
+(D) +99 to –101 
+ 
+Statement for Linked Answer Questions 54 and 55:   
+ 
+Consider a plant with the transfer function
+( )
+(
+)
+3
+1
+1
+G s
+s
+=
++
+. Let 
+u
+K and 
+uT be the ultimate gain and 
+ultimate period corresponding to the frequency response based closed loop Ziegler-Nichols cycling 
+method, respectively. The Ziegler-Nichols tuning rule for a P-controller is given as :
+0.5
+u
+K
+K
+=
+.  
+ 
+Q.54
+The values of  
+u
+K
+and 
+uT , respectively, are 
+(A) 2
+2 and 2π 
+(B)  8 and 2π 
+(C) 8 and 2
+3
+π
+ 
+(D) 2
+2 and 2
+3
+π
+  
+Q.55
+The gain of the transfer function between the plant output and an additive load disturbance input of 
+frequency 2
+uT
+π
+ in closed loop with a P-controller designed according to the Ziegler-Nichols 
+tuning rule as given above is  
+(A)  –1.0 
+(B) 0.5 
+(C) 1.0 
+(D) 2.0 
+ 
+
+=== PAGE 50 ===
+2013                                                                                                                                         INSTRUMENTATION ENGG. - IN                    
+ 
+IN-C 
+15/20
+General Aptitude (GA) Questions 
+Q.56 to Q.60 carry one mark each. 
+Q.56
+They were requested not to quarrel with others. 
+Which one of the following options is the closest in meaning to the word quarrel? 
+(A) make out
+(B) call out
+(C) dig out 
+(D) fall out 
+ 
+Q.57
+In the summer of 2012, in New Delhi, the mean temperature of Monday to Wednesday was 41°C 
+and of Tuesday to Thursday was 43°C. If the temperature on Thursday was 15% higher than that of 
+Monday, then the temperature in °C on Thursday was 
+(A) 40 
+(B) 43 
+(C) 46 
+(D) 49 
+ 
+Q.58
+Complete the sentence: 
+Dare _______________ mistakes. 
+(A) commit 
+(B) to commit 
+(C) committed  
+(D) committing  
+ 
+Q.59
+Choose the grammatically CORRECT sentence: 
+(A) Two and two add four.
+(B) Two and two become four. 
+(C) Two and two are four. 
+(D) Two and two make four. 
+ 
+Q.60
+Statement: You can always give me a ring whenever you need. 
+Which one of the following is the best inference from the above statement? 
+(A) Because I have a nice caller tune. 
+(B) Because I have a better telephone facility. 
+(C) Because a friend in need is a friend indeed. 
+(D) Because you need not pay towards the telephone bills when you give me a ring.
+ 
+Q.61 to Q.65 carry two marks each. 
+Q.61
+What is the chance that a leap year, selected at random, will contain 53 Saturdays? 
+(A) 2/7
+(B) 3/7
+(C) 1/7 
+(D) 5/7 
+ 
+Q.62
+Statement: There were different streams of freedom movements in colonial India carried out by the 
+moderates, liberals, radicals, socialists, and so on. 
+Which one of the following is the best inference from the above statement? 
+(A) The emergence of nationalism in colonial India led to our Independence. 
+(B) Nationalism in India emerged in the context of colonialism. 
+(C) Nationalism in India is homogeneous. 
+(D) Nationalism in India is heterogeneous. 
+ 
+Q.63
+The set of values of p for which the roots of the equation 3x2+2x+p(p–1) = 0 are of opposite sign is
+(A) (–∞, 0) 
+(B) (0, 1) 
+(C) (1, ∞)   
+(D) (0, ∞)   
+
+=== PAGE 51 ===
+2013                                                                                                                                         INSTRUMENTATION ENGG. - IN                    
+ 
+IN-C 
+16/20
+ 
+Q.64
+A car travels 8 km in the first quarter of an hour, 6 km in the second quarter and 16 km in the third 
+quarter. The average speed of the car in km per hour over the entire journey is  
+(A) 30 
+(B) 36 
+(C) 40 
+(D) 24 
+ 
+Q.65
+Find the sum to n terms of the series 10+84+ 734 + ..... 
+(A) (
+)
+1
+10
+1
+9
+9
++
++
+n
+ 
+(B) (
+)
+1
+8
+1
+9
+9
++
+−
+n
+ 
+(C) (
+)
+n
+n
++
+−
+8
+1
+9
+9
+ 
+(D) (
+)
+2
+8
+1
+9
+9
+n
+n
++
+−
+ 
+ 
+ 
+ 
+END OF THE QUESTION PAPER 
+
+=== PAGE 52 ===
+SESSION - 4
+=== PAGE 53 ===
+2013                                                                                                                           Question Booklet Code                                               
+ 
+IN-D 
+ 
+1/20
+IN : INSTRUMENTATION ENGINEERING 
+   
+Duration: Three Hours 
+                  Maximum Marks: 100  
+Read the following instructions carefully. 
+ 
+1. Do not open the seal of the Question Booklet until you are asked to do so by the invigilator. 
+2. Take out the Optical Response Sheet (ORS) from this Question Booklet without breaking the seal 
+and read the instructions printed on the ORS carefully. If you find that either: 
+a. 
+The Question Booklet Code printed at the right hand top corner of this page does not match with 
+the Question Booklet Code at the right hand top corner of the ORS or 
+b. 
+The Question Paper Code preceding the Registration number on the ORS is not IN,  
+            then exchange the booklet immediately with a new sealed Question Booklet.  
+3. On the right hand side of the ORS, using ONLY a black ink ballpoint pen, (i) darken the appropriate 
+bubble under each digit of your registration number and (ii) write your registration number, your 
+name and name of the examination centre and put your signature at the specified location.  
+4. This Question Booklet contains 20 pages including blank pages for rough work. After you are 
+permitted to open the seal, check all pages and report discrepancies, if any, to the invigilator. 
+5. There are a total of 65 questions carrying 100 marks. All these questions are of objective type. Each 
+question has only one correct answer. Questions must be answered on the left hand side of the ORS 
+by darkening the appropriate bubble (marked A, B, C, D) using ONLY a black ink ballpoint pen 
+against the question number. For each question darken the bubble of the correct answer. More 
+than one answer bubbled against a question will be treated as an incorrect response. 
+6. Since bubbles darkened by the black ink ballpoint pen cannot be erased, candidates should darken the 
+bubbles in the ORS very carefully. 
+7. Questions Q.1 – Q.25 carry 1 mark each. Questions Q.26 – Q.55 carry 2 marks each. The 2 marks 
+questions include two pairs of common data questions and two pairs of linked answer questions. The 
+answer to the second question of the linked answer questions depends on the answer to the first 
+question of the pair. If the first question in the linked pair is wrongly answered or is not attempted, 
+then the answer to the second question in the pair will not be evaluated. 
+8. Questions Q.56 – Q.65 belong to General Aptitude (GA) section and carry a total of 15 marks. 
+Questions Q.56 – Q.60 carry 1 mark each, and questions Q.61 – Q.65 carry 2 marks each. 
+9. Questions not attempted will result in zero mark and wrong answers will result in NEGATIVE 
+marks.  For all 1 mark questions, ⅓ mark will be deducted for each wrong answer. For all 2 marks 
+questions, ⅔ mark will be deducted for each wrong answer.  However, in the case of the linked 
+answer question pair, there will be negative marks only for wrong answer to the first question and no 
+negative marks for wrong answer to the second question.  
+10. Calculator is allowed whereas charts, graph sheets or tables are NOT allowed in the examination hall. 
+11. Rough work can be done on the Question Booklet itself. Blank pages are provided at the end of the 
+Question Booklet for rough work. 
+12. Before the start of the examination, write your name and registration number in the space provided 
+below using a black ink ballpoint pen. 
+Name 
+ 
+ 
+Registration Number 
+IN 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+D
+
+=== PAGE 54 ===
+2013                                                                                                                                         INSTRUMENTATION ENGG. - IN                    
+ 
+IN-D 
+2/20
+Q.1 to Q.25 carry one mark each. 
+ 
+Q.1
+In the feedback network shown below, if the feedback factor k is increased, then the  
+ 
+A0
+k
+vin
+vout
+v1+
++
++
++
++
+vf = kvout
+–
+–
+–
+–
+–
+ 
+ 
+(A) input impedance increases and output impedance decreases
+(B) input impedance increases and output impedance also increases 
+(C) input impedance decreases and output impedance also decreases 
+(D) input impedance decreases and output impedance increases 
+ 
+Q.2
+The Bode plot of a transfer function 
+)
+(s
+G
+ is shown in the figure below.  
+ 
+Gain (dB)
+ 
+The gain (20 log
+( ) )
+G s
+ is 32 dB and –8 dB at 1 rad/s and 10 rad/s respectively. The phase is 
+negative for all ω. Then 
+)
+(s
+G
+ is 
+(A) 
+s
+8.
+39
+ 
+(B) 
+2
+8.
+39
+s
+ 
+(C)  s
+32 
+ 
+(D)  
+2
+32
+s
+ 
+ 
+
+=== PAGE 55 ===
+2013                                                                                                                                         INSTRUMENTATION ENGG. - IN                    
+ 
+IN-D 
+3/20
+Q.3
+In the circuit shown below what is the output voltage 
+)
+(
+out
+V
+in Volts if a silicon transistor Q and an 
+ideal op-amp are used? 
+ 
+ 
+(A) 
+15  
+(B) 
+0.7  
+(C)  0.7   
+(D)  15  
+ 
+Q.4
+An accelerometer has input range of 0 to 10g, natural frequency 30 Hz and mass 0.001 kg. The 
+range of the secondary displacement transducer in mm required to cover the input range is  
+(A) 0 to 2.76 
+(B) 0 to 9.81 
+(C)  0 to 11.20 
+(D)  0 to 52.10 
+ 
+Q.5
+Consider a delta connection of resistors and its equivalent star connection as shown. If all elements 
+of the delta connection are scaled by a factor k, k> 0, the elements of the corresponding star 
+equivalent will be scaled by a factor of 
+RB
+RC
+Rb
+Ra
+Rc
+RA
+(A) k2 
+(B) k 
+(C) 1/k 
+(D) 
+k 
+ 
+Q.6
+The impulse response of a system is 
+)
+(
+)
+(
+t
+u
+t
+t
+h
+=
+. For an input 
+,)1
+( −
+t
+u
+ the output is 
+(A) 
+)
+(
+2
+2
+t
+u
+t
+ 
+(B) 
+)1
+(
+2
+)1
+(
+−
+−
+t
+u
+t
+t
+  
+(C) 
+)1
+(
+2
+2)1
+(
+−
+−
+t
+u
+t
+ 
+(D) 
+)1
+(
+2
+1
+2
+−
+−
+t
+u
+t
+ 
+ 
+Q.7
+A bulb in a staircase has two switches, one switch being at the ground floor and the other one at the 
+first floor. The bulb can be turned ON and also can be turned OFF by any one of the switches 
+irrespective of the state of the other switch. The logic of switching of the bulb resembles 
+(A) an AND gate 
+(B) an OR gate 
+(C) an XOR gate   
+(D) a NAND gate   
+ 
+Q.8
+The differential pressure transmitter of a flow meter using a venturi tube reads 2.5 × 105 Pa for a 
+flow rate of 0.5 m3/s. The approximate flow rate in m3/s for a differential pressure 0.9 × 105 Pa is 
+(A) 0.30
+(B) 0.18
+(C)  0.83
+(D)  0.60
+ 
+
+=== PAGE 56 ===
+2013                                                                                                                                         INSTRUMENTATION ENGG. - IN                    
+ 
+IN-D 
+4/20
+Q.9
+A band-limited signal with a maximum frequency of 5 kHz is to be sampled. According to the 
+sampling theorem, the sampling frequency in kHz which is not valid is 
+(A) 5 
+(B) 12 
+(C) 15 
+(D) 20 
+ 
+Q.10
+A continuous random variable X has a probability density function
+,
+)
+(
+x
+e
+x
+f
+−
+=
+∞
+<
+< x
+0
+. Then 
+}
+1
+{
+>
+X
+P
+ is 
+(A) 0.368 
+(B) 0.5 
+(C) 0.632 
+(D)  1.0 
+ 
+Q.11
+Match the following biomedical instrumentation techniques with their applications 
+ 
+P : Otoscopy
+U : Respiratory volume measurement
+Q : Ultrasound Technique 
+V : Ear diagnostics 
+R : Spirometry 
+W : Echo-cardiography 
+S : Thermodilution Technique 
+X : Heart volume measurement 
+(A) P-U, Q-V, R-X, S-W 
+(B) P-V, Q-U, R-X, S-W 
+(C) P-V, Q-W, R-U, S-X 
+(D) P-V, Q-W, R-X, S-U 
+ 
+Q.12
+The type of the  partial differential equation 
+2
+2
+f
+f
+t
+x
+∂
+∂
+=
+∂
+∂
+  is 
+(A) Parabolic 
+(B) Elliptic  
+(C) Hyperbolic 
+(D) Nonlinear 
+ 
+Q.13
+The discrete-time transfer function 
+1
+1
+1
+2
+1
+0.5
+z
+z
+−
+−
+−
+−
+ is 
+(A) non-minimum phase and unstable. 
+(B) minimum phase and unstable. 
+(C) minimum phase and stable.
+(D) non-minimum phase and stable. 
+ 
+Q.14
+The transfer function 
+)
+(
+)
+(
+1
+2
+s
+V
+s
+V
+ of the circuit shown below is 
+ 
+ 
+ 
+(A) 
+1
+1
+5.0
++
++
+s
+s
+ 
+(B) 
+2
+6
+3
++
++
+s
+s
+ 
+(C) 
+1
+2
++
++
+s
+s
+ 
+(D) 
+2
+1
++
++
+s
+s
+ 
+ 
+
+=== PAGE 57 ===
+2013                                                                                                                                         INSTRUMENTATION ENGG. - IN                    
+ 
+IN-D 
+5/20
+Q.15
+Assuming zero initial condition, the response 
+)
+(t
+y
+ of the system given below to a unit step input 
+)
+(t
+u
+ is 
+ 
+ 
+ 
+(A) 
+)
+(t
+u
+ 
+(B)  
+)
+(t
+u
+t
+ 
+(C)  
+)
+(
+2
+2
+t
+u
+t
+ 
+(D) 
+)
+(t
+u
+e t
+−
+ 
+ 
+Q.16
+The operational amplifier shown in the circuit below has a slew rate of 
+.
+s
+/
+Volts
+8.0
+µ
+ The input 
+signal is 
+.)
+(
+sin
+25
+.0
+t
+ω
+ The maximum frequency of input  in kHz for which there is no distortion in 
+the output is 
+ 
+(A) 23.84  
+(B) 25.0  
+(C) 50.0 
+(D) 46.60  
+ 
+Q.17
+Which one of the following statements is NOT TRUE for a continuous time causal and stable 
+LTI system? 
+(A) All the poles of the system must lie on the left side of the  jω axis. 
+(B) Zeros of the system can lie anywhere  in the s-plane. 
+(C) All the poles must lie within 
+1
+s =
+. 
+(D) All the roots of the characteristic equation must be located on the left side of the jω axis. 
+ 
+Q.18
+A source 
+( )
+cos100
+sv t
+V
+t
+π
+=
+ has an internal impedance of 4 + j3 Ω. If a purely resistive load  
+connected to this source has to extract the maximum power out of the source, its value in Ω should be
+(A) 3 
+(B) 4 
+(C) 5 
+(D) 7 
+ 
+
+=== PAGE 58 ===
+2013                                                                                                                                         INSTRUMENTATION ENGG. - IN                    
+ 
+IN-D 
+6/20
+Q.19
+In the transistor circuit as shown  below, the value of resistance RE in kΩ  is approximately, 
+ 
+ 
++10 V
+RE
+Vout  
+1.5 kΩ
+0.1µF
+0.1µF
+I C = 2.0 mA
+VCE =5.0 V
+6kΩ
+15k Ω
+(A) 1.0 
+(B) 1.5 
+(C)  2.0 
+(D) 2.5 
+ 
+Q.20
+For a periodic signal 
+)
+4
+/
+500
+(
+6
+300
+10
+100
+30
+)
+(
+π
++
++
++
+=
+t
+sin
+t
+cos
+t
+sin
+t
+v
+, the fundamental frequency in 
+rad/s is
+(A) 100
+(B) 300
+(C) 500
+(D) 1500
+ 
+Q.21
+For a vector E, which one of the following statements is NOT TRUE? 
+(A) If 
+0,
+∇⋅
+=
+E
+  E is called solenoidal. 
+(B) If 
+0,
+∇×
+=
+E
+ E is called conservative.  
+(C) If 
+0,
+∇×
+=
+E
+ E is called irrotational. 
+(D) If
+0,
+∇⋅
+=
+E
+ E is called irrotational. 
+ 
+Q.22
+The complex function tanh ( )s is analytic over a region of the imaginary axis of the complex 
+s-plane if the following is TRUE everywhere in the region for all integers n
+(A) 
+( )
+0
+Re s =
+ 
+(B) 
+( )
+Im s
+nπ
+≠
+ 
+(C) 
+( )
+3
+n
+Im s
+π
+≠
+ 
+(D) 
+(2
+1)
+( )
+2
+n
+Im s
+π
++
+≠
+ 
+ 
+Q.23
+Two systems with impulse responses 
+1( )
+h t and 
+2( )
+h t  are connected in cascade. Then the overall   
+impulse response of the cascaded system is given by
+(A) product of 
+1( )
+h t and 
+2( )
+h t 
+(B) sum of  
+1( )
+h t and
+2( )
+h t 
+(C) convolution of  
+1( )
+h t and 
+2( )
+h t 
+(D) subtraction of 
+2( )
+h t from 
+1( )
+h t 
+ 
+Q.24
+If the A-matrix of the state space model of a SISO linear time invariant system is rank deficient, the 
+transfer function of the system must have
+(A) a pole with a positive real part
+(B) a pole with a negative real part
+(C) a pole with a positive imaginary part
+(D) a pole at the origin
+ 
+Q.25
+The dimension of the null space of the matrix 
+0
+1
+1
+1
+1
+0
+1
+0
+1
+−
+−
+−
+
+
+
+
+
+
+
+
+  is  
+(A) 0
+(B) 1 
+(C)  2 
+(D)  3 
+
+=== PAGE 59 ===
+2013                                                                                                                                         INSTRUMENTATION ENGG. - IN                    
+ 
+IN-D 
+7/20
+Q.26 to Q.55 carry two marks each. 
+Q.26
+Measurement of optical absorption of a solution is disturbed by the additional stray light falling at 
+the photo-detector. For estimation of the error caused by stray light the following data could be 
+obtained from controlled experiments. 
+ 
+Photo-detector output without solution and without stray light is 500 µW. 
+ 
+Photo-detector output without solution and with stray light is 600 µW. 
+ 
+Photo-detector output with solution and with stray light is 200 µW. 
+The percent error in computing absorption coefficient due to stray light is
+(A) 12.50 
+(B) 31.66 
+(C) 33.33 
+(D) 94.98  
+ 
+Q.27
+Two ammeters 
+1A and 
+2
+A  measure the same current and provide readings 1I and 
+2I , respectively. 
+The ammeter errors can be characterized as independent zero mean Gaussian random variables of 
+standard deviations 
+1
+σ and 
+2,
+σ
+ respectively. The value of the current is computed as : 
+1
+2
+(1
+)
+I
+I
+I
+µ
+µ
+=
++
+−
+ 
+The value of µ which gives the lowest standard deviation of I is  
+(A)  
+2
+2
+2
+2
+1
+2
+σ
+σ
+σ
++
+ 
+(B)  
+2
+1
+2
+2
+1
+2
+σ
+σ
+σ
++
+ 
+(C)  
+2
+1
+2
+σ
+σ
+σ
++
+ 
+(D) 
+1
+1
+2
+σ
+σ
+σ
++
+ 
+ 
+Q.28
+The circuit below incorporates a permanent magnet moving coil milli-ammeter of range 1 mA  
+having a series resistance of 10 kΩ. Assuming constant diode forward resistance of 50 Ω, a forward 
+diode drop of 0.7 V and infinite reverse diode resistance for each diode, the reading of the meter in 
+mA  is 
+Ω
+mA
+_
++
+Ω
+5V, 
+50Hz
+10k
+10k
+Vo
+(A) 0.45 
+(B) 0.5 
+(C) 0.7 
+(D) 0.9 
+ 
+
+=== PAGE 60 ===
+2013
+INSTRUMENTATIONENGG.-IN
+Q.29
+In the circuit shown below, Qi has negligible collector-to-emitter saturation voltage and the diode
+drops negligible voltage across it under forward bias. If Vee is +5 V, X and Y are digital signals
+with 0 V as logic O and Vcc as logic 1,then the Boolean expressionfor Zis
++Vcc
+R1
+Z
+R2
+Diode
+(A) XY
+(B) XY
+(C) xY
+(D) XY
+Q.30 In the circuit shown below the op-amps are ideal. Then Vout in Volts is
+1 kQ
+1 kQ
+-2Vol
+W
++15 V
+out
+1kQ
+15V
+- 15 V
++1 V
+1kQ
+1 kQ
+(A) 4
+(B) 6
+(C) 8
+(D) 10
+Q.31
+A voltage 1oo0 sin @t Volts is applied across YZ. Assuming ideal diodes, the voltage measured
+acrossWXinVolts,is
+1k9
+w
+Xe
+Zl
+1kQ
+(A） sin @t
+(B)(sin @t +sin @t)/ 2
+(C) (sin ∞t -|sin @t|)/2
+(D) 0 for all t
+IN-D
+8/20
+=== PAGE 61 ===
+2013                                                                                                                                         INSTRUMENTATION ENGG. - IN                    
+ 
+IN-D 
+9/20
+ 
+Q.32
+The signal flow graph for a system is given below. The transfer function 
+)
+(
+)
+(
+s
+U
+s
+Y
+ for this system is 
+given as 
+1
+s-1
+1
+1
+– 4
+– 2
+U(s)
+Y(s)
+s-1
+(A) 
+2
+6
+5
+1
+2
++
++
++
+s
+s
+s
+ 
+(B) 
+2
+6
+1
+2
++
++
++
+s
+s
+s
+ 
+(C) 
+2
+4
+1
+2
++
++
++
+s
+s
+s
+ 
+(D) 
+2
+6
+5
+1
+2
++
++
+s
+s
+ 
+ 
+Q.33
+A signal 
+t
+t
+t
+t
+Vi
+π
+π
+π
+100000
+sin
+10
+4000
+sin
+10
+100
+sin
+10
+10
+)
+(
++
++
++
+=
+ is supplied to a filter circuit 
+(shown below) made up of ideal op-amps. The least attenuated frequency component in the output 
+will be  
+ 
+F
+0.1
+0.1
+0.1
+0.1µ
+Vi(t)
+750Ω
+750Ω
+750Ω
+750Ω
+F
+0.1
+0.1
+0.1
+0.1µ
+V0(t)
+1µF
+F
+0.1
+0.1
+0.1
+0.1µ
+1kΩ
+2kΩ
+(A) 0 Hz
+(B) 50 Hz
+(C) 2 kHz
+(D) 50 kHz
+ 
+
+=== PAGE 62 ===
+2013                                                                                                                                         INSTRUMENTATION ENGG. - IN                    
+ 
+IN-D 
+10/20
+Q.34
+In the circuit shown below, if the source voltage VS = 100∠53.13° Volts, then the Thevenin’s 
+equivalent voltage in Volts as seen by the load resistance RL is 
+ 
+Ω
+VS
+j4 Ω
+j6 Ω
+5Ω
+5Ω
+5Ω
+5Ω
+3Ω
+3Ω
+3Ω
+3Ω
+RL=10 
+10VL1
+j40I2
+I2
+I1
+VL1
+(A) 100∠90°  
+(B) 800∠0°  
+(C) 800∠90°  
+(D) 100∠60° 
+ 
+Q.35
+The Laplace Transform representation of the triangular pulse shown below is 
+(A) 
+]
+1
+[
+1
+2
+2
+s
+e
+s
+−
++
+  
+(B) 
+]
+1
+[
+1
+2
+2
+s
+s
+e
+e
+s
+−
+−+
+−
+  
+(C)  
+2
+2
+1 [1
+2
+]
+s
+s
+e
+e
+s
+−
+−
+−
++
+ 
+(D)  
+]
+2
+1
+[
+1
+2
+2
+s
+s
+e
+e
+s
+−
+−+
+−
+ 
+ 
+Q.36
+The maximum value of the solution 
+)
+(t
+y
+ of the differential equation 
+0
+)
+(
+)
+(
+=
++
+t
+y
+t
+y
+&&
+ with initial 
+conditions 
+1
+)
+0
+(
+=
+y&
+ and 
+,
+1
+)
+0
+(
+=
+y
+for 
+0
+≥
+t
+ is 
+(A) 1 
+(B) 2 
+(C)  π 
+(D)  
+2 
+ 
+Q.37
+Three capacitors C1, C2 and C3 whose values are 10µF, 5µF, and 2µF respectively, have breakdown 
+voltages of 10V, 5V, and 2V respectively. For the interconnection shown below, the maximum safe 
+voltage in Volts that can be applied across the combination, and the corresponding total charge 
+in µC stored in the effective capacitance across the terminals are, respectively, 
+C3
+C1
+C2
+(A) 2.8 and 36 
+(B) 7 and  119 
+(C) 2.8 and  32 
+(D) 7 and  80 
+ 
+
+=== PAGE 63 ===
+2013                                                                                                                                         INSTRUMENTATION ENGG. - IN                    
+ 
+IN-D 
+11/20
+Q.38
+Signals from fifteen thermocouples are multiplexed and each one is sampled once per second with a 
+16-bit ADC. The digital samples are converted by a parallel to serial converter to generate a serial 
+PCM  signal. This PCM signal is frequency modulated with FSK modulator with 1200 Hz as 1 and 
+960 Hz as 0. The minimum band allocation required for faithful reproduction of the signal by the 
+FSK receiver without considering noise is 
+(A) 840 Hz to 1320 Hz 
+(B) 960 Hz to 1200 Hz 
+(C) 1080 Hz to 1320 Hz 
+(D) 720 Hz to 1440 Hz 
+ 
+Q.39
+The impulse response of a continuous time system is given by ( )
+(
+1)
+(
+3)
+h t
+t
+t
+δ
+δ
+=
+−
++
+−
+. The value 
+of the step response at  t = 2  is 
+(A)  0 
+(B)  1 
+(C)  2   
+(D)  3   
+ 
+Q.40
+For the circuit shown below, the knee current of the ideal Zener diode is 10 mA. To maintain 5 V 
+across 
+,
+L
+R
+ the minimum value of the load resistor 
+L
+R in Ω and the minimum power rating of the 
+Zener diode in mW, respectively, are 
+ 
+(A) 125 and 125  
+(B) 125 and 250  
+(C) 250 and 125 
+(D) 250 and 250 
+ 
+Q.41
+Two magnetically uncoupled inductive coils have Q factors q1 and q2 at the chosen operating 
+frequency. Their respective resistances are R1 and R2. When connected in series, the effective 
+Q factor of the series combination at the same operating frequency is 
+(A)  
+1
+2
+q
+q
++
+ 
+(B)  
+1
+2
+(1/
+)
+(1/
+)
+q
+q
++
+ 
+(C)  
+1
+1
+2
+2
+1
+2
+(
+) / ( 
+)
+q R
+q R
+R
+R
++
++
+ 
+(D)  
+1
+2
+2
+1
+1
+2
+(
+) / ( 
+)
+q R
+q R
+R
+R
++
++
+ 
+ 
+Q.42
+The open-loop transfer function of a dc motor is given as 
+s
+s
+V
+s
+a
+10
+1
+10
+)
+(
+)
+(
++
+=
+ω
+. When connected in 
+feedback as shown below, the approximate value of 
+a
+K that will reduce the time constant of the 
+closed loop system by one hundred times as compared to that of the  open-loop system is  
+ 
+(A) 1 
+(B) 5 
+(C) 10 
+(D) 100 
+ 
+
+=== PAGE 64 ===
+2013                                                                                                                                         INSTRUMENTATION ENGG. - IN                    
+ 
+IN-D 
+12/20
+Q.43
+The following arrangement consists of an ideal transformer and an attenuator, which attenuates 
+by a factor of 0.8. An ac voltage
+1
+WX
+V
+= 100V is applied across WX to get an open circuit voltage 
+1
+YZ
+V
+ across YZ. Next, an ac voltage
+2
+YZ
+V
+= 100V is applied across YZ to get an open circuit 
+voltage
+2
+WX
+V
+across WX. Then, 
+1
+1
+/
+YZ
+WX
+V
+V
+, 
+2
+2
+/
+WX
+YZ
+V
+V
+   are respectively,  
+W
+X
+Y
+Z
+1:1.25
+(A) 125/100 and 80/100 
+(B) 100/100 and 80/100 
+(C) 100/100 and 100/100 
+(D) 80/100 and 80/100 
+ 
+Q.44
+Considering the transformer to be ideal, the transmission parameter ‘A’ of the 2-port network 
+shown in the figure below is 
+1:2
+5Ω
+5Ω
+5Ω
+5Ω
+5Ω
+5Ω
+5Ω
+5Ω
+2Ω
+2Ω
+2Ω
+2Ω
+2Ω
+2Ω
+2Ω
+2Ω
+2
+2′2′2′2′
+V2
+I2
+1
+1′1′1′1′
+V1
+I1
+(A) 1.3 
+(B) 1.4 
+(C) 0.5 
+(D) 2.0 
+ 
+Q.45
+The digital circuit shown below uses two negative edge-triggered D-flip-flops. Assuming initial 
+condition of Q1 and Q0 as zero, the output  Q1Q0  of this circuit is 
+D1
+Q1
+D0
+Q0
+Q0
+Q1
+clock
+D-Flip-flop
+D-Flip-flop
+(A) 00,01,10,11,00 …
+(B) 00,01,11,10,00 … 
+(C) 00,11,10,01,00 … 
+(D) 00,01,11,11,00 … 
+ 
+
+=== PAGE 65 ===
+2013                                                                                                                                         INSTRUMENTATION ENGG. - IN                    
+ 
+IN-D 
+13/20
+Q.46
+While numerically solving the differential equation  
+2
+2
+0,
+dy
+xy
+dx +
+=
+1
+)
+0
+(
+=
+y
+ using Euler’s predictor-
+corrector (improved Euler-Cauchy) method with a step size of 0.2, the value of y after the first step 
+is 
+(A) 1.00 
+(B) 1.03 
+(C) 0.97 
+(D) 0.96 
+ 
+Q.47
+One pair of eigenvectors corresponding to the two eigenvalues of the matrix 
+
+
+
+
+−
+0
+1
+1
+0
+ is 
+(A) 
+
+
+
+
+−
+
+
+
+
+−
+1
+,
+1
+j
+j
+ 
+(B) 
+
+
+
+−
+
+
+
+
+0
+1
+,
+1
+0
+ 
+(C)  
+
+
+
+
+
+
+
+
+1
+0
+,
+1
+j
+ 
+(D)  
+
+
+
+
+
+
+
+
+1
+,
+1
+j
+j
+ 
+Common Data Questions 
+Common Data for Questions 48 and 49:   
+ 
+A piezo-electric force sensor, connected by a cable to a voltage amplifier, has the following parameters : 
+ 
+Crystal properties : Stiffness 
+9
+10 N/m, Damping ratio 0.01, Natural frequency 
+5
+10 rad/s, Force-to-Charge 
+sensitivity 
+9
+10−C/N, Capacitance 
+9
+10−F  with its loss angle assumed negligible 
+Cable properties : Capacitance 2 × 
+9
+10−F with its resistance assumed negligible 
+Amplifier properties : Input impedance 1 MΩ, Bandwidth 1MHz , Gain 3 
+Q.48
+The minimum frequency of a force signal in Hz within its useful mid-band range of measurement, 
+for which the gain amplitude is more than 0.95, approximately is, 
+ 
+(A) 16 
+(B) 160 
+(C) 1600 
+(D) 16 ×103
+ 
+Q.49
+The maximum frequency of a force signal in Hz below the natural frequency within its useful mid-
+band range of measurement, for which the gain amplitude is less than 1.05, approximately is, 
+(A) 35
+(B) 350
+(C) 3500
+(D) 16 ×103
+Common Data for Questions 50 and 51:   
+ 
+A tungsten wire used in a constant current hot wire anemometer has the following parameters : 
+ 
+Resistance at 0° C is 10Ω, Surface area is 
+4
+2
+10
+m
+−
+,  Linear temperature coefficient of resistance of the 
+tungsten wire is 
+3
+4.8 10−
+×
+/°C, Convective heat transfer coefficient is 
+2
+25.2
+/
+W
+m /°C, flowing air 
+temperature is 30°C, wire current is 100 mA, mass-specific heat product is 
+5
+2.5 10
+J
+−
+×
+/°C 
+Q.50
+At steady state, the resistance of the wire in Ω is 
+(A) 10.000
+(B) 10.144
+(C) 12.152 
+(D) 14.128
+ 
+Q.51
+The thermal time constant of the hot wire under flowing air condition in ms  is  
+(A) 24.5 
+(B) 12.25 
+(C) 6.125 
+(D) 3.0625 
+
+=== PAGE 66 ===
+2013                                                                                                                                         INSTRUMENTATION ENGG. - IN                    
+ 
+IN-D 
+14/20
+Linked Answer Questions 
+Statement for Linked Answer Questions 52 and 53:   
+ 
+Consider a plant with the transfer function
+( )
+(
+)
+3
+1
+1
+G s
+s
+=
++
+. Let 
+u
+K and 
+uT be the ultimate gain and 
+ultimate period corresponding to the frequency response based closed loop Ziegler-Nichols cycling 
+method, respectively. The Ziegler-Nichols tuning rule for a P-controller is given as :
+0.5
+u
+K
+K
+=
+.  
+Q.52
+The values of  
+u
+K
+and 
+uT , respectively, are 
+(A) 2
+2 and 2π 
+(B)  8 and 2π 
+(C) 8 and 2
+3
+π
+ 
+(D) 2
+2 and 2
+3
+π
+  
+ 
+Q.53
+The gain of the transfer function between the plant output and an additive load disturbance input of 
+frequency 2
+uT
+π
+ in closed loop with a P-controller designed according to the Ziegler-Nichols 
+tuning rule as given above is   
+(A)  –1.0 
+(B) 0.5 
+(C) 1.0 
+(D) 2.0 
+ 
+Statement for Linked Answer Questions 54 and 55:  
+ 
+A differential amplifier with signal terminals X,Y,Z is connected as shown in Fig. (a) below for CMRR 
+measurement where the differential amplifier has an additional constant offset voltage in the output. The 
+observations obtained are: when 
+0
+2 ,
+3
+iV
+V V
+mV
+=
+=
+, and when 
+0
+3 ,
+4
+.
+iV
+V V
+mV
+=
+=
+  
+ 
+ 
+                            Fig. (a)                                                     Fig. (b)
+Q.54
+Assuming its differential gain to be 10 and the op-amp to be otherwise ideal, the CMRR is  
+(A) 
+2
+10 
+(B) 
+3
+10 
+(C) 
+4
+10 
+(D) 
+5
+10 
+ 
+Q.55
+The differential amplifier is connected as shown in Fig. (b) above to a single strain gage bridge. 
+Let the strain gage resistance vary around its no-load resistance R by ±1%. Assume the input 
+impedance of the amplifier to be high compared to the equivalent source resistance of the bridge, 
+and the common mode characteristic to be as obtained above. The output voltage in mV varies 
+approximately from 
+(A) +128 to –128 
+(B) +128 to –122 
+(C) +122 to –122 
+(D) +99 to –101 
+ 
+
+=== PAGE 67 ===
+2013                                                                                                                                         INSTRUMENTATION ENGG. - IN                    
+ 
+IN-D 
+15/20
+General Aptitude (GA) Questions 
+Q.56 to Q.60 carry one mark each. 
+Q.56
+Complete the sentence: 
+Dare _______________ mistakes. 
+(A) commit 
+(B) to commit 
+(C) committed  
+(D) committing  
+ 
+Q.57
+They were requested not to quarrel with others. 
+Which one of the following options is the closest in meaning to the word quarrel?
+(A) make out 
+(B) call out 
+(C) dig out  
+(D) fall out  
+ 
+Q.58
+Statement: You can always give me a ring whenever you need. 
+Which one of the following is the best inference from the above statement? 
+(A) Because I have a nice caller tune.
+(B) Because I have a better telephone facility. 
+(C) Because a friend in need is a friend indeed. 
+(D) Because you need not pay towards the telephone bills when you give me a ring. 
+Q.59
+In the summer of 2012, in New Delhi, the mean temperature of Monday to Wednesday was 41°C 
+and of Tuesday to Thursday was 43°C. If the temperature on Thursday was 15% higher than that of 
+Monday, then the temperature in °C on Thursday was 
+(A) 40 
+(B) 43 
+(C) 46 
+(D) 49 
+ 
+Q.60
+Choose the grammatically CORRECT sentence: 
+(A) Two and two add four. 
+(B) Two and two become four.
+(C) Two and two are four. 
+(D) Two and two make four. 
+Q.61 to Q.65 carry two marks each. 
+Q.61
+The set of values of p for which the roots of the equation 3x2+2x+p(p–1) = 0 are of opposite sign is 
+(A) (–∞, 0) 
+(B) (0, 1) 
+(C) (1, ∞)   
+(D) (0, ∞)   
+ 
+Q.62
+What is the chance that a leap year, selected at random, will contain 53 Saturdays? 
+(A) 2/7 
+(B) 3/7 
+(C) 1/7  
+(D) 5/7  
+ 
+Q.63
+Find the sum to n terms of the series 10+84+ 734 + ..... 
+(A) (
+)
+1
+10
+1
+9
+9
++
++
+n
+ 
+(B) (
+)
+1
+8
+1
+9
+9
++
+−
+n
+ 
+(C) (
+)
+n
+n
++
+−
+8
+1
+9
+9
+ 
+(D) (
+)
+2
+8
+1
+9
+9
+n
+n
++
+−
+ 
+
+=== PAGE 68 ===
+2013                                                                                                                                         INSTRUMENTATION ENGG. - IN                    
+ 
+IN-D 
+16/20
+ 
+Q.64
+Statement: There were different streams of freedom movements in colonial India carried out by the 
+moderates, liberals, radicals, socialists, and so on. 
+Which one of the following is the best inference from the above statement? 
+(A) The emergence of nationalism in colonial India led to our Independence. 
+(B) Nationalism in India emerged in the context of colonialism. 
+(C) Nationalism in India is homogeneous. 
+(D) Nationalism in India is heterogeneous. 
+ 
+Q.65
+A car travels 8 km in the first quarter of an hour, 6 km in the second quarter and 16 km in the third 
+quarter. The average speed of the car in km per hour over the entire journey is 
+(A) 30  
+(B) 36  
+(C) 40  
+(D) 24  
+ 
+ 
+END OF THE QUESTION PAPER 

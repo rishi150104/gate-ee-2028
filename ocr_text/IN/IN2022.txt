@@ -1,0 +1,1157 @@
+=== PAGE 1 ===
+GATE
+GraduateAptitudeTestinEngineering
+Organisedby
+IndianInstituteofTechnologyKharagpur
+GATE2022GeneralAptitude(GA)
+Q.1 - Q.5 Carry ONE mark each.
+Q.1
+Inhaling the smoke from a burning
+could
+ you quickly.
+(A)
+tire / tier
+(B)
+tire / tyre
+(C) 
+ tyre / tire
+(D)
+ tyre / tier
+Q.2
+A sphere of radius r cm is packed in a box of cubical shape.
+What should be the minimum volume (in cm? ) of the box that can enclose the
+sphere?
+(A)
+r3
+8
+(B)
+r3
+(C)
+2r3
+(D)
+8r3
+Page 1
+=== PAGE 2 ===
+GATE
+GraduateAptitudeTestinEngineering
+Organisedby
+IndianInstituteofTechnologyKharagpur
+Q.3
+Pipes P and Q can fill a storage tank in full with water in 10 and 6 minutes,
+respectively. Pipe R draws the water out from the storage tank at a rate of 34
+litres per minute. P, Q and R operate at a constant rate.
+If it takes one hour to completely empty a full storage tank with all the pipes
+operating simultaneously, what is the capacity of the storage tank (in litres)?
+(A)
+26.8
+(B)
+60.0
+(C)
+120.0
+(D)
+127.5
+Page 2
+=== PAGE 3 ===
+GATE
+GraduateAptitudeTestinEngineering
+Organisedby
+Indian InstituteofTechnologyKharagpur
+Q.4
+Six persons P, Q, R, S, T and U are sitting around a circular table facing the
+center not necessarily in the same order. Consider the following statements:
+P sits next to S and T.
+Q sits diametrically opposite to P.
+The shortest distance between S and R is equal to the shortest distance
+between T and U.
+Based on the above statements, Q is a neighbor of
+(A)
+U and S
+(B)
+R and T
+(C)
+R and U
+(D)
+P and S
+Page 3
+=== PAGE 4 ===
+GATE
+GraduateAptitudeTestinEngineering
+Organisedby
+IndianInstituteofTechnologyKharagpur
+Q.5
+A building has several rooms and doors as shown in the top view of the building
+given below. The doors are closed initially.
+What is the minimum number of doors that need to be opened in order to go
+from the point P to the point Q?
+(A)
+4
+(B)
+3
+(C)
+2
+(D)
+1
+Page 4
+=== PAGE 5 ===
+ 
+ 
+                                                                                                                                         Page 5 
+ 
+ 
+Q. 6 – Q. 10  Carry TWO marks each. 
+ 
+ 
+ 
+Q.6 
+Rice, a versatile and inexpensive source of carbohydrate, is a critical component 
+of diet worldwide. Climate change, causing extreme weather, poses a threat to 
+sustained availability of rice. Scientists are working on developing Green Super 
+Rice (GSR), which is resilient under extreme weather conditions yet gives higher 
+yields sustainably.  
+Which one of the following is the CORRECT logical inference based on the 
+information given in the above passage? 
+(A)
+GSR is an alternative to regular rice, but it grows only in an extreme weather 
+(B)
+GSR may be used in future in response to adverse effects of climate change 
+(C)
+GSR grows in an extreme weather, but the quantity of produce is lesser than 
+regular rice 
+(D)
+Regular rice will continue to provide good yields even in extreme weather 
+ 
+ 
+ 
+ 
+
+=== PAGE 6 ===
+GATE
+GraduateAptitudeTestinEngineering
+Organisedby
+Indian Instituteof TechnologyKharagpur
+A game consists of spinning an arrow around a stationary disk as shown below.
+Q.7
+When the arrow comes to rest, there are eight equally likely outcomes. It could
+come to rest in any one of the sectors numbered 1,2, 3,4, 5,6, 7 or 8 as shown.
+Two such disks are used in a game where their arrows are independently spun.
+What is the probability that the sum of the numbers on the resulting sectors upon
+spinning the two disks is equal to 8 after the arrows come to rest?
+8
+一
+8
+一
+7
+7
+6
+3
+6
+3
+4
+5
+4
+(A)
+1
+16
+(B)
+5
+64
+(C)
+3
+32
+(D)
+7
+64
+Page6
+=== PAGE 7 ===
+GATE
+GraduateAptitudeTestinEngineering
+Organisedby
+IndianInstituteofTechnologyKharagpur
+Consider the following inequalities.
+Q.8
+(i)
+3p -q< 4
+(i)
+3q -p<12
+Which one of the following expressions below satisfies the above two
+inequalities?
+8>b+d|(v)
+(B)p+q=8
+(C)
+8≤p +q<16
+(D)p +q ≥ 16
+Page 7
+=== PAGE 8 ===
+GATE
+GraduateAptitudeTestinEngineering
+Organisedby
+IndianInstituteofTechnologyKharagpur
+Q.9
+Given below are three statements and four conclusions drawn based on the
+statements.
+Statement 1: Some engineers are writers.
+Statement 2: No writer is an actor.
+Statement 3: All actors are engineers.
+Conclusion I: Some writers are engineers.
+Conclusion II: All engineers are actors.
+Conclusion Ill: No actor is a writer.
+Conclusion IV: Some actors are writers.
+Which one of the following options can be logically inferred?
+(A)
+Only conclusion Iis correct
+(B)
+Only conclusion II and conclusion IlI are correct
+(C)
+Only conclusion I and conclusion Ill are correct
+(D)
+Either conclusion IlI or conclusion IV is correct
+Page 8
+=== PAGE 9 ===
+GATE
+GraduateAptitudeTestinEngineering
+Organisedby
+IndianInstituteofTechnology
+Q.10
+Which one of the following sets of pieces can be assembled to form a square
+with a single round hole near the center? Pieces cannot overlap.
+(A)
+(B)
+(C)
+(D)
+Page 9
+=== PAGE 10 ===
+GATE
+GraduateAptitudeTestinEngineering
+Organisedby
+IndianInstituteofTechnologyKharagpur
+GATE 2022 Instrumentation Engineering (IN)
+Q.11 - Q.35 Carry ONE mark Each
+MCQ
+Q.11
+The input x(t) to a system is related to its output y(t) as
+dy(t)
++ y(t) = 3x(t - 3)u(t - 3)
+dt
+Here u(t) represents a unit-step function.
+The transfer function of this system is
+(A)
+e-3s
+S+3
+(B)
+3e-3s
+S+1
+(C)
+3e-(s/3)
+S+1
+(D)
+e-(s/3)
+S+3
+Q.12
+A pneumatic nozzle-flapper system is conventionally used to convert
+(A)
+Small changes in flapper's velocity to large changes in output temperature
+(B)
+Small changes in flapper's displacement to large changes in output temperature
+(C)
+Small changes in flapper's velocity to large changes in output pressure
+(D)
+Small changes in flapper's displacement to large changes in output pressure
+Page 10
+=== PAGE 11 ===
+GATE
+GraduateAptitudeTestinEngineering
+Organisedby
+Indian InstituteofTechnologyKharagpur
+GATE 2022 Instrumentation Engineering (IN)
+Q.13
+A periodic function f(x), with period 2, is defined as
+{-1-x -1≤x<0
+f(x) ={
+1-x
+>x>0
+The Fourier series of this function contains
+(A)
+Both cos (nπx) and sin (nπx) where n = 1,2,3, ..
+(B)
+Only sin (nnx) where n = 1, 2, 3, ..
+(C)
+Only cos (nπtx) where n = 1,2,3, .
+(D)
+Only cos (2nπtx) where n = 1, 2,3, ..
+Q.14
+ The output of a system y(t) is related to its input x(t) according to the relation
+y(t) = x(t) sin(2πt). This system is
+(A)
+Linear and time-variant
+(B)
+Non-linear and time-invariant
+(C)
+Linear and time-invariant
+(D)
+Non-linear and time-variant
+Page 11
+=== PAGE 12 ===
+GATE
+Graduate AptitudeTest in Engineering
+Organisedby
+IndianInstituteofTechnologyKharagpur
+GATE 2022 Instrumentation Engineering (IN)
+Q.15
+A unity-gain negative-feedback control system has a loop-gain L(s) given by
+6
+= (s)T
+s(s-5)
+The closed-loop system is
+(A)
+Causal and stable
+(B)
+Causal and unstable
+(C)
+Non-causal and stable
+(D)
+Non-causal and unstable
+Q.16
+A sinusoidal carrier wave with amplitude Ac and frequency fe is amplitude
+modulated with a message signal m(t) having frequency O < fm < fc to generate
+the modulated wave s(t) given by
+s(t) = Ac[1 + m(t)]cos (2πfct)
+The message signal that can be retrieved completely using
+envelope detection is
+(A)
+m(t) = 0.5 cos(2πfmt)
+(B)
+m(t) = 1.5 sin(2πfmt)
+(C)
+m(t) = 2 sin(4πfmt)
+(D)
+m(t) = 2 cos (4πfmt)
+Page 12
+=== PAGE 13 ===
+GATE
+GraduateAptitudeTest in Engineering
+Organisedby
+IndianInstituteofTechnologyKharagpur
+GATE 2022 Instrumentation Engineering (IN)
+Q.17
+A Hall sensor is based on the principle of
+(A)
+Photoelectric effect
+(B)
+Seebeckeffect
+(C)
+Piezoelectric effect
+(D)
+Lorentz force
+Q.18
+A signal x(t) is band-limited between 100 Hz and 200 Hz.
+A signal y(t) is related to x(t) as follows:
+y(t) = x(2t - 5)
+The statement that is always true is
+(A)
+y(t) is band-limited between 50 Hz and 100 Hz
+(B)
+y(t) is band-limited between 100 Hz and 200 Hz
+(C)
+y(t) is band-limited between 200 Hz and 400 Hz
+(D)
+y(t) is not band-limited
+Page 13
+=== PAGE 14 ===
+GATE
+GraduateAptitudeTestinEngineering
+Organisedby
+IndianInstituteofTechnologyKharagpur
+GATE 2022 Instrumentation Engineering (IN)
+Q.19
+The figure shows a Chromel-Alumel thermocouple, where the junction A is held at
+temperature TA, and a thermal emf E is measured using an ideal voltmeter between
+the open ends B1 and B2, both held at temperature Tp. Two identical copper wires
+are introduced between B1-C1 and B2-C2 as shown in the figure. When C1 and C2
+are held at temperature Te, the voltmeter reads a thermal emf E2. Then,
+Chromel
+B1
+.
+TB
+Voltmeter
+TA
+Reading E,
+TB
+Alumel
+B2
+Chromel
+B1
+copper
+C1
+o
+.0
+TB
+Tc
+Voltmeter
+Reading E2
+Tc
+Alumel
+B2
+copper
+C2
+(A)
+E1<E2
+(B)
+E>E2
+(C)
+E1=2E2
+(D)
+E1=E2
+Page 14
+=== PAGE 15 ===
+GATE
+GraduateAptitudeTestinEngineering
+Organisedby
+IndianInstituteofTechnologyKharagpur
+GATE 2022Instrumentation Engineering (IN)
+Q.20
+The resistance of a pure copper wire of length 10 cm and diameter 1 mm is to be
+measured. The most suitable method from amongst the choices given below is
+(A)
+Two wire method
+(B)
+Three wire method
+(C)
+Four wire method
+(D)
+Ellipsometry
+Page 15
+=== PAGE 16 ===
+GATE
+GraduateAptitudeTestinEngineering
+Organisedby
+IndianInstituteofTechnologyKharagpur
+GATE 2022 Instrumentation Engineering (IN)
+Q.21
+The logic block shown has an output F given by
+B
+(A)
+A+B
+(B)
+A.B
+(C)
+A+B
+(D)
+B
+Page 16
+=== PAGE 17 ===
+GATE
+GraduateAptitudeTestinEngineering
+Organisedby
+IndianInstituteofTechnologyKharagpur
+GATE 2022 Instrumentation Engineering (IN)
+MSQ (1-mark)
+Q. 22
+In which of the following bridge(s) is the balancing condition
+frequency-independent?
+(A)
+Maxwell bridge
+(B)
+Wien bridge
+(C)
+Schering bridge
+(D)
+Wheatstone bridge
+Q.23
+The output F of the digital circuit shown can be written in the form(s)
+2×1
+2x1
+F
+MUX
+MUX
+So
+B
+(A)
+A.B
+(B)
+A+B
+(C)
+A+B
+(D)
+A.B
+Page 17
+=== PAGE 18 ===
+GATE 2022 Instrumentation Engineering (IN) 
+Page 18 
+ 
+Q.24 
+Given M =  ൥
+2
+3
+7
+6
+4
+7
+4
+6
+14
+൩, which of the following statement(s) is/are correct? 
+(A) 
+The rank of M is 2 
+(B) 
+The rank of M is 3 
+(C) 
+The rows of M are linearly independent 
+(D) 
+The determinant of M is 0 
+ 
+ 
+ 
+ 
+ 
+NAT (1-mark) 
+Q. 25 
+An analog-to-digital converter with resolution 0.01 V converts analog signals 
+between 0 V to +10 V to an unsigned binary output. The minimum number of bits 
+(in integer) in the output is ________ 
+ 
+ 
+Q.26 
+Consider 24 voice signals being transmitted without latency using time-division 
+multiplexing. If each signal is sampled at 12 kHz and represented by an 8-bit 
+word, the bit-duration (in microseconds) is ________ (round off to two decimal 
+places)  
+ 
+ 
+Q.27 
+A photodiode is made of a semiconductor with a bandgap of 1.42 eV. Given that 
+Planck’s constant is 6.626 × 10ିଷସ Js, the speed of light in vacuum  
+is 3 × 10଼ m/s, and 1 eV = 1.6 × 10ିଵଽ J, the cut-off wavelength (in nanometers) 
+of the photodiode is ________ (round off to one decimal place)  
+ 
+ 
+
+=== PAGE 19 ===
+GATE 2022 Instrumentation Engineering (IN) 
+Page 19 
+ 
+Q.28 
+The global minimum of 𝑥ଷ𝑒ି
+|௫| for 𝑥∈(−∞, ∞) occurs at 𝑥= ________  
+(round off to one decimal place) 
+ 
+ 
+Q.29 
+A 440 V, 8 kW, 4-pole, 50 Hz, star-connected induction motor has a full load slip 
+of 0.04. The rotor speed (in rpm) at full load is _________  
+(round off to one decimal place) 
+ 
+ 
+Q.30 
+The transfer function of a system is:  
+(𝑠+ 1)(𝑠+ 3)
+(𝑠+ 5)(𝑠+ 7)(𝑠+ 9)
+ 
+In the state-space representation of the system, the minimum number of state 
+variables (in integer) necessary is ________ 
+ 
+ 
+Q.31 
+A Zener diode is used as a 4 V voltage regulator in the circuit shown. Given that 
+the diode requires a minimum current of 4 mA for voltage regulation, the 
+maximum current (in milliamperes) permitted to flow through the load 𝑅௅  
+is ________ (round off to one decimal place) 
+ 
+ 
+ 
+ 
+Q.32 
+A bag contains six red balls and four blue balls. If three balls are drawn in 
+succession without replacement, the probability that the second and third balls 
+drawn are red is ________ (round off to two decimal places) 
+
+=== PAGE 20 ===
+GATE
+GraduateAptitudeTestinEngineering
+Organisedby
+Indian InstituteofTechnologyKharagpur
+GATE 2022Instrumentation Engineering (IN)
+Q.33
+In the bandpass filter circuit shown, R。 = 50 Ω, Lo = 1 mH, C。 = 10 nF.
+The Q factor of the filter is
+(round off to two decimal places)
+Lo
+Co
+Input
+Ro
+Output
+The Newton-Raphson method is applied to determine the solution
+Q.34
+of f(x) = 0 where f(x) = x - cos (x). If the initial guess of the solution
+is xo = O, the value of the next approximation x1 is
+(round off to two decimal places)
+Q.35
+An OPAMP has a gain of 104, an input impedance of 10 MQ and an output
+impedance of 1o0 Q. The OPAMP is used in unity-gain feedback configuration in
+a voltage buffer circuit. The closed-loop output impedance of the OPAMP (in
+milliohms)in the circuit is
+(round off to one decimal place)
+Page 20
+=== PAGE 21 ===
+GATE
+GraduateAptitudeTestinEngineering
+Organisedby
+IndianInstituteofTechnologyKharagpur
+GATE 2022 Instrumentation Engineering (IN)
+Q.36 -Q.65 Carry TWO marks Each
+McQ (2 marks)
+Q.36
+A signal Vin(t) shown is applied from t = 0 ms to t = 6 ms to the circuit shown.
+Given the initial voltage across the capacitor is 0.3 V, and that the diode is ideal,
+the open circuit voltage Vout(t) at t = 5 ms is
+Vin (V) 
+1.0
+0.6
+Vin (t)o
+o Vou (t)
+0.4
+0.1 μF
+2
+3
+56
+(sw) 4
+GND
+(A)
+0.3 V
+(B)
+0.6 V
+(C)
+0.7 V
+(D)
+1.0 V
+Page 21
+=== PAGE 22 ===
+GATE
+GraduateAptitudeTestinEngineering
+Organisedby
+IndianInstituteofTechnologyKharagpur
+GATE 2022 Instrumentation Engineering (IN)
+Q.37
+The signal flow graph of a system is shown.
+The expression for Y(s)/X(s) is
+G3(s)
+G1(s)
+G2(s)
+2
+X(s)
+Y(s)
+(A)
+2G(s)G2(s) + 2G1(s)G3(s)
+1 + G2(s)+G3(s)
+(B)
+G2(s)
+(C)
+G2(s)
+G(s) + G3(s) - 2
+2 + G2(s)
+(D)
+2G(s)G2(s) + 2G(s)G3(s) - G(s)
+1 + G2(s)+G3(s)
+Page 22
+=== PAGE 23 ===
+GATE
+GraduateAptitudeTest in Engineering
+Organisedby
+IndianInstituteofTechnologyKharagpur
+GATE 2022Instrumentation Engineering (IN)
+Q.38
+Consider the transfer function
+1
+Hc(s) =
+(s + 1)(s + 3)
+Bilinear transformation with a sampling period of 0.1 s is employed to obtain the
+discrete-time transfer function Ha(z). Then Ha(z) is
+(A)
+(1 + z-1)2
+(19 -21z-1)(23 -17z-1)
+(B)
+(1 - z-1)2
+(21 -19z-1)(17-23z-1)
+(C)
+(1 + z-1)2
+(21 - 19z-1)(23 -17z-1)
+(D)
+(1 + z-1)2
+(21-19z-1)(17-23z-1)
+Q.39
+A car is moving collinearly with a laser beam emitted by a transceiver. A laser
+pulse emitted at t = 0 s is received back by the transceiver 100 ns (nanoseconds)
+later after reflection from the car. A second pulse emitted at t = 0.1 s is received
+back 90 ns later. Given the speed of light is 3 × 108 m/s, the average speed of the
+car in this interval is
+(A)
+54 kmph, moving towards the transceiver
+(B)
+108 kmph, moving towards the transceiver
+(C)
+54 kmph, moving away from the transceiver
+(D)
+108 kmph, moving away from the transceiver
+Page 23
+=== PAGE 24 ===
+GATE
+GraduateAptitudeTest in Engineering
+Organisedby
+IndianInstituteofTechnologyKharagpur
+GATE 2022 Instrumentation Engineering (IN)
+Q.40
+The signal x(t) = (t - 1)²u(t - 1), where u(t) is the unit-step function, has the
+Laplace transform X(s). The value of X(1) is
+(A)
+1
+e
+(B)
+2
+e
+(C)
+2e
+(D)
+e2
+Q.41
+A proportional-integral-derivative (PID) controller is employed to stably control a
+plant with transfer function
+1
+P(s) =
+(s + 1)(s + 2)
+Now, the proportional gain is increased by a factor of 2, the integral gain is
+increased by a factor of 3, and the derivative gain is left unchanged. Given that the
+closed-loop system continues to remain stable with the new gains, the steady-state
+error in tracking a ramp reference signal
+(A)
+Remains unchanged
+(B)
+Decreases by a factor of 2
+(C)
+Decreases by a factor of 3
+(D)
+Decreases by a factor of 5
+Page 24
+=== PAGE 25 ===
+GATE
+GraduateAptitudeTestinEngineering
+Organisedby
+IndianInstituteofTechnologyKharagpur
+GATE 2022 Instrumentation Engineering (IN)
+Q.42
+A resistor ladder digital-to-analog converter (DAC) receives a digital input that
+results in the circuit having the state as shown in the figure. For this digital input,
+the Thevenin voltage, Vth, and Thevenin resistance, Rth, as seen at the output
+node are
+2 kQ
+1 kQ
+1 kQ
+OUTPUT
+Vout
+O
+2kQ
+2 kQ
+2 kQ
+Switch A
+SwitchB
+Switch C
+(A)
+Vth = 0.5 V, Rth= 1 kQ
+(B)
+Vth= 0.5 V, Rth= 2 kQ
+(C)
+Vth= 1 V, Rth= 1 kQ
+(D)
+Vth= 1 V, Rth= 2 kQ
+Page 25
+=== PAGE 26 ===
+GATE
+GraduateAptitudeTestinEngineering
+Organisedby
+IndianInstituteofTechnologyKharagpur
+GATE 2022 Instrumentation Engineering (IN)
+Q.43
+The Nyquist plot of a stable open-loop system G(iw) is plotted in the frequency
+range O ≤ w < oo as shown. It is found to intersect a unit circle with center at the
+origin at the point P = -0.77 - 0.64j . The points Q and R lie on G(jw) and
+assume values Q = 14.40 + 0.00j and R = -0.21 + 0.00j. The phase margin
+(PM) and the gain margin (GM) of the system are
+Im(G(jw))
+Unit circle
+3
+→8
+0=m
+Re(G(jw))
+R
+G(jw)
+(A)
+PM = 39.7° and GM = 4.76
+(B)
+PM=39.7°and GM=0.07
+(C)
+PM = -39.7° and GM = 4.76
+(D)
+PM = -39.7° and GM = 0.07
+Page 26
+=== PAGE 27 ===
+GATE
+Graduate AptitudeTest in Engineering
+Organisedby
+Indian InstituteofTechnologyKharagpur
+GATE 2022 Instrumentation Engineering (IN)
+Q.44
+In the small signal circuit shown, the enhancement mode n-channel MOSFET is
+biased in saturation with transconductance 9m. If channel length modulation is
+ignored, the small signal impedance looking into the node P is given by
+Rs
+GND
+(A)
+Rs II R,ll gm1
+(B)
+Rsllgm
+(C)
+(Rs + Rt)Ilgm1
+RLgm_(Rllgm)
+(D)
+1 + Rs9m
+Q.45
+Consider the differential equation
++yln(y) = 0
+dx
+If y(0) = e, then y(1) is
+(A)
+ee
+(B)
+e-e
+(C)
+e(1/e)
+(D)
+e(-1/e)
+Page 27
+=== PAGE 28 ===
+GATE
+GraduateAptitudeTestinEngineering
+Organisedby
+IndianInstituteofTechnologyKharagpur
+GATE 2022 Instrumentation Engineering (IN)
+Q.46
+The digital circuit shown
+Q1
+D
+Q
+D
+Do
+>CLK
+>CLK
+>CLK
+CLK
+(A)
+is a divide-by-5 counter
+(B)
+is a divide-by-7 counter
+(C)
+is a divide-by-8 counter
+(D)
+does not function as a counter due to disjoint cycles of states
+Page28
+=== PAGE 29 ===
+GATE
+GraduateAptitudeTestinEngineering
+Organisedby
+IndianInstituteofTechnologyKharagpur
+GATE 2022 Instrumentation Engineering (IN)
+Q.47
+In the small signal circuit shown, the enhancement mode n-channel MOSFET is
+biased in saturation with a transconductance gm. A small signal low-frequency
+voltage va injected at the supply terminal results in a small signal voltage
+fluctuation vo at the output. If the channel length modulation of the MOSFET is
+ignored, the small signal gain vo/va is given by
+Ro
+Ro
+GND
+(A)
+-gmRo
+1 + gmRo
+(B)
+(gmRo + 1)-1
+(C)
+-gmRo
+1 + 2gmRo
+(D)
+(gmRo
+2
+Page 29
+=== PAGE 30 ===
+GATE
+GraduateAptitudeTestinEngineering
+Organisedby
+IndianInstituteofTechnologyKharagpur
+GATE 2022 Instrumentation Engineering (IN)
+Q.48
+A = aao and B = b,bo are two 2-bit unsigned binary numbers.
+If F(a1,ao,b1, bo) is a Boolean function such that F = 1 only when A > B,
+and F = O otherwise, then F can be minimized to the form
+(A)
+ab + aaobo
+(B)
+ab1 + aaobo + aobob1
+(C)
+aaobo + aobob1
+(D)
+ab1 + aaobo + aobob1
+MSQ (2 marks)
+Q.49
+The matrix A =
+T4
+has eigenvalues -5 and 7.
+[9
+-2]
+The eigenvector(s) is/are
+(A)
+[1]
+(B)
+[3]
+[4]
+(C)
+[9-]
+(D)
+[2]
+[8]
+Page 30
+=== PAGE 31 ===
+GATE
+GraduateAptitudeTestinEngineering
+Organisedby
+IndianInstituteofTechnologyKharagpur
+GATE 2022 Instrumentation Engineering (IN)
+Q.50
+a+jb
+For the complex number Z =
+,where a > O and b > 0.
+a-jb
+Which of the following statement(s) is/are true?
+(A)
+The phase is 2 tan-1 
+a
+(B)
+The phase is tan-1 2b
+a
+(C)
+The magnitude is 1
+(D)
+a²+b2
+The magnitude is
+√a2-b2
+Page 31
+=== PAGE 32 ===
+GATE 2022 Instrumentation Engineering (IN) 
+Page 32 
+ 
+ 
+ 
+NAT 
+Q.51 
+Monochromatic light of wavelength 532 nm is used to measure the absorption 
+coefficient of a material in a UV-Visible Spectrophotometer. The measured light 
+intensity after transmission through a 1 cm thick sample of the material is  
+0.414 mW/cm2. For a sample of thickness 2 cm, the measured light intensity is 
+0.186 mW/cm2. The absorption coefficient (in cmିଵ) of the material is ________ 
+(round off to two decimal places) 
+ 
+ 
+Q.52 
+In the circuit shown, the load is driven by a sinusoidal ac voltage source 
+𝑉ଵ= 100 ∠0଴ V at 50 Hz. Given 𝑅ଵ= 20 Ω, 𝐶ଵ= ቀ
+ଵ଴଴଴
+గቁ µF,  𝐿ଵ= ቀ
+ଶ଴
+గቁ mH  
+and 𝑅ଶ= 4 Ω, the power factor is ________ (round off to one decimal place) 
+ 
+ 
+ 
+ 
+Q.53 
+In a unity-gain feedback control system, the plant 
+𝑃(𝑠) =
+0.001
+𝑠(2𝑠+ 1)(0.01𝑠+ 1)
+ 
+is controlled by a lag compensator  
+𝐶(𝑠) = 𝑠+ 10
+𝑠+ 0.1 
+The slope (in dB/decade) of the asymptotic Bode magnitude plot of the loop gain 
+at 𝜔= 3 rad/s is ________ (in integer) 
+
+=== PAGE 33 ===
+GATE
+GraduateAptitudeTestinEngineering
+Organisedby
+IndianInstituteofTechnologyKharagpur
+GATE 2022 Instrumentation Engineering (IN)
+Q.54
+Given Circuit A with currents I and I2 as shown, the current I in Circuit B (in
+amperes), is
+(round off to one decimal place)
+I=2A
+4Ω
+8Ω
+12=1/3A
+8Ω
+6Ω
+16
+Circuit A
+4Ω
+8Ω
+Ro
+8Ω
+6Ω
+48V
+CircuitB
+In the balanced three-phase circuit shown, Co = 8.2 μF and the line-to-line r.m.s.
+Q.55
+voltage is 440 V at 50 Hz. The reading on the wattmeter (in watts) is
+(round off to two decimal places)
+Wattmeter
+R
+W1
+B
+Page 33
+=== PAGE 34 ===
+GATE
+GraduateAptitudeTestinEngineering
+Organisedby
+IndianInstituteofTechnologyKharagpur
+GATE 2022Instrumentation Engineering (IN)
+Q.56
+The circuit shown is driven by a sinusoidal input voltage, Vin, resulting in the
+output voltage, Vout. The frequency (in kilohertz) at which the voltage gain is 0
+dB is
+(round off to two decimal places)
+1 nF
+100kQ
+10kQ
+Q.57
+A conducting semi-circular loop of radius R = 0.1 m, with its diameter centered at
+the origin, rotates in the x-y plane about the origin with a constant angular
+velocity, ∞ = 20 rad/s, as shown. A magnetic field of magnitude B = 2 T and
+normal to x-y plane exists in the region x ≥ 0 as shown. If the loop has a
+resistance of 2 Q, and negligible inductance, the peak-to-peak current
+(in milliamperes) in the loop is
+(round off to one decimal place)
+B
+R
+(0,0)
+β
+Page34
+=== PAGE 35 ===
+GATE 2022 Instrumentation Engineering (IN) 
+Page 35 
+ 
+Q.58 
+In the circuit shown, 𝑅ଵ=100 kΩ and 𝑅ଶ=1 kΩ. If the base-to-emitter voltage of 
+the npn BJT is 0.7 V and the collector-to-emitter voltage is 5.2 V,  
+the 𝛽 (current gain) of the BJT is ________ (round off to two decimal places) 
+ 
+ 
+ 
+ 
+Q.59 
+A capacitor is constructed using two concentric spheres and air as the dielectric 
+medium (permittivity of air = 8.854 × 10-12 F/m). The radii of the inner and outer 
+spheres are 𝑎 =10 cm and 𝑏=15 cm, respectively. The capacitance (in picofarads) 
+is ________ (round off to 2 decimal places) 
+ 
+ 
+Q.60 
+A 1 kHz sine-wave generator having an internal resistance of 50 Ω generates an 
+open-circuit voltage of 10 Vp-p. When a capacitor is connected across the output 
+terminals, the voltage drops to 8 Vp-p. The capacitance of the capacitor (in 
+microfarads) is _______ (round off to two decimal places) 
+ 
+ 
+ 
+Q.61 
+Consider the function 𝑓(𝑧) =
+1
+(𝑧+1)(𝑧+2)(𝑧+3). The residue of 𝑓(𝑧) at 𝑧= −1, 
+is ________  
+ 
+ 
+ 
+
+=== PAGE 36 ===
+GATE
+GraduateAptitudeTestinEngineering
+Organisedby
+IndianInstituteofTechnologyKharagpur
+GATE 2022 Instrumentation Engineering (IN)
+In the circuit shown, the capacitance C。 = 10 μF and inductance Lo = 1 mH and
+Q.62
+the diode is ideal. The capacitor is initially charged to 10 V and the current in the
+inductor is initially zero. If the switch is closed at t = O s, the voltage V(t) (in
+volts) across the capacitor at t = 0.5 s is
+(round off to one decimal place)
+0=1
+Ideal diode
+V(t)
+The bridge shown is balanced when R1= 100 Ω, R2 = 210 Ω, C2 = 2.9 μF,
+Q.63
+and R4 = 50 Q. The 2 kHz sine-wave generator supplies a voltage of 10 Vp-p.
+The value of L3 (in millihenry) is
+(round off to two decimal places)
+R1
+R2
+detectorl
+L3
+R3
+R4
+sine-wave generator
+Page 36
+=== PAGE 37 ===
+GATE
+GraduateAptitudeTestinEngineering
+Organisedby
+IndianInstituteofTechnologyKharagpur
+GATE 2022 Instrumentation Engineering (IN)
+In the circuit shown, the switch is initially closed. It is opened at t = O s and
+Q.64
+remains open thereafter. The time (in milliseconds) at which the output voltage
+VoutbecomesLow is
+(round off to three decimal places)
++5 V
+600kQ
+1 kQ
+400 kQ
++5 V
+(HIGH)
+Ideal
+Switch
+Comparator
+Vout
+O
+-5V
+0.1μF5kQ
+(LOW)
+Page 37
+=== PAGE 38 ===
+GATE
+GraduateAptitudeTestinEngineering
+Organisedby
+IndianInstituteofTechnologyKharagpur
+GATE 2022 Instrumentation Engineering (IN)
+Q.65
+In the Wheatstone bridge circuit shown, R1 = 1.5 kΩ and
+R2 = R3 = R4 = 1 kΩ. The switch is initially open and the voltage between the
+points C and D is Vcp. Upon closing the switch at t = O, the resistance in
+the arm AD changes by an amount 8R1 , and the voltage between C and D
+changes by &Vcp. The sensitivity of the bridge (in volt/kiloohm), defined as
+[8V cD
+iS
+(round off to two decimal places)
+8R1
+Switch
+30.0kQ
+R2
+101
+VcD
+B
+Page 38

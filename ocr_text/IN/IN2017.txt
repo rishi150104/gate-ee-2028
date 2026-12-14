@@ -1,0 +1,1095 @@
+=== PAGE 1 ===
+Graduate Aptitude Test in Engineering 2017
+QuestionPaper Name:
+Instrumentation Engineering 12th Feb 2017
+SubjectName:
+Instrumentation Engineering
+Duration:
+180
+Total Marks:
+100
+INDIANI
+Organizing
+Institute:
+Indian Institute of Technology Roorkee
+=== PAGE 2 ===
+Question Number : 1
+Correct : 1 Wrong : 0
+If v is a non-zero vector of dimension 3x1, then the matrix A = vvT has a rank =
+Question Number : 2
+Correct : 1 Wrong : -0.33
+The figure shows a shape ABC and itsmirror image ABCacross thehorizontal axis(X-
+axis).ThecoordinatetransformationmatrixthatmapsABCtoA;BCis
+B
+original
+X
+mirrorimage
+B
+B
+Question Number : 3
+Correct : 1 Wrong : -0.33
+Let z = x+ jy where j =√-1. Then cosz =
+(A) cosz
+sinz
+(B)
+COSZ
+sinz
+=== PAGE 3 ===
+Question Number : 4
+Correct : 1 Wrong :-0.33
+TheeigenvaluesofthematrixA=
+0
+5
+6
+are
+6
+(A) -1, 5, 6
+(B) 1,-5±j6
+1,5±j6
+(D) 1, 5, 5
+Question Number : 5
+Correct : 1 Wrong : -0.33
+For a first order lowpass filter with unity d.c.gainand -3 dB corner frequency of
+20o0π rad/s,the transfer functionH(j@)is
+1
+2000π
+10000
+(B)
+(D)
+1000 + j@
+1+j1000o
+2000π+j@
+1+ j1000o
+Question Number : 6
+Correct : 1 Wrong : 0
+A series R-L-C circuit isexcited with a50 V,50 Hz sinusoidal source.The voltages across
+theresistanceand thecapacitanceareshowninthefigure.Thevoltageacrosstheinductor
+(VL) is
+V
+R
+L
+W
+Vr= 50 V
+VL=?
+Vc = 50 V
+50 V
+50Hz
+=== PAGE 4 ===
+Question Number : 7
+Correct : 1 Wrong : -0.33
+The connection of two 2-port networks is shown in the figure. The ABCDparameters of
+N1andN2networksaregivenas
+A
+and
+[A
+B
+1
+01
+C
+DIN2
+10.2
+2
+N1
+N2
+TheABCDparametersofthecombined 2-portnetworkare
+(A)[02
+(B[5 ²]
+51
+5
+2
+(P)
+[1
+(C)
+10.5
+L0.5
+Question Number : 8
+Correct : 1 Wrong : 0
+Acircuitconsistingofdependentandindependentsourcesisshownin thefigure.Ifthe
+voltage atNode-1is-1V,then thevoltageatNode-2is
+V
+Node-1
+Node-2
+4 Vri
+0.5 Q
+1A
+2 I2
+1Ω
+=== PAGE 5 ===
+Question Number : 9
+Correct : 1 Wrong : 0
+A periodic signal x(t) is shown in the figure. The fundamental frequency of the signal x(t)
+in Hzis
+x(t)
+1.0
+-1.0
+0
+1.0
+2.0
+Question Number : 10
+Correct : 1 Wrong : -0.33
+Asystemisdescribed bythefollowingdifferential equation:
+dy(t)
+2+2y(t)=
+dt
+where x(t) and y(t) are the input and output variables respectively. The transfer function
+oftheinversesystem is
+s+1
+S+2
+s+1
+s-1
+(A)
+(B)
+C)
+(D)
+s-2
+s+1
+s+2
+s-2
+Question Number : 11
+Correct : 1 Wrong : -0.33
+If a continuous-time signal x（t)=cos(2πt)is sampled at 4 Hz,the value of the discrete-
+time sequencex（n)atn=5is
+(A) -0.707
+(B)-1
+(C) 0
+(D) 1
+Question Number : 12
+Correct : 1 Wrong : -0.33
+TheRegionof Convergence(ROC)of the Z-transformof acausalunitstepdiscrete-time
+sequenceis
+(A) =|<1
+(B)=≤1
+(C) [=|>1
+(D)=≥1
+=== PAGE 6 ===
+Question Number : 13
+Correct : 1 Wrong : -0.33
+Thetermhysteresisis associatedwith
+(A) ON-OFF control
+(B) P-I control
+(C) Feed-forward control
+(D) Ratio control
+QuestionNumber :14
+Correct : 1 Wrong : 0
+The differential amplifier,shown in the figure,has a differential gain of Aa=1o0 and
+common mode gain of A。 = 0.1. If V = 5.01 V and V2 = 5.00 V, then Vo, in volt (up to
+one decimal place) is
+Differential
+Amplifier
+Question Number : 15
+Correct : 1 Wrong : -0.33
+The silicon diode,shown inthefigure,has a barrier potential of o.7 V. There will be no
+forward currentflowthroughthediode,ifVacinvolt,isgreater than
+2V
+500 Ω
+dc
+2
+(A) 0.7
+(B) 1.3
+(C) 1.8
+(D) 2.6
+=== PAGE 7 ===
+QuestionNumber :16
+Correct : 1 Wrong : 0
+The figure shows a phase locked loop. The output frequency is locked at f。 = 5 kHz. The
+value of f in kHz is
+Phase
+LPF
+VCO
+Detector
+5
+Frequency divider
+QuestionNumber:17
+Correct : 1 Wrong :-0.33
+Theconditionfor oscillationin afeedbackoscillator circuitis thatat thefrequencyof
+oscillation,initiallytheloopgainisgreaterthanunitywhilethetotalphaseshift around the
+loop in degree is
+(A) 0
+(B) 90
+(C) 180
+(D) 270
+=== PAGE 8 ===
+Question Number : 18
+Correct : 1 Wrong : -0.33
+The output Voshown in the figure,in volt,is close to
+2kQ
+W
++15 V
+1 kQ
+W
++
+10 V
+-15V
+(A) -20
+(B) -15
+(D) 0
+Question Number : 19
+Correct : 1 Wrong : -0.33
+An8-bitmicrocontrollerwith16 addresslineshas3fixedinterrupts i.e.,Int1,Int2andInt3
+with correspondinginterruptvectoraddressesas 0008H,0010H and 0018H.To execute a
+32-bytelongInterrupt ServiceSubroutineforIntl starting at the addressISS1,thelocation
+ooo8Honwardsshouldideallycontain
+(A) a CALL to ISS1
+anunconditionalJUMPtoISS1
+a conditionalJUMP toISS1
+(D) only ISS1
+=== PAGE 9 ===
+QuestionNumber:20
+Correct : 1 Wrong : -0.33
+A and B are thelogical inputs and X is thelogical output shownin thefigure.The output X
+is related to A and B by
+X
+B
+(A) X =AB +BA
+(B)X=AB+BA
+(C)X=AB+AB
+(D) X =AB+ BA
+QuestionNumber:21
+Correct : 1 Wrong :-0.33
+A current waveform,it),shown in the figure,is passed through a Permanent Magnet
+Moving Coil (PMMC) type ammeter.The reading of the ammeter up to two decimal places
+is
+1.5
+0.5
+A
+-0.5
+-1.5
+2
+3
+4
+5
+6
+t(ms)
+(A) -0.25 A
+(B) -0.12 A
+(C) 0.37 A
+(D) 0.5 A
+=== PAGE 10 ===
+Question Number : 22
+Correct : 1 Wrong : -0.33
+Identifytheinstrumentthatdoesnotexist:
+(A)Dynamometer-typeammeter
+(B)Dynamometer-typewattmeter
+(C)Moving-ironvoltmeter
+(D) Moving-iron wattmeter
+Question Number : 23
+Correct : 1 Wrong : -0.33
+The most suitable pressure gauge to measure pressure in the range of 10-4 to 10-3torr is
+(A) Bellows
+(B)Barometer
+(C) Strain gauge
+(D) Pirani gauge
+Question Number : 24
+Correct : 1 Wrong : -0.33
+Thestandardfor long distance analogsignal transmission in process control industry is
+(A) 4 - 20 mV
+(B) 0 - 20 mA
+(C)4 -20 mA
+(D) 0-5V
+Question Number : 25
+Correct : 1 Wrong : -0.33
+Thepressuredropacrossanorificeplateforaparticularflowrateis5kg/m².Iftheflow
+rate is doubled (within the operating range of the orifice), the corresponding pressure drop
+in kg/m² is
+(A) 2.5
+(B) 5.0
+(C) 20.0
+(D) 25.0
+Question Number : 26
+Correct : 2 Wrong : -0.66
+TheprobabilitythatacommunicationsystemwillhavehighfidelityisO.81.The
+probability that the system will have both high fidelity and high selectivity is 0.18. The
+probability that a given system with high fidelity will have high selectivity is
+(A) 0.181
+(B) 0.191
+(C) 0.222
+(D) 0.826
+=== PAGE 11 ===
+Question Number : 27
+Correct : 2 Wrong : 0
+The angle between two  vectors x, =[2  6 14] and x, =[-12  8 16] in radian is
+Question Number : 28
+Correct : 2 Wrong : -0.66
+The following table lists an n"h
+order polynomial f(x)= a,x”+an-1
++..+ax+a。and
+the forward differences evaluated at equally spaced values of x.The order of the
+polynomial is
+X
+f(x)
+△f
+²f
+-0.4
+1.7648
+-0.2965
+0.089
+-0.03
+-0.3
+1.4683
+-0.2075
+0.059
+-0.0228
+-0.2
+1.2608
+-0.1485
+0.0362
+-0.0156
+-0.1
+1.1123
+-0.1123
+0.0206
+-0.0084
+0
+1
+-0.0917
+0.0122
+-0.0012
+0.1
+0.9083
+-0.0795
+0.011
+0.006
+0.2
+0.8288
+-0.0685
+0.017
+0.0132
+(A) 1
+(B) 2
+(C) 3
+(D) 4
+QuestionNumber:29
+Correct : 2 Wrong : 0
+Thecurrent response ofa seriesR-Lcircuit to a unit stepvoltage isgiven in the table.The
+valueof Lis
+H.
+tins
+0
+0.25
+0.5
+0.75
+1.0
+8
+i(t) inA
+0
+0.197
+0.316
+0.388
+0.432
+0.5
+=== PAGE 12 ===
+Question Number : 30
+Correct : 2 Wrong : 0
+Forthe circuit,shown in the figure,thetotal real power deliveredby the source totheloads
+is
+kW.
+T
+I=5/ 30° A
+I= 5/ 0% A
+Load-1
+Load-2
+200/0°
+50Hz
+QuestionNumber:31
+Correct : 2 Wrong : 0
+A series R-L-C circuit is excited with an a.c. voltage source. The quality factor (Q) of the
+circuit is given as Q=30.The amplitude of current in ampere at upperhalf-power
+frequency will be
+W
+R (Ω)
+L=10mH
+15 V
+4 μF
+=== PAGE 13 ===
+Question Number :32
+Correct : 2 Wrong : 0
+In the circuit diagram, shown in the figure, S was closed and S2 was open for a very long
+time.At t =O, S is opened and S is closed. The voltage across the capacitor,in volt, at
+t=5μsis
+1Q
+S2
+S1
+20
+10μF1V
+3V=
+Question Number : 33
+Correct : 2 Wrong : -0.66
+Considertwo discrete-timesignals:
+I0=u1o{1}=(u)²xpue{11}=(u)x
+The Z-transform of the convoluted sequence x(n) = x,(n) * x(n) is
+(A)1+2z-+3z-2
+(B)2+3z+2
+(C)1+3z-+2z-2
+(D)z-²+3z-3+2z-4
+Question Number : 34
+Correct : 2 Wrong : -0.66
+ThreeDFT coefficients,out of fiveDFTcoefficients ofa five-pointreal sequence aregiven
+x(0) ,is
+(A) 1
+(B) 2
+(C) 3
+(D) 4
+Question Number : 35
+Correct : 2 Wrong : 0
+s+2
+The Laplace transform of a causal signal y(t) is Y(s)
+The value of the signal y(t)
+S+6
+att=0.1sis
+unit.
+=== PAGE 14 ===
+Question Number : 36
+Correct : 2 Wrong : 0
+The block diagram of a closed-loop control system is shown in the figure. The values of k
+and kp are such that the system has a damping ratio of 0.8 and an undamped natuiral
+frequency @n of 4 rad/s respectively. The value of kp, will be
+k
+R(s)
+C(s)
+s(s + 1)
+(1+kps)
+Question Number : 37
+Correct : 2 Wrong : 0
+K(s+6)
+The loop transfer function of a closed-loop system is given by G(s)H(s) =
+The
+s(s+2)
+breakawaypoint of theroot-lociwill be
+Question Number : 38
+Correct : 2 Wrong : -0.66
+A closed-loop system isshown in the figure.The system parameter a isnot known.The
+conditionfor asymptoticstability of theclosedloopsystem is
++S
+R(s)
+C(s)
+s3+2as²+as+1
+(A) α < -0.5
+(B)-0.5<α<0.5
+(C) 0<α<0.5
+(D) α >0.5
+=== PAGE 15 ===
+Question Number : 39
+Correct : 2 Wrong : -0.66
+C(s)
+Theoverallclosedlooptransferfunction
+,representedinthefigure,willbe
+R(S)
+G2(s)
+R(s)
+C(s)
+G1(s)
+G3(s)
+H(s)
+(G1(s)+G2(s))G(s)
+(G1(s)+G(s))
+(A)
+B
+1+(G(S)+G2(s))(H(s)+G3(s))
+1+G1(S)H(S)+G2(S)G3(S)
+(G(S)-G2(s))H1(s)
+G1(S)G2(s)H1(S)
+(C-
+D
+1+(G1(s)+G(s))(H(S)+G(s))
+1+G(S)H(S)+G(S)G(S)
+Question Number : 40
+Correct : 2 Wrong : 0
+Assuming the opampshownin thefigure tobeideal,thefrequency atwhich themagnitude
+ofV。willbe95%of themagnitudeofVmis
+kHz.
+W
+10 kQ
+10nF
+1 kQ
+in
+=== PAGE 16 ===
+Question Number : 41
+Correct : 2 Wrong : 0
+In the circuit,shown in the figure,the MOSFET is operating in the saturation zone.The
+characteristics of the MOSFET is given by Ip = (VGs - 1)² mA, where Vgs is in V. If
+V=+5V,thenthevalueofRsinkQis
+VDD= +15 V
+8 MQ
+7 MQ
+Rs
+Question Number : 42
+Correct : 2 Wrong : 0
+The two-input voltage multiplier, shown in the figure, has a scaling factor of 1 and
+producesvoltage outputIfV=+15Vand V2=+3V,the value ofV。in volt is
+Multiplier
+R
+R
+=== PAGE 17 ===
+QuestionNumber:43
+Correct : 2 Wrong : -0.66
+ThetwoinputsA andBareconnected toanR-SlatchviatwoANDgatesasshownin the
+figure.If A = 1 and B = 0, the output QQ is
+S
+B
+R-SLatch
+(A) 00
+(B) 10
+(C) 01
+(D) 11
+=== PAGE 18 ===
+Question Number : 44
+Correct : 2 Wrong : 0
+Thecircuit ofa Schmitt trigger is shown in thefigure.The zener-diodecombination
+maintains the outputbetween±7V.Thewidth of thehysteresisband is
+V.
++15V
+1 kQ
+W
+Vz
+10 kQ
+-15 V
+0.5 kQ
++2 V
+QuestionNumber:45
+Correct : 2 Wrong : 0
+When the voltage across a battery is measured using a d.c. potentiometer, the reading
+shows 1.o8V.Butwhen the same voltage is measuredusing a Permanent Magnet Moving
+Coil(PMMC)voltmeter.thevoltmeter reading shows0.99V.If theresistance of the
+voltmeteris1100Q,theinteinalresistanceofthebattery,inQ,is
+Question Number :46
+Correct : 2 Wrong : 0
+The power delivered to a single phase inductive load ismeasured with a dynamometer type
+wattmeterusingapotentialtransformer(PT)ofturns ratio2oo:1andthecurrent
+transformer (CT) of turns ratio 1:5. Assume both the transformers to be ideal. The power
+factor of theload is 0.8.If thewattmeterreading is 200W, then the apparentpower of the
+load in kVA is
+=== PAGE 19 ===
+Question Number : 47
+Correct : 2 Wrong : 0
+Theunbalancedvoltage of theWheatstonebridge,shown in thefigure,ismeasured using a
+digital voltmeter having infinite
+inputimpedanceandaresolutionof0.1mV.
+If R=1oo0 Q.then theminimumvalueofRinQ to create a detectableunbalanced
+voltageis
+R
+Rx=R+△R
+W
+mV
+R
+R
+=== PAGE 20 ===
+Question Number : 48
+Correct : 2 Wrong : 0
+In the a.c. bridge, shown in the figure, R = 103 Q and C = 10-7 F. If the bridge is
+balanced at a frequency w。 , the value of w。 in rad/s is
+QuestionNumber :49
+Correct : 2 Wrong : 0
+Thehot junction of a bare thermocouple,initially at room temperature (30°C),is suddenly
+dipped inmoltenmetal at t=Os.The cold junction is kept at room temperature.The
+thermocouplecanbemodeledas afirst-orderinstrumentwith atimeconstantof1.0s and a
+staticsensitivityof10uV/oC.If thevoltage,measuredacrossthethermocoupleindicates
+10.0mVat t=1.0s,then thetemperatureofthemoltenmetalin°Cis
+=== PAGE 21 ===
+Question Number : 50 Correct : 2 Wrong : 0
+Aresistance temperature detector (RTD)is connected to a circuit,as shownin thefigure.
+Assume the opamp to be ideal.If V。=+2.0V, then the value of x is
++12 V
+R
+W
+R(1+x)
+R
+-12 V
+Question Number : 51 Correct : 2 Wrong : 0
+The magnetic flux density of an electromagnetic flowmeter is 10o mWb/m².The
+electrodes are wall-mounted inside the pipe having a diameter of 0.25 m. A voltage of 1 V
+isgeneratedwhena conductingfluid ispassed through theflowmeter.Thevolumetric
+flowrateofthefluid inm/sis
+=== PAGE 22 ===
+Question Number : 52
+Correct : 2 Wrong : 0
+Thejunctionsemiconductortemperaturesensorshowninthefigureisusedtomeasurethe
+temperature of hot air. The output voltage Vo is 2.1 V.The current output of the sensor is
+given by I = T μA where T is the temperature in K. Assuming the opamp to be ideal, the
++5 V
+Temperature
+sensor
+2 kQ
+2kQ
+1kQ
+Question Number : 53
+Correct : 2 Wrong : 0
+Quantumefficiencyofaphotodiode(ratiobetweenthenumberofliberatedelectronsand
+thenumber of incident photons)is 0.75 at830nm.GivenPlanck's constant
+h = 6.624 x 10-34 J, the charge of an electron e = 1.6 x 10-19 C and the velocity of
+light in the photodiode Cm = 2 × 10° m/s. For an incident optical power of 100 μW at
+830nm,thephotocuirent inμA is
+QuestionNumber :54
+Correct : 2 Wrong : 0
+In a sinusoidal amplitude modulation scheme(with cairier) the modulated signal is given
+by Am(t) = 100 cos(@ct)+ 50 cos(@mt) cos(のct),where @is the carrier frequency and
+Wmis the modulation frequency. The power cairied by the sidebands in % of total power is
+%o.
+=== PAGE 23 ===
+Question Number:55
+Correct : 2 Wrong : 0
+An angle modulated signal with cairier frequency w。 = 2π × 106 rad/s is given by
+frequencyintheanglemodulatedsignalfromthatofthecarrieris
+kHz.
+Question Number : 56
+Correct : 1 Wrong : -0.33
+The eventwould havebeen successful if you
+able to come.
+(A) are
+(B) had been
+(C) have been
+(D)would have been
+Question Number : 57
+Correct : 1 Wrong : -0.33
+Therewasnodoubtthattheirworkwasthorough
+Which of the words below is closest in meaning to the underlined word above?
+(A) pretty
+(B) complete
+(C) sloppy
+(D) haphazard
+Question Number : 58
+Correct : 1 Wrong : -0.33
+Four cardslieon a table.Eachcard has a numberprinted on one side and acolour on the other.The
+faces visible on the cards are 2.3.red,and blue.
+Proposition: If a card has an even value on one side, then its opposite face is red.
+ThecardswhichMUsTbeturned overtoverifythe abovepropositionare
+(A) 2, red
+(B) 2. 3, red
+(C) 2. blue
+(D) 2, red, blue
+=== PAGE 24 ===
+Question Number : 59
+Correct : 1 Wrong : -0.33
+x+2
+2x+4
+16
+Whatisthevalueofxwhen81x
+3
+=144?
+(A) 1
+(B)-1
+(C)-2
+(D) Cannot be determined
+Question Number : 60
+Correct : 1 Wrong : -0.33
+Twodicearethrown simultaneously.Theprobabilitythattheproduct ofthenumbers appearingon
+thetopfacesof thediceisaperfectsquareis
+(A) 1/9
+(B) 2/9
+(C) 1/3
+(D) 4/9
+Question Number : 61
+Correct : 2 Wrong : -0.66
+Bhaichung was observing thepattein of people entering and leaving a car service centre.Therewas
+asinglewindowwherecustomerswerebeingserved.Hesaw thatpeopleinevitablycameout of the
+centrein the order that they went in.However.thetime they spentinsideseemed tovary a lot:
+somepeoplecameoutin a matter ofminuteswhilefor others it tookmuch longer.
+From this.what can one conclude?
+(A)The centre operates on a first-come-first-served basis.butwithvariable service times,
+depending on specific customer needs.
+(B) Customers were served in an arbitrary order.since they took varying amounts of time for
+servicecompletionin thecentre.
+（C) Since somepeople came out within a fewminutes ofentering the centre.thesystem islikely to
+operateon alast-come-first-served basis.
+(D)Entering the centre early ensured that onewould have shorter service times and most people
+attempted to do this.
+=== PAGE 25 ===
+Question Number : 62
+Correct : 2 Wrong : -0.66
+Amap shows the elevations of Darjeeling.Gangtok,Kalimpong.Pelling.and Siliguri.
+Kalimpongisatalowerelevation thanGangtok.Pellingis at alowerelevationthanGangtok
+Pelling is at a higherelevation thanSiliguri.Darjeeling is at a higher elevation than Gangtok.
+Which of thefollowingstatementscan beinferred from theparagraph above?
+i
+Pelling is at a higher elevation than Kalimpong
+Kalimpong is at a lower elevation than Darjeeling
+Kalimpong is at a higher elevation than Siliguri
+iv.
+Siliguri is at a lower elevation than Gangtok
+(A) Only ii
+(B) Only ii and ii
+(C) Only ii and iv
+(D) Only ili and iv
+Question Number : 63
+Correct : 2 Wrong : -0.66
+P.Q.R,S.T and U are seated around a circular tableR is seated twoplaces to the right of Q.P is
+seated three places to the left of R.S is seated opposite U. If P and U now switch seats,which of
+the followingmust necessarilybe true?
+（A)PisimmediatelytotherightofR
+(B)TisimmediatelytotheleftofP
+（C)TisimmediatelytotheleftofPorPisimmediatelytotherightofQ
+（D)Uisimmediatelytotherightof RorPisimmediatelytotheleftofT
+Question Number : 64
+Correct : 2 Wrong : -0.66
+Budhancoversadistanceof19kmin2hoursbycyclingonefourthofthetimeandwalkingthe
+rest.Thenext dayhe cycles (at thesame speed asbefore)forhalf the time and walks the rest(at the
+samespeedasbefore)andcovers26kmin 2hours.Thespeed inkm/h atwhichBudhanwalksis
+(A) 1
+(B) 4
+(C) 5
+(D) 6
+=== PAGE 26 ===
+Question Number : 65
+Correct : 2 Wrong : -0.66
+The points in the graph below represent the halts of a lift for durations of 1 minute. over a period of
+1 hour.
+5
+FloorNumber
+3
+2
+0
+0
+5
+10
+15
+20
+25
+30
+35
+40
+45
+50
+55
+60
+Time (min)
+Whichofthefollowingstatementsarecorrect?
+Theelevatornevermovesdirectlyfrom anynon-groundfloorto another non-groundfloor
+overtheonehourperiod
+11
+Theelevator stayson thefourthfloorfor thelongest durationover the one hourperiod
+(A)) Only i
+(B) Only ii
+(C) Both i and ii
+(D) Neither i nor ii
+=== PAGE 27 ===
+Q. No.
+Type
+Section
+Key
+Marks
+1
+NAT
+IN
+1 to 1
+1
+2
+MCQ
+IN
+D
+1
+3
+MCQ
+IN
+B
+1
+4
+MCQ
+IN
+C
+1
+5
+MCQ
+IN
+C
+1
+6
+NAT
+IN
+50 to 50
+1
+7
+MCQ
+IN
+A
+1
+8
+NAT
+IN
+2 to 2
+1
+9
+NAT
+IN
+1 to 1
+1
+10
+MCQ
+IN
+B
+1
+11
+MCQ
+IN
+C
+1
+12
+MCQ
+IN
+C
+1
+13
+MCQ
+IN
+A
+1
+14
+NAT
+IN
+1.4 to 1.6
+1
+15
+MCQ
+IN
+D
+1
+16
+NAT
+IN
+1 to 1
+1
+17
+MCQ
+IN
+A
+1
+18
+MCQ
+IN
+B
+1
+19
+MCQ
+IN
+A or B
+1
+20
+MCQ
+IN
+C
+1
+21
+MCQ
+IN
+A
+1
+22
+MCQ
+IN
+D
+1
+23
+MCQ
+IN
+D
+1
+24
+MCQ
+IN
+C
+1
+25
+MCQ
+IN
+C
+1
+26
+MCQ
+IN
+C
+2
+27
+NAT
+IN
+0.65 to 0.80
+2
+28
+MCQ
+IN
+D
+2
+29
+NAT
+IN
+0.99 to 1.01
+2
+30
+NAT
+IN
+1.75 to 1.96
+2
+31
+NAT
+IN
+6 to 7
+2
+32
+NAT
+IN
+1.43 to 1.63
+2
+33
+MCQ
+IN
+C
+2
+34
+MCQ
+IN
+B
+2
+35
+NAT
+IN
+-2.4 to -2.0
+2
+36
+NAT
+IN
+0.32 to 0.4
+2
+
+=== PAGE 28 ===
+37
+NAT
+IN
+-1.2 to -1.0
+2
+38
+MCQ
+IN
+D
+2
+39
+MCQ
+IN
+A
+2
+40
+NAT
+IN
+2.9 to  3.0
+2
+41
+NAT
+IN
+9.9 to 10.1
+2
+42
+NAT
+IN
+-5 to-5
+2
+43
+MCQ
+IN
+B
+2
+44
+NAT
+IN
+0.6 to 0.7
+2
+45
+NAT
+IN
+100 to 100
+2
+46
+NAT
+IN
+250 to 250
+2
+47
+NAT
+IN
+0.17 to 0.23
+2
+48
+NAT
+IN
+10000 to 10000
+2
+49
+NAT
+IN
+1605 to 1618
+2
+50
+NAT
+IN
+0.19 to 0.21
+2
+51
+NAT
+IN
+1.9 to 2.0
+2
+52
+NAT
+IN
+76 to 78
+2
+53
+NAT
+IN
+74.5 to 75.5
+2
+54
+NAT
+IN
+11 to 11.2
+2
+55
+NAT
+IN
+12 to 13
+2
+56
+MCQ
+GA
+B
+1
+57
+MCQ
+GA
+B
+1
+58
+MCQ
+GA
+C
+1
+59
+MCQ
+GA
+B
+1
+60
+MCQ
+GA
+B
+1
+61
+MCQ
+GA
+A
+2
+62
+MCQ
+GA
+C
+2
+63
+MCQ
+GA
+C
+2
+64
+MCQ
+GA
+D
+2
+65
+MCQ
+GA
+D
+2

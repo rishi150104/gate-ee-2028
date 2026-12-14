@@ -1,0 +1,1651 @@
+=== PAGE 1 ===
+Instrumentation Engineering (IN)
+GATE2025
+General Aptitude
+Q.1 -Q.5 Carry ONE mark Each
+Q.1
+Despite his initial hesitation, Rehman's
+to contribute to the success of
+the project never wavered.
+Select the most appropriate option to complete the above sentence.
+(A)
+ambivalence
+(B)
+satisfaction
+(C)
+resolve
+(D)
+revolve
+GATE 2025
+IIT
+Roorkee
+Organizing Institute: IIT Roorkee
+Page 1 of 65
+=== PAGE 2 ===
+Instrumentation Engineering (IN)
+GATE 2025
+Q.2
+Bird : Nest :: Bee :
+Select the correct option to complete the analogy.
+(A)
+Kennel
+(B)
+Hammock
+(C)
+Hive
+(D)
+Lair
+GATE 2025
+IIT
+Roorkee
+OrganizingInstitute: IIT Roorkee
+Page2of65
+=== PAGE 3 ===
+Instrumentation Engineering (IN)
+GATE2025
+Q.3
+If Pex = Qe-x for all real values of x, which one of the following statements is
+true?
+(A)
+P=Q=0
+(B)
+P=Q=1
+(C)
+P =1; Q =-1
+(D)
+P
+0
+Q
+GATE2025
+IIT
+Roor kee
+Organizing Institute: IIT Roorkee
+Page 3 of 65
+=== PAGE 4 ===
+Instrumentation Engineering (IN)
+GATE2025
+Q.4
+The paper as shown in the figure is folded to make a cube where each square
+corresponds to a particular face of the cube. Which one of the following options
+correctlyrepresentsthe cube?
+Note: The figures shown are representative.
+(A)
+A
+(B)
+(C)
+△
+(D)
+A
+GATE 2025
+IIT
+Roorkee
+OrganizingInstitute:IITRoorkee
+Page4of65
+=== PAGE 5 ===
+Instrumentation Engineering (IN)
+GATE2025
+Q.5
+Let p1 and p2 denote two arbitrary prime numbers. Which one of the following
+statements is correct for all values of pi and p2?
+(A)
+P1 + p2 is not a prime number.
+(B)
+Pip2 is not a prime number.
+(C)
+P1 + p2 + 1 is a prime number.
+(D)
+Pip2 + 1 is a prime number.
+GATE 2025
+IIT
+Roorkee
+OrganizingInstitute:IITRoorkee
+Page 5of 65
+=== PAGE 6 ===
+Instrumentation Engineering (IN)
+GATE2025
+Q.6-Q.10 Carry TWOmarksEach
+Q.6
+Based only on the conversation below, identify the logically correct inference:
+"Even if I had known that you were in the hospital, I would not have gone there to
+see you", Ramya told Josephine.
+(A)
+Ramya knew that Josephine was in the hospital.
+(B)
+Ramya did not know that Josephine was in the hospital.
+(C)
+Ramya and Josephine were once close friends; but now, they are not.
+(D)
+Josephine was in the hospital due to an injury to her leg.
+GATE 2025
+IIT
+Roorkee
+Organizing Institute: IIT Roorkee
+Page 6of 65
+=== PAGE 7 ===
+Instrumentation Engineering (IN)
+GATE2025
+Q.7
+If IMAGE and FIELD are coded as FHBNJ and EMFJG respectively then, which
+one among the given options is the most appropriate code for BEACH ?
+(A)
+CEADP
+(B)
+IDBFC
+(C)
+JGIBC
+(D)
+IBCEC
+GATE2025
+IIT
+Roorkee
+OrganizingInstitute:IITRoorkee
+Page7of65
+=== PAGE 8 ===
+Instrumentation Engineering (IN)
+GATE2025
+Q.8
+Which one of the following options is correct for the given data in the table?
+Iteration (i)
+0
+1
+2
+3
+Input (I)
+20
+-4
+10
+15
+Output (X)
+20
+16
+26
+41
+Output (Y)
+20
+-80
+-800
+-12000
+(A)
+X(i) = X(i - 1) + I(i); Y(i) = Y(i - 1)I(i);
+i>0
+(B)
+X(i) = X(i - 1)1(i);
+Y(i) = Y(i - 1) + I(i);
+i>0
+(C)
+X(i) = X(i - 1)1(i);
+Y(i) = Y(i - 1)I(i);
+i>0
+(D)
+X(i) = X(i - 1) + I(i);
+Y(i) = Y(i - 1)1(i - 1);
+i>0
+GATE 2025
+IIT
+Roorkee
+Organizing Institute: IIT Roorkee
+Page 8 of 65
+=== PAGE 9 ===
+Instrumentation Engineering (IN)
+GATE2025
+Q.9
+In the given figure, PQRS is a square of side 2 cm and PLMN is a rectangle. The
+corner L of the rectangle is on the side QR. Side MN of the rectangle passes through
+the corner S of the square.
+What is the area (in cm²) of the rectangle PLMN?
+Note: The figure shown is representative.
+M
+R
+(A)
+2√2
+(B)
+2
+(C)
+8
+(D)
+4
+GATE2025
+IIT
+Roorkee
+Organizing Institute: IIT Roorkee
+Page 9 of 65
+=== PAGE 10 ===
+Instrumentation Engineering (IN)
+GATE2025
+Q.10
+The diagram below shows a river system consisting of 7 segments, marked P, Q, R,
+S, T, U, and V. It splits the land into 5 zones, marked Z1, Z2, Z3, Z4, and Z5. We
+need to connect these zones using the least number of bridges. Out of the following
+options, which one is correct?
+Note: The figure shown is representative.
+Z2
+Z3
+R
+P
+Z4
+Z1
+Z5
+(A)
+Bridges on P, Q, and T
+(B)
+Bridges on P, Q, S, and T
+(C)
+Bridges on Q, R, T, and V
+(D)
+Bridges on P, Q, S, U, and V
+GATE 2025
+IIT
+Roorkee
+Organizing Institute: IIT Roorkee
+Page 10of 65
+=== PAGE 11 ===
+Instrumentation Engineering (IN)
+GATE2025
+Q.11-Q.35 Carry ONE markEach
+Q.11
+A 2n × 2n matrix A =[a;] has its elements as
+β
+if (i+ j) is odd,
+dij
+-β
+if (i+ j) is even,
+where n is any integer greater than 2 and β is any non-zero real number. The rank
+of A is
+(A)
+(B)
+(C)
+n
+(D)
+2n
+GATE 2025
+IIT
+Roorkee
+OrganizingInstitute:IITRoorkee
+Page 11 of 65
+=== PAGE 12 ===
+Instrumentation Engineering (IN)
+GATE2025
+Q.12
+dy
+The solution of the differential equation
+xp
+(A)
+a hyperbola
+(B)
+a parabola
+(C)
+ an ellipse
+(D)
+a circle
+GATE2025
+IIT
+Roorkee
+Organizing Institute: IIT Roorkee
+Page 12 of 65
+=== PAGE 13 ===
+Instrumentation Engineering (IN)
+GATE2025
+Q.13
+The working of the hand-held metal detector most widely used by security
+personnel for human frisking is based on the principle of
+(A)
+change in reluctance of an iron core in presence of a metallic object
+(B)
+change in conductance of an iron core in presence of a metallic object
+(C)
+electric field induced by a metallic object
+(D)
+eddy current generation in a metallic object
+GATE 2025
+IIT
+Roorkee
+Organizing Institute: IIT Roorkee
+Page 13of 65
+=== PAGE 14 ===
+Instrumentation Engineering (IN)
+GATE2025
+Q.14
+The primary coil of a linear variable differential transformer (LVDT) is supplied
+with AC voltage as shown in the figure. The secondary coils are connected in series
+opposition and the output is measured using a true RMS voltmeter.
+The displacement x of the core is indicated in mm on a linear scale. At the null
+position x = 0, the voltmeter reads 0 V. If the voltmeter reads 0.2 V for a
+displacement of x = +2 mm, then for a displacement of x = -3 mm, the voltmeter
+reading, in V, is
+x (mm)
+4
+2
+To
+QQ
+TrueRMS
+core
+Voltmeter
+(A)
+0.3
+(B)
+-0.1
+(C)
+0.3
+GATE2025
+(D)
+0.5
+IIT
+Roorkee
+Organizing Institute: IIT Roorkee
+Page 14of 65
+=== PAGE 15 ===
+Instrumentation Engineering (IN)
+GATE2025
+Q.15
+In the force transducer shown in Figure (a), four identical strain gauges S1, S2, S3,
+and S4 are mounted on a cantilever at equal distance from its base. S1 and S2 are
+mounted on the top surface and S3 and S4 are mounted on the bottom surface, as
+shown in the Figure (a). These strain gauges are to be connected to form a
+Wheatstone bridge consisting of four arms A, B, C, and D, as shown in the
+Figure (b). From the following options, the correct order to maximize the
+measurement sensitivity is
+Force
+S3
+Figure (a)
+Figure (b)
+(A)
+A→S1, B→S2,C→S4, D→S3
+(B)
+A→S1,B→S4,C→S3,D→S2
+2025
+(C)
+A→S1, B→S2, C→S3,D→S4
+(D)
+A→S1, B→→S4, C→→S2, D→S3
+IIT
+Roorkee
+Organizing Institute: IIT Roorkee
+Page 15of 65
+=== PAGE 16 ===
+Instrumentation Engineering (IN)
+GATE2025
+Q.16
+Let a continuous-time signal be x(t)=e j9'+e j5t, where j=√-1 and t is in
+seconds. The fundamental period of magnitude of x(t), in seconds, is
+(A)
+π
+(B)
+π一
+2
+(C)
+π-5
+(D)
+π-9
+GATE2025
+IIT
+Roorkee
+OrganizingInstitute: IITRoorkee
+Page16of65
+=== PAGE 17 ===
+Instrumentation Engineering (IN)
+GATE2025
+Q.17
+The minimized expression of the Boolean function Y(P, Q, R) implemented by the
+multiplexer (MUX) circuit shown in the figure is
+R
+S
+MUX
+0
+S
+MUX
+101
+O
+(A)
+Y =R + (PQ)
+Y =R (PQ)
+(B)
+(C)
+Y=R+(PQ)
+(D)
+Y =R(PQ)
+GATE 2025
+IIT
+Roorkee
+Organizing Institute: IIT Roorkee
+Page 17of 65
+=== PAGE 18 ===
+Instrumentation Engineering (IN)
+GATE2025
+IITRoorkee
+Q.18
+The 4-bit signed 2's complement form of (5)i。 + (5)。 is
+(A)
+(-6)10
+(B)
+(-7)10
+(C)
+(-5)10
+(D)
+(-8)10 
+GATE2025
+IIT
+Roorkee
+OrganizingInstitute: IIT Roorkee
+Page18of 65
+=== PAGE 19 ===
+Instrumentation Engineering (IN)
+GATE2025
+Q.19
+An infinite sheet of uniform charge Ps = 10 C/m2 is placed on Z = O plane. The
+medium surrounding the sheet has a relative permittivity of 1o. The electric flux
+density, in C/m², at a point P(0, 0, 5), is
+Note: a, b, and & are unit vectors along the x, y, and z directions, respectively.
+(A)
+5c
+(B)
+0.25 c
+(C)
+10
+(D)
+0.5 c
+GATE2025
+IIT
+Roorkee
+OrganizingInstitute:IITRoorkee
+Page19of65
+=== PAGE 20 ===
+Instrumentation Engineering (IN)
+GATE2025
+Q.20
+For the ideal opamp based circuit shown in the figure, the ratio
+I
+R1
+R2
+W
+WW
+R3
+W
+GND
+R4
+GND
+(A)
+R+R4
+R
+R, + R3
+(B)
+R+R4
+R, + R3
+(C)
+R +R;
+(D)
+GATE 2025
+R + R4
+IIT
+Roorkee
+Organizing Institute: IIT Roorkee
+Page20of 65
+=== PAGE 21 ===
+Instrumentation Engineering (IN)
+GATE2025
+Q.21
+In a single-phase AC circuit, the power consumed by load resistance Ri for an
+excitation Vs is measured using a wattmeter. The same wattmeter is connected in
+two different topologies, Topology-A and Topology-B, as shown in the figure.
+Different branch currents and voltage drops are also marked in the figure. Among
+the following options, the condition that ensures low error in the wattmeter reading
+for both the topologies is
+wattmeter
+wattmeter
+Rc
+Rc
+currentcoil
+current coil
+Vs
+T
+R
+RL
+pressure coil
+pressure coil
+Rp
+Rp
+GND=
+GND
+Topology-A
+Topology-B
+(A)
+VL >> Vc for Topology-A and IL >> Ip for Topology-B
+(B)
+VL >> Vc for Topology-A and IL 《 Ip for Topology-B
+(C)
+V< Vc for Topology-A and IL《 Ip for Topology-B
+(D)
+V 《 Vc for Topology-A and I, >> Ip for Topology-B
+2025
+GATL
+Roor kee
+OrganizingInstitute:lIT Roorkee
+Page 21of65
+=== PAGE 22 ===
+Instrumentation Engineering (IN)
+GATE2025
+Q.22
+Match the following sensors with their most suitable applications.
+Sensor
+Application
+P
+Rotary Variable Differential
+I
+Vacuum measurement
+Transformer
+Q
+Thermocouple
+IⅡI
+Force measurement
+R
+Ionization Gauge
+IⅢ
+Angular displacementmeasurement
+S
+Strain Gauge
+IV
+Temperature measurement
+(A)
+P-II,
+Q-IⅢI, R-I, S-IV
+(B)
+P-II,
+Q-IV,R-III,
+S-I
+(C)
+P-III,
+Q-IV,R-ⅡI,S-I
+(D)
+P-III,Q-IV,R-I,S-II
+GATE 2025
+Roor ke
+Organizing Institute: IIT Roorkee
+Page 22 of 65
+=== PAGE 23 ===
+Instrumentation Engineering (IN)
+GATE2025
+Q.23
+A 3 % digit digital voltmeter has a specified accuracy of ±(0.5% + 1) . If it is used
+to measure 10V DC voltage, the error in the measurement would be
+Note: Accuracy of the digital voltmeter is expressed as ± (% of reading + digit).
+(A)
+± 0.4 %
+(B)
+±1.5%
+(C)
+± 0.6 %
+(D)
+±1%
+GATE2025
+IIT
+Roorkee
+OrganizingInstitute:IITRoorkee
+Page23of65
+=== PAGE 24 ===
+Instrumentation Engineering (IN)
+GATE2025
+Q.24
+The circuit shown in Figure (a) can be represented using its equivalent T-model as
+shown in Figure (b). The values of the inductances L,, L2, and L in the equivalent
+T-model are
+L1
+L2
+4H
+i1
+31
+H
+H
+0
+B2
+Figure (a)
+Figure (b)
+(A)
+L =7 H, L =6 H, L,=-4 H
+(B)
+L=-1 H,L2=-2 H,L=4 H
+(C)
+L =3 H, L=2 H,L,=9 H
+(D)
+L =1 H, L2 =-2 H, L=-4 H
+GATE2025
+IT
+Roorkee
+OrganizingInstitute:IITRoorkee
+Page 24of 65
+=== PAGE 25 ===
+Instrumentation Engineering (IN)
+GATE2025
+Q.25
+Three
+ parallel
+admittances
+Ya =- j0.2 S, Y, =0.3 S, and Yc = j0.4 S
+connected in parallel with a voltage source V, =10/45° V, draw a total current I,
+from the source. The currents flowing through each of these admittances are
+Ia, Ib , and I , respectively. Let I = I, + I . The phase relation between I and Is
+is
+(A)
+I leads I, by 19.440
+(B)
+I lags I, by 19.440
+(C)
+I leads I, by 33.690
+(D)
+I lags I, by 33.690
+GATE 2025
+IIT
+Roor kee
+OrganizingInstitute:IITRoorkee
+Page 25 of 65
+=== PAGE 26 ===
+Instrumentation Engineering (IN)
+GATE2025
+Q.26
+An oscilloscope has an input resistance of 1 MQ . A 10X passive attenuating probe
+is connected to it to increase the input voltage range as well as the effective input
+ resistance. The effective input resistance, in MQ, seen into the probe tip is
+(A)
+0.9
+(B)
+9.1
+(C)
+10
+(D)
+11
+GATE2025
+IIT
+Roorkee
+OrganizingInstitute:IITRoorkee
+Page26of65
+=== PAGE 27 ===
+Instrumentation Engineering (IN)
+GATE2025
+IITRoorkee
+Q.27
+2s-1
+For the transfer function G(s) = 1+
+the number of zeros lying
+s3 + 5s² + 3s + 22
+in the left half of the s-plane is
+(A)
+0
+(B)
+(C)
+2
+(D)
+3
+GATE 2025
+IIT
+Roorkee
+Organizing Institute: IIT Roorkee
+Page 27of 65
+=== PAGE 28 ===
+  Instrumentation Engineering (IN) 
+Organizing Institute: IIT Roorkee                         Page 28 of 65 
+Q.28 
+Consider the control system block diagram given in Figure (a). The loop transfer 
+function ( )
+( )
+G s H s does not have any pole on the j-axis. The counterclockwise 
+contour with infinite radius, as shown in Figure (b), encircles two poles of 
+( )
+( )
+G s H s . Choose the correct statement from the following options for  
+closed loop stability of the system. 
+ 
+      
+(A) 
+The locus of 
+( )
+( )
+G s H s should encircle the origin twice in the counterclockwise 
+direction 
+(B) 
+The locus of 1
+( )
+( )
+G s H s
++
+ should encircle the origin twice in the clockwise 
+direction 
+(C) 
+The locus of 
+( )
+( )
+G s H s should encircle the 
+1
+0j
+−+
+ point twice in the 
+counterclockwise direction 
+(D) 
+The locus of 1
+( )
+( )
+G s H s
++
+ should encircle the 
+1
+0j
+−+
+ point twice in the 
+clockwise direction 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Figure (a) 
+Figure (b) 
+
+=== PAGE 29 ===
+Instrumentation Engineering (IN)
+GATE2025
+Q.29
+A Boolean function X is given as X = A B+ A C . The reduced form of X is
+(A)
+A+B+C
+(B)
+A+BC
+(C)
+A+B+C
+(D)
+B+AC
+GATE2025
+IIT
+Roor kee
+OrganizingInstitute: IITRoorkee
+Page29of65
+=== PAGE 30 ===
+Instrumentation Engineering (IN)
+GATE2025
+Q.30
+A 60 V DC source with an internal resistance Rin, =0.5Q is connected through a
+switch to a pair of infinitely long rails separated by I = 1m as shown in the figure.
+The rails are placed in a constant, uniform magnetic field of flux density
+B = O.5 T, directed into the page. A conducting bar placed on these rails is free to
+move.At the instant of closing the switch, the force induced on the bar is
+Note: Assume there is no friction between the bar and the rails. The resistances of
+the conducting bar and the rails are zero.
+Rint
+=0.5Ω
+B=0.5 T
+X
+X
+×
+Switch
+×
+60V
+×
+×
+X
+X
+↓ Conducting bar
+Rail of infinite length
+(A)
+60Nin the direction ofx
+(B)
+60 N opposite to the direction of x
+(C)
+120 N in the direction of x
+2025
+(D)
+120 N opposite to the direction of x
+IIT
+Roorkee
+Organizing Institute: IIT Roorkee
+Page30of 65
+=== PAGE 31 ===
+Instrumentation Engineering (IN)
+GATE2025
+Q.31
+The circuits mentioned in the following options are realized using ideal opamp.
+Among these, the circuit(s) performing non-linear operation on the input signal
+is/are
+(A)
+Instrumentation amplifier
+(B)
+Schmitt trigger
+(C)
+Logarithmic amplifier
+(D)
+Precisionrectifier
+GATE 2025
+Roor kee
+OrganizingInstitute:IITRoorkee
+Page 31 of 65
+=== PAGE 32 ===
+Instrumentation Engineering (IN)
+GATE2025
+IITRoorkee
+Q.32
+If one of the eigenvectors of the matrix A:
+is along the direction
+α
+of
+where α is any non-zero real number, then the value of x
+2α
+is
+(in integer).
+GATE 2025
+IIT
+Roorkee
+OrganizingInstitute:IITRoorkee
+Page 32 of 65
+=== PAGE 33 ===
+Instrumentation Engineering (IN)
+GATE2025
+IITRoorkee
+Q.33
+where z is a complex variable.
+z2-z
+The sum of the residues at singular points of f(z) is
+(in integer).
+GATE2025
+IIT
+Roorkee
+Organizing Institute:IIT Roorkee
+Page33of 65
+=== PAGE 34 ===
+Instrumentation Engineering (IN)
+GATE2025
+IITRoorkee
+Q.34
+A dual-slope ADC has a fixed integration time of 100 ms. The reference voltage
+of the ADC is -5 V. The time taken by the ADC to measure an input voltage of
+1.25 V is
+ ms (rounded off to the nearest integer).
+GATE2025
+IIT
+Roorkee
+OrganizingInstitute:lITRoorkee
+Page34of65
+=== PAGE 35 ===
+Instrumentation Engineering (IN)
+GATE2025
+IITRoorkee
+Q.35
+In the circuit shown, assume that the BJT in the circuit has very high β and
+VBE = 0.7 V, and the Zener diode has Vz = 4.7 V. The current I through the LED is
+mA (rounded off to two decimal places).
+Vcc=12 V
+Q
+LED
+R
+2.2 kΩ
+BE
+Vz=
+RE
+4.7V
+1 kΩ
+GATE2025
+IIT
+Roorkee
+Organizing Institute: IIT Roorkee
+Page35of 65
+=== PAGE 36 ===
+Instrumentation Engineering (IN)
+GATE2025
+Q.36-Q.65 Carry TWO marksEach
+Q.36
+The value of the surface integral ∫f (2x+ z)dy dz +(2x+ z)dxdz +(2z + y)dxdy
+S
+over the sphere S: x² + y2 + z² = 9 is
+(A)
+72π
+(B)
+144π
+(C)
+36π
+(D)
+432π
+GATE2025
+IIT
+Roorkee
+Organizing Institute: IIT Roorkee
+Page36of 65
+=== PAGE 37 ===
+Instrumentation Engineering (IN)
+GATE2025
+Q.37
+Newton-Raphson method is used to compute the inverse of the number 1.6. Among
+the following options, the initial guess of the solution that results in
+non-convergence of the iterative process is
+(A)
+0.55
+(B)
+0.75
+(C)
+1.15
+(D)
+1.25
+GATE2025
+IIT
+Roorkee
+OrganizingInstitute:IITRoorkee
+Page37of65
+=== PAGE 38 ===
+Instrumentation Engineering (IN)
+GATE2025
+ITRoorkee
+Q.38
+The value of the integral  (cos" x+cos x)dx is
+一π
+(A)
+π
+2
+(B)
+5π
+8
+(C)
+11π
+8
+(D)
+9π
+8
+GATE2025
+IIT
+Roorkee
+Organizing Institute: IIT Roorkee
+Page38of 65
+=== PAGE 39 ===
+Instrumentation Engineering (IN)
+GATE2025
+Q.39
+Let y[n]= - y[n -1]+ x[n], where α >1 and real, represent a difference equation
+α
+of a causal discrete-time linear time invariant system. The system is initially at rest.
+If x[n]=d[n- p] where p>10, the value of y[p+1] is
+(A)
+0
+(B)
+(C)
+α
+(D)
+a
+GATE2025
+IIT
+Roor kee
+OrganizingInstitute: IIT Roorkee
+Page39of65
+=== PAGE 40 ===
+Instrumentation Engineering (IN)
+GATE2025
+Q.40
+The clock frequency of the digital circuit shown in the figure is 12 MHz. The
+frequencies of the output (F) corresponding to Control = O and Control = 1,
+respectively, are
+Control
+clock
+(A)
+4 MHz and 6 MHz
+(B)
+6 MHz and 4 MHz
+(C)
+3MHzand4MHz
+(D)
+3MHz and6MHz
+GATE 2025
+IIT
+Roorkee
+Organizing Institute: IIT Roorkee
+Page 40 of 65
+=== PAGE 41 ===
+  Instrumentation Engineering (IN) 
+Organizing Institute: IIT Roorkee                         Page 41 of 65 
+Q.41 
+A chopper amplifier shown in the figure is designed to process a biomedical signal 
+( )
+in
+v
+t  to generate conditioned output 
+( )
+out
+v
+t . The signals  
+( )
+in
+v
+t and  
+( )
+os
+v
+t are 
+band limited to 50 Hz and 10 Hz, respectively. For the system to operate as a linear 
+amplifier, choose the correct statement from the following options. 
+ 
+ 
+ 
+(A) 
+The minimum frequency of s(t) required is 100 Hz and 
+( )
+os
+v
+t
+ gets attenuated by 
+the system 
+(B) 
+The minimum frequency of s(t) required is 100 Hz and 
+( )
+os
+v
+t also  gets amplified 
+by the system by a factor 200
+
+  
+(C) 
+The minimum frequency of s(t) required is 80 Hz and 
+( )
+os
+v
+t
+ gets attenuated by the 
+system 
+(D) 
+The minimum frequency of s(t) required is 80 Hz and 
+( )
+os
+v
+t also gets amplified by 
+the system by a factor 200
+
+ 
+ 
+ 
+ 
+ 
+
+=== PAGE 42 ===
+Instrumentation Engineering (IN)
+GATE2025
+Q.42
+An 8-bit microprocessor has 16-bit address bus (A15 - Ao) where Ao is the LSB. As
+shown in Figure (a), it has a pre-installed 4 KB ROM whose starting address is
+0000 H. The processor needs to be upgraded by adding a 16 KB RAM as shown in
+Figure (b). The address range for the newly added RAM is
+Pre-installedROM
+NewlyaddedRAM
+4 KB
+16 KB
+ROM
+RAM
+CS
+CS
+A15
+OR gate
+A15
+OR gate
+Figure (a)
+Figure (b)
+(A)
+1000 H-4FFF H
+(B)
+3000 H-6FFF H
+(C)
+4000H-7FFFH
+GATE 2025
+(D)
+8000H-BFFF H
+IIT
+Roor kee
+Organizing Institute: IIT Roorkee
+Page 42 of 65
+=== PAGE 43 ===
+Instrumentation Engineering (IN)
+GATE2025
+Q.43
+A 3-bit DAC is implemented using ideal opamp and switches as shown in the figure.
+Each of the switches gets closed when its corresponding digital input is at logic 1.
+For a digital input of 110, the resistance Rin seen from the reference source and the
+current I, are
+D (LSB)
+10 kQ
+12 kQ
+D1
+6 kΩ
+Reference
+W
+Voltage
+3 kΩ
+6
+GND
+Rin
+GND
+D2 (MSB)
+(A)
+Rin = 2 kQ and I = 3 mA
+(B)
+Rin = 12 kQ and I = 0.5 mA
+(C)
+Rin=oQ and I =1 mA
+(D)
+Rin = ∞o Q and I = 3 mA
+GATE 2025
+IIT
+Roorkee
+OrganizingInstitute:IITRoorkee
+Page 43of 65
+=== PAGE 44 ===
+Instrumentation Engineering (IN)
+GATE2025
+Q.44
+Power consumed by a three-phase balanced load is measured using two-wattmeter
+√3
+method. The per-phase average power drawn by the load is 30 kW at
+lagging
+2
+power factor.The readings of the wattmeters will be
+(A)
+15 kW and 15 kW
+(B)
+22.5 kW and 7.5 kW
+(C)
+60 kW and 30 kW
+(D)
+45kW and 45kW
+GATE 2025
+IIT
+Roorkee
+Organizing Institute: IIT Roorkee
+Page 44 of 65
+=== PAGE 45 ===
+Instrumentation Engineering (IN)
+GATE2025
+Q.45
+The bridge circuit, shown in Figure (a), can be equivalently represented using the
+circuit shown in Figure (b). The values of Ri, R2, and Vc in the equivalent circuit
+are
+18 V DC
+R1
+V
+3 kΩ
+H
+k2
+VL
+V=3V
+6 kQ
+V,=3V
+W
+GND
+GND
+R2
+Figure (a)
+Figure (b)
+(A)
+R1 = 6 kQ, R2 = 3kQ, and Vc = 9 V
+(B)
+R1 = 3 kQ, R2 = 6 kQ, and Vc = 4.5 V
+(C)
+R1 = 2 kQ, R2 = 2 kQ, and Vc = 9 V
+(D)
+R1 = 2 kQ, R2 = 2 kQ, and Vc = 4.5 V
+GATE 2025
+IIT
+Roorkee
+Organizing Institute: IIT Roorkee
+Page 45of 65
+=== PAGE 46 ===
+Instrumentation Engineering (IN)
+GATE2025
+Q.46
+A 2-pole,50 Hz, 3-phase induction motor supplies power to a certain load at
+2970 rpm. The torque-speed curve of this machine follows a linear relationship
+between synchronous speed and 95 % of synchronous speed. Assume mechanical
+and stray losses to be zero. If the load torque of the motor is doubled, the new
+operating speed of the motor, in rpm, is
+(A)
+2940
+(B)
+2812
+(C)
+2970
+(D)
+2850
+GATE2025
+IIT
+Roor kee
+OrganizingInstitute:IITRoorkee
+Page46of65
+=== PAGE 47 ===
+Instrumentation Engineering (IN)
+GATE2025
+Q.47
+The figure shows a closed-loop system with a plant G(s)=
+and  a lead
+compensator C(s). The compensator is designed to place the dominant closed-loop
+V27
+poles at -1.5± j
+. From the following options, choose the phase lead that the
+2
+compensatorneedstocontribute.
+Compensator
+Plant
+C(s)
+G(s)
+(A)
+30°
+(B)
+60°
+(C)
+90°
+(D)
+120°
+GATE 2025
+IIT
+Roor kee
+Organizing Institute: IIT Roorkee
+Page 47of 65
+=== PAGE 48 ===
+Instrumentation Engineering (IN)
+GATE2025
+Q.48
+Let f(t) and g(t) represent continuous-time real-valued signals. If h(t) denotes
+cross-correlation between f(t) and g(-t), its continuous-time Fourier transform
+H(j@) equals
+Note: F(jo) and G(jo) denote the continuous-time Fourier transforms of f(t)
+and g(t), respectively.
+(A)
+(!)
+(B)
+F(-j@)G(j@)
+(C)
+F(j@)G(-j@)
+(D)
+-F(j@)G(-j@)
+GATE 2025
+IIT
+Roorkee
+Organizing Institute: IIT Roorkee
+Page 48 of 65
+=== PAGE 49 ===
+Instrumentation Engineering (IN)
+GATE2025
+Q.49
+Choose the correct statement(s) from the following options, regarding Cauchy's
+theorem on complex integration f f(z) dz where C is a simple closed path in a
+simply connected domain D.
+(A)
+Cauchy's theorem cannot be directly applied to conclude that Φ f (z) dz = 0 when
+f(z) =
+1
+(B)
+If f (z) is analytic in D, then it can be concluded that $ f (z) dz = 0 for any simple
+closed path C in D
+(C)
+The function f(z) must be analytic in D to conclude Φ. f(z) dz = O for any simple
+closed path C in D
+(D)
+Φ f(z) dz ≠ O when f(z) =  , since the function is not analytic at z = 0
+GATE 2025
+IIT
+Roorkee
+OrganizingInstitute: IITRoorkee
+Page 49 of 65
+=== PAGE 50 ===
+Instrumentation Engineering (IN)
+GATE2025
+Q.50
+The plant in the feedback control system shown in the figure is P(s) =
+D
+s² -b2 , where
+a >O and b >O. The type(s) of controller C(s) that CANNOT stabilize the plant
+is/are
+Controller
+Plant
+C(s)
+P(s)
+(A)
+proportional (P) controller
+(B)
+integral (l) controller
+proportional-integral (Pl) controller
+(D)
+proportional-derivative (PD) controller
+GATE 2025
+IIT
+Roor kee
+OrganizingInstitute:lITRoorkee
+Page 50of 65
+=== PAGE 51 ===
+Instrumentation Engineering (IN)
+GATE2025
+IITRoorkee
+Q.51
+Choose the eigenfunction(s) of stable linear time-invariant continuous-time systems
+from the following options.
+(A)
+(B)
+2π
+COS
+(C)
+2t
+(D)
+2π
+sin
+3
+GATE 2025
+IIT
+Roorkee
+OrganizingInstitute:IITRoorkee
+Page 51of 65
+=== PAGE 52 ===
+Instrumentation Engineering (IN)
+GATE2025
+IITRoorkee
+Q.52
+The probability of a student missing a class is 0.1. In a total number of 10 classes,
+the probability that the student will not miss more than one class is _
+(rounded
+off to two decimal places).
+GATE 2025
+IIT
+Roorkee
+OrganizingInstitute:IITRoorkee
+Page52of65
+=== PAGE 53 ===
+Instrumentation Engineering (IN)
+GATE2025
+Q.53
+A metallic strain-gauge (SG) with resistance RsG is connected as shown in the
+figure, where RL1, RL2, RL3 represent the lead wire resistances. The SG has a gauge
+factor of 2 and nominal resistance Rv of 125 Q. When the SG is subjected to a
+tensile strain of 2 × 10-3, the resulting change in RsG is △R. The △R value is measured
+as △RMEAs = ReQ2 - ReQ1. The ReQ1 and REQ2 are the equivalent resistances measured
+between the terminals 1 and 2, and terminals 2 and 3, respectively.
+If RL1 = RL2 = 5 Q, and RL3 = 4.95 Q, the measured value of tensile strain
+ ×10-3 (rounded off to two decimal places).
+is
+Equivalent representation
+for lead wire resistance
+RL1
+REQ1
+RL2
+W
+Rsg= (RN +△ R)
+REQ2
+RL3
+GATE 2025
+IIT
+Roorkee
+OrganizingInstitute:IITRoorkee
+Page53of 65
+=== PAGE 54 ===
+Instrumentation Engineering (IN)
+GATE2025
+IITRoorkee
+Q.54
+Let X(ej?)
+ represent the discrete time Fourier transform of a 4-length sequence
+x[n], where x[0]=1, x[1]=2, x[2]=2, and x[3]=4. X(ej)
+is sampled at
+2πk
+@k
+s
+3
+j@k
+transform Y[k] is given as Y[k] =X
+for 0≤k≤2. The value of y[O]
+is
+(in integer).
+GATE 2025
+IIT
+Roorkee
+Organizing Institute: IIT Roorkee
+Page54of 65
+=== PAGE 55 ===
+Instrumentation Engineering (IN)
+GATE2025
+Q.55
+A schematic of a Michelson interferometer,used for the measurement of refractive
+index of gas, is shown in the figure. The transparent chamber is filled with a gas of
+refractive index n,, where n, ≠ 1, at atmospheric pressure. If a 532 nm laser beam
+produces 30 interference fringes on the screen, then the number of fringes produced
+by a 632.8 nm laser beam will be _-
+ (rounded off to one decimal place).
+Note: Assume that the effect of beamsplitter width is negligible. The setup is placed
+in air medium with refractive index equal to1.
+Mirror
+5cm
+Transparent
+chamber
+2cm
+lirror
+Laser beam
+5cm
+Beamsplitter
+Screen
+GATE 2025
+IIT
+Roor kee
+OrganizingInstitute:lITRoorkee
+Page 55of 65
+=== PAGE 56 ===
+Instrumentation Engineering (IN)
+GATE2025
+IITRoorkee
+Q.56
+Consider an AC bridge shown in the figure with R=300Ω, R1 = 1000Ω,
+R2 = 500 Ω,L= 30 mH, and a detector D. At the bridge balance condition,
+the frequency of the excitation source Vs is
+kHz (rounded off to two
+decimal places).
+L
+R
+R
+Vs= A sin(2π ft)
+D
+R1
+R2
+GATE 2025
+IIT
+Roorkee
+OrganizingInstitute:lITRoorkee
+Page 56 of 65
+=== PAGE 57 ===
+  Instrumentation Engineering (IN) 
+Organizing Institute: IIT Roorkee                         Page 57 of 65 
+Q.57 
+ 
+An air filled parallel plate electrostatic actuator is shown in the figure. The area of 
+each capacitor plate is 100 μm
+100 μm
+
+. The distance between the plates  
+0
+d = 1 µm when both the capacitor charge and spring restoring force are zero as 
+shown in Figure (a). A linear spring of constant 
+0.01 N/m
+k =
+is connected to the 
+movable plate. When charge is supplied to the capacitor using a current source, the 
+top plate moves as shown in Figure (b). The magnitude of minimum charge (Q) 
+required to momentarily close the gap between the plates is _______×
+14
+10−
+C 
+(rounded off to two decimal places).  
+Note: Assume a full range of motion is possible for the top plate and there is no 
+fringe capacitance. The permittivity of free space is 
+12
+10
+8.85
+F/m
+o
+
+−
+=
+
+ and 
+relative permittivity of air (
+)
+r
+ is 1.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+=== PAGE 58 ===
+Instrumentation Engineering (IN)
+GATE2025
+IITRoorkee
+Q.58
+The resistance of a thermistor is measured to be 2.25 kQ at 30 °C and 1.17 kQ at
+60 °C. Its material constant β is
+K (rounded off to two decimal
+places).
+GATE2025
+IIT
+Roorkee
+Organizing Institute:IIT Roorkee
+Page58of65
+=== PAGE 59 ===
+Instrumentation Engineering (IN)
+GATE2025
+Q.59
+A feedback control system is shown in the figure.
+d(t)
+1
+sn
+y(t)
+S+1
+The maximum allowable value of n such that the output y(t), due to any step
+disturbance signal d(t), becomes zero at steady-state, is
+(in integer).
+GATE 2025
+IIT
+Roorkee
+OrganizingInstitute:IITRoorkee
+Page 59 of 65
+=== PAGE 60 ===
+Instrumentation Engineering (IN)
+GATE2025
+IITRoorkee
+Q.60
+The circuit given in the figure is driven by a voltage source Vs = 25√230° V.
+The system is operating at a frequency of 50 Hz. The transformers are assumed to
+be ideal. The average power dissipated, in W, in the 50 kQ resistance is 
+(rounded off to two decimal places).
+1.9
+400.Ω
+W
+1:10
+1:10
+50 kΩ
+GATE 2025
+IIT
+Roorkee
+OrganizingInstitute:lITRoorkee
+Page 60 of 65
+=== PAGE 61 ===
+Instrumentation Engineering (IN)
+GATE2025
+IITRoorkee
+Q.61
+In the circuit shown, the galvanometer (G) has an internal resistance of 1oo Q.
+The galvanometer current Igis
+μA (rounded off to the nearest integer).
+4V
+1000Q
+1000Q
+100Q
+1010Q
+1000Q
+GATE 2025
+IIT
+Roorkee
+OrganizingInstitute:lITRoorkee
+Page61of65
+=== PAGE 62 ===
+Instrumentation Engineering (IN)
+GATE2025
+IITRoorkee
+Q.62
+A series  RLC circuit resonates　 at  7500 rad/s　 for　 inductance
+L = 20 mH and resistance R =10 Q.The uncertainties in the measurement of L and
+R are 0.8 mH and 0.3 Q, respectively. The percentage uncertainty in the
+measurement of quality factor is
+%(rounded off to one decimal
+place).
+GATE2025
+IIT
+Roorkee
+Organizing Institute: IIT Roorkee
+Page62of 65
+=== PAGE 63 ===
+Instrumentation Engineering (IN)
+GATE2025
+In the circuit shown, the switch is opened at t=Os. The current i(t)
+Q.63
+att=2msis
+mA (rounded off to two decimal places).
+50 Ω
+40 Ω
+W
+Li(t)
+0s
+Switch
+10 mA>120Ω
+0.2H
+100Ω
+40Ω
+GATE 2025
+IIT
+Roorkee
+OrganizingInstitute:IITRoorkee
+Page 63of 65
+=== PAGE 64 ===
+Instrumentation Engineering (IN)
+GATE2025
+IITRoorkee
+Q.64
+A signal VM =5sin(πt/3) V is applied to the circuit consisting of a switch S and
+capacitor C = 0.1 μF, as shown in the figure. The output Vx of the circuit is fed to
+an ADC having an input impedance consisting of a 10 MQ resistance in parallel
+with a 0.1 μF capacitor. If S is opened at t = 0.5 s, the value of Vx at
+t =1.5 s will be
+V (rounded off to two decimal places).
+Note: Assume all components are ideal.
+VM (in V)
+To ADC
+t=0.5 s
+t (in s)
+C = 0.1 μF
+GND
+GND
+GATE 2025
+IIT
+Roor kee
+Organizing Institute: IIT Roorkee
+Page64of 65
+=== PAGE 65 ===
+Instrumentation Engineering (IN)
+GATE2025
+IITRoorkee
+Q.65
+For the circuit shown in the figure, the active power supplied by the source
+is
+W (rounded off to one decimal place).
+- j10 Q
+10Ω
+5Ω
+j5Q
+1000°V
+-j5 Ω
+GATE2025
+IIT
+Roorkee
+Organizing Institute: IIT Roorkee
+Page65of65

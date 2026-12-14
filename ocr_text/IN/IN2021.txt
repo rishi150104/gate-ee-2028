@@ -1,0 +1,1417 @@
+=== PAGE 1 ===
+GATE
+GraduateAptitude TestinEngineering2021
+2021
+Organising Institute-lIIT Bombay
+InstrumentationEngineering(IN)
+GeneralAptitude(GA)
+Q.1 - Q.5 Multiple Choice Question (MCQ), carry ONE mark each (for each wrong
+answer: -1/3).
+Q.1
+Gettingto the top is
+than staying on top.
+(A)
+more easy
+(B)
+much easy
+(C)
+easiest
+(D)
+easier
+IN-CopyrightGATE2021
+Page 1 of 29
+=== PAGE 2 ===
+GATE
+GraduateAptitude TestinEngineering 2021
+2021
+Organising Institute-lIT Bombay
+Instrumentation Engineering(IN)
+Q.2
+TRIANGLE
+The mirror image of the above text about the X-axis is
+(A)
+3JGNAIAT
+(B)
+LBIVNErE
+(C)
+LBIVNETE
+(D)
+IBIVNErE
+Q.3
+In a company, 35% of the employees drink coffee, 40% of the employees
+drink tea and 10% of the employees drink both tea and coffee. What % of
+employees drink neither tea nor coffee?
+(A)
+15
+(B)
+25
+(C)
+35
+(D)
+40
+IN - Copyright  GATE 2021
+Page 2 of 29
+=== PAGE 3 ===
+GATE
+GraduateAptitude TestinEngineering2021
+2021
+Organising Institute-llIT Bombay
+InstrumentationEngineering(IN)
+Q.4
+andOaretwooperatorsonnumberspandqsuchthat
+p④g
+andp Oq=!
+pq
+Ifxy=22,thenx=
+(A)
+2
+(B)
+(C)
+3y
+2
+(D)
+2y
+Q.5
+Four persons P, Q, R and S are to be seated in a row, all facing the same
+direction, but not necessarily in the same order. P and R cannot sit adjacent
+to each other. S should be seated to the right of Q. The number of distinct
+seating arrangements possible is:
+(A)
+2
+(B)
+4
+(C)
+6
+(D)
+8
+IN-CopyrightGATE2021
+Page 3 of 29
+=== PAGE 4 ===
+GATE
+GraduateAptitude TestinEngineering 2021
+2021
+Organising Institute-lIT Bombay
+Instrumentation Engineering (IN)
+Q. 6-Q.10 Multiple Choice Question (MCQ),carry TWO marks each(for each wrong
+answer: - 2/3).
+Q.6
+Statement:EitherPmarriesQorXmarriesY
+Amongtheoptionsbelow,thelogicalNEGATIONoftheabovestatementis:
+(A)
+P does not marry Q and X marries Y.
+(B)
+Neither P marries Q nor X marries Y.
+(C)
+X does not marry Y and P marries 
+(D)
+P marries Q and X marries Y.
+Q.7
+Consider two rectangular sheets, Sheet M and Sheet N of dimensions 6 cm x 4
+cm each.
+Folding operation 1: The sheet is folded into half by joining the short edges of
+the current shape.
+Folding operation 2: The sheet is folded into half by joining the long edges of
+the current shape.
+Folding operation 1 is carried out on Sheet M three times.
+Folding operation 2 is carried out on Sheet N three times.
+The ratio of perimeters of the final folded shape of Sheet N to the final folded
+shape of Sheet M is
+(A)
+13 : 7
+(B)
+3:2
+(C)
+7:5
+(D)
+5:13
+IN - Copyright ? GATE 2021
+Page 4 of 29
+=== PAGE 5 ===
+GATE
+GraduateAptitude TestinEngineering2021
+2021
+Organising Institute-lIT Bombay
+Instrumentation Engineering (IN)
+Q.8
+θ
+R
+Five line segments of equal lengths, PR, PS, QS, QT and RT are used to
+form a star as shown in the figure above.
+The value of o, in degrees, is
+(A)
+36
+(B)
+45
+(C)
+72
+(D)
+108
+Q.9
+A function, , is defined by
+[p+q,
+if p<q.
+a(-(-3+2),(-2+3)
+The value of the expression
+is:
+(-(-2+1))
+(A)
+-1
+(B)
+0
+(C)
+16
+3
+(D)
+16
+IN - Copyright ? GATE 2021
+Page 5 of 29
+=== PAGE 6 ===
+GATE
+GraduateAptitude TestinEngineering2021
+2021
+Organising Institute-llIT Bombay
+InstrumentationEngineering(IN)
+Q.10
+Humanshavetheabilitytoconstructworldsentirelyintheirminds,which
+don'texistinthephysical world.Sofarasweknow,nootherspeciespossesses
+thisability.Thisskillissoimportantthatwehavedifferentwordstoreferto
+its differentflavors,suchasimagination,inventionandinnovation.
+Based on the abovepassage,which one ofthefollowing isTRUE?
+(A)
+No species possess the ability to construct worlds in their minds.
+(B)
+The terms imagination, invention and innovation refer to unrelated skills.
+C
+We do not know of any species other than humans who possess the ability to
+construct mental worlds.
+D
+Imagination, invention and innovation are unrelated to the ability to construct
+mental worlds.
+IN-CopyrightGATE2021
+Page 6 of 29
+=== PAGE 7 ===
+GATE
+GraduateAptitude TestinEngineering 2021
+2021
+OrganisingInstitute-lITBombay
+Instrumentation Engineering(IN)
+InstrumentationEngineering(IN)
+Q.1 - Q.8 Multiple Choice Question (MCQ), carry ONE mark each (for each wrong
+answer:-1/3).
+Q.1
+Consider the row vectors v = (1, 0) and w = (2,0). The rank ofthe matrix
+M = 2vTv + 3wTw, where the superscript T denotes the transpose, is
+(A)
+1
+(B)
+2
+(C)
+3
+(D)
+4
+Q.2
+Consider the sequence xn = 0. 5xn-1 + 1, n = 1, 2, ..... with xo = 0. Then
+lim x, is
+0-1
+(A)
+0
+(B)
+1
+(C)
+2
+(D)
+8
+Q.3
+An infinitely long line, with uniform positive charge density, lies along the z-
+axis. In cylindrical coordinates (r, O, z), at any point P not on the z-axis, the
+direction of the electric field is
+(A)
+(B)
+(C)
+(D)
+(r+z)
+√2
+IN-CopyrightGATE 2021
+Page 7 of 29
+=== PAGE 8 ===
+GATE
+GraduateAptitude TestinEngineering 2021
+2021
+Organising Institute-lIIT Bombay
+Instrumentation Engineering (IN)
+Q.4
+Theinput-outputrelationshipofanLTIsystemisgivenbelow.
+h
+0
+For an input x[n] shown below
+the peak value of the output when x[n] passes through h is
+(A)
+2
+(B)
+4
+(C)
+5
+(D)
+6
+IN-CopyrightGATE2021
+Page 8 of 29
+=== PAGE 9 ===
+GATE
+GraduateAptitude TestinEngineering2021
+2021
+OrganisingInstitute-lITBombay
+Instrumentation Engineering (IN)
+Q.5
+In an acmain,the rms voltage Vac,rms current Iacand power Wacare
+measuredas:Vac=100V±1%,Iac=1A±1% andWac=50W±2%（errors
+arewithrespecttoreadings).Thepercentage errorincalculatingthepower
+factor using these readings is
+(A)
+1%
+(B)
+2% 
+(C)
+3%
+(D)
+4%
+Q.6
+Let u(t) denote the unit step function. The bilateral Laplace transform of
+the function f(t) = e'u(-t) is
+(A)
+with real part of s < 1
+S-1
+(B)
+1
+with real part of s > 1
+(C)
+with real part of s < 1
+S
+(D)
+with real part of s > 1
+Q.7
+Input-output characteristic of a temperature sensor is exponential for a
+(A)
+Thermistor
+(B)
+Thermocouple
+Resistive Temperature Device (RTD)
+(D)
+Mercury thermometer
+IN - Copyright  GATE 2021
+Page 9 of 29
+=== PAGE 10 ===
+GATE
+GraduateAptitude TestinEngineering 2021
+2021
+Organising Institute-lIT Bombay
+Instrumentation Engineering(IN)
+Q.8
+The signal sin(√2πtt) is
+(A)
+periodicwithperiodT=√2π
+(B)
+not periodic
+C
+periodic with period T = 2πt
+(D)
+periodic with period T= 4πt2
+IN-Copyright GATE2021
+Page 10 of 29
+=== PAGE 11 ===
+GATE
+GraduateAptitude TestinEngineering 2021
+2021
+Organising Institute-llIT Bombay
+InstrumentationEngineering(IN)
+marks).
+Q.9
+Thestepresponseofacircuitisseentohaveanoscillatorybehaviouratthe
+output with oscillations dying down after some time.The correct inference(s)
+regardingthetransferfunctionfrominputtooutputis/are
+A
+that it is of at least second order.
+(B)
+that it has at least one pole-pair that is underdamped.
+(C)
+that it does not have a real pole.
+(D)
+that it is a first order system.
+Q.10
+For a 4-bit Flash type Analog to Digital Convertor (ADC) with full scale
+input voltage range "v", which of the following statement(s) is/are true?
+(A)
+The ADC requires 15 comparators.
+(B)
+The ADC requires one 4 to 2 priority encoder and 4 comparators.
+(C)
+A change in the input voltage by :
+V
+will always flip MSB of the output.
+16
+(D)
+A change in the input voltage by  will always flip the LSB of the output.
+16
+IN-Copyright GATE2021
+Page 11 of 29
+=== PAGE 12 ===
+GATE
+GraduateAptitude TestinEngineering2021
+2021
+Organising Institute-lIT Bombay
+Instrumentation Engineering (IN)
+Q.11
+A 16-bitmicroprocessorhastwentyaddresslines(AotoA19)and 16data
+lines.Thehighereightsignificantlines of thedatabus of theprocessor are
+tied tothe8-datalinesofa16Kbytememorythatcanstoreonebyteineach
+ofits16Kaddresslocations.Thememorychipshouldmapontocontiguous
+memorylocationsandoccupyonly16Kbyteofmemoryspace.Whichof the
+followingstatement(s)is/arecorrectwithrespecttotheabovedesign?
+(A)
+If the 16 Kbyte of memory chip is mapped with a starting address of 80000H,
+then the ending address will be 83FFFH.
+(B)
+The active high chip-select needed to map the 16 Kbyte memory with a starting
+address at F0000H is given by the logic expression (A19 · A18 · A17 . A16).
+(C)
+The 16 Kbyte memory cannot be mapped with contiguous address locations with
+a starting address as OF000H using only A19 to A14 for generating chip select.
+(D)
+The above chip cannot be interfaced as the width of the data bus of the processor
+and the memory chip differs.
+IN-CopyrightGATE2021
+Page 12 of 29
+=== PAGE 13 ===
+GATE
+GraduateAptitude TestinEngineering 2021
+2021
+Organising Institute-lIT Bombay
+Instrumentation Engineering (IN)
+Q.12 -Q.25 NumericalAnswer Type (NAT), carry ONE mark each (no negative
+marks).
+Q.12
+A single-phase transformerhasamagnetizinginductanceof 250mH and a
+coreloss resistance of 300Q,referred toprimary side.When excitedwith a
+230 V, 50 Hz sinusoidal supply at the primary, the power factor of the input
+current drawn, with secondary on open circuit, is 
+(rounded off to two
+decimal places).
+Q.13
+Taking N as positive for clockwise encirclement, otherwise negative, the
+number of encirclements N of (-1,0) in the Nyquist plot of G(s) =
+3
+is
+S-1
+Q.14
+The diode used in the circuit has a fixed voltage drop of 0.6 V when forward
+biased. A signal vs is given to the ideal OpAmp as shown. When vs is at its
+positive peak, the output (voa) of the OpAmp in volts is
+10kQ
+v=0.4sin(100πt)
+IN-CopyrightGATE2021
+Page 13 of 29
+=== PAGE 14 ===
+GATE
+Graduate Aptitude TestinEngineering 2021
+2021
+Organising Institute-lITBombay
+Instrumentation Engineering(IN)
+Q.15
+ThetransistorQihasacurrentgainβ1=99andthetransistorQ2hasa
+currentgainβ2=49.ThecurrentIB2inmicroampere is
+β2= 49
+β = 99
+V50mA
+Q.16
+A 300 V, 5 A, LPF wattmeter has a full scale of 300 W. The wattmeter can
+be used for loads supplied by 300 V ac mains with a maximum power factor
+of
+(rounded off to one decimal place).
+Q.17
+A10-bitADChasafull-scale of10.230V,whenthe digitaloutput is
+(1111111111)2.Thequantizationerror oftheADCinmillivoltis
+Q.18
+A strain gage having nominal resistance of 1000 Q has a gage factor of 2.5.
+Ifthestrainappliedtothegageis100μm/m,itsresistance inohmwill change
+to
+(roundedofftotwodecimalplaces).
+Q.19
+Given:Densityofmercuryis13,600kg/m?andaccelerationduetogravityis
+9.81 m/s². Atmospheric pressure is 101 kPa.In a mercury U-tube
+manometer, the difference between theheights of theliquid in the U-tube is
+1 cm. The differential pressure being measured in pascal is
+(rounded
+off to the nearest integer).
+Q.20
+A piezoresistive pressure sensor has a sensitivity of 1 (mV/V)/kPa. The
+sensor is excited with a dc supply of 10 V and the output is read using a 3 %
+digit 200 mV full-scale digital multimeter. The resolution of the
+measurement set-up, in pascal is
+IN - Copyright ? GATE 2021
+Page 14 of 29
+=== PAGE 15 ===
+GATE
+GraduateAptitude TestinEngineering2021
+2021
+Organising Institute-lIT Bombay
+Instrumentation Engineering (IN)
+Q.21
+An amplitudemodulation(AM)schemeusestonemodulation,with
+modulationindexof0.6.ThepowerefficiencyoftheAMschemeis
+%
+(roundedoffto onedecimalplace).
+Q.22
+Whenthemovable armofaMichelsoninterferometerin vacuum(n=1)is
+moved by 325 μm, the number of fringe crossings is 1000. The wavelength
+of thelaser used innanometers is
+Q.23
+Consider the function f(x) = -x² + 10x + 100. The minimum value of the
+function in the interval [5, 10] is 
+Q.24
+Let f(z) =
+1
+defined in the complex plane. The integral Φ f(z)dz
+z²+6z+9
+over the contour of a circle c with center at the origin and unit radius is
+Q.25
+The determinant of the matrix M shown below is
+[1
+2
+0
+3
+4
+0
+M=
+0
+4
+0
+0
+2
+IN-CopyrightGATE2021
+Page 15 of 29
+=== PAGE 16 ===
+GATE
+GraduateAptitude TestinEngineering 2021
+2021
+Organising Institute-lIIT Bombay
+Instrumentation Engineering (IN)
+Q.26-Q.36MultipleChoiceQuestion(MCQ),carryTWOmark each(for each wrong
+answer: - 2/3).
+Q.26
+f(z) = (z- 1)-1 - 1 + (z-1) - (z - 1)² + ·…· isthe series
+expansion of
+(A)
+-1
+for |z - 1l < 1
+z(z - 1)
+(B)
+1
+for |z - 1l <1
+z(z - 1)
+(C)
+1
+for |z -1l<1
+(z - 1)2
+(D)
+for |z-1l<1
+(z - 1)
+Q.27
+A single-phase transformer has maximum efficiency of 98 %. The core losses
+are 80 W and the equivalent winding resistance as seen from the primary
+side is 0.5 Q. The rated current on the primary side is 25 A. The percentage
+of the rated input current at which the maximum efficiency occurs is
+(A)
+35.7%
+(B)
+50.6%
+(C)
+80.5%
+(D)
+100%
+Q.28
+A slip-ring induction motor is expected to be started by adding extra
+resistance in the rotor circuit. The benefit that is derived by adding extra
+resistance in the rotor circuit in comparison to the rotor being shorted is
+(A)
+The starting torque would be higher.
+(B)
+The power factor at start will be lower.
+(C)
+The starting current is higher.
+(D)
+The losses at starting would be lower.
+IN - Copyright  GATE 2021
+Page 16 of 29
+=== PAGE 17 ===
+GATE
+GraduateAptitude TestinEngineering 2021
+2021
+Organising Institute-lIT Bombay
+Instrumentation Engineering (IN)
+Q.29
+Consider a unity feedback configuration with a plant and a PID controller
+1
+(s+3-j)(s+3+i)
+as shown in the figure. G(s) =
+and C(s) = K
+(s+1)(s+3)
+S
+withKbeingscalar.Theclosed loopis
+C(s)
+G(s)
+(A)
+only stable for K > 0
+(B)
+only stable for K between -1 and +1
+(C)
+only stable for K < 0
+(D)
+stable for all values of K
+IN-Copyright GATE2021
+Page 17 of 29
+=== PAGE 18 ===
+GATE
+GraduateAptitude TestinEngineering 2021
+2021
+Organising Institute-lIIT Bombay
+InstrumentationEngineering(IN)
+Q.30
+TheoutputV。of theideal OpAmpused inthecircuit shownbelowis5V.
+Thenthevalue of resistorRiinkilo ohm(kQ) is
+10kQ
+WW
+10kQ
+10kQ
+10 kQ
+(A)
+2.5
+(B)
+5
+(C)
+25
+(D)
+50
+Q.31
+A Boolean function F of three variables X, Y, and Zis given as
+XX+ZX,X+Z,A,X)(Z+X+X)·(Z+,X+X)·(Z+X+,X)=(Z'X‘X)4
+Z')
+Which one of the following is true?
+(A)
+F (X, Y, Z) = (X + Y + Z').(X' + Y' +Z')
+(B)
+F (X, Y, Z) = (X' + Y)·(X + Y '+ Z')
+(C)
+F (X, Y, Z) =X' Z' + Y Z'
+(D)
+F (X, Y, Z) =X' y' Z + XY Z
+IN-CopyrightGATE2021
+Page 18 of 29
+=== PAGE 19 ===
+GATE
+GraduateAptitude TestinEngineering2021
+2021
+Organising Institute-lIT Bombay
+Instrumentation Engineering (IN)
+Q.32
+A10%digitCounter-timerissetinthe‘frequencymode’ofoperation（with
+T=1s).For a specific input,the reading obtained is 1000.Without
+disconnectingthisinput,theCounter-timerischanged tooperatein the
+‘Period modeand therange selectedis microseconds(us,withf=1 MHz).
+The counter will then display
+(A)
+0
+(B)
+10
+(C)
+100
+(D)
+1000
+Q.33
+A J-type thermocouple has an output voltage Ve = (13650 + 50 0x) μV, where
+0. is the junction temperature in Celsius (°C). The thermocouple is used with
+reference junction
+1compensation, as shown in the figure. The
+Instrumentation amplifier used has a gain G = 20. If 0Reris 1 °C, for an input
+0. of 100 °C, the output V, of the instrumentation amplifier in millivolt is
+Instrumentation
+amplifier
+0x
+G=20
+(A)
+98 mV
+(B)
+99 mV
+(C)
+100 mV
+(D)
+101 mV
+IN-CopyrightGATE 2021
+Page 19 of 29
+=== PAGE 20 ===
+GATE
+GraduateAptitude TestinEngineering2021
+2021
+Organising Institute-llIT Bombay
+InstrumentationEngineering(IN)
+Q.34
+Alaserpulseissentfromgroundleveltothebottomofaconcretewatertank
+atnormalincidence.Thetankisfilledwithwaterupto2mbelowtheground
+level.Thereflectedpulsefromthebottomofthetanktravelsbackandhits
+thedetector.Theround-triptimeelapsedbetweensendingthelaserpulse,
+thepulsehittingthebottomofthetank,reflectingbackandsensedbythe
+detectoris100ns.Thedepthofthetankfromgroundlevelmarkedasxin
+metreis
+(Refractive index of water nwater = 1.3 and velocity of light in air
+Cair = 3 × 10* m/s)
+detector
+laser
+Ground level
+0m
+Air
+2m
+Water
+xm
+(A)
+6
+(B)
+10
+(C)
+11
+(D)
+12
+IN-CopyrightGATE2021
+Page 20 of 29
+=== PAGE 21 ===
+GATE
+GraduateAptitudeTestinEngineering2021
+2021
+Organising Institute-lIIT Bombay
+Instrumentation Engineering (IN)
+Q.35
+A4x1multiplexerwithtwoselectorlinesisusedtorealizeaBoolean
+functionFhavingfourBooleanvariablesX,Y,ZandWasshownbelow.So
+and Sidenotetheleastsignificantbit(LSB)andmostsignificantbit(MSB)
+of theselectorlinesof themultiplexerrespectively.Io,Ii,I,Iare the input
+linesof themultiplexer.
+ZW
+ZW
+4 to 1
+MUX
+Z'+ W
+S1
+So
+X
+The canonical sum of product representation of F is
+(A)
+F (X, Y, Z, W) =∑ m(0,1,3,14,15)
+(B)
+F (X, Y, Z, W) = ∑ m(0,1,3,11,14)
+(C)
+F (X, Y, Z, W) =≥ m(2,5,9,11,14)
+(D)
+F (X, Y, Z, W) =∑ m(1,3,7,9,15)
+IN-Copyright GATE2021
+Page 21 of 29
+=== PAGE 22 ===
+GATE
+GraduateAptitude TestinEngineering2021
+2021
+Organising Institute-lIIT Bombay
+Instrumentation Engineering (IN)
+Q.36
+Givenbelowisthediagramofasynchronoussequentialcircuitwithone
+J-Kflip-flopand oneTflip-flopwith their outputs denotedasAand B
+respectively,with JA =(A'+B),KA =(A +B),and TB=A.
+A'+B'
+A
+A
+B
+A+B
+A'
+B'
+Clock
+Starting from the initial state (AB = 00), the sequence of states (AB) visited
+by the circuit is
+(A)
+00 →→01→→10→11→→00 ..
+(B)
+00 →10→01→11→00 ..
+00 →10→→11→01→00 ..
+(D)
+00 →01→11→00...
+IN-CopyrightGATE2021
+Page 22 of 29
+=== PAGE 23 ===
+GATE
+GraduateAptitude TestinEngineering 2021
+2021
+OrganisingInstitute-lITBombay
+Instrumentation Engineering(IN)
+Q.37-Q.55Numerical Answer Type (NAT),carry TWO mark each (no negative
+marks).
+Q.37
+ConsiderthatXandYareindependentcontinuousvaluedrandomvariables
+withuniformPDFgivenbyX~U(2,3)andY~U(1,4).ThenP(Y≤X)is
+equal to
+(rounded off to two decimal places).
+Q.38
+Given A =
+The value of the determinant A4 -5A3 +6A2 +2 1|=
+Q.39
+The figure below shows an electrically conductive bar of square cross-section
+resting on a plane surface. The bar of mass of 1 kg has a depth of 0.5 m along
+the y direction. The coefficient of friction between the bar and the surface is
+0.1. Assume the acceleration due to gravity to be 10 m/s². The system faces a
+uniform flux density B = -1 z T. At time t = 0, a current of 10 A is switched
+onto the bar and is maintained.
+B
+0
+When the bar has moved by 1 m, its speed in metre per second is
+(rounded off to one decimal place).
+Q.40
+A toroid made of CRGO has an inner diameter of 10 cm and an outer
+diameter of 14 cm. The thickness of the toroid is 2 cm. 200 turns of copper
+wire is wound on the core. μ。 = 4πx10-7 H/m and Ur of CRGO is 3000. When
+a current of 5 mA flows through the winding, the flux density in the core in
+millitesla is
+IN - Copyright ? GATE 2021
+Page 23 of 29
+=== PAGE 24 ===
+GATE
+GraduateAptitude TestinEngineering 2021
+2021
+Organising Institute-llT Bombay
+Instrumentation Engineering(IN)
+Q.41
+Anaircoredcoilhavingawindingresistanceof10Qisconnectedinseries
+withavariablecapacitorC.Theseriescircuitis excitedbya10Vsinusoidal
+voltagesourceofangularfrequency1000rad/s.Asthevalueofthecapacitor
+isvaried,a maximumvoltage of30Vwasobservedacrossit.Neglectingskin-
+effect,thevalue oftheinductanceof thecoil inmillihenryis
+Q.42
+A household fan consumes 60 W and draws a current of0.3125 A (rms) when
+connected to a 230 V (rms) ac, 50 Hz single phase mains. The reactive power
+drawn by the fan in VAr is
+(rounded off to the nearest
+integer).
+Q.43
+Given y(t) = e-3tu(t) * u(t + 3), where * denotes convolution operation.
+The value of y(t) as t → o is
+(rounded off to two decimal
+places).
+Q.44
+The input signal shown below
+3333
+2222
+is passed through the filter with the following taps
+The number of non-zero output samples is
+IN - Copyright ? GATE 2021
+Page 24 of 29
+=== PAGE 25 ===
+GATE
+GraduateAptitude TestinEngineering 2021
+2021
+Organising Institute-lIIT Bombay
+Instrumentation Engineering (IN)
+Q.45
+A sinusoid (/2 sin t) μ(t), where μ(t) is the step input, is applied to a system
+Theamplitudeofthesteadystate
+S+1
+outputis
+Q.46
+2
+Consider a system with transfer-function G(s) =
+A unit step function
+S+1
+μ(t) is applied to the system, which results in an output y(t).
+Ife(t) = y(t) - μ(t), then lim e(t) is
+t→∞
+Q.47
+The circuit shown below uses an ideal OpAmp. Output Vo in volt is
+(rounded off to one decimal place).
+10 kQ
+10 kQ
+1kQ
+12 kQ
+50mV
+IN-CopyrightGATE2021
+Page 25 of 29
+=== PAGE 26 ===
+GATE
+GraduateAptitude TestinEngineering2021
+2021
+Organising Institute-llTBombay
+InstrumentationEngineering(IN)
+Q.48
+Allthetransistorsusedinthecircuit arematchedand havea currentgain
+βof20.NeglectingtheEarlyeffect,thecurrentIo4inmilliampereis
+Connectedto
+separateloads
+1.25mA
+Connectedto
+negativepower supply
+Q.49
+Thepowerina400V(rms,line-line)three-phase,three-wireRYBsequence
+system ismeasuredusingthetwowattmeters,asshown.TheR-linecurrent
+is560°A.WattmeterW1intheR-linewill read(inwatt)
+400 V (rms, line-line), 3-phase,
+R
+W
+RYB sequence
+W1
+W2
+IN - Copyright  GATE 2021
+Page 26 of 29
+=== PAGE 27 ===
+GATE
+GraduateAptitude TestinEngineering 2021
+2021
+Organising Institute-llT Bombay
+Instrumentation Engineering(IN)
+Q.50
+A3%digit,rectifier type digitalmeteris settoread in its2000Vrange.A
+symmetricalsquarewaveoffrequency50Hzandamplitude±100Vis
+measuredusingthemeter.Themeterwillread
+Q.51
+Abarprimarycurrenttransformerofrating1000/1A,5VA,UPFhas995
+secondary turns. It exhibits zero ratio error and phase error of 30 minutes
+at 10o0 A with rated burden. The watt loss component of the primary
+excitation current in ampere is
+(rounded off to one decimal
+place).
+Q.52
+In the bridge circuit shown, the voltmeter V showed zero when the value of
+the resistors are: R1 = 100 Q, R2 = 110 Q, and R3 = 90 Q. If (R1/R2) = (RA/RB),
+the value of R4 in ohm is
+IN-CopyrightGATE2021
+Page 27 of 29
+=== PAGE 28 ===
+GATE
+GraduateAptitude TestinEngineering2021
+2021
+Organising Institute-llT Bombay
+Instrumentation Engineering(IN)
+Q.53
+Forthefull bridgemade of linearstraingageswithgagefactor 2asshown
+in the diagram,R=R=R=R4=100Qat 0°Cand strainis0.The
+temperature coefficientofresistance of the straingagesusedis0.0o5per°C.
+All strain gages are made of same material and exposed to same
+temperature.Whilemeasuringastrainof0.01ata temperatureof50°C,the
+outputVoinmillivoltis
+(roundedofftotwodecimalplaces).
+1 mA
+Q.54
+A signal having a bandwidth of 5 MHz is transmitted using the Pulse code
+modulation (PCM) scheme as follows. The signal is sampled at a rate of 50%
+above the Nyquist rate and quantized into 256 levels. The binary pulse rate
+of the PCM signal in Mbits per second is
+IN-CopyrightGATE2021
+Page 28 of 29
+=== PAGE 29 ===
+GATE
+GraduateAptitude TestinEngineering2021
+2021
+Organising Institute-llT Bombay
+Instrumentation Engineering (IN)
+Q.55
+In the figure shown, a large multimode fiber with ncore = 1. 5 and nclad =
+1. 2 is used for sensing.A portion with the cladding removed passes through
+a liquid with refractive index nliquid.An LED is used to illuminate the fiber
+fromoneendandapaperisplacedontheotherend,1 cmfrom theendof
+thefiber.Thepaper shows a spotwith radius 1cm.Therefractiveindex
+nliquid of the liquid (rounded off to two decimal places) is
+1cm
+Core
+Spot
+LED
+Radius=1cm
+Air
+Cladding
+Liquid
+Paper
+ENDOFTHEQUESTIONPAPER
+IN-CopyrightGATE2021
+Page 29 of 29
+=== PAGE 30 ===
+GATE2021AnswerKeyforInstrumentationEngineering(IN)
+GraduateAptitudeTestinEngineering(GATE2021)
+QuestionType
+Section
+Answer
+Negative
+Q.No.
+Session
+Marks
+MCQ/MSQ/NAT
+Name
+Key/Range
+Marks
+1
+1
+MCQ
+GA
+D
+1/3
+2
+1
+MCQ
+GA
+B
+1/3
+3
+1
+MCQ
+GA
+c
+1
+1/3
+4
+L
+MCQ
+GA
+B
+1
+1/3
+5
+1
+MCQ
+GA
+c
+1
+1/3
+9
+1
+MCQ
+GA
+B
+2
+2/3
+7
+L
+MCQ
+GA
+A
+2
+2/3
+8
+1
+MCQ
+GA
+A
+2
+2/3
+9
+1
+MCQ
+GA
+B
+2
+2/3
+10
+L
+MCQ
+GA
+c
+2
+2/3
+1
+MCQ
+IN
+A
+1
+1/3
+2
+1
+MCQ
+IN
+c
+1
+1/3
+3
+1
+MCQ
+IN
+A
+1
+1/3
+4
+1
+MCQ
+IN
+c
+1/3
+5
+1
+MCQ
+IN
+D
+1
+1/3
+6
+1
+MCQ
+IN
+C
+1
+1/3
+7
+L
+MCQ
+IN
+A
+1
+1/3
+8
+1
+MCQ
+IN
+B
+1
+1/3
+9
+1
+MSQ
+IN
+A; B
+1
+0
+10
+1
+MSQ
+IN
+A; D
+1
+0
+11
+1
+MSQ
+IN
+A; C
+0
+=== PAGE 31 ===
+GATE 2021AnswerKeyforInstrumentation Engineering(IN)
+QuestionType
+Section
+Answer
+Negative
+Q. No.
+Session
+Marks
+MCQ/MSQ/NAT
+Name
+Key/Range
+Marks
+12
+1
+NAT
+IN
+0.24to0.26
+1
+0
+13
+1
+NAT
+IN
+-1to-1
+1
+0
+14
+1
+NAT
+IN
+1to1
+0
+15
+1
+NAT
+IN
+10to10
+0
+16
+1
+NAT
+IN
+0.2 to 0.2
+1
+0
+17
+L
+NAT
+IN
+4.9 to 5.1
+1
+0
+1000.25 to
+18
+1
+NAT
+IN
+1
+0
+1000.25
+19
+L
+NAT
+IN
+1333to1360
+1
+0
+20
+L
+NAT
+IN
+10 to 10
+0
+21
+NAT
+IN
+15.0 to15.5
+1
+0
+22
+1
+NAT
+IN
+650 to 650
+1
+0
+23
+1
+NAT
+IN
+100 to 100
+0
+24
+1
+NAT
+IN
+O to 0
+1
+0
+25
+1
+NAT
+IN
+4 to 4
+1
+0
+26
+1
+MCQ
+IN
+B
+2
+2/3
+27
+1
+MCQ
+IN
+B
+2
+2/3
+28
+MCQ
+IN
+A
+2
+2/3
+29
+L
+MCQ
+IN
+A
+2
+2/3
+30
+1
+MCQ
+IN
+c
+2
+2/3
+31
+1
+MCQ
+IN
+C
+2
+2/3
+32
+1
+MCQ
+IN
+D
+2
+2/3
+33
+1
+MCQ
+IN
+B
+2
+2/3
+34
+1
+MCQ
+IN
+D
+2
+2/3
+=== PAGE 32 ===
+GATE 2021AnswerKeyforInstrumentation Engineering(IN)
+QuestionType
+Section
+Answer
+Negative
+Q.No.
+Session
+Marks
+MCQ/MSQ/NAT
+Name
+Key/Range
+Marks
+35
+1
+MCQ
+IN
+B
+2
+2/3
+36
+1
+MCQ
+IN
+B
+2
+2/3
+37
+1
+NAT
+IN
+0.45 to 0.55
+2
+0
+38
+1
+NAT
+IN
+4to 4
+2
+0
+39
+1
+NAT
+IN
+2.7 to 2.9
+2
+0
+40
+L
+NAT
+IN
+10 to 10
+2
+0
+41
+1
+NAT
+IN
+30 to 30
+2
+0
+42
+1
+NAT
+IN
+39 to 40
+2
+0
+43
+1
+NAT
+IN
+0.3 to 0.35
+2
+0
+44
+1
+NAT
+IN
+10 to 10
+2
+0
+45
+1
+NAT
+IN
+0.95 to 1.05
+2
+0
+46
+1
+NAT
+IN
+1 to 1
+2
+0
+47
+1
+NAT
+IN
+1.0 to 1.1
+2
+0
+48
+1
+NAT
+IN
+1to 1
+2
+0
+49
+1
+NAT
+IN
+O to 0
+2
+0
+50
+1
+NAT
+IN
+111 to 111
+2
+0
+51
+NAT
+IN
+4.9 to 5.1
+2
+0
+52
+L
+NAT
+IN
+99 to99
+2
+0
+53
+1
+NAT
+IN
+2.45 to 2.55
+2
+0
+54
+1
+NAT
+IN
+120 to 120
+2
+0
+55
+1
+NAT
+IN
+1.30 to 1.35
+2
+0

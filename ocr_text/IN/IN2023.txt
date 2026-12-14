@@ -1,0 +1,1050 @@
+=== PAGE 1 ===
+GATE?
+Instrumentation Engineering (IN)
+General Aptitude (GA)
+Q.1 -Q.5 Carry ONE mark Each
+Q.1
+The village was nestled in a green spot,
+the ocean and the hills.
+(A)
+through
+(B)
+in
+(C)
+at
+(D)
+between
+Q.2
+Disagree : Protest : : Agree :
+(By word meaning)
+(A)
+Refuse
+(B)
+Pretext
+(C)
+Recommend
+(D)
+Refute
+Page 1 of 35
+Organizing Institute: IIT Kanpur
+=== PAGE 2 ===
+GATE
+Instrumentation Engineering (IN)
+Q.3
+A ‘frabjous’ number is defined as a 3 digit number with all digits odd, and no two
+adjacent digits being the same. For example, 137 is a frabjous number, while 133 is
+not.Howmany suchfrabjous numbers exist?
+(A)
+125
+(B)
+720
+(C)
+60
+(D)
+80
+Q.4
+Which one among the following statements must be TRUE about the mean and the
+median of the scores of all candidates appearing for GATE 2023?
+(A)
+The median is at least as large as the mean.
+(B)
+The mean is at least as large as the median.
+(C)
+At most half the candidates have a score that is larger than the median.
+(D)
+At most half the candidates have a score that is larger than the mean.
+Page2of 35
+Organizing Institute: IIT Kanpur
+=== PAGE 3 ===
+GATE?
+Instrumentation Engineering (IN)
+Q.5
+In the given diagram, ovals are marked at different heights (h) of a hill. Which one
+of the following options P, Q, R, and S depicts the top view of the hill?
+0.8
+Hill
+h（inkm）
+0.6
+Height from mean
+Horizontalcross-sections
+at various altitudes (h)
+0.4
+sealevel,
+0.3
+0.2
+0
+0.2
+0.4
+0.6
+0.8
+1.0
+Distance (in km)
+P
+Q
+0 km
+0 km=
+R
+S
+0 km-
+0km
+(A)
+P
+(B)
+Q
+(C)
+R
+(D)
+S
+Page3of 35
+OrganizingInstitute:IITKanpur
+=== PAGE 4 ===
+ Instrumentation Engineering (IN) 
+here 
+Page 4 of 35 
+Organizing Institute: IIT Kanpur 
+Q.6 – Q.10 Carry TWO marks Each 
+Q.6 
+ 
+Residency is a famous housing complex with many well-established individuals 
+among its residents. A recent survey conducted among the residents of the complex 
+revealed that all of those residents who are well established in their respective fields 
+happen to be academicians. The survey also revealed that most of these 
+academicians are authors of some best-selling books. 
+ 
+Based only on the information provided above, which one of the following 
+statements can be logically inferred with certainty? 
+ 
+ 
+ 
+(A) 
+ 
+Some residents of the complex who are well established in their fields are also 
+authors of some best-selling books. 
+ 
+(B) 
+All academicians residing in the complex are well established in their fields.  
+(C) 
+Some authors of best-selling books are residents of the complex who are well 
+established in their fields. 
+(D) 
+Some academicians residing in the complex are well established in their fields.  
+ 
+ 
+ 
+ 
+
+=== PAGE 5 ===
+GATE:
+Instrumentation Engineering (IN)
+Q.7
+Ankita has to climb 5 stairs starting at the ground, while respecting the following
+rules:
+1. At any stage, Ankita can move either one or two stairs up.
+2. At any stage, Ankita cannot move to a lower step.
+ Let F(N) denote the number of possible ways in which Ankita can reach the Nth
+stair. For example,F(1) = 1, F(2) = 2, F(3) = 3.
+The value of F(5) is
+(A)
+8
+(B)
+7
+(C)
+6
+(D)
+5
+Page 5 of 35
+Organizing Institute: IIT Kanpur
+=== PAGE 6 ===
+ Instrumentation Engineering (IN) 
+here 
+Page 6 of 35 
+Organizing Institute: IIT Kanpur 
+Q.8 
+The information contained in DNA is used to synthesize proteins that are necessary 
+for the functioning of life. DNA is composed of four nucleotides: Adenine (A), 
+Thymine (T), Cytosine (C), and Guanine (G). The information contained in DNA 
+can then be thought of as a sequence of these four nucleotides: A, T, C, and G. DNA 
+has coding and non-coding regions. Coding regions—where the sequence of these 
+nucleotides are read in groups of three to produce individual amino  
+acids—constitute only about 2% of human DNA. For example, the triplet of 
+nucleotides CCG codes for the amino acid glycine, while the triplet GGA codes for 
+the amino acid proline. Multiple amino acids are then assembled to form a protein.  
+Based only on the information provided above, which of the following statements 
+can be logically inferred with certainty? 
+(i) 
+The majority of human DNA has no role in the synthesis of proteins. 
+(ii) 
+The function of about 98% of human DNA is not understood. 
+ 
+ 
+(A) 
+only (i) 
+(B) 
+only (ii) 
+(C) 
+both (i) and (ii) 
+(D) 
+neither (i) nor (ii) 
+ 
+ 
+ 
+ 
+
+=== PAGE 7 ===
+GATE?
+Instrumentation Engineering (IN)
+Q.9
+Which one of the given figures P, Q, R and S represents the graph of the following
+function?
+f(x) = Ilx+ 2l - |x - 1ll
+f(x)
+f(x)
+2
+-2
+0
+2
+-2
+0
+2
+x
+x
+10
+10
+8
+R
+8
+S
+9
+f(x)
+f(x)
+6
+4
+-2
+0
+2
+2
+0
+2
+x
+x
+(A)
+P
+(B)
+Q
+(C)
+R
+(D)
+S
+Page 7 of 35
+OrganizingInstitute:IITKanpur
+=== PAGE 8 ===
+GATE
+Instrumentation Engineering (IN)
+Q.10
+An opaque cylinder (shown below) is suspended in the path of a parallel beam of
+light, such that its shadow is cast on a screen oriented perpendicular to the direction
+of the light beam. The cylinder can be reoriented in any direction within the light
+beam. Under these conditions, which one of the shadows P, Q, R, and S is NOT
+possible?
+Opaque
+cylinder
+R
+S
+(A)
+P
+(B)
+Q
+(C)
+R
+(D)
+S
+Page8of 35
+Organizing Institute: IIT Kanpur
+=== PAGE 9 ===
+GATE:
+Instrumentation Engineering (IN)
+Q.11 - Q.35 Carry ONE mark Each
+Q.11
+Choose solution set S corresponding to the systems of two equations
+x-2y+z=0
+x-z=0
+Note: R denotes the set of real numbers
+(A)
+ER
+(B)
+α,β E R
+(C)
+α,β∈ R
+(D)
+S
+αER
+Page9of35
+Organizing Institute: IIT Kanpur
+=== PAGE 10 ===
+GATE?
+Instrumentation Engineering (IN)
+Q.12
+Inductance of a coil is measured as 10 mH, using an LCR meter, when no other
+objects are present near the coil. The LCR meter uses a sinusoidal excitation at
+10 kHz. If a pure copper sheet is brought near the coil, the same LCR meter will
+read
+(A)
+less than 10 mH
+(B)
+10 mH
+(C)
+more than 10 mH
+(D)
+less than 10 mH initially and then stabilizes to more than 10 mH
+Q.13
+Which of the following flow meters offers the lowest resistance to the flow?
+(A)
+Turbineflowmeter
+(B)
+Orifice flow meter*
+(C)
+Venturi meter
+(D)
+Electromagneticflowmeter
+Page 10of 35
+OrganizingInstitute:IITKanpur
+=== PAGE 11 ===
+GATE?
+Instrumentation Engineering (IN)
+Q.14
+Pair the quantities (p) to (s) with the measuring devices (i) to (iv).
+(i) Linear Variable Differential
+(p) Torque
+Transformer (LVDT)
+(ii)Thermistor
+(q) Pressure
+(iii) Strain gauge
+(r) Linear position
+(iv) Diaphragm
+(s) Temperature
+(A)
+(i) - (r), (ii) - (s), (ii) - (q), (iv) - (p)
+(B)
+(i) - (p), (ii) - (s), (ii) - (r), (iv) - (q)
+(C)
+(i) - (r),(ii) - (s), (ii) - (p),(iv) -(q)
+(D)
+(i) -(q), (ii) -(s), (iii) -(p), (iv) - (r)
+Page 11 of 35
+Organizing Institute: IIT Kanpur
+=== PAGE 12 ===
+GATE?
+Instrumentation Engineering (IN)
+Q.15
+Capacitance ^C′ of a parallel plate structure is calculated as 20 pF using C =
+oErA
+d
+where &。 is the permittivity of free space, &r is the relative permittivity of the
+dielectric, A is the overlapping area of the electrodes and d is the distance between
+them. The value of C is then measured using an LCR meter. If the meter is assumed
+to be ideal and it introduces no error due to cable capacitance, which one of the
+following readings is likely to be correct?
+(A)
+20.5 pF
+(B)
+20 pF
+(C)
+19.5 pF
+(D)
+10 pF
+Page12of35
+OrganizingInstitute:IITKanpur
+=== PAGE 13 ===
+GATE?
+Instrumentation Engineering (IN)
+Q.16
+The table shows the present state Q(t), next state Q(t+1), and the control input in a
+flip-flop. Identify the flip-flop.
+Q(t)
+Q (t+1)
+Input
+0
+0
+0
+0
+1
+1
+0
+1
+1
+1
+0
+(A)
+T flip-flop
+(B)
+D flip-flop
+(C)
+SR flip-flop
+(D)
+JK flip-flop
+Page13of35
+Organizing Institute: lITKanpur
+=== PAGE 14 ===
+GATE?
+Instrumentation Engineering (IN)
+Q.17
+Match the Exclusive-OR (XOR) operations (i) to (iv) with the results (p) to (s),
+where X is a Boolean input.
+(i) X x
+(p) 1
+(ii)Xx
+(q) 0
+(iii) X ① 0
+(r) x
+(iv) X  1
+(s) X
+(A)
+(i) - (q), (ii) - (r), (iii) - (s), (iv) - (p)
+(B)
+(i) -(q), (i) - (r), (ii) - (p), (iv) - (s)
+(C)
+(i) - (p), (i) - (s), (iii) - (q), (iv) - (r)
+(D)
+(i) - (q), (ii) - (p), (ii) - (s), (iv) - (r)
+Page 14 of 35
+Organizing Institute: IIT Kanpur
+=== PAGE 15 ===
+GATE?
+Instrumentation Engineering (IN)
+Q.18
+A light emitting diode (LED) emits light when it is
+biased. A photodiode
+provides maximum sensitivity to light when it is.
+biased.
+(A)
+forward, forward
+(B)
+forward, reverse
+(C)
+reverse,reverse
+(D)
+reverse, forward
+Q.19
+F(z) =
+1-2
+when expanded as a power series around z = 2, would result in
+F(z) = =o ak(z - 2)k, with the region of convergence (ROC) |z - 2l < 1.
+The coefficients ak, k ≥ O, are given by the expression
+(A)
+(-1)k
+(B)
+(-1)k+1
+()
+K
+(C)
+k+1
+(D)
+Page 15 of 35
+Organizing Institute: IIT Kanpur
+=== PAGE 16 ===
+GATE?
+Instrumentation Engineering (IN)
+Q.20
+The solution x(t),t ≥ O, to the differential equation
+ = -kx,k > 0 with initial conditions x(0) = 1 and x(0) = 0 is
+(A)
+x(t) = 2e-kt + 2kt - 1
+(B)
+x(t) = 2e-kt - 1
+(C)
+x(t) =1
+(D)
+x(t) = 2e-kt - kt - 1
+Q.21
+A system has the transfer-function
+Y(s)
+S-T
+x(s)
+S+π
+Let u(t) be the unit-step function. The input x(t) that results in a steady-state output
+y(t) = sin πt is
+(A)
+x(t) = sin(πt) u(t)
+x(t) = sin(πt + )
+TT
+(B)
+u(t)
+(C)
+x(t) = sin (πt -
+u(t)
+(D)
+x(t) = cos (πt +4) u(t)
+Page 16 of 35
+Organizing Institute: IIT Kanpur
+=== PAGE 17 ===
+GATE?
+Instrumentation Engineering (IN)
+Q.22
+Choose the fastest logic family among the following:
+(A)
+Transistor-Transistor Logic
+(B)
+Emitter-Coupled Logic
+(C)
+CMOS Logic
+(D)
+Resistor-Transistor Logic
+Q.23
+What is lim f(x), where f (x) = x sin 
+x→0
+x
+(A)
+0
+(B)
+1
+(C)
+8
+(D)
+Limit does not exist
+Q.24
+The number of zeros of the polynomial P(s) = s3 + 2s2 + 5s + 80 in the right-
+half plane is
+Q.25
+The number of times the Nyquist plot of G(s)H(s) =
+1 (s-1)(s-2)
+encircles the
+2 (s+1)(s+2)
+origin is
+Page 17 of 35
+Organizing Institute: IIT Kanpur
+=== PAGE 18 ===
+GATE
+Instrumentation Engineering (IN)
+Q.26
+The opamp in the circuit shown is ideal, except that it has an input bias current of
+1 nA and an input offset voltage of 10 μV. The resulting worst-case output voltage
+will be ±
+μV (rounded off to the nearest integer).
+100 kQ
+1kQ
+ov。
++
+Q.27
+The force per unit length between two infinitely long parallel conductors, with a
+gap of 2 cm between them is 10 μN/m. When the gap is doubled, the force per unit
+length will be
+μN/m (rounded off to one decimal place).
+Q.28
+Consider the discrete-time signal x[n] = u[-n + 5] - u[n + 3],
+{1; n ≥ 0
+where u[n] =
+l0; n<0'
+The smallest n for which x[n] = O is
+Q.29
+Let y(t) = x(4t), where x(t) is a continuous-time periodic signal with
+fundamental period of 100 s. The fundamental period of y(t) is
+s (rounded
+off to the nearest integer).
+Page 18of 35
+Organizing Institute: IIT Kanpur
+=== PAGE 19 ===
+GATE
+Instrumentation Engineering (IN)
+Q.30
+When the bridge given below is balanced, the current through the resistor Ra is
+mA (rounded off to two decimal places).
+Galvanometer,
+100 kQ
+ms
+3mA
+Rc = 10 mQ
+Q.31
+In the circuit given, the Thevenin equivalent resistance Rth across the terminals °a'
+and “b'is
+Q (rounded off to one decimal place).
+1Q
+10
+M
+Page19of35
+Organizing Institute: IIT Kanpur
+=== PAGE 20 ===
+GATE?
+Instrumentation Engineering (IN)
+Q.32
+X is a discrete random variable which takes values O, 1 and 2. The probabilities are
+P(X = 0) = 0.25 and P(X = 1) = 0.5. With E[.] denoting the expectation
+operator, the value of E[x] - E[x²] is
+(rounded off to one decimal
+place).
+Q.33
+The diode in the circuit is ideal. The current source is(t) = π sin (3000π t) mA.
+The magnitude of the average current flowing through the resistor R is
+mA
+(rounded off to two decimal places).
+is(t)(
+Q.34
+The full-scale range of the wattmeter shown in the circuit is 1oo W. The turns ratio
+of the individual transformers are indicated in the figure. The RMS value of the ac
+source voltage Vs is 200 V. The wattmeter reading will be
+W(rounded
+off to the nearest integer).
+1:
+100Q
+Currentcoil
+Y
+Potential coil
+Wattmeter
+Page 20 of 35
+Organizing Institute: IIT Kanpur
+=== PAGE 21 ===
+GATE
+Instrumentation Engineering (IN)
+Q.35
+The no-load steady-state output voltage of a DC shunt generator is 200 V when it
+is driven in the clockwise direction at its rated speed. If the same machine is driven
+at the rated speed but in the opposite direction, the steady-state output voltage will
+be
+V (rounded off to the nearest integer).
+Page21 of 35
+Organizing Institute: IIT Kanpur
+=== PAGE 22 ===
+GATE?
+Instrumentation Engineering (IN)
+Q.36 -Q.65Carry TWO marksEach
+Q.36
+The impulse response of an LTI system is h(t) = 8(t) + 0.5 8(t - 4) , where 8(t)
+output is
+(A)
+0.5 cos
+(B)
+1.5 cos
+(C)
+0.5 sin
+(D)
+1.5 sin
+Q.37
+  - = x  -     
+_, where u(t) denotes the continuous-time unit step signal.
+(A)
+e-5s
+,Real{s}>-3
+S+3'
+(B)
+e-5(s-3)
+-,Real{s}>3
+S-3
+(C)
+e-5(s+3)
+-,Real{s}>-3
+S+3
+(D)
+e-5(s-3)
+-,Real{s}>-3
+S+3
+Page 22of 35
+Organizing Institute: IIT Kanpur
+=== PAGE 23 ===
+GATE?
+InstrumentationEngineering (IN)
+Q.38
+In a p-i-n photodiode, a pulse of light containing 8 × 1012 incident photons at
+wavelength 2o = 1.55 μm gives rise to an average 4 × 1012 electrons collected at the
+terminals of the device. The quantum efficiency of the photodiode at this wavelength
+is
+%.
+(A)
+50
+(B)
+54.2
+(C)
+62.5
+(D)
+80
+Q.39
+Let f(z) = j
+1-z
+inverse function f-1(z) maps the real axis to the_
+(A)
+unit circle with centre at the origin
+(B)
+unit circle with centre not at the origin
+(C)
+imaginary axis
+(D)
+real axis
+Page 23of 35
+Organizing Institute: IIT Kanpur
+=== PAGE 24 ===
+GATE?
+Instrumentation Engineering (IN)
+Q.40
+The simplified form of the Boolean function F (W,X, Y,Z)= ∑ (4, 5, 10, 11, 12, 13,
+14, 15) with the minimum number of terms and smallest number of literals in each
+term is.
+(A)
+WX + WxY + WXY
+(B)
+WX + WY + XY
+(C)
+XY + WY
+(D)
+XY + WY
+Q.41
+For the given digital circuit, A = B = 1. Assume that AND, OR, and NOT gates have
+propagation delays of 10 ns, 10 ns, and 5 ns respectively. All lines have zero
+propagation delay. Given that C = 1 when the circuit is turned on, the frequency of
+steady-state oscillation of the output Y is
+(A)
+20 MHz
+(B)
+15 MHz
+(C)
+40 MHz
+(D)
+50 MHz
+Page24of35
+Organizing Institute: IIT Kanpur
+=== PAGE 25 ===
+GATE?
+Instrumentation Engineering (IN)
+Q.42
+In the circuit shown, the initial binary content of shift register A is 1101 and that of
+shift register B is 1010. The shift registers are positive-edge triggered, and the gates
+have no delay.
+When the shift control is high, what will be the binary content of the shift registers
+A and B after four clock pulses?
+0
+0
+0
+ShiftRegisterA
+ShiftRegisterB
+Clock
+Shift Control
+(A)
+A=1101,B=1101
+(B)
+A =1110,B=1001
+(C)
+A=0101,B=1101
+(D)
+A =1010,B =1111
+Page 25 of 35
+OrganizingInstitute:IITKanpur
+=== PAGE 26 ===
+GATE?
+InstrumentationEngineering (IN)
+Q.43
+The magnitude and phase plots shown in the figure match with the transfer-
+function
+BodeDiagram
+40
+Magnitude (dB)
+30
+20
+10
+-10
+0
+(sap)
+-180
+Phase
+-360
+-540
+-720
+20
+40
+60
+80
+100
+120140160180200
+Frequency(rad/s)
+(A)
+10000
+s2 + 2s + 10000
+10000
+-0.05s
+(B)
+s2+2s+10000
+10000
+(C)
+-e-0.5x10-12s
+s2+2s+10000
+100
+(D)
+s2 + 2s + 100
+Page26of 35
+OrganizingInstitute:IITKanpur
+=== PAGE 27 ===
+GATE?
+Instrumentation Engineering (IN)
+Q.44
+A continuous real-valued signal x(t) has finite positive energy and
+x(t) = O,t < O. From the list given below, select ALL the signals whose
+continuous-time Fourier transform is purely imaginary.
+(A)
+x(t) + x(-t)
+(B)
+x(t)-x(-t)
+(C)
+j(x(t) +x(-t))
+(D)
+j(x(t)-x(-t))
+Q.45
+A silica-glass fiber has a core refractive index of 1.47 and a cladding refractive index
+of 1.44. If the cladding is completely stripped out and the core is dipped in water
+having a refractive index of 1.33, the numerical aperture of the modified fiber
+is
+(rounded off to three decimal places).
+Page 27 of 35
+OrganizingInstitute:IITKanpur
+=== PAGE 28 ===
+GATE?
+Instrumentation Engineering (IN)
+Q.46
+In the circuit shown, ∞ = 100π rad/s, R1 = R2 = 2.2 Q and L = 7 mH. The capacitance
+C for which Yin is purely real is
+mF(roundedofftotwodecimal
+places).
+R
+R
+Vocos (ot)
+Yir
+Q.47
+The R-L circuit with R = 10 kQ and L = 1 mH is excited by a step current Iou(t). At
+t = 0-, there is a current I = Io/5 flowing through the inductor. The minimum time
+taken for the current through the inductor to reach 99% of its final value is
+us
+(rounded off to two decimal places).
+I = Lou(t)
+R
+Page28of 35
+OrganizingInstitute:IITKanpur
+=== PAGE 29 ===
+ Instrumentation Engineering (IN) 
+here 
+Page 29 of 35 
+Organizing Institute: IIT Kanpur 
+Q.48 
+Consider a standard negative feedback configuration with 𝐺(𝑠) = 
+1
+(𝑠−2)(𝑠−3)  and  
+the controller 𝐶(𝑠) = 𝐾𝑃+ 
+𝐾𝐼
+𝑠+ 𝐾𝐷𝑠 . The root-locus of 𝐺(𝑠)𝐶(𝑠) is presented in 
+the figure below. The gain 𝐶(𝑗𝜔) = 2 at 𝜔= 1  rad/s. The value of 𝐾𝐷 is _______ 
+(rounded off to one decimal place).  
+ 
+ 
+ 
+ 
+Q.49 
+How many five-digit numbers can be formed using the integers 3, 4, 5 and 6 with 
+exactly one digit appearing twice? 
+ 
+ 
+Q.50 
+The phase margin of the transfer function 𝐺(𝑠) = 
+2 (1 − 𝑠)
+(1 + 𝑠)2  is __________degrees. 
+(rounded off to the nearest integer). 
+ 
+ 
+Q.51 
+A wire-wound ‘resistive potentiometer type' angle sensor with 72 turns is used in an 
+application. The first turn of the potentiometer is connected to ground while its last 
+turn is connected to 3.6 V. The width of the wiper covers two turns ensuring make-
+before-break. The output (wiper) voltage when the wiper is on top of both the turns 
+35 and 36 is _______V (rounded off to two decimal places). 
+ 
+ 
+
+=== PAGE 30 ===
+ Instrumentation Engineering (IN) 
+here 
+Page 30 of 35 
+Organizing Institute: IIT Kanpur 
+Q.52 
+The two secondaries of a linear variable differential transformer (LVDT) showed a 
+magnitude of 2 V (RMS) for zero displacement position of the core. It is noted that 
+the phase of one of the secondaries has a deviation of one degree from the expected 
+phase. Other than this deviation, the LVDT is ideal.  
+If the differential output sensitivity of the LVDT is 1 mV (RMS)/1 µm, the output  
+for zero displacement is __________ µm (rounded off to one decimal place). 
+ 
+ 
+Q.53 
+Five measurements are made using a weighing machine, and the readings are 80 kg, 
+79 kg, 81 kg, 79 kg and 81 kg. The sample standard deviation of the measurement 
+is ______________ kg (rounded off to two decimal places). 
+ 
+ 
+Q.54 
+Four strain gauges RA, RB, RC and RD, each with nominal resistance R, are connected 
+in a bridge configuration. When a force is applied, RA and RD increase by ∆R and 
+RB and RC decrease by ∆R as shown. A potentiometer with total resistance Rv is 
+connected as shown. If R = 100 Ω, and ∆R = 1 Ω, the minimum value of resistance 
+Rv required to balance the bridge is ______Ω (rounded off to two decimal places). 
+ 
+ 
+ 
+ 
+ 
+ 
+
+=== PAGE 31 ===
+GATE?
+Instrumentation Engineering (IN)
+Q.55
+A sinusoidal current of i(t) = 1 sin(200πt) mA is flowing through a 4 H inductor
+which is mutually coupled to another 5 H inductor carrying
+i2(t) = 2 sin(200πt) mA
+as shown in the figure. The coupling coefficient between the inductors is O.6. The
+peak energy stored in the circuit is
+μJ (rounded off to two decimal places).
+i(t）
+Q.56
+The figure below shows a feedback amplifier constructed using an nMOS transistor.
+Assume that μnCox = 1 mA/V2, threshold voltage Vr = 1V and W/L = 2. The bias
+voltage at the drain terminal is 4 V. The capacitors C。 offer zero impedance at the
+signal frequency. The ratio Vout/Vin is
+(rounded off to two decimal
+places).
+VDD = 5V
+RD
+1 kQ
+R1
+>
+200
+kQ
+W/L=2
+>300
+R2
+kQ
+Rs
+1 kQ
+Page31of 35
+Organizing Institute: IIT Kanpur
+=== PAGE 32 ===
+ Instrumentation Engineering (IN) 
+here 
+Page 32 of 35 
+Organizing Institute: IIT Kanpur 
+Q.57 
+Consider the real-valued function 𝑔(𝑥) = max{(𝑥−2)2, −2𝑥+ 7},  
+where 𝑥∈(−∞, ∞). The minimum value attained by 𝑔(𝑥) is _______ (rounded 
+off to one decimal place). 
+ 
+ 
+Q.58 
+A short-circuit test is conducted on a single-phase transformer by shorting its 
+secondary. The frequency of input voltage is 1 kHz. The corresponding wattmeter 
+reading, primary current and primary voltage are 8 W, 2 A and 6 V respectively. 
+Assume that the no-load losses and the no-load currents are negligible, and the core 
+has linear magnetic characteristics. Keeping the secondary shorted, the primary is 
+connected to a 2 V (RMS), 1 kHz sinusoidal source in series with a 
+1
+2𝜋√5 mF 
+capacitor. The primary current (RMS) will be _____ A (rounded off to two decimal 
+places). 
+ 
+ 
+Q.59 
+The opamps in the circuit are ideal. The input signals are  
+VS1 =  3 + 0.10 sin(300𝑡) V and VS2 = −2 + 0.11 sin(300𝑡) V.  
+The average value of the voltage V0 is ______V (rounded off to two decimal 
+places). 
+ 
+ 
+ 
+ 
+ 
+ 
+
+=== PAGE 33 ===
+ Instrumentation Engineering (IN) 
+here 
+Page 33 of 35 
+Organizing Institute: IIT Kanpur 
+Q.60 
+In the circuit shown, the input voltage Vin = 100 mV. The switch and the opamp are 
+ideal. At time t = 0, the initial charge stored in the 10 nF capacitor is 1 nC, with the 
+polarity as indicated in the figure. The switch S is controlled using a 1 kHz square-
+wave voltage signal Vs as shown. Whenever Vs is ‘High’, S is in position ‘1’ and 
+when Vs is ‘Low’, S is in position ‘2’.  
+At t = 20 ms, the magnitude of the voltage Vo will be _______ mV (rounded off 
+to the nearest integer).  
+ 
+ 
+ 
+ 
+Q.61 
+In the diagram shown, the frequency of the sinusoidal source voltage VS is 50 Hz. 
+The load voltage is 230 V (RMS), and the load impedance is 
+230
+√2 + 𝑗
+230
+√2 Ω. The 
+value of attenuator A1 = 
+1
+50√2 . The multiplier output voltage Vo = 
+𝑉𝑥𝑉𝑦
+1 𝑉 , where 𝑉𝑥 
+and 𝑉𝑦 are the inputs. The magnitude of the average value of the multiplier output 
+Vo is ____________V (rounded off to one decimal place). 
+ 
+ 
+ 
+ 
+
+=== PAGE 34 ===
+GATE?
+Instrumentation Engineering (IN)
+Q.62
+In the circuit shown, assuming an ideal opamp, the value of the output voltage
+V。=_
+V (rounded off to one decimal place).
+3R
+M
+3R
+Ov。
++
+M
+3R
+R
+R
+1V
+R
+Q.63
+The rank of the matrix A given below is one. The ratio 
+(rounded off
+β
+to the nearest integer).
+1
+41
+-3
+α
+β
+6
+Q.64
+A 1.999 V True RMS 3-1/2 digit multimeter has an accuracy of
+±0.1 % of reading ±2 digits.
+It is used to measure 100 A (RMS) current flowing through a line using a 100:5
+ratio, Class-1 current transformer with a burden of 0.1 Q ±0.5 %.
+The worst-case absolute error in the multimeter output is
+V (rounded
+off to three decimal places).
+Page34of 35
+OrganizingInstitute:IITKanpur
+=== PAGE 35 ===
+GATE:
+Instrumentation Engineering (IN)
+Q.65
+The voltage source Vs = 10√2 sin(20000πt) V has an internal resistance of
+50 Q. The RMS value of the current through R is
+mA(rounded off to one
+decimal place).
+25Q
+mH
+20π
+R=25Ω
+mF
+20π
+*This option did not appear in GATE 2023 Examination. It appeared as *"Turbine flow meter",
+that is, "Turbine flow meter” option was repeated.
+ENDOFQUESTIONPAPER
+Page 35of 35
+Organizing Institute: IIT Kanpur

@@ -1,0 +1,931 @@
+=== PAGE 1 ===
+Graduate Aptitude Test in Engineering
+Notations :
+1.Options shown in green color and with
+icon are correct.
+2.Options shown in red color and with  icon are incorrect.
+QuestionPaperName:
+IN:INSTRUMENTATIONENGINEERINGACTUAL1stFebshift2
+Number ofQuestions:
+65
+Total Marks:
+100.0
+Wrong answer for MCQ will result in negative marks, (-1/3) for 1 mark Questions and (-2/3) for 2 marks Questions
+General Aptitude
+Number of Questions:
+10
+Section Marks:
+15.0
+Q.1toQ.5carry1markeach&Q.6toQ.10carry2markseach.
+QuestionNumber:1QuestionType:MCQ
+Choose the appropriateword/phrase,out ofthefour optionsgiven below,to complete thefollowing
+sentence:
+Apparent lifelessness
+dormant life.
+(A)harbours
+(B) leads to
+(C) supports
+(D) affects
+Options :
+1.VA
+2.B
+3. × C
+¥D
+QuestionNumber:2QuestionType:MCQ
+Fill in the blankwith the correct idiom/phrase.
+Thatboyfromthe townwasa
+in the sleepy village.
+(A) dog out of herd
+(B) sheep from theheap
+(C)fish out of water
+(D)bird fromtheflock
+Options :
+1. ∞A
+2. ∞ B
+3.Vc
+4.D
+Question Number : 3 Question Type : MCQ
+=== PAGE 2 ===
+Choose thestatementwhere underlinedword isusedcorrectly.
+(A)
+When the teacher eludes to different authors,he isbeingelusive.
+(B)
+When the thief keeps eluding the police,heis beingelusive.
+(C)
+Mattersthat are difficult tounderstand,identify orremember areallusive
+(D)
+Mirages can be allusive,but a betterway to express them is illusory.
+Options :
+1. ∞ A
+2.VB
+3. ×C
+Question Number : 4 Question Type : MCQ
+Tanya is older than Eric.
+Cliffis older thanTanya.
+Ericisolder than Cliff.
+If thefirst two statements are true,then the third statement is:
+(A)
+True
+(B)
+False
+(C)
+Uncertain
+(D
+Data insufficient
+Options :
+1. ∞ A
+2.VB
+3. ∞C
+4.¥D
+Question Number : 5 Question Type : MCQ
+Five teams have to compete in a league,with every team playing every other team exactly once,
+before going to thenextround.How many matcheswill have to be held to complete the league
+roundofmatches?
+(A)20
+(B) 10
+(C) 8
+(D) 5
+Options :
+1. ∞ A
+2.VB
+3.  C
+4.¥D
+QuestionNumber:6QuestionType:MCQ
+=== PAGE 3 ===
+Selectthe appropriateoptioninplaceofunderlinedpartof thesentence.
+Increasedproductivitynecessaryreflectsgreatereffortsmadebytheemployees.
+(A)Increase in productivity necessary
+(B)Increase productivity is necessary
+(C) Increase in productivity necessarily
+(D) No improvement required
+Options :
+1.A
+2. B
+3.Vc
+4.D
+Question Number : 7 Question Type : MCQ
+Givenbelow aretwostatementsfollowed bytwoconclusions.Assumingthesestatementstobe
+true,decidewhichonelogicallyfollows.
+Statements:
+1.
+No manager is a leader.
+II.
+Allleaders are executives.
+Conclusions:
+I.
+No manager is an executive.
+II.
+No executive is a manager.
+(A)
+Only conclusionIfollows.
+B)
+OnlyconclusionIfollows.
+C)
+NeitherconclusionInorII follows.
+(D)Both conclusions IandI follow.
+Options :
+1. ∞A
+2. B
+3.√c
+4.∞D
+QuestionNumber:8QuestionType:NAT
+In the given figure angle Q is a right angle,PS:QS = 3:1,RT:QT = 5:2 and PU:UR =1:1. If area of
+triangleQTSis20 cm,then the area oftrianglePQRin cm²is
+R
+S
+Correct Answer:
+280
+=== PAGE 4 ===
+Question Number :9 Question Type :MCQ
+RighttrianglePQRis tobeconstructedin thexy-planeso that theright angleis at PandlinePRis
+parallel to thex-axis.The x andy coordinates of P,Q.and R aretobe integers that satisfy the
+inequalities:-4≤x≤5and6≤y≤16.Howmanydifferent trianglescouldbeconstructedwith
+these properties?
+(A) 110
+(B) 1,100
+(C) 9,900
+(D) 10,000
+Options :
+1. ∞ A
+2. ∞B
+3. Vc
+4.D
+QuestionNumber:10QuestionType:MCQ
+Acoin is tossed thrice.Let Xbe the event thatheadoccurs ineach of thefirst two tosses.Let Ybe
+theevent that a tailoccurs on the third toss.Let Zbe theevent thattwo tails occurin three tosses.
+Based on the above information, which one of the following statements is TRUE?
+(A)X and Y are not independent
+(B)Yand Zare dependent
+(C)Yand Z are independent
+(D)Xand Zareindependent
+Options :
+1. ∞A
+2.
+VB
+3. x C
+4.
+.口
+Instrumentation Engineering
+Number of Questions:
+55
+Section Marks:
+85.0
+Q.11toQ.35carry1markeach&Q.36toQ.65carry2markseach.
+QuestionNumber:11QuestionType:MCQ
+Let A bean n×nmatrixwith rank r(O<r<n).ThenAx=0haspindependent solutions,
+where p is
+(A)r
+(B) n
+(C) n-r
+(D) n+r
+Options :
+1. ∞A
+2. ∞B
+3. Vc
+4.D
+QuestionNumber:12QuestionType:MCQ
+=== PAGE 5 ===
+The value of   dz, where the contour is the unit circle traversed clockwise, is
+(A)-2πi
+(B) 0
+(C) 2πi
+(D) 4πi
+Options :
+1. ∞A
+2.VB
+3. × C
+4.¥D
+Question Number : 13 Question Type : MCQ
+The double integral f° J f(x, y) dx dy is equivalent to
+(A)S。 S f(x,y) dx dy
+(B)J。 f f(x,y) dx dy
+(C)S° J f(x,y) dy dx
+(D)S。 S f(x,y) dx dy
+Options :
+1.∞ A
+2. B
+3.Vc
+4.D
+Question Number : 14 Question Type : MCQ
+The magnitude of the directional derivative of the function f(x,y) = x²+ 3y² in a direction
+normal to the circle x²+ y² = 2, at the point (1,1),is
+(A)4V2
+(B)5√2
+(C) 7√2
+(D) 9√2
+Options :
+1.V A
+2. ∞B
+3. ∞C
+4.D
+QuestionNumber:15 Question Type :NAT
+The figure shows a half-wave rectifier circuit with input voltage V(t)=10 sin (100 πt)volts.
+Assuming ideal diode characteristicswithzeroforwardvoltage drop andzeroreverse current,the
+average power consumed in watts by the load resistance R is
+W.
+V(t)
+R=100Ω
+=== PAGE 6 ===
+CorrectAnswer:
+0.24 to 0.26
+QuestionNumber:16QuestionType:NAT
+Thecapacitorshowninthefigureisinitiallycharged to+10V.Theswitchclosesat time t=0.
+Then thevalue of Ve(t) in volts at time t =10 ms is
+V
+t=0
+C=1 μF
+Vc(t)
+R=10kΩ2
+CorrectAnswer:
+3.6 to 3.7
+Question Number : 17 Question Type : MCQ
+The torque transmitted by a cylindrical shaft is to be measured by using two strain gauges.The
+anglesformounting thestraingaugesrelativeto the axisof theshaftformaximumsensitivity are
+(A)±45°
+(B) ±60°
+(C) ±90°
+(D) ±180°
+Options :
+A
+2. ∞B
+3. ∞C
+4.D
+Question Number :18 Question Type :NAT
+A p-type semiconductor strain gauge has a nominal resistance of 1ooo Ω and a gauge factor of
++200 at 25°C. The resistance of the strain gauge in ohms when subjected to a strain of
++10-4 m/m at the same temperature is
+Ω.
+CorrectAnswer:
+1020
+=== PAGE 7 ===
+Question Number :19 Question Type :MCQ
+Liquid flow rate is measured using
+(A) a Pirani gauge
+(B) a pyrometer
+(C) an orifice plate
+(D) a Bourdon tube
+Options :
+1. ∞ A
+2. ∞B
+3. Vc
+4.D
+Question Number : 20 Question Type : MCQ
+Theoutputvoltageof theideal transformerwith thepolaritiesand dotsshownin thefigureisgiven
+by
+1:N
+V, sin (ot)
+(A) NV, sin wt
+(C)V sin wt
+(D) -V sin wt
+(B)-NV sin wt
+Options :
+1.$ A
+2.VB
+3. ∞C
+4.D
+Question Number : 21 Question Type : MCQ
+AloadresistorRisconnectedtoabatteryofvoltageEwithinternalresistanceR;througha
+resistance Rs as shown in the figure.For fixed values of Rand R,the value of Rs(≥ O) for
+maximumpowertransfertoRis
+Ri
+R
+W
+E
+R
+(A) 0
+(B) RL -Ri
+(C) RL
+(D)R+R
+Options :
+=== PAGE 8 ===
+2.  B
+3. ×C
+4.D
+QuestionNumber :22QuestionType :MCQ
+Consider the logic circuit with input signal TEST shown in the figure.All gates in the figure shown
+HIGHandmaintained atlogicHIGH.Theoutput
+ndno
+TEST
+(A)staysHIGHthroughout
+(B)staysLOW throughout
+(C)pulsesfrom LOW toHIGHto LOW
+(D)pulsesfromHIGHtoLOWtoHIGH
+Options :
+1. ∞A
+2. ∞B
+3. ×C
+QuestionNumber:23QuestionType :MCQ
+Thelogicevaluated bythecircuitattheoutputis
+X
+Output
+(A) xY+YX
+(B) (X+Y)XY
+(C) xY+XY
+(D) XY+XY+X+Y
+Options :
+1.
+2.B
+3. ∞C
+4.D
+Question Number : 24 Question Type : MCQ
+=== PAGE 9 ===
+In the circuit shown, the switch is momentarily closed and then opened. Assuming the logic gates to
+haveequalnon-zerodelay,atsteadystate,thelogicstatesofXandYare
+X0
+(A) X is latched, Y toggles continuously
+(B)XandYarebothlatched
+(C)Yislatched,Xtogglescontinuously
+(D)X and Y both toggle continuously
+Options :
+1. ∞A
+2.B
+3. ∞C
+QuestionNumber : 25 Question Type : MCQ
+The highest frequency present in the signal x(t) is fmax The highest frequency present in the signal
+y(t) =x²(t) is
+(A)fmax
+(B) fmax
+(C) 2fmax
+(D) 4fmax
+Options :
+1.xA
+2. ∞ B
+3.Vc
+4.D
+QuestionNumber:26QuestionType:MCQ
+s2-bs+c
+Thefilter whose transferfunction is of the form G(s)=
+1S
+s²+bs+c
+(A) a high-pass filter
+(B) a low-pass filter
+(C) an all-pass filter
+(D) a band-reject filter
+Options :
+1.∞A
+2. ∞ B
+3. Vc
+4.D
+QuestionNumber:27QuestionType:MCQ
+=== PAGE 10 ===
+Let3+4jbeazeroof afourth orderlinear-phaseFIRfilter.ThecomplexnumberwhichisNOT
+a zero of thisfilter is
+3
+4
+(C) 25 
+3
+4
+(A)3-4j
+(B)
++
+(D)
+25
+3
+Options :
+1. ¥ A
+2. B
+3. C
+QuestionNumber:28QuestionType:NAT
+Considertheammeter-voltmetermethodofdeterminingthevalueof theresistanceRusingthe
+circuit shown in the figure.The maximum possible errors of the voltmeter and ammeter are known
+to be 1 % and 2 % of their readings, respectively. Neglecting the effects of meter resistances, the
+maximum possible percentage error in the value of R determined from themeasurements,
+iS
+%.
++
+Source
+Voltmeter
+V
+Ammeter
+Correct Answer :
+3
+QuestionNumber:29QuestionType :MCQ
+Thebridge most suitedfor measurement of afour-terminalresistanceinthe range of
+0.001Ωto0.1Qis
+(A) Wien’s bridge
+(B) Kelvin double bridge
+(C) Maxwell's bridge
+(D) Schering bridge
+Options :
+1. ∞ A
+2.VB
+3.  C
+4.¥D
+QuestionNumber :30QuestionType :MCQ
+=== PAGE 11 ===
+Apowerlineiscoupledcapacitivelythroughvariousparasiticcapacitances toashieldedsignalline
+as shown in the figure.The conductive shield is grounded solidly at one end.Assume that the
+lengthof thesignalwireextendingbeyond theshield,and theshieldresistance arenegligible.The
+magnitudeofthenoisevoltagecoupledtothesignallineis
+Power
+line
+C1s
+Signal
+line
+Conductive
+shield
+V, sin(@,t)
+CsG
+(A) directly proportional to CiG
+(B) inversely proportional to the power line frequency
+(C) inversely proportional to C1s
+(D) zero
+Options :
+1. ∞A
+2. ∞B
+3. x C
+Question Number : 31 Question Type : MCQ
+A mass-spring-damper systemwithforce asinput and displacement of themass as output has a
+transfer function G(s) = 1/(s² + 24s + 900). A force input F(t)= 10 sin (70t) newtons is applied
+at time t = 0 s. A beam from an optical stroboscope is focused on the mass.In steady state, the
+strobefrequencyinhertzatwhichthemassappearstobestationaryis
+(A) 5/π
+(B) 15/π
+(C) 35/π
+(D) 50/π
+Options :
+1. ∞A
+2.  B
+3.c
+4.∞D
+QuestionNumber:32QuestionType:NAT
+A system with transfer function G(s)=
+haszeroinitialconditions.Thepercentage overshoot
+s2+1
+in its stepresponse is
+%.
+=== PAGE 12 ===
+CorrectAnswer:
+100
+QuestionNumber:33QuestionType:MCQ
+The voltage (Eo) developed across a glass electrode for pH measurement is related to the
+temperature (T) by the relation
+1
+1T
+(A) Eα
+(B) Eα
+(C) Eα T
+(D) Eα T2
+T2
+Options :
+1. ∞A
+2. ∞ B
+3.c
+4.D
+Question Number : 34 Question Type : NAT
+A light detector circuit using an idealphoto-diode is shown in thefigure.The sensitivity of the
+photo-diode is 0.5 μA/μW.With V, =6 V, the output voltage V。=-1.0 V for 10 μW of incident
+light.If V, is changed to 3 V,keeping all other parameters the same, the value of V。in volts is
+V.
+R
+Incident
+light
+CorrectAnswer:
+QuestionNumber:35QuestionType:MCQ
+An apparatusto captureECGsignalshas a filter followed bya data acquisition system.Thefilter
+best suitedforthis application is
+(A)lowpasswithcutofffrequency2ooHz
+(B)highpasswith cutofffrequency200Hz
+(C) band pass with lower and upper cutoff frequencies 100 Hz and 200 Hz for its pass band
+(D) band reject with lower and upper cutoff frequencies 1 Hz and 200 Hz for its stop band
+Options :
+=== PAGE 13 ===
+2.  B
+3. ×C
+4.¥D
+Question Number : 36 Question Type : MCQ
+Theprobability that a thermistor randomly picked up from a production unit is defective is O.1. The
+probability that out of 10 thermistors randomly picked up, 3 are defective is
+(A) 0.001
+(B) 0.057
+(C) 0.107
+(D) 0.3
+Options :
+1. ∞ A
+2.VB
+3. xC
+4.D
+QuestionNumber:37QuestionType:NAT
+The probability density function of a random variable X is px (x) = e-x for x ≥ 0 and 0 otherwise.
+The expected value of the function gx(x) = e3x/4 is
+CorrectAnswer:
+Question Number : 38 Question Type : MCQ
+The z-transform of x[n] = αlnl, 0 < |al < 1, is X(z). The region of convergence of X(z) is
+(A)lal<1z <
+(c)zl>
+(B)|z>α
+(D) [z| <min [la],
+Options :
+1.√A
+2. ∞B
+3. * C
+4.¥D
+QuestionNumber:39QuestionType:NAT
+=== PAGE 14 ===
+The current in amperes through theresistorR in the circuit shown in the figure is
+1V
+ww
+10
+10
+10
+1A
+R=1Ω2
+Correct Answer:
+QuestionNumber:40QuestionType:NAT
+The linearI-V characteristics of 2-terminal non-ideal dc sourcesX and Y are shown in the figure. If
+thesourcesareconnected toa1Qresistor asshown,thecurrent throughtheresistorin amperesis
+A.
+SourceY
+SourceY
+Current(A)2
+Sourcex
+Sourcex
+0
+2
+3
+4
+Voltage (V)
+Correct Answer :
+1.75
+QuestionNumber:41QuestionType:NAT
+Consider the circuits shown in the figure. The magnitude of the ratio of the currents, i.e., II/l2l,
+iS
+5Ω>
+5Ω
+3Ω
+30
+4Q2
+4Ω
+2V
+=== PAGE 15 ===
+CorrectAnswer:
+Question Number:42 Question Type : NAT
+The circuit shown in the figure isin series resonance at frequency fHz.The value ofVin volts is
+V.
+10Ω
+0.1 H
+ww
+mm
+1V
+0.1 μF
+fHz
+CorrectAnswer:
+98 to 102
+Question Number:43 Question Type : NAT
+The output frequency of an LC tank oscillator employing a capacitive sensor acting as the capacitor
+of the tank is 100 kHz. If the sensor capacitance increases by 10 %, the output frequency in kilo-
+hertz becomes
+kHz.
+CorrectAnswer:
+95 to 96
+Question Number:44QuestionType:NAT
+=== PAGE 16 ===
+1.9,-38.3 and 13.3,respectively.The magnitude of the thermo emf E developed in the circuit
+showninthefigure,inmillivoltsis
+mV.
+copper
+T2=50°℃
+T,=0°c
+constantan
+T=15°℃
+iron
+T,=0°c
+CorrectAnswer:
+1.2 to 1.3
+QuestionNumber:45QuestionType:NAT
+In thefigure shown,Rrepresents a resistance temperature device(RTD),whose characteristicis
+given byR=R。(1+αT),whereR。=100Ω,α=0.0039°C
+and Tdenotes thetemperaturein
+°C. Assuming the opamp to be ideal, the value of V。 in volts when T = 100 °C, is
+V
+V,=+1V
+R
+100Q
+Correct Answer:
+1.3 to 1.4
+QuestionNumber:46QuestionType:NAT
+=== PAGE 17 ===
+In the circuit shown in the figure, it is found that Vse = 0.7 V and Ve = 0 V. If βac = 99 for the
+transistor,then thevalueof Rginkiloohmsis
+kΩ.
++10V
+V=0V
+1kQ
+S
+-10V
+Correct Answer:
+92 to 94
+Question Number : 47 Question Type : MCQ
+An opamp has ideal characteristics except that its open loop gain is given by the expression
+Av(s) = 10^ / (1 + 10 s). This op-amp is used in the circuit shown in the figure. The 3-dB
+bandwidth ofthecircuit,inrad/s,is
+9 kΩ
+1kQ
+(A)102
+(B) 103
+(C) 104
+(D) 106
+Options :
+1. x A
+2. B
+3. × C
+QuestionNumber:48QuestionType:NAT
+=== PAGE 18 ===
+In the circuit shown, the voltage source V(t) =15 + 0.1 sin (10ot) volts.The PMOS transistor is
+biased such that it is in saturation with its gate-source capacitance being 4nF and its
+transconductance at the operating point being 1 mA/V. Other parasitic impedances of theMOSFET
+maybeignored.Anexternal capacitorof capacitance 2nFis connected acrossthePMOStransistor
+asshown.Theinputimpedanceinmega ohm asseenbythevoltagesource is
+MQ.
+PMOS
+2nF
+V(t)
+2kQ
+Correct Answer :
+QuestionNumber:49QuestionType:MCQ
+An ADC is interfaced with a microprocessor as shown in thefigure.All signals have beenindicated
+withtypicalnotations.Acquisition of one new sample of the analoginput signalby the
+microprocessorinvolves
+Analog
+D7
+D7
+Data
+Data
+Input
+DatalinesD0 toD7
+Bus
+Buffers
+Do
+DO
+RD
+Enablebuffers
+A15
+Address
+Address
+Decode
+Bus
+Ao
+Logic
+Startconversion
+WR
+LNI
+Endofconversion
+Microprocessor
+ADC
+(A)oneREADcycleonly
+(B)oneWRITEcycleonly
+(C)oneWRITE cyclefollowed by oneREADcycle
+(D)oneREADcyclefollowedbyoneWRITEcycle
+Options :
+1. ∞A
+2. B
+3.Vc
+4.∞D
+Question Number :50 Question Type:MCQ
+=== PAGE 19 ===
+Thenumber of clock cycles for the duration of an inputpulse is counted using a cascade of N
+decade counters (DC 1 to DC N) as shown in the figure. If the clock frequency in mega hertz is f,
+the resolution and range of measurement of input pulse width, both in μs, are respectively,
+N-digit display
+N-digitregister
+LATCH
+Clock
+DC1
+DC2
+DCN
+Generator
+E/R
+E/R
+E/R
+E/R:Enable/Reset
+Pulse
+shaping
+↑
+Inputpulse
+(10N-1)
+and
+(B)
+and
+f
+f
+10N
+(10N-1)
+2N
+(2N-1)
+and
+(D)
+and
+f
+f
+Options :
+1. ∞ A
+2.VB
+3. xC
+4.D
+QuestionNumber : 51 Question Type :MCQ
+=== PAGE 20 ===
+For the circuit shown in the figure,the rising edge triggered D-flipflopwith asynchronousreset has
+a clockfrequency of 1 Hz.The NMOS transistor has an ON resistance of 10o0 Q and an OFF
+resistance ofinfinity.Thenature of the outputwaveformis
+HIGH
+D
+Q
+1μA
+Output
+CLK
+Q
+R
+0.1V
+2μF
+NMOS
+7
+(A)
+(B)
+(C)
+(D)
+Options:
+1.VA
+2.∞B
+3. ×C
+4.D
+Question Number : 52 Question Type : MCQ
+=== PAGE 21 ===
+A transferfunctionG(s)withthedegreeofitsnumeratorpolynomialzeroand thedegreeof its
+denominator polynomial twohas a Nyquist plot shown in the figure.The transfer function
+represents
+Im(G(j@))
+→0
+5j
+4j
+3j
+2j
+1j
+0←m
+Re(G(jw))
+-0.3
+-0.2
+-0.1
+-1j
+0.1
+(A)astable,type-Osystem
+(B)a stable,type-1 system
+(C)anunstable,type-Osystem
+(D)anunstable,type-1system
+Options :
+1.xA
+2.∞B
+3. ∞C
+QuestionNumber:53QuestionType:NAT
+In the circuit shown in the figure,both the NMOs transistors are identicalwith their threshold
+voltages being 5V. Ignoring channel length modulation, the output voltage Vout in volt
+is
+V.
+30V
+NMOS
+o+
+10vo□
+NMOS
+Correct Answer:
+20
+QuestionNumber:54QuestionType:MCQ
+=== PAGE 22 ===
+The signal x[n]=sin(in/6)/(πn)isprocessed through a linear filter with the impulse response
+h[n]=sin(wen)/(πn)wherewc>π/6.Theoutputofthefilteris
+(A) sin(2wcn) /(πn)
+(B) sin(πn/3)/(πn)
+(C) [sin(πn/6)/(πn)]²
+(D) sin(πn/6)/(πn)
+Options :
+1. ∞A
+2.  B
+3. ∞C
+QuestionNumber:55Question Type:NAT
+A signal is band-limited to 0 to12 kHz.The signal spectrum is corrupted by additive noise which is
+band-limited to10 to12kHz.Theoretically,theminimum rate inkilohertz at which the noisy signal
+mustbesampledso that theUNCORRUPTEDPARTofthesignal spectrum canberecovered,is
+kHz.
+Correct Answer :
+22
+QuestionNumber:56QuestionType:MCQ
+Consider a low-passfiltermodulewith a pass-band ripple of 8in thegain magnitude.If Msuch
+identical modules are cascaded,ignoring the loading effects, the pass-band ripple of the cascade is
+(A)1-(1-8)M
+(B) 8M
+(C) (1-8M)
+(D) (1 -8)M
+Options :
+1.VA
+2.  B
+4.
+QuestionNumber:57Question Type :NAT
+Thefundamental period ofthe signal x(t)=2 cos
+2ntt
++cos(πt),in seconds,is
+S
+Correct Answer :
+6
+QuestionNumber:58 Question Type :NAT
+=== PAGE 23 ===
+If thedeflectionof thegalvanometerinthebridgecircuitshownin thefigure iszero,then thevalue
+ofRinohmsis
+U
+100Q
+200Ω
+100
+100Q
+50Ω
+100
+2V
+CorrectAnswer:
+33 to 34
+QuestionNumber:59QuestionType:MCQ
+In the potentiometer circuit shown in the figure, the expression for Vis
+R
+αR
+(A) (1-2α) V
+(B) (1-α) V
+(C) (α -1) V
+(D) αV
+Options :
+1.√A
+2.  B
+3. C
+4.
+Question Number : 60 Question Type : MCQ
+=== PAGE 24 ===
+s²+6s+10
+The open loop transfer function of a system is G(s) =
+The angles of arrival ofits root
+s²+2s+2
+loci are
+T
+π一
+T
+5π
+(A)±
+(B)±
+(C)±
+(D)±
+4
+3
+2
+6
+Options :
+1.
+2.  B
+3. xC
+4.D
+Question Number : 61 Question Type : NAT
+A system is represented in state-space as X = Ax + Bu, where A = [
+²] and B = []. The
+valueofaforwhichthesystemisnotcontrollableis
+CorrectAnswer:
+-3
+QuestionNumber:62 Question Type:NAT
+A liquidlevel measurement system employing a radio-isotope is mounted on a tank asshownin the
+figure. The absorption coefficient of water for the radiation is 7.7 m-. If the height of water in the
+tankisreducedfrom100mmto90mm,thepercentagechangein theradiationintensityreceived
+by the detector,neglecting absorptionof the radiationby air,is
+%.
+Detector
+Water
+Source
+CorrectAnswer:
+7.9 to 8.1
+QuestionNumber:63QuestionType:NAT
+=== PAGE 25 ===
+Thefigureshows a spotof light of uniform intensity50W/m²and size10mmx10mm incident at
+the exact center ofaphoto-detector,comprising two identical photo-diodesD and D2.Each diode
+hasa sensitivityof O.4A/Wand is operatedin thephotoconductivemode.If thespot oflight is
+displaced upwards by 1o0 μm, the resulting difference between thephotocurrents generated by D
+and Dinmicro amperes,is
+μA.
+k10mm→→
+D
+Photo-
+10mm
+detector
+D2
+Spot of
+light
+Correct Answer :
+40
+Question Number : 64 Question Type:NAT
+A beamofmonochromaticlightpassesthroughtwoglassslabsofthesamegeometrical thickness at
+normal incidence.Therefractive indexof thefirst slabis 1.5 and thatof the second,2.0.The ratio
+ofthetimeofpassageofthebeamthroughthefirsttothesecondslabis
+Correct Answer:
+0.74 to 0.76
+QuestionNumber:65QuestionType:MCQ
+The resolving power of a spectrometer consisting of a collimator, a grating and a telescope can be
+increased by
+(A)increasingthe angularmagnificationof thetelescope
+(B) increasing the period of the grating
+(C) decreasing the period of thegrating
+(D)decreasingthe slit-widthof thecollimator
+Options :
+1. ∞A
+2. ∞B
+3.VC
+=== PAGE 26 ===
+4.D

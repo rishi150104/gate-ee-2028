@@ -1,0 +1,1146 @@
+=== PAGE 1 ===
+Instrumentation Engineering (IN)
+GATE2026
+IITGUWAHATI
+General Aptitude (GA)
+Q.1-Q.5Carry ONE mark Each
+Q.1
+Suresh said, "“I did it yesterday."
+Which one of the following options is the correct form of this sentence in indirect
+speech?
+(A)
+Suresh said that I did it yesterday.
+(B)
+Suresh says I did it yesterday.
+(C)
+Suresh says that he did it the day before.
+(D)
+Suresh said that he had done it the day before.
+Organizing Institute:IIT Guwahati
+Page 1 of 46
+=== PAGE 2 ===
+Instrumentation Engineering (IN)
+GATE2026
+IITGUWAHATI
+Q.2
+To continue the sequence of tiles shown, the tile indicated by the question mark
+should be
+P
+(A)
+(B)
+(C)
+(D)
+Organizing Institute:IIT Guwahati
+Page2of 46
+=== PAGE 3 ===
+Instrumentation Engineering (IN)
+GATE2026
+IITGUWAHATI
+Q.3
+Consider an art gallery whose walkways are shown as lines in the diagram. A
+black dot represents a junction of two walkways. A guard may be placed at a
+junction to watch over the walkways that join at that junction. The minimum
+number of guards needed to watch all the walkways is
+(A)
+2
+(B)
+3
+(C)
+4
+(D)
+5
+OrganizingInstitute:IITGuwahati
+Page 3 of 46
+=== PAGE 4 ===
+Instrumentation Engineering (IN)
+GATE2026
+IITGUWAHATI
+Q.4
+The 2nd of June is a Thursday in a certain year. Which day of the week is the
+3rd of July in that year?
+(A)
+Thursday
+(B)
+Friday
+(C)
+Saturday
+(D)
+Sunday
+OrganizingInstitute:IITGuwahati
+Page 4 of 46
+=== PAGE 5 ===
+Instrumentation Engineering (IN)
+GATE2026
+IITGUWAHATI
+Q.5
+A coin with heads facing up is shown as
+and a coin with tails facing up is
+shown as
+Six coins are placed in the Starting Arrangement, as shown in the figure below.
+A “step” is defined as interchanging a pair of adjacent coins without flipping
+them. The minimum number of steps needed to go from the Starting Arrangement
+to the Final Arrangement, as shown in the figure, is
+Starting Arrangement
+Final Arrangement
+(A)
+3
+(B)
+6
+(C)
+9
+(D)
+12
+Organizing Institute:IIT Guwahati
+Page5 of 46
+=== PAGE 6 ===
+Instrumentation Engineering (IN)
+GATE2026
+IITGUWAHATI
+Q.6 - Q.10 Carry TWO marks Each
+Q.6
+Exacerbate : Mitigate :
+Choose the option with the correct pair of words to fill the blank.
+(A)
+Aggravate : Alleviate
+(B)
+Alleviate : Precipitate
+(C)
+Aggravate : Precipitate
+(D)
+Emancipate:Exonerate
+OrganizingInstitute:IITGuwahati
+Page 6 of 46
+=== PAGE 7 ===
+Instrumentation Engineering (IN)
+GATE2026
+IITGUWAHATI
+Q.7
+A paper shown in Panel I is folded along the dashed lines (- - -) to construct a
+cube. The shaded regions shown in Panel I appear on the outer surface of the cube.
+Referring to cubes shown in Panel II, which one of the options is correct?
+Panel I
+Panel II
+(i)
+(i)
+(A)
+Only (i) can correspond to the unfolded cube in Panel I.
+(B)
+Only (i) can correspond to the unfolded cube in Panel I.
+(C)
+Both (i) and (ii) can correspond to the unfolded cube in Panel I.
+(D)
+Neither (i) nor (i) can correspond to the unfolded cube in Panel I.
+OrganizingInstitute:IITGuwahati
+Page 7 of 46
+=== PAGE 8 ===
+Instrumentation Engineering (IN)
+GATE2026
+IITGUWAHATI
+Q.8
+In a population, patients who have high cholesterol also have high blood-pressure
+(BP). Some patients with high BP also have diabetes. There are no patients who
+have both high cholesterol and diabetes. Furthermore,
+1. the total number of patients with at least one of these conditions is 75,
+the number of patients with high cholesterol is 10,
+the number of patients with high BP is 45, and
+4. the number of patients with only high BP and no other conditions is 20.
+Then the number of patients who have both diabetes and high BP is
+(A)
+0
+(B)
+15
+(C)
+20
+(D)
+10
+OrganizingInstitute:IITGuwahati
+Page 8 of 46
+=== PAGE 9 ===
+Instrumentation Engineering (IN)
+GATE2026
+IITGUWAHATI
+Q.9
+Four people P, Q, R, and S, of different ages, make the following observations.
+P - I am younger than S.
+Q - I am neither the youngest nor the oldest.
+R -P is older than me.
+Based on these observations, the youngest person is
+(A)
+P
+(B)
+Q
+(C)
+R
+(D)
+S
+OrganizingInstitute:IITGuwahati
+Page 9 of 46
+=== PAGE 10 ===
+Instrumentation Engineering (IN)
+GATE2026
+IITGUWAHATI
+Q.10
+Circles C1, C2, and C3, with centers O1, O2, and O3 , and radii r1 , r2, and r3,
+respectively, touch each other as shown in the following figure. Given r1 = 2 cm,
+r2 = 1 cm and the angle Z00302 is 90°, r3 = .
+cm.
+r3.
+03
+r
+r2
+(A)
+2(-3+v17)
+(B)
+(3 +√17)
+(C)
+(-2 +v17)
+(D)
+2(-3 + 2v17)
+OrganizingInstitute:IITGuwahati
+Page 10 of 46
+=== PAGE 11 ===
+Instrumentation Engineering (IN)
+GATE2026
+IITGUWAHATI
+Q.11 -Q.35 Carry ONE mark Each
+Q.11
+A matrix P E R3x3 satisfies P3 - 4P2 + 5P - 21 = 0 where I is a 3 × 3 identity
+matrix.
+The set of all possible eigenvalues of matrix P is
+(A)
+{1,2,3}
+(B)
+{1}
+(C)
+{1,2}
+(D)
+{2}
+Q.12
+Which one among the following statements is true for the function f(x) = x|x| ?
+(A)
+f(x) is discontinuous but not differentiable at x = 0.
+(B)
+f(x) is discontinuous and differentiable at x = 0.
+(C)
+f(x) is continuous but not differentiable at x = 0.
+(D)
+f(x) is continuous and differentiable at x = 0.
+OrganizingInstitute:IITGuwahati
+Page 11 of 46
+=== PAGE 12 ===
+Instrumentation Engineering (IN)
+GATE2026
+IITGUWAHATI
+Q.13
+Consider a function f(z) = z² + z + 1 where z E C is a complex variable. A
+simple closed contour y in z-plane encloses the point z = 1 + 0j.
+f(z) dz =
+The value of integral 
+Z-1
+(A)
+6Tj
+(B)
+3πj
+(C)
+12πj
+(D)
+Tj
+OrganizingInstitute:IITGuwahati
+Page12of46
+=== PAGE 13 ===
+Instrumentation Engineering (IN)
+GATE2026
+IITGUWAHATI
+Q.14
+Consider a matrix
+1
+0
+21
+A=
+-1
+1
+0
+0
+1
+2
+[x1
+Let b :
+and x =
+X2
+[x3
+The number of solutions to the linear system of equations Ax = b is
+(A)
+0
+(B)
+(C)
+6
+(D)
+infinitely many
+OrganizingInstitute:IITGuwahati
+Page 13 of 46
+=== PAGE 14 ===
+Instrumentation Engineering (IN)
+GATE2026
+IITGUWAHATI
+Q.15
+An electric field has a potential of V(x, y,z) = √x2 + y2 + z2 V.
+A charge of 1 coulomb placed at (i + j + k) experiences a force of
+F = (ai + bj + ck) N
+The values of (a, b, c) are
+(A)
+1
+1
+1
+a
+√C=√3
+√3
+(B)
+1
+1
+1
+a
+3
+(C)
+1
+a = 0,b = 1,c =
+√3
+(D)
+1
+α = 0,b = 1,c
+-3
+OrganizingInstitute:IITGuwahati
+Page 14 of 46
+=== PAGE 15 ===
+Instrumentation Engineering (IN)
+GATE2026
+IITGUWAHATI
+Q.16
+The RLC filter shown below acts as a
+R
+L
+(A)
+low pass filter
+(B)
+high pass filter
+(C)
+band pass filter
+(D)
+band stop filter
+Organizing Institute:IITGuwahati
+Page 15 of 46
+=== PAGE 16 ===
+Instrumentation Engineering (IN)
+GATE2026
+IITGUWAHATI
+Q.17
+A single phase step-down transformer has a high voltage primary winding and a
+low voltage secondary winding. The secondary winding is connected to a load
+impedance Z2. The impedance Z2 when referred to the primary winding is denoted
+by Z2 . Which of the following conditions is true?
+(A)
+Z2 = Z2
+(B)
+0.5 Z2 < Z2 < Z2
+(C)
+Z2 > Z2
+(D)
+Z2 ≤ 0.5 Z2
+Q.18
+A square wave signal of frequency 20 kHz is passed through an ideal low-pass filter
+with cut-off frequency of 21 kHz. The output signal is a
+(A)
+20 kHz sine wave
+(B)
+20 kHz square wave
+(C)
+20 kHz triangular wave
+(D)
+20kHzsaw-toothwave
+OrganizingInstitute:IITGuwahati
+Page 16 of 46
+=== PAGE 17 ===
+Instrumentation Engineering (IN)
+GATE2026
+IITGUWAHATI
+Q.19
+Given x(t) = 4 sin(15π t) + 7 cos(4π t), where t is in seconds.
+The fundamental period of x(t) is
+seconds.
+(A)
+15
+(B)
+60
+(C)
+30
+(D)
+2
+OrganizingInstitute:IITGuwahati
+Page 17 of 46
+=== PAGE 18 ===
+Instrumentation Engineering (IN)
+GATE2026
+IITGUWAHATI
+Q.20
+Among the following, the differential equation(s) not representative of a linear
+dynamical system is/are
+d²x
+dx
+(i)
++ 2t
++ x(t) = u(t)
+dt2
+dt
+(dx
+2
++x(t)=u(t)
+(i)
++2
+dt
+dt
+xzp
+(iii)
+dt2
+dt
+(A)
+(i) and (i) only
+(B)
+(i) only
+(C)
+(ii) only
+(D)
+(ii) and (ii) only
+OrganizingInstitute:IITGuwahati
+Page 18 of 46
+=== PAGE 19 ===
+Instrumentation Engineering (IN)
+GATE2026
+IITGUWAHATI
+Q.21
+A common gate amplifier represents a
+(A)
+voltage controlled voltage source
+(B)
+current controlled current source
+(C)
+voltage controlled current source
+(D)
+current controlled voltage source
+Organizing Institute:IIT Guwahati
+Page19 of 46
+=== PAGE 20 ===
+Instrumentation Engineering (IN)
+GATE2026
+IITGUWAHATI
+Q.22
+In the circuit shown, the BJT has a β of 10o. The base-emitter junction voltage is
+0.65 V. The quiescent collector current,Ic is
+mA.
+5V
+5 kΩ≤
+5 kQ
+Ic
+5 kQ≤
+5kQ
+(A)
+0.365
+(B)
+0.435
+(C)
+0.625
+(D)
+0.862
+OrganizingInstitute:IITGuwahati
+Page 20 of 46
+=== PAGE 21 ===
+Instrumentation Engineering (IN)
+GATE2026
+IITGUWAHATI
+Q.23
+The maximum signal to quantization noise ratio (SQNR) for a 16-bit analog-to-
+digital converteris approximately
+dB.
+(A)
+48
+(B)
+68
+(C)
+88
+(D)
+98
+Q.24
+The Kelvin double bridge is used to measure
+valuedresistancesandhas
+resistors in its construction.
+(A)
+low ; three-terminal
+(B)
+low ; four-terminal
+(C)
+high ; three-terminal
+(D)
+high ; four-terminal
+Organizing Institute:IIT Guwahati
+Page 21 of 46
+=== PAGE 22 ===
+Instrumentation Engineering (IN)
+GATE2026
+IITGUWAHATI
+Q.25
+Active strain gauges are connected in a half-bridge configuration to measure strain
+in a cantilever element. When powered by a voltage source of 10 V, the voltage at
+the output of the bridge is 1 mV. If the gauge factor is 2.5, the strain in the cantilever
+element is
+microstrain.
+(A)
+40
+(B)
+80
+(C)
+20
+(D)
+160
+Q.26
+A glass pH electrode behaves linearly with an output change of 60 mV per unit
+change in pH. The measurement reference is set such that a solution of pH 6
+produces an output of 60 mV. The pH of a solution that results in an output of
+-90 mV is
+(A)
+3.5
+(B)
+3
+(C)
+8
+(D)
+8.5
+OrganizingInstitute:IITGuwahati
+Page 22 of 46
+=== PAGE 23 ===
+Instrumentation Engineering (IN)
+GATE2026
+IITGUWAHATI
+Q.27
+An analog speech signal contains signals from 200 Hz to 2400 Hz. It is sampled at
+6 kHz and quantized with 512 levels for pulse code modulation (PCM). The bit rate
+will be
+kbps.
+(A)
+16
+(B)
+48
+(C)
+19.2
+(D)
+54
+Q.28
+The slope efficiency of a laser diode is O.5 W/A, and the output optical power at a
+current of 100 mA is 30 mW. Assuming piece-wise linear characteristics of the laser
+diode, the threshold current of the laser is
+mA.
+(A)
+0
+(B)
+20
+(C)
+40
+(D)
+60
+OrganizingInstitute:IITGuwahati
+Page 23of 46
+=== PAGE 24 ===
+Instrumentation Engineering (IN)
+GATE2026
+IITGUWAHATI
+Q.29
+In a linear element, the measured current is 100 mA ± 2.5% and the measured
+voltage is 5 V ± 5%. Which of the following options show(s) the consumed power?
+(A)
+(500 ± 37.5) mW
+(B)
+(500 ± 12.5) mW
+(C)
+500 mW ± 7.5%
+(D)
+500 mW ± 2.5%
+Q.30
+Which of the following statements is/are correct for a thermocouple?
+(A)
+It is based on the Seebeck Effect.
+(B)
+The change in resistance is measured.
+(C)
+The voltage difference between the two junctions is linearly proportional to the
+temperature difference between the junctions.
+(D)
+It is based on the concept of Joule Heating.
+Organizing Institute:IIT Guwahati
+Page 24 of 46
+=== PAGE 25 ===
+Instrumentation Engineering (IN)
+GATE2026
+IITGUWAHATI
+Q.31
+A data set is given to be [1, 2, 0, -1, -3, 1, 2, 0, 1].
+The median of the data set is
+:(rounded off to the nearest integer)
+Q.32
+The potential difference between nodes A and B in a circuit is va - VB = 5 V. The
+work done in moving a charge of 1 coulomb from point B to A is
+ J. (answer
+in integer)
+Q.33
+In a series RL circuit shown in the figure, the current through the resistor lags the
+AC source voltage by 45°. Let R = 100π Ω and L = 2 H.
+R
+The frequency of the source is
+Hz.(rounded off to the nearest integer)
+Q.34
+In the circuit below the maximum value of Vout is
+V. (rounded off to the
+nearest integer)
+4Ω
+15 cos ot
+Vout
+8Ω
+Q.35
+The minimum number of comparators required in a 6-bit flash analog-to-digital
+converter is
+(answerininteger)
+Organizing Institute:IIT Guwahati
+Page 25 of 46
+=== PAGE 26 ===
+Instrumentation Engineering (IN)
+GATE2026
+IITGUWAHATI
+Q.36-Q.65Carry TWO marks Each
+Q.36
+A box contains three apples and two oranges. Two fruits are removed randomly in
+succession. The probability that the first is an apple and the second is an orange
+is
+(A)
+3
+-5
+(B)
+3
+20
+(C)
+3
+10
+(D)
+2
+15
+Organizing Institute:IIT Guwahati
+Page26of 46
+=== PAGE 27 ===
+Instrumentation Engineering (IN)
+GATE2026
+IITGUWAHATI
+Q.37
+An electric field in free space is
+E = (2x + 5y + 6z)t+ (5x + 4y + 10z)j + (6x + 10y + 2z)k V/m.
+The charge density is
+C/m3. (Eo is the permittivity of free space)
+(A)
+8E0
+(B)
+10Eo
+(C)
+6E0
+(D)
+4E0
+OrganizingInstitute:IITGuwahati
+Page 27 of 46
+=== PAGE 28 ===
+Instrumentation Engineering (IN)
+GATE2026
+IITGUWAHATI
+Q.38
+A straight thin wire carrying a current of I = 1 A in the direction
+n：
+k is placed inside a magnetic field of B = (2t + 2k) T.
+The force per unit length on the wire is
+N/m.
+(A)
+2√6t - 2√6k
+(B)
+(C)
+4
+4
+(D)
+3
+OrganizingInstitute:IITGuwahati
+Page28of46
+=== PAGE 29 ===
+Instrumentation Engineering (IN)
+GATE2026
+IITGUWAHATI
+Q.39
+A two-port network has z-parameters Z11 = Z22 = 10 Ω, and Z12 = Z21 = 5 Ω.
+The value of Ri such that maximum power is transferred to Ri is
+Q.
+5Ω
+Z11 Z12
+RL
+Z21 Z22
+(A)
+5.67
+(B)
+8.33
+(C)
+10.33
+(D)
+25.67
+OrganizingInstitute:IITGuwahati
+Page 29 of 46
+=== PAGE 30 ===
+Instrumentation Engineering (IN)
+GATE2026
+IITGUWAHATI
+Q.40
+In the circuit shown below, the value of the output voltage Vo is
+1Ω
+1Ω
+2ΩM2ΩM2ΩM2ΩM
+4V
+4V
+(A)
+2
+(B)
+3
+(C)
+4
+(D)
+8
+OrganizingInstitute:IITGuwahati
+Page 30 of 46
+=== PAGE 31 ===
+Instrumentation Engineering (IN)
+GATE2026
+IITGUWAHATI
+Q.41
+A signal x(t)is shown below.
+x（
+The plot of y(t) =1- x(4 -t) is shown in
+(A)
+(B)
+(C)
+(D)
+f-1
+Organizing Institute:IIT Guwahati
+Page 31 of 46
+=== PAGE 32 ===
+Instrumentation Engineering (IN)
+GATE2026
+IITGUWAHATI
+Q.42
+ In the table shown below, List-I are the system responses to input x(t) and List-II
+are the system properties. The correct matching is
+List-I
+List-II
+(M) x²(t)
+(I) Linear and Time-invariant
+(N)
+x(-t)
+(II) Non-linear and Time-varying
+(0) |x(3-t)|
+(II) Linear and Time-varying
+(P)x(t -3)
+(IV) Non-linear and Time-invariant
+(A)
+M-IV, N-III, O-II, P-I
+(B)
+M-II, N-I, O-IV, P-III
+(C)
+M-III, N-IV, O-II, P-I
+(D)
+M-I, N-IV, O-III, P-II
+Organizing Institute:IIT Guwahati
+Page32of 46
+=== PAGE 33 ===
+Instrumentation Engineering (IN)
+GATE2026
+IITGUWAHATI
+Q.43
+Given two signals: x(t) = u(t - 2) - u(t - 3), and y(t) = e-4tu(t).
+If z(t) = x(t) * y(t), then Z(s) is
+(A)
+e-3s[es - 1]
+s(s + 4)
+(B)
+e-s[e-3s - 1]
+(s + 3)(s + 4)
+(C)
+e-3s[1 - es]
+(s + 3)(s + 4)
+(D)
+e-3s[1 -es]
+s(s + 4)
+Organizing Institute:IIT Guwahati
+Page 33 of 46
+=== PAGE 34 ===
+Instrumentation Engineering (IN)
+GATE2026
+IITGUWAHATI
+Q.44
+A linear time invariant (LTI) system is described by:
+[10 ]]+[u
+y=[1
+1
+The poles of the system are
+(A)
+-2,-5
+(B)
+2,5
+(C)
+-2,5
+(D)
+2,-5
+Organizing Institute:IIT Guwahati
+Page 34 of 46
+=== PAGE 35 ===
+Instrumentation Engineering (IN)
+GATE2026
+IITGUWAHATI
+Q.45
+In the circuit shown below, R is 1 kQ and Rf is 10 kQ. If Vin is 100 mV and the
+op-amps have supply voltages of ±15 V, then Vout is
+√
+Rf
+Vin
+R
+Rf
+(A)
+-15
+(B)
+15
+(C)
+2.1
+(D)
+1.1
+Organizing Institute:IIT Guwahati
+Page35 of 46
+=== PAGE 36 ===
+Instrumentation Engineering (IN)
+GATE2026
+IITGUWAHATI
+Q.46
+In the following active filter circuit with ideal op-amps, R is 1 kQ, C is 1 μF, and
+Vin has an amplitude of 1 V at 1000 rad/s.
+The amplitude of Vour is
+R
+MW
+R
+R
+MW
+R
+C
+R
+R
+VinoM
+(A)
+0.5
+(B)
+0.707
+(C)
+1.0
+(D)
+1.414
+OrganizingInstitute:IITGuwahati
+Page 36 of 46
+=== PAGE 37 ===
+Instrumentation Engineering (IN)
+GATE2026
+IITGUWAHATI
+Q.47
+The initial state of QsQzQiQo in the digital circuit shown below is 1011.
+The new value of QsQzQiQo after two rising edges of the clock (CLK) will be
+D3
+Q3
+D2
+Q2
+D1
+Q1
+Do
+Qo
+CLK
+CLK
+CLK
+CLK
+CLK
+(A)
+1101
+(B)
+0101
+(C)
+1010
+(D)
+1011
+OrganizingInstitute:IITGuwahati
+Page 37 of 46
+=== PAGE 38 ===
+Instrumentation Engineering (IN)
+GATE2026
+IITGUWAHATI
+Q.48
+A closed Lissajous pattern observed on an oscilloscope in the X - Y mode has three
+horizontal tangencies and two vertical tangencies in steady state. If the signal-
+frequency on channel-X is 60o Hz, then the signal-frequency on channel-Y
+is
+Hz.
+(A)
+300
+(B)
+400
+(C)
+600
+(D)
+900
+Q.49
+If the definition of SI unit “X' is required to define SI unit ^Y', the dependency is
+indicated as X → Y. A valid order of dependencies, as per present convention,
+is
+(A)
+(B)
+(C)
+(D)
+Organizing Institute:IIT Guwahati
+Page38of46
+=== PAGE 39 ===
+Instrumentation Engineering (IN)
+GATE2026
+IITGUWAHATI
+Q.50
+A parallel plate capacitive displacement sensor has a plate area of 2 cm?. The air
+gap between the plates is decreased by 0.1 mm from an initial value of 0.5 mm. The
+percentage change in the capacitance value is
+%.
+(Assume permittivity as Eo = 8.854 × 10-12 F /m)
+(A)
+10.0
+(B)
+14.1
+(C)
+25.0
+(D)
+30.0
+OrganizingInstitute:IITGuwahati
+Page 39of 46
+=== PAGE 40 ===
+Instrumentation Engineering (IN)
+GATE2026
+IITGUWAHATI
+Q.51
+The emitted radiant energy from a piece of metal was measured using a pyrometer.
+The temperature was calculated to be 1ooo °C, assuming a surface emissivity of
+0.8. It was later found that the true surface emissivity was O.7.
+The actual temperature of the object is nearest to
+°C.
+(A)
+1043
+(B)
+958
+(C)
+1033
+(D)
+967
+OrganizingInstitute:IITGuwahati
+Page 40 of 46
+=== PAGE 41 ===
+Instrumentation Engineering (IN)
+GATE2026
+IITGUWAHATI
+Q.52
+An amplitude modulated voltage signal x(t) drives a load of 1 Q.
+x(t) =K cos(300π t) + Lcos(240π t) + Lc0s(360π t).
+If the efficiency is 60% and the carrier power is 50 W, the value of L is
+(A)
+8.66
+(B)
+1.22
+(C)
+0.81
+(D)
+17.32
+Q.53
+Given f(x,y) = x² - 2xy + y2
+The complete contour of the equation f(x, y) = 1 is described by the option(s)
+(A)
+A line, x - y = 1
+(B)
+A circle with radius 1
+(C)
+An ellipse with length of major axis equal to 1
+(D)
+A line, x -y = -1
+OrganizingInstitute:IITGuwahati
+Page 41 of 46
+=== PAGE 42 ===
+Instrumentation Engineering (IN)
+GATE2026
+IITGUWAHATI
+Q.54
+d²x
+Given a differential equation
++ x = 0 with x(0) ≠ 0.
+dt2
+Which of the following statements is/are true?
+(A)
+[x(t)1² +
+[dx(t)
+= 0 for all t ≥ 0
+dt
+(B)
+dx（t)1²
+[x(t)1² +
+= c for all t ≥ 0, for some real constant c > 0
+dt
+(C)
+[x(t)1² +
+[dx(t)12
+= eit for all t ≥ 0
+dt
+(D)
+lx(t)12 + 
+dx(t)12
+=sintfor allt≥0
+dt
+Organizing Institute:IITGuwahati
+Page 42 of 46
+=== PAGE 43 ===
+Instrumentation Engineering (IN)
+GATE2026
+IITGUWAHATI
+Q.55
+Which of the following functions represent(s) the output of the CMOS logic-gate
+showninthecircuitbelow?
+DD
+(A)
+f=A+B.C
+(B)
+f =A+BC
+(C)
+f = A·(B+C)
+(D)
+f =A·(B+C)
+OrganizingInstitute:IITGuwahati
+Page 43of 46
+=== PAGE 44 ===
+Instrumentation Engineering (IN) 
+ 
+ 
+Q.56 
+A 16-bit processor has 16-bit wide instructions and a few internal registers. Every 
+16-bit instruction is encoded in a fixed format with one operation code of 7 bits and 
+up to three operands. The operand can be an internal register and each operand is 
+encoded by 3 bits. All the internal registers can be specified in an instruction using 
+three bits.   
+The correct statement(s) for this processor is/are _____. 
+ 
+ 
+(A) 
+The processor has 16 internal registers.  
+(B) 
+The processor can support 128 unique operation codes (Opcodes).  
+(C) 
+The processor has up to 8 internal registers.  
+(D) 
+The processor can support 512 unique operation codes (Opcodes). 
+ 
+ 
+Q.57 
+Let 𝑓(𝑡) = {
+1,
+−𝑡+ 3,
+0,
+𝑡∈[0,2]
+𝑡∈[2,3]
+otherwise 
+  
+Then 
+∫
+𝑓(𝜏)𝑑𝜏
+∞
+−∞ 
+=_____. (rounded off to one decimal place) 
+ 
+ 
+ 
+Organizing Institute: IIT Guwahati
+Page 44 of 46
+
+=== PAGE 45 ===
+Instrumentation Engineering (IN) 
+ 
+Q.58 
+A single phase transformer has a rating of 10 kVA, 50 Hz, 1100 V/ 220 V. In an 
+open circuit test with the high voltage side open, the following are obtained:   
+ Voltage applied to the low voltage winding = 220 V 
+ Measured power = 363 W 
+ Measured current = 2.75 A 
+Magnetizing reactance 𝑋𝑚 referred to the high voltage winding is __________Ω. 
+(rounded off to the nearest integer) 
+Q.59 
+A linear time invariant (LTI) system has a transfer function 
+𝐺(𝑠) =
+10(𝑠+ 1)
+𝑠(𝑠2 + 2𝑠+ 5) 
+The system is placed in unity negative feedback configuration. 
+For a unit ramp reference, the steady state error is _______.  
+(rounded off to two decimal places) 
+Q.60 
+The system 𝐺(𝑠) =
+𝐾
+(𝑠+1)4  has a gain margin of  20 dB. The value of K  
+is ______. (rounded off to two decimal places) 
+Q.61 
+In the phase-locked-loop circuit shown below, the output of the VCO is a digital 
+square wave.  
+÷20 counter
+÷1024 counter
+Phase 
+detector
+Loop 
+filter
+VCO
+Output
+Input
+ 
+If the input is a square wave at 10 kHz, the steady state frequency of the output  
+is ________ kHz. (rounded off to the nearest integer) 
+Organizing Institute: IIT Guwahati
+Page 45 of 46
+
+=== PAGE 46 ===
+Instrumentation Engineering (IN) 
+ 
+Q.62 
+A digital counter increments its count every 0.1 s. The counter is used in an 
+instrument to measure frequency. The counter is operated for one period of the input 
+signal to the instrument to measure its frequency. The input signal is approximately 
+at 100 kHz. The maximum error in the measured frequency is _____ kHz.  
+(rounded off to the nearest integer) 
+Q.63 
+A current carrying semiconductor of thickness 0.7 mm is placed in a transverse 
+magnetic field. The measured Hall voltage is 0.9 mV and the current is 6 mA.  If 
+the Hall coefficient is 4 x 10-4 m3/C, the value of the incident magnetic field  
+is _______ T. (rounded off to two decimal places) 
+Q.64 
+For a fiber Bragg grating-based sensor, the shift in the Bragg wavelength gives 
+information about the value of the measurand. For a Bragg wavelength of 1550 nm 
+and effective index of 1.44, the grating period is _______ nm.  
+(rounded off to two decimal places) 
+Q.65 
+A photodiode has a responsivity 0.8 A/W. If the input optical power to the 
+photodiode is 2 mW, the power delivered to a 50 W load is _______ W.  
+(rounded off to the nearest integer) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Organizing Institute: IIT Guwahati
+Page 46 of 46
