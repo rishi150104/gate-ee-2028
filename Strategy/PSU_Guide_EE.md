@@ -14,7 +14,7 @@ Rules change every cycle: always re-read the live notification before applying.
 
 ## Target rank
 
-- **General category: AIR under ~200 (score ~720+) is safe for NTPC and POWERGRID.** AIR 200-1,000 depends on how many posts are advertised that year.
+- **General category: AIR under ~200 (score ~760+, about 60-64 marks) is safe for NTPC and POWERGRID.** AIR 200-1,000 depends on how many posts are advertised that year. One number to aim for: **70 marks** (see "Safe raw marks" below).
 - Compare by AIR/score, not marks: GATE EE topper marks swing 66 (2023) to 92 (2026).
 - GATE counts ~75-85% of final merit at most PSUs, so clearing the shortlist cutoff narrowly is not enough.
 - **Same-year score:** most PSUs accept only the current year's GATE. GATE 2028 → 2028 hiring. If you do an M.Tech, retake GATE in the final year for PSUs. Exceptions: NHPC (2 years), NPCIL (3 years), BARC (3 years), and delayed drives (NTPC, NLC, DVC used scores 1-1.7 years old).
@@ -96,6 +96,81 @@ GATE 2022 was an easy year (topper 92.67), so its marks cutoffs look high.
 | 2026 | 65,801 | 27.7 | 92 |
 
 GATE 2023 marks → AIR (Made Easy): 66 → 1, 60.67 → 9, 53.67 → 55, 50.33 → 103, 46.67 → 202, 41.33 → 503, 36.67 → 994, 31.33 → 1977.
+
+## Marks vs score vs rank (GATE EE 2022-2026)
+
+- **Raw marks** (/100): what you score after negative marking. Depend on paper difficulty (topper 66 in 2023, 92 in 2026).
+- **GATE score** (/1000): `Score = 350 + 550 × (M − Mq) / (Mt − Mq)`, Mq = General qualifying marks (→ 350), Mt = mean of top 0.1% (→ 900), max 1000. Corrects for difficulty; valid 3 years.
+- **AIR**: your position that year.
+- **Compare across years by score or AIR, never raw marks.**
+
+| Year | Appeared | Mq (Gen) | Mt | AIR-1 marks |
+|---|---|---|---|---|
+| 2022 | 69,734 | 30.7 | not found (est ~81.6) | 92.67 |
+| 2023 | 55,292 | 25.0 | ~57.2 (derived) | 66 |
+| 2024 | 59,599 | 25.7 | 67.48 | 77 |
+| 2025 | 67,701 | 25.0 | 71.55 | 81.67 |
+| 2026 | 65,801 | 27.7 | 75.45 | 92 |
+
+**Marks needed for each AIR**
+
+| AIR | 2022 | 2023 | 2024 | 2025 | 2026 | 5-yr avg | Range |
+|---|---|---|---|---|---|---|---|
+| 1 | 92.67 | 66 | 77 | 81.67 | 92 | **81.9** | 66-93 |
+| 10 | 88 | 60.7 | 72.2 | 76.5 | 82 | **75.9** | 61-88 |
+| 50 | 79.7 | 53.7 | 64.7 | 69.1 | 71.4 | **67.7** | 54-80 |
+| 100 | 78.1 | 50.3 | 59.9 | 64.8 | 66.2 | **63.9** | 50-78 |
+| 200 | 74.8 | 46.7 | 56.5 | 60.3 | 61.3 | **59.9** | 47-75 |
+| 300 | 71.5 | 44.9 | 53.0 | 57.7 | 57.9 | **57.0** | 45-72 |
+| 500 | 68.1 | 41.3 | 49.4 | 53.6 | 55.1 | **53.5** | 41-68 |
+| 1000 | 62.0 | 36.7 | 44.0 | 47.5 | 48.8 | **47.8** | 37-62 |
+| 2000 | 54.8 | 31.3 | 37.6 | 40.7 | 43.2 | **41.5** | 31-55 |
+| 5000 | 41.5 | 24.5 | 29.5 | 30.8 | 35.3 | **32.3** | 25-42 |
+
+**GATE score for each AIR**
+
+| AIR | 2022* | 2023 | 2024 | 2025 | 2026 | 5-yr avg |
+|---|---|---|---|---|---|---|
+| 10 | 970 | 959 | 962 | 958 | 975 | **965** |
+| 50 | 872 | 839 | 863 | 871 | 853 | **860** |
+| 100 | 855 | 782 | 800 | 820 | 793 | **810** |
+| 200 | 819 | 720 | 755 | 767 | 735 | **759** |
+| 300 | 784 | 690 | 709 | 736 | 697 | **723** |
+| 500 | 755 | 629 | 662 | 688 | 666 | **680** |
+| 1000 | 689 | 549 | 591 | 616 | 593 | **608** |
+| 2000 | 611 | 450 | 507 | 535 | 528 | **526** |
+| 5000 | 467 | 342 | 400 | 419 | 438 | **413** |
+
+\*2022 scores estimated (no official report). Sources: official GATE Statistical & Performance Reports for 2024 ([IISc](https://gate2024.iisc.ac.in/wp-content/uploads/2026/04/GATE2024StatisticalAndPerformanceReportWebVersion.pdf)), 2025 and 2026 (copies via Collegedunia/PW); 2023 [Made Easy](https://www.madeeasy.in/uploads/Files/1228purl_EE-Post-GATE-2023-Cutoffs_MADE-EASY.pdf) (UNVERIFIED, matches official band counts); 2022 CollegeDekho bands (UNVERIFIED). Official data is in 10-mark bands, so in-between values are interpolated (±1-2 marks).
+
+## Safe raw marks (General)
+
+Safe = would have cleared the cutoff in **every year 2023-2026** (each cutoff converted to that year's marks, highest taken). In an easy year like 2022, add ~10-12 marks. These are **shortlist** cutoffs: GATE is 75-85% of PSU final merit, so aim higher for the final list.
+
+**One number to aim for: 70 marks** — clears every PSU shortlist, top-IIT power and top-NIT VLSI in any of 2023-2026. Only top-IIT VLSI needs a little more.
+
+| PSU | Cutoff used | Safe marks |
+|---|---|---|
+| NTPC (year with few posts) | AIR ~75 (GATE 2025, UNVERIFIED) | **69** |
+| NTPC (normal year) | AIR ~850 | **51** |
+| MRPL | AIR ~100 | **67** |
+| NPCIL | score 780 | **65** |
+| POWERGRID | AIR ~150 (official 2023) | **64** |
+| Grid-India | AIR ~200 | **62** |
+| GAIL / DVC / EIL / ONGC | AIR ~400 | **57** |
+| IOCL, Coal India, BHEL, ONGC (now) | own exam, not GATE | — |
+| NHPC, NLC, THDC, NEEPCO | no UR cutoff found | — |
+
+| M.Tech (round 1) | Slot 1 (PS / PE / Control) | Slot 2 (VLSI / SP / Embedded) |
+|---|---|---|
+| Top IIT (Madras, Kanpur, Hyderabad…) | score ~800 → **67** | score ~850 → **72** |
+| Mid IIT (Guwahati, BHU, ISM…) | score ~620 → **52** | score ~710 → **59** |
+| Bottom IIT (Goa, Bhubaneswar, Mandi…) | score ~640 → **53** | score ~625 → **52** |
+| Top NIT (Trichy, Surathkal, Warangal, Rourkela) | score ~550 → **46** | score ~760 → **64** |
+| Mid NIT (Kurukshetra, MNIT, SVNIT, MNNIT…) | score ~450 → **37** | score ~650 → **54** |
+| Bottom NIT (Goa, Silchar, Sikkim, Meghalaya…) | score ~420 → **34** | score ~520 → **43** |
+
+IIT/NIT scores are taken from the stricter colleges in each tier of `IIT_MTech_Cutoffs_EE.md` and `NIT_MTech_Cutoffs_EE.md`; see those files for exact per-college cutoffs.
 
 ## Which PSU to choose
 
