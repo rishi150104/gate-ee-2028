@@ -1,0 +1,1094 @@
+=== PAGE 1 ===
+2008
+MAINPAPER-CH
+CH:CHEMICALENGINEERING
+Duration:Three Hours
+MaximumMarks:150
+Read the following instructions carefully
+This question paper contains 24 printed pages including pages forrough work.Please check all pages
+and report discrepancy,if any.
+Write your registration number,your name and name of the examination centre at the specified
+locations on therighthalf of the ORS.
+3.
+Using HB pencil, darken the appropriate bubble under each digit of your registration number and the
+letters corresponding toyour paper code.
+4.
+All the questions in this question paper are of objectivetype.
+5.
+Questions must be answered on Objective Response Sheet (ORs) by darkening the appropriate
+bubble (marked A,B,C,D)using HB pencil against the question number on the left hand side of the
+ORS.Each question has only one correct answer.In case you wish to change an answer,erase the
+old answer completely.More than one answer bubbled against a question will be treated as a wrong
+answer.
+6.
+Questions1 through 20 are 1-mark questions and questions 21 through85 are 2-markquestions.
+7
+Questions71 through73is one setof common dataquestions,questions74 and75 is anotherpair of
+common data questions.The question pairs （76,77),（78,79),（80,81),（82,83) and (84,85) are
+questions with linked answers.The answer to the second question of the above pairs will depend on
+the answer to the first question of the pair.If the first question in the linked pair is wrongly answered
+or is un-attempted, then the answer to the second question in the pair will not be evaluated.
+8.
+Un-attempted questionswill carry zeromarks.
+9.
+NEGATIVE MARKING:For Q.1 to Q.20,0.25 markwill be deducted for each wrong answer.For
+Q.21 to Q.75,0.5mark will be deducted for each wrong answer.For the pairs of questions with
+linked answers, there will be negativemarks only for wrong answer to the first question,i.e.for Q.76,
+Q.78,Q.80,Q.82 and Q.84,0.5mark will be deducted for each wrong answer.There is nonegative
+markingforQ.77,Q.79,Q.81,Q.83and Q.85.
+10. Calculator without data connectivity is allowed in the examination hall.
+11. Charts,graph sheets and tables are NOT allowed in the examination hall.
+12.Rough work can be done on the question paper itself.Additional blank pages are given at the end of
+the questionpaperforroughwork.
+CH
+1/24
+=== PAGE 2 ===
+MAINPAPER-CH
+2008
+Q.1-Q.20 carry one mark each.
+Q.1
+Which ONE of the following is NOT an integrating factor for the differential equation
+xdy-ydx=0?
+1
+(B)
+(C)
+(D)
+(A)
+(x+y)
+xy
+Q.2
+Which ONEof thefollowing isNOT a solutionof the differential
+d²y
+equation
++y=1?
+dxr²
+(C)y=1+sinx
+(D)y=2+sinx+cosx
+(A)y=1
+(B)y=1+cosx
+Q.3
+sinx
+The limit of
+asx→oois
+x
+(B) 0
+(C)1
+(D) 8
+(A)-1
+Q.4
+2+z²=1atthepoint
+The unit normal vector to the surface of the sphere
+vvv
+(i, j,k areunit normal vectors in the cartesian coordinate system)
+1S
+1
+1
+1
+厂
+1
+k
+k
+(D)
+(B)
+A
+C)
+√2
+√3
+√2
+Q.5
+A nonlinear function f(x) is defined in the interval-1.2<x<4 as illustrated in the figure below.
+The equation f(x)=O is solved for x within this interval by using the Newton-Raphson iterative
+scheme.Among the initial guesses (I,I,I and L), the guess that is likely to lead to theroot most
+rapidly is
+1.2
+I3
+L4
+X
+-1.2
+(C)I
+(D)L
+(A)I
+(B)I2
+2/24
+CH
+=== PAGE 3 ===
+2008
+MAINPAPER-CH
+Q.6
+For a Carnot refrigerator operating between 40°Cand 25°C,the coefficient of performance is
+(A)1
+(B)1.67
+(C)19.88
+(D)39.74
+Q.7
+The work done by onemole of a van derWaals fluid undergoing reversible isothermal expansion
+from initial volume V;to final volume Vfis
+(A)RTIn
+(B) RT1n
+V-b
+(C)RTln
+(D)RTIn
+Vi-b
+Q.8
+For a system containing species P,Q and R,composition at pointk on the ternaryplotis
+P
+0010
+50
+50
+100
+0
+50
+100R
+Q
+(A)62.5%P,12.5%Q,25%R
+(B)25%P,62.5%Q,12.5%R
+(C)12.5%P,62.5%Q,25%R
+D)12.5%P,25%Q,62.5%R
+Three containers are filled with water up to the same height as shown.The pressures at the bottom
+of the containers are denoted as P,P and P.Which ONE of the following relationships is true？
+P
+P2
+P3
+(A)P>P>P2
+(B)P2>P>P
+(C)P>P2=P3
+(D)P=P2=P3
+Q.10Lossesfor flow through valves and fittings are expressed in terms of
+(A) drag coefficient
+(B) equivalent length of a straight pipe
+(C) shape factor
+(D)roughness factor
+CH
+3/24
+=== PAGE 4 ===
+MAIN PAPER-CH
+2008
+Q.11 To determine the performance of a compressor,a standardized test is performed.In the testing
+process,when the compressor is under operation,shut off'term signifies
+(B)zero flow
+(A)maximumflow
+(D)intermittent flow
+(C) steady flow
+Q.12 Given a pipe of diameter D,the entrance length necessary to achieve fully developed laminar flow
+is proportional to ( NRe is Reynolds number)
+D
+(D)
+(A) DNRe
+(B)
+2
+NRe
+Q.13 For laminar flow conditions,the relationship between the pressure drop （△P) across an
+incompressible filter cake and the specific surface area (S。) of the particles being filtered is given
+by ONEof the following
+(A)△Pisproportional to S
+(B)△Pisproportional to 1/S
+(C)△Pis proportional to S。2
+(D)△Pisproportional to 1/S。
+Q.14Thepowerrequired for sizereduction incrushingis
+1
+(A) proportional to
+Surface energy of thematerial
+(B) proportional to
+VSurface energy of the material
+(C)proportional to Surface energy of the material
+(D) independent of the Surface energy of the material
+Q.15 Transient three-dimensional heat conduction is governed by ONE of the following differential
+equations （a- thermal diffusivity,k- thermal conductivity and y-volumetric rate of heat
+generation)
+(B)1oT
++△=
+Y
+1ar
+(A)
+=VT+yk
+100
+k
+100
+10T
+(D) 1T
+V2T+yk
+(C)
+100
+k
+100
+Q.16 In a countercurrent gas absorber,both the operating and equilibrium relations are linear.The inlet
+liquid composition and the exit gas composition are maintained constant.In order to increase the
+absorptionfactor
+(A) the liquid flowrate should decrease
+(B) the gas flowrate should increase
+（C)the slope of the equilibrium line should increase
+(D)the slopeof theequilibrium lineshould decrease
+4/24
+CH
+=== PAGE 5 ===
+2008
+MAINPAPER-CH
+Q.17 A species (A) reacts on a solid catalyst to produce R and S as follows:
+1)A→R
+rR=kC
+2)A→S
+rs=k2C2
+Assume film resistance to mass transfer is negligible.The ratio of instantaneous fractional yield of
+R in the presence of pore diffusion to that in the absence of pore diffusion is
+(A)1
+(B)>1
+(C)<1
+(D)Zero
+Q.18 For the case of single lump-sum capital expenditure of Rs.10 crores which generates a constant
+annual cash flow of Rs.2crores in each subsequentyear,thepaybackperiod（inyears),ifthe scrap
+value of the capital outlay is zero is
+(B）20
+(C) 1
+(D)5
+(A)10
+Q.19 Therelation between capital rate of return ratio(CRR),net present value(NPV) and maximum
+cumulative expenditure(MCE)is
+NPV
+(B)CRR=
+MCE
+(A)CRR=
+NPV
+MCE
+(D)CRR=
+MCE
+(C)CRR=NPV×MCE
+(NPV+MCE)
+Q.20Which ONE of the following is NOT a major constituent of crude oil?
+(A) Paraffins
+(B) Olefins
+(C) Naphthenes
+(D)Aromatics
+Q.21 to Q.75 carry two marks each
+Q.21Which ONE of the following transformations{u=f（y)}reduces
+(A and B are positive constants)
+dx
+(B)u=y-2
+(D)u=y2
+ε-<=n(v)
+Q.22 The Laplace transform of the function f(t)= t sint is
+2s
+1
+(A)
+(B)
+s²(s²+1)
+(s²+1)²
+1
+(C)
+(D)
+(s2 +1)
+(s-1)²+1
+Q.23
+The value of the surface integral f(xi+y j )·n dA evaluated over the surface of a cube
+having sidesof length a is(n is unit normal vector)
+(B)a3
+(C) 2a
+(D)3a²
+(A)0
+5/24
+CH
+=== PAGE 6 ===
+MAINPAPER-CH
+2008
+Q.24 The first four terms of the Taylor series expansion of cosx about the point x =O are
+(A)1+x+
+2!
+3!
+2
+3
+x
+X
+(B)1-x+
+2!
+3!
+2
+4
+6
+x
+X
+x
+(C)1-
+2!
+4!
+6!
+3
+5
+7
+x
+x
+X
+(D）x-
+3!
+5!
+7!
+Q.25
+2
+IfA=
+, then the eigenvalues of A3
+are
+2
+(C)9,-1
+(D)27,-1
+(A)5,4
+(B)3,-1
+Q.26
+An analytic function w（z）is defined as w=u+iv,where i=-1
+and z=x+iy.Iftherealpart
+y
+is given by u=
+,w（z）is
+2
+i
+1
+(B)
+(C)
+(D)
+(A)
+iz
+2
+Z
+Z
+Q.27The normal distribution is given by
+1
+f(x)=
+exp(
+18<x<8
+√2π
+202
+The points ofinflexion to thenormal curve are
+(A)x=-O,+
+(B)x=μ+o,μ-o
+(C)x=μ+2o,μ-2o
+(D)x=μ+3o,μ-30
+Q.28 Using Simpson’s 1/3 rule and FOUR equally spaced intervals （n = 4),estimate the value of the
+π
+4
+sinx
+integral
+dx
+3
+0cosx
+(B)0.4384
+(C)0.5016
+(D)0.5527
+(A)0.3887
+6/24
+CH
+=== PAGE 7 ===
+2008
+MAINPAPER-CH
+Q.29The following differential equation is tobe solved numerically by theEuler’s explicit method.
+dy
+dx
+A step size of 0.1 is used.The solution for y at x=0.1 is
+(A)0.880
+(B)0.905
+(C)1.000
+(D) 1.100
+Q.30
+mr
+ThePoisson distribution is given byP(r)=
+exp(-m).The first moment about the origin
+r!
+for thisdistribution is
+(A)0
+(B)m
+(C)1lm
+(D) m²
+Q.31 Air (79 mole %nitrogen and 21 mole %oxygen) is passed over a catalyst at high temperature.
+Oxygencompletelyreactswithnitrogen asshownbelow
+0.5N2（g）+0.5O2(）→NO（)
+0.5 N2(g)+O2()→NO2(g)
+Themolarratio ofNO toNOin theproduct stream is 2:1.Thefractional conversion ofnitrogen is
+(A)0.13
+(B)0.20
+(C)0.27
+(D) 0.40
+Q.32 A35wt%NaSO4 solution in water,initially at 50°C,is fed to a crystallizer at 20°C.Theproduct
+stream containshydratedcrystalsNaSO.10HO in equilibriumwith a 20 wt%NaSO4solution.
+The molecularweightsofNaSO4andNaSO410HO are142and322,respectively.The feedrate
+of the35%solutionrequiredtoproduce500kg/hrofhydratedcrystalsis
+(A)403kg/hr
+(B)603kg/hr
+(C)803kg/hr
+(D)1103kg/hr
+Q.33 600 kg/hr of saturated steam at 1bar （enthalpy 2675.4kJ/kg)is mixed adiabatically with
+superheated steam at 450°C and 1bar(enthalpy3382.4kJ/kg).Theproduct is superheated steam at
+350°Cand1bar(enthalpy3175.6kJ/kg).Theflow rateof the product is
+(A)711kg/hr
+(B)1111kg/hr
+(C)1451kg/hr
+(D)2051kg/hr
+Q.34Carbonblackisproducedby decompositionofmethane:
+CH4(g)→C(s)+2H2（g)
+The single pass conversion ofmethane is 60%.If fresh feed is pure methane and 25%of the
+methane exiting thereactorisrecycled,then themolarratio of freshfeed stream torecycle stream is
+(A) 0.9
+(B) 9
+(C) 10
+(D) 90
+Q.35The molarvolume（v) of a binary mixture,of species 1 and 2 having mole fractions x and x
+respectively is given by
+v=220x+180x2+x1x2（90x+50x2）
+The partial molar volume of species2at x=0.3 is
+(A)183.06
+(B)212.34
+(C)229.54
+(D)256.26
+CH
+7/24
+=== PAGE 8 ===
+MAINPAPER-CH
+2008
+Q.36The standard Gibbs free energy change and enthalpy change at 25°C for the liquid phasereaction
+CHCOOH+CHOH→CHCOOCH5()+HO(
+are given as G°298 =-4650 J/mol and △H29s=-3640 J/mol.If the solution is ideal and enthalpy
+change is assumed to be constant, the equilibrium constant at 95°C is
+(C)6.54
+(D) 8.65
+(A)0.65
+(B)4.94
+Q.37 A cylindrical vessel with hemispherical ends is filled with water as shown in the figure.The head
+space is pressurized to a gauge pressure of 40 kN/m².The vertical force F (in kN) tending to lift the
+top dome and the absolutepressure P(inkN/m²) at the bottom of thevessel are
+(g=9.8m/s²,density ofwater=1000kg/m²)
+1m
+1.5m
+1.5m
+1m
+Figure not to scale
+(B)F=83.6;P=165.8
+(A)F=83.6;P=64.5
+(D)F=125.7;P=165.8
+(C)F=125.7;P=64.5
+Q.38 A pump draws oil (specific gravity 0.8) from a storage tank and discharges it to an overhead tank.
+The mechanical energy delivered by the pump to the fluid is 50 J/kg.The velocities at the suction
+and the discharge points of the pump are 1 m/s and 7m/s,respectively.Neglecting friction losses
+and assuming kinetic energy correction factor to be unity, the pressure developed by the pump (in
+kN/m²) is
+(D)80
+(B)20.8
+(C) 40
+(A)19.2
+Q.39Match the following
+GROUP2
+GROUP1
+(1) Viscous force/ Inertial force
+(P) Euler number
+(2)Pressure force/ Inertial force
+(Q)Froude number
+(3) Inertial force/ Gravitational force
+(R)Weber number
+(4) Inertial force / Surface tension force
+(C)P-3,Q-2,R-1
+(D)P-4,Q-3,R-2
+(A)P-1,Q-2,R-3
+(B)P-2,Q-3,R-4
+8/24
+CH
+=== PAGE 9 ===
+2008
+MAINPAPER-CH
+Q.40
+A steady flow field of an incompressible fluid is given by V =（Ax+ By)i-Ay j,where A= 1 s,
+B= 1 s,and x, y are in meters.The magnitude of the acceleration (in m/s²) of a fluid particle at
+(1,2）is
+(A)1
+(B)√2
+(C)√5
+(D) √10
+Q.41 Two identically sized spherical particles A and B having densities pa and pB,respectively,are
+settling in a fluid of density p.Assuming free settling under turbulent flow conditions, the ratio of
+the terminal settling velocity of particle A to that ofparticle Bis given by
+(A)
+PB-P
+(B)
+(PB-P)
+(PA-P
+(C)
+OB-P
+(D)
+PB-P
+PA-P
+Q.42 Consider the scale-up of a cylindrical baffled vessel configured to have the standard geometry (i.e.
+Height =Diameter).In order to maintain an equal rate of mass transfer under turbulent conditions
+fora Newtonian fluid,theratio of the agitator speeds should be
+（Given N,D are agitator speed and vessel diameter before scale-up;N2,D are agitator
+speed andvessel diameter afterscale-up)
+N
+D
+N
+D2
+(A)
+N2
+(B)
+D2
+N2
+D1
+N1
+N
+D2
+(C)
+N2
+(D)
+N2
+Q.43 Two plates of equal thickness (t) and cross-sectional area,are joined together to form a composite
+as shown in the figure.If the thermal conductivities of the plates arek and 2k then,the effective
+thermal conductivity of thecompositeis
+k
+2k
+(A)3k/2
+(B)4k/3
+(C）3k/4
+(D)2k/3
+CH
+9/24
+=== PAGE 10 ===
+2008
+MAINPAPER-CH
+Q.44 A metallicball(p=2700kg/m²and C,=0.9 kJ/kg°C)of diameter7.5cm is allowed to cool in air
+at 25°C.When the temperature of theball is 125°C,it is found to cool at the rate of4°Cper minute.
+If thermal gradients inside the ball are neglected,the heat transfer coefficient (in W/m²C) is
+(A)2.034
+(B)20.34
+(C) 81.36
+(D)203.4
+Q.45Hot liquid is flowing at avelocity of 2m/s through a metallic pipe having an inner diameter of
+3.5 cm and length 20 m.The temperature at the inlet of thepipe is 90°C.Following data is given for
+liquid at 90°℃
+Density=950kg/m²;
+Specificheat=4.23kJ/kg°C;
+Viscosity=2.55x104kg/m.s;
+Thermal conductivity=0.685W/m°C
+The heat transfer coefficient (in W/m²°C) inside the tube is
+(A)222.22
+(B)111.11
+(C)22.22
+(D) 11.11
+Q.46The temperatureprofileforheat transfer from onefluid to another separated by a solidwall is
+(A)
+Solidwall
+(B)
+Solid wall
+Cold
+fluid
+Cold
+fluid
+Warm
+fluid
+Warm
+fluid
+(C)
+Solid wall
+(D)
+Solidwall
+Cold
+Cold
+pin
+fluid
+Warm
+Warm
+fluid
+pin
+CH
+10/24
+=== PAGE 11 ===
+2008
+MAINPAPER-CH
+Q.47 A rectangular slab of thickness 2b along the x axis and extending to infinity along the other
+directions is initially at concentration cao.At time t=O,both surfaces of the slab （x =±b) have their
+concentrations increased to caw and maintained at that value.Solute A diffuses into the solid. The
+dimensionless concentration Cis defined as
+CA—CAO
+CAW—CAO
+The diffusivity of A inside the solid is assumed constant.At a certain time instant,which ONE of
+the following is the correct representation of the concentration profile?
+(A)
+(B)
+0
+0
+0
+x/b
+x/b
+(C)
+(D)
+0
+x/b
+x/b
+Q.48In a binary mixture containing components A and B,therelative volatility of Awith respect to B is
+2.5whenmole fractions are used.The molecular weights of A and Bare 78 and 92respectively.If
+the compositions are however expressed in massfractions therelativevolatilitywill then be
+(A)1.18
+(B)2.12
+(C)2.5
+(D)2.95
+CH
+11/24
+=== PAGE 12 ===
+2008
+MAINPAPER-CH
+Q.49 An ideal flash vaporization is carried out with a binary mixture at constant temperature and
+pressure. A process upset leads to an increase in the mole fraction of the heavy component in the
+feed.The flash vessel continues to operate at the previous temperature and pressure and still
+produces liquid and vapor.After steady state is re-established,
+(A) the amount ofvaporproducedwill increase
+(B) the amount of liquid producedwill decrease
+（C)the new equilibrium compositions of thevapor and liquid products will be different
+(D) thenew equilibrium compositions of the vapor and liquid productswill remain as they were
+before the upset occurred
+Q.50A batch distillation operation is carried out to separate a feed containing 100 moles of a binary
+mixture of A and B.The mole fraction of A in the feed is O.7.The distillation progresses until the
+mole fraction of A in the residue decreases to O.6. The equilibrium curve in this compositionrange
+may be linearized toy*=0.7353 x+ 0.3088.Here x and y are the mole fractions of themore
+volatile component A in the liquid and vapor phases respectively.The number of moles of residue
+is
+(A)73.53
+(B)48.02
+(C)40
+(D)30.24
+Q.51Apacked tower containing Berl saddles is operatedwith a gas-liquid system in the countercurrent
+mode.Keeping thegas flowrate constant,if theliquid flowrateis continuously increased,
+（A) thevoid fraction availablefor thegas to flowwill decreasebeyond the loadingpoint
+(B) the gas pressure drop will decrease
+（C) liquidwill continue to flowfreely down the towerbeyond theloadingpoint
+(D) the entrainment of liquid in the gas will considerably decrease near the flooding point
+Q.52A sparingly soluble solute in the form of a circular disk is dissolved in anorganic solvent as shown
+in the figure.The area available for mass transfer from the disk is A and thevolume of the initially
+pure organic solvent is V.The disk is rotated along the horizontal plane at a fixed rpm toproduce a
+uniform concentration of the dissolving solute in the liquid.
+The convective mass transfer coefficient under these conditions is k.The equilibrium concentration
+of the solute in the solvent is C*.The time required for the concentration to reach 1% of the
+saturationvalue is given by
+disk
+Organic solvent
+kcA
+kcA
+(A) exp(-
+t)=0.99
+(B)exp(-
+-t)=0.01
+V
+V
+exp（-0.99)=t
+V
+(C)
+Akc
+(D)
+exp(0.01)=t
+Akc
+CH
+12/24
+=== PAGE 13 ===
+2008
+MAINPAPER-CH
+Q.53 Air concentrated with solute P is brought in contact with water. At steady state, the bulk
+concentrations of P in air andwater are 0.3 and 0.02 respectively.The equilibrium equation relating
+the interface compositionsis
+yp,=0.25xpi
+Assume that the mass transfer coefficients Fgand F are identical.The gas phase mole fraction of
+Pat the interface（yp.i）is
+(A)0.0663
+(B)0.075
+(C)0.16
+(D)0.3
+Q.54 A feed (F) containing a solute is contacted with a solvent (S) in an ideal stage as shown in the
+diagram below.Only the solute transfers into the solvent. The flow rates of all the streams are
+shown on a solute free basis and indicated by the subscript S. The compositions of the streams
+are expressed on a mole ratio basis.The extract leaving the contactor is divided into two equal
+parts,one part collected as the product (P) and the other stream is recycled to join the solvent.The
+equilibrium relationship is
+Y*=2X
+The product flow rate (Ps) and composition (Yout） are
+Feed(Fs),100mol/s
+Xin=0.3
+Raffinate (Rs),Xout
+Extractor
+Product (Ps), Yout
+Solvent(Ss),100 mol/s
+Yin=0.0
+Extract Recycle
+(A) Ps=50mol/s,You=0.3
+（B) Ps=100mol/s,You=0.2
+(C)Ps=200mol/s,You=0.1
+(D) Ps=100mol/s,You=0.4
+Q.55 The gas phase reaction A +3 B→2 C is conducted in a PFR at constant temperature and pressure.
+ThePFR achieves a conversion of 20% of A.The feed is a mixture of A,B and an inert I.It is
+found that the concentration of A remains thesame throughout the reactor.
+Which ONE of the following ratios of inlet molar rates (FAin:FBin:Flin)is consistent with this
+observation?Assume thereaction mixture is an ideal gasmixture.
+(A)2:3:0
+(B)2:2:1
+(C)3:2:1
+(D)1:2:1
+CH
+13/24
+=== PAGE 14 ===
+2008
+MAINPAPER-CH
+Q.56The elementary liquid phase series-parallel reaction scheme
+A→B→C
+A→R
+is to be carried out in an isothermal CsTR.Therate laws are given by
+rR=K'CA
+rB=kCA-kCB
+Feed is pure A.The space time of the CSTR which results in the maximum exit concentration of B
+isgiven by
+(A)
+(B)
+kk'
+√k'（k+k')
+(C)
+(D)
+(k+k')
+√k(k+k')
+Q.57The liquid phasereaction A→Products is govermedby thekinetics
+If the reaction undergoes 75% conversion of A in 10 minutes in an isothermal batch reactor,the
+time(in minutes)forcomplete conversionofAis
+(A)40/3
+(B)20
+(C) 30
+(D)8
+Q.58 The homogeneous reactionA +B→ Cis conducted in an adiabatic CSTR at 800 K so as toachieve
+a 30% conversion of A.The relevant specificheats and enthalpy change of reaction are given by
+Cp,A=100J /（molK),Cp,c=150J/(mol K)
+CP.B=50J/(molK),△hr*=-100kJ/mol
+If the feed,a mixture ofA and B,is available at 550K,the mole fraction ofAin the feed that is
+consistentwith the above data is
+(A)5/7
+(B)1/4
+(C)1/2
+(D)2/7
+CH
+14/24
+=== PAGE 15 ===
+2008
+MAIN PAPER-CH
+Q.59 The irreversible zero order reaction A →B takes place in a porous cylindrical catalyst that is sealed
+at both ends as shown in the figure.Assume dilute concentrations and neglect any variations in the
+axial direction.
+CAO
+CAS
+2R
+The steady state concentration profileis
+CAS
+where 。is the Thiele modulus.For 。=4,the range of r where C=0 is
+>1>0(V)
+(B)0<r<
+R
+2
+(C)o≤r≤
+3
+R
+()
+4
+Q.60
+of theprocess are,respectively,
+(A)4and2
+(B)2and 2
+(C) 2 and 0.5
+(D) 1and 0.5
+Q.61
+(s+2)
+A unit step input is given to a process that is represented by the transfer function
+The
+(s+5)
+initial value(t= O)of the response of theprocess to the step input is
+0(V)
+(B)2/5
+(C) 1
+(D) 8
+Q.62A tank ofvolume 0.25m²and height 1m haswater flowing in at 0.05m/min.The outlet flow rate
+isgovernedbytherelation
+Fou =0.1h
+whereh is the height of thewater in the tank in m and Fou is the outletflowrate in m/min.
+The inlet flow rate changes suddenly from its nominal value of 0.05 m²/min to0.15m²/min and
+remains there.The time (inminutes) at which the tank will begin to overflow is given by
+(A)0.28
+(B)1.01
+(C)1.73
+(D) 8
+CH
+15/24
+=== PAGE 16 ===
+2008
+MAINPAPER-CH
+Q.63 Which ONE of the following transfer functions corresponds to an inverse response process with a
+positive gain?
+1
+2
+2
+5
+(A)
+(B)
+2s+1
+3s+1
+S+1
+s+10
+3(0.5s - 1)
+5
+3
+(C)
+(D)
+(2s+1)(s+1)
+S+1
+2s+1
+Q.64Match the following
+GROUP1
+GROUP2
+(P)Temperature
+(1)Hot wire anemometry
+(Q)Pressure
+(2) Strain Gauge
+(R)Flow
+(3)Chromatographicanalyzer
+(4)Pyrometer
+(A)P-1,Q-2,R-3
+(B)P-4,Q-1,R-3
+(C)P-1,Q-2,R-4
+(D)P-4,Q-2,R-1
+Q.65 Match the following
+GROUP1
+GROUP2
+(P) Ziegler Nichols
+(1) Process Reaction Curve
+(Q)Under damped response
+(2) Decay ratio
+(R) Feed-forward Control
+(3) Frequency Response
+(4)Disturbancemeasurement
+(A)P-3,Q-2,R-4
+(B)P-1,Q-2,R-3
+（C)P-3,Q-4,R-2
+(D)P-1,Q-4,R-2
+Q.66A reactor has been installed at a cost of Rs.50,000 and is expected to have a working life of 10
+years with a scrap value of Rs. 10,0oo. The capitalized cost (in Rs.) of the reactor based on an
+annualcompoundinterestrateof5%is
+(A)1,13,600
+(B)42,000
+(C)52,500
+(D)10,500
+Q.67 In a shell and tube heat exchanger,if the shell length is Ls, the baffle spacing is L and the thickness
+ofbaffle is t,thenumber of baffles on the shell side,NB,is
+ST
+(A)
+ST
+(B)
+LB+tb
+LB+tb
+ST()
+(D)
+ST
+S+2
+十1
+LB+tb
+LB+tb
+CH
+16/24
+=== PAGE 17 ===
+2008
+MAIN PAPER-CH
+Q.68 Match the unit processes in Group 1 with the industries in Group 2
+GROUP1
+GROUP2
+(P)Saponification
+(1)Petroleum refining
+(Q) Calcination
+(2) Synthetic fibres
+(R) Alkylation
+(3) Cement
+(4) Soaps and Detergents
+(A)P-1,Q-3,R-4
+(B)P-2,Q-3,R-4
+(C)P-4,Q-2,R-1
+(D)P-4,Q-3,R-1
+Q.69 Which ONE of the following process sequences is used in the production of synthesis gas?
+(A)Desulphurization → Steamreforming>
+HotKCOcycle
+(B) Steamreforming →Desulphurization > Hot KCOcycle
+(C)Hot KCOcycle →Steam reforming →Desulphurization
+(D)HotKCOcycle →Desulphurization >Steam reforming
+Q.70 Which ONE of the following process sequences is used in the sugar industry?
+(A) CaHPO/Lime Treatment Crystallization →Crushing
+(B) CaHPO/Lime Treatment →Multiple stage evaporation→ Crystallization
+(C) Crushing→ Crystallization→ CaHPOLime Treatment
+(D) Multiple stage evaporation →Crystallization → CaHPO/Lime Treatment
+CH
+17/24
+=== PAGE 18 ===
+2008
+MAINPAPER-CH
+Common Data Questions
+Common Data for Questions71,72 and 73:
+Methane and steam are fed to a reactor in molar ratio 1: 2.The following reactions take place,
+CH4(g)+2H2O（g)→CO2(g）+4H2(g)
+CH4(g)+H2O(g)→CO(g)+3H2(g)
+where COis the desiredproduct,CO is the undesired product and His a byproduct.The exit
+stream has thefollowingcomposition
+Species
+CH4
+H2O
+CO2
+H2
+CO
+Mole%
+4.35
+10.88
+15.21
+67.39
+2.17
+Q.71The selectivityfor desiredproduct relative to undesiredproduct is
+(A)2.3
+(B)3.5
+(C)7
+(D)8
+Q.72 Thefractional yield of COis
+(wherefractionalyield isdefinedas theratioofmolesofthedesiredproduct formed to
+themoles thatwould havebeenformedif therewerenosidereactions and the limiting
+reactanthadreactedcompletely)
+(A)0.7
+(B)0.88
+(C) 1
+(D)3.5
+Q.73 The fractional conversion of methane is
+(A) 0.4
+(B)0.5
+(C)0.7
+(D) 0.8
+Common Data for Questions 74 and 75:
+A liquid is flowing through a reactor at a constant flowrate.A step input of tracer at amolarflow
+rate of 1 mol/min is given to the reactor at time t=0. The timevariation of the concentration(C)
+of the tracer at the exit of thereactoris asshownin thefigure:
+C(mol/L)
+0
+5
+t,min
+Q.74Thevolumetricflowrate of the liquid through the reactor(in L/min) is
+(A)1
+(B)2
+(C)1.5
+(D)4
+Q.75 The mean residence time of the fluid in the reactor(in minutes) is
+(A)1
+(B)2
+(C)3
+(D)4
+CH
+18/24
+=== PAGE 19 ===
+2008
+MAINPAPER-CH
+Linked Answer Questions:Q.76 to Q.85 carry two marks each
+Statement for Linked Answer Questions76 and 77:
+A binary mixture containing species 1 and 2 forms an azeotrope at 105.4°C and 1.013 bar. The
+liquid phase mole fraction of component 1 （x1)of this azeotrope is 0.62.At 105.4°C,the pure
+component vaporpressures for species 1 and 2 are 0.878bar and 0.665bar,respectively.Assume
+that the vapour phase is an ideal gas mixture. The van Laar constants,A and B,are given by the
+expressions:
+x21ny2
+x1lny1
+Iny1,
+B=1+
+Iny2
+A=
+1+
+x1ln1
+x21ny2
+Q.76 The activity coefficients (, 2) under these conditions are
+(A) (0.88,0.66)
+(B)(1.15,1.52),
+(C)(1.52,1.15)
+(D) (1.52,0.88)
+Q.77 Thevan Laar constants （A,B) are
+(A) (0.92, 0.87)
+(B) (1.00,1.21)
+(C) (1.12, 1.00)
+(D) (1.52, 1.15)
+Statement for Linked Answer Questions78 and 79:
+A siphon tube having a diameterof 2cm drawswater from a large openreservoir and discharges
+into the open atmosphere as shown in the figure.Assume incompressible fluid and neglect
+frictional losses.
+(g=9.8m/s²)
+2m
+5m
+Q.78 Thevelocity(in m/s) at the dischargepoint is
+(A)9.9
+(B)11.7
+(C) 98
+(D) 136.9
+Q.79 Thevolumetricflow rate (in L/s) ofwater at the discharge is
+(A)3.11
+(B)3.67
+(C) 30.77
+(D) 42.99
+CH
+19/24
+=== PAGE 20 ===
+2008
+MAIN PAPER-CH
+Statement for Linked Answer Questions80 &81:
+The liquid phase reaction A →Products is to be carried out at constant temperature in a CSTR
+followed by a PFR in series.The overall conversion of A achieved by the reactor system
+（CSTR +PFR)is 95%.The CSTR has a volume of 75 liters. Pure A is fed to the CSTR at a
+concentration Cao=2mol/liter and avolumetric flowrate of4 liters/min.Thekinetics of the
+reaction is given by
+-rA=0.1C2
+mol
+liter.min
+Q.80 The conversion achievedby the CSTR is
+(A)40%
+(B)50%
+(C) 60%
+(D)80%
+Q.81 The volume of thePFRrequired(in liters) is
+(A)380
+(B)350
+(C)75
+(D）35
+Statement forLinked Answer Questions82 and 83:
+A thin liquid film flows at steady state along a vertical surface as shown in the figure.The
+average velocity of the liquid film is 0.05m/s.The viscosity of the liquid is 1 cP and its density is
+1000kg/m².The initially pure liquid absorbs a sparingly soluble gas from air as it flows down.
+The length of thewall is 2m and itswidth is 0.5m.The solubility of the gas in the liquid is
+3.4 x10²kmol/m²and isothermal conditionsmay be assumed.
+Wall
+Liquid
+Air
+film
+0.124mm
+Q.82 If the exit average concentration in the liquid is measured to be1.4 x 10²kmol/m²,the
+total mass transferrate(inkmol/s) of the sparingly soluble gas into the liquid is
+(A)0.133x10-4
+(B)0.434x10-7
+(C)3.4x10-2
+(D)17x10-²2
+Q.83The mass transfer coefficient keavg (in m/s),averaged along the length of the vertical
+surface is
+(A)2.94x10-6
+(B)2.27x10-6
+(C) 1.94 x 10-6
+(D) 1.65 x 10-6
+CH
+20/24
+=== PAGE 21 ===
+2008
+MAINPAPER-CH
+Statement for Linked Answer Questions84 and 85:
+The cross-over frequency associatedwith a feedback loop employing a proportional controller to
+control the processrepresented by the transferfunction
+2e-s
+(s）=
+,(units of time is minutes)
+(ts+1)
+isfound to be 0.6rad/min.Assume that the measurement and valve transfer functions are unity.
+Q.84 The time constant, (in minutes) is
+(A)1.14
+(B)1.92
+(C)3.23
+(D) 5.39
+controllermust equal
+(A) 0.85
+(B)2.87
+(C)3.39
+(D)11.50
+ENDOFTHEQUESTIONPAPER
+CH
+21/24
