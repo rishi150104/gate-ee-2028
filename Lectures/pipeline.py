@@ -94,7 +94,11 @@ def pdf_pages(lec, pages):
     for pdf in pdfs:  # usually one notes PDF per lecture
         for i, page in enumerate(pypdf.PdfReader(pdf).pages, 1):
             for j, img in enumerate(page.images):
-                (pages / f"p{i:02d}{'' if j == 0 else f'-{j}'}{Path(img.name).suffix}").write_bytes(img.data)
+                stem, ext = pages / f"p{i:02d}{'' if j == 0 else f'-{j}'}", Path(img.name).suffix.lower()
+                if ext in (".jpg", ".jpeg", ".png"):
+                    stem.with_suffix(ext).write_bytes(img.data)
+                else:  # e.g. JPEG 2000 (.jp2) scans: Claude can't read them, so convert
+                    img.image.convert("RGB").save(stem.with_suffix(".jpg"), quality=90)
     print(f"  {len(list(pages.iterdir()))} slide images from {len(pdfs)} pdf", flush=True)
 
 
