@@ -10,8 +10,11 @@ Per lecture folder  Lectures/<Subject>/<Lecture N>/  (videos + notes PDF):
 Every step is skipped when its output exists, so just rerun after any interruption.
 To redo a step, delete its output file (e.g. long_notes.md).
 
+A folder with a PDF but no video is "pdf only": no transcription/cleaning, notes come from the
+PDF pages alone (prompts/pdf_only.md is appended to each prompt).
+
 Usage:  python pipeline.py                 # every lecture, fully automatic (claude -p)
-        python pipeline.py "Lecture 12"    # only folders whose path contains this
+        python pipeline.py "Lecture 12"    # a subject, a lecture name, or "Subject/Lecture N" (whole names)
         python pipeline.py --no-ai ...     # only transcribe + slide images; then an agent
                                            # (Claude Code / Antigravity) follows AGENTS.md
         python pipeline.py --test
@@ -119,7 +122,10 @@ def copy_slides(lec):
 def claude(lec, prompt, target):
     """Run headless Claude Code in the lecture folder; it reads inputs and writes `target` itself."""
     env = {k: v for k, v in os.environ.items() if k != "ANTHROPIC_API_KEY"}  # subscription only
-    task = (PROMPTS / prompt).read_text(encoding="utf-8") + (
+    task = (PROMPTS / prompt).read_text(encoding="utf-8")
+    if pdf_only(lec):
+        task += "\n\n" + (PROMPTS / "pdf_only.md").read_text(encoding="utf-8")
+    task += (
         f"\n\nTASK: lecture `{lec.parent.name} / {lec.name}`. Write the result to `{target}` (relative path).")
     t = time.time()
     print(f"  claude: {prompt} -> {target}", flush=True)
@@ -142,25 +148,35 @@ def git_push(lec):
     git("add", "--", rel)
     if not git("diff", "--cached", "--name-only", "--", rel).strip():
         return
-    git("commit", "-m", f"{lec.parent.name} - {lec.name}: transcript + notes", "--", rel)
+    what = "notes from PDF" if pdf_only(lec) else "transcript + notes"
+    git("commit", "-m", f"{lec.parent.name} - {lec.name}: {what}", "--", rel)
     git("pull", "--rebase", "--autostash")
     git("push")
     print("  pushed to GitHub", flush=True)
 
 
+def has_video(lec):
+    return any(v.suffix.lower() in VIDEO_EXT for v in lec.iterdir())
+
+
+def pdf_only(lec):
+    """No video and no transcript: notes come from the PDF pages alone (prompts/pdf_only.md)."""
+    return not has_video(lec) and not (lec / "transcript.md").exists()
+
+
 def process(lec, ai=True):
     work = lec / ".work"
     work.mkdir(exist_ok=True)
-    print(f"\n== {lec.parent.name} / {lec.name}", flush=True)
+    print(f"\n== {lec.parent.name} / {lec.name}{' (pdf only)' if pdf_only(lec) else ''}", flush=True)
     raw = work / "transcript.raw.md"
-    if not (lec / "transcript.md").exists() and not raw.exists():
+    if not (lec / "transcript.md").exists() and not raw.exists() and not pdf_only(lec):
         transcribe(lec, work)
     if not (work / "pages").exists() and any(lec.glob("*.pdf")):
         pdf_pages(lec, work / "pages")
     if not ai:
         copy_slides(lec)  # rerun after an agent wrote the notes
         return  # an agent (Claude Code / Antigravity) does the rest by following AGENTS.md
-    if not (lec / "transcript.md").exists():
+    if not (lec / "transcript.md").exists() and not pdf_only(lec):
         claude(lec, "clean_transcript.md", ".work/transcript.clean.md")
         clean = work / "transcript.clean.md"
         if skeleton(clean.read_text(encoding="utf-8")) != skeleton(raw.read_text(encoding="utf-8")):
@@ -184,9 +200,15 @@ def process(lec, ai=True):
     git_push(lec)
 
 
+def matches(lec, filt):
+    """Whole names only: "Lecture 1" must not pick Lecture 12. Accepts subject, lecture, or "Subject/Lecture N"."""
+    filt = filt.replace("\\", "/").strip("/")
+    return not filt or filt in (lec.name, lec.parent.name, f"{lec.parent.name}/{lec.name}")
+
+
 def main(filt="", ai=True):
-    lectures = sorted(p for p in ROOT.glob("*/*") if p.is_dir() and filt in str(p)
-                      and (any(v.suffix.lower() in VIDEO_EXT for v in p.iterdir()) or (p / "transcript.md").exists()))
+    lectures = sorted(p for p in ROOT.glob("*/*") if p.is_dir() and matches(p, filt)
+                      and (has_video(p) or (p / "transcript.md").exists() or any(p.glob("*.pdf"))))
     for lec in lectures:
         process(lec, ai)
 
@@ -202,6 +224,9 @@ if __name__ == "__main__":
         assert skeleton(raw) != skeleton(raw.replace("[01:05] courier", "")), "dropped line must fail"
         assert skeleton(raw) == skeleton(raw.replace("[01:05] courier", "[01:05] (replay) Fourier"))
         assert slide_refs("x ![Slide 8: a](slides/p08.jpg)\n![b](slides/p9-1.png) [slide 3]") == {"p08.jpg", "p9-1.png"}
+        lec = ROOT / "Engineering Mathematics" / "Lecture 1"
+        assert matches(lec, "Lecture 1") and not matches(ROOT / "X" / "Lecture 12", "Lecture 1")
+        assert matches(lec, "Engineering Mathematics") and matches(lec, "Engineering Mathematics\\Lecture 1") and matches(lec, "")
         print("ok")
     else:
         main(" ".join(a for a in args if a != "--no-ai"), ai="--no-ai" not in args)

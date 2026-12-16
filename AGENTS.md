@@ -26,5 +26,7 @@ A lecture folder is done when it has `transcript.md`, `long_notes.md` and `short
 6. **Slides**: run `python Lectures/pipeline.py --no-ai "<Lecture N>"` again; it copies the slide images the notes embed into `slides/`.
 7. **Commit and push**: `git add "Lectures/<Subject>/<Lecture N>"`, commit `"<Subject> - <Lecture N>: transcript + notes"`, `git pull --rebase --autostash`, `git push`.
 
+PDF-only lecture (a PDF but no video): skip steps 1-2 except slide extraction, and append `Lectures/prompts/pdf_only.md` to each prompt.
+
 Rules: read every slide image; no Devanagari in any output; keep `[P<part> mm:ss]` / `[slide N]` sources; never commit videos or `.work/`.
 Prompt paths inside the prompt files are relative to the lecture folder.
