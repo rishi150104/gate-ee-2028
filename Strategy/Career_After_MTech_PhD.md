@@ -102,6 +102,36 @@ Skip it, or do the M.Tech first and decide later, if:
 
 **Recommended default:** take the plain 2-year M.Tech, publish one paper in it, and convert to a PhD (with PMRF on the M.Tech route, which needs CGPA ≥ 8.0–8.5) only if research clicks. That keeps both doors open.
 
+## 6. Detailed files (16 Dec 2026): PhD / M.Tech+PhD admission, cutoffs, outcomes
+
+| File | Covers |
+|---|---|
+| [PhD_Admission_IITs_Old_EE.md](PhD_Admission_IITs_Old_EE.md) | IIT B/D/M/K/KGP/R/G/BHU + IISc |
+| [PhD_Admission_IITs_New_EE.md](PhD_Admission_IITs_New_EE.md) | the 15 newer IITs incl. ISM |
+| [PhD_Admission_NITs_1_EE.md](PhD_Admission_NITs_1_EE.md) | 16 older NITs |
+| [PhD_Admission_NITs_2_EE.md](PhD_Admission_NITs_2_EE.md) | 15 newer NITs + IIEST Shibpur |
+| [PhD_Placements_Govt_Jobs_EE.md](PhD_Placements_Govt_Jobs_EE.md) | PhD placements, postdocs, faculty, industry R&D, all govt routes |
+
+**Official GATE cutoffs for PhD shortlisting (GEN, B.Tech entry, non-CFTI):**
+
+| Institute | Programme | Min CGPA | GATE (GEN) | Year |
+|---|---|---|---|---|
+| IISc | EE | 2nd class | 600 (650 in 2022, 550 mid-2024-25) | 2023 – mid 2026-27 |
+| IISc | ECE | 2nd class | 640 | Aug 2026 |
+| IISc | DESE (Electronic Systems) | 2nd class | 570–800 | 2024–2026 |
+| IISc | Cyber-Physical Systems | 2nd class | 520 | 2026 |
+| IIT Madras | EE direct PhD | 8.0 + 75% | 575 | Feb 2026 |
+| IIT Kanpur | EE | 7.5 | 500 (now "valid GATE") | 2023-25 |
+| IIT Delhi | EE | 7.0 | 370 (600 in 2021-22) | 2026-27 Sem II |
+| IIT Delhi | Energy Science | – | 500 (re-check) | 2026-27 |
+| IIT Palakkad | PhD Communication Engg | 70% | 380 | Jan 2027 |
+| IIT Palakkad | MS(R) Nanoelectronics / Communication | – / 70% | 300 / 324 | Jan 2027 |
+| Others (IITB, KGP, Roorkee, BHU, Guwahati, newer IITs, all NITs) | | 6.0–9.0 | **not published**: valid GATE + own written test/interview | |
+
+**Where combined M.Tech+PhD exists:** IIT Bombay (M.Tech+PhD dual), IIT Mandi (M.Tech(R)+PhD, CGPA ≥ 7.0 to stay; round II closes **21 Dec 2026, 10:00 AM**), IIT Guwahati (opt-in dual), IIT Hyderabad (in the 2024 brochure, not on the 2027 page), IISc (PhD + M.Tech(Res)), NIT Trichy (final-semester B.Tech students only, CGPA 8.5), NIT Nagaland Integrated PhD.
+
+**What to know before you rely on the tables:** your B.Tech CGPA, and whether your college is a CFTI/INI or NIRF top-100. MNIT, SVNIT, Agartala, Sikkim, AP and several IIT streams screen on college type. IIT Patna caps the age at 28 for B.Tech applicants.
+
 ## Sources
 - GATE / PhD stipends: https://iitianvibes.com/blog/iit-mtech-phd-stipend/ , https://blog.madeeasy.in/gate-scholarship-monthly-stipend-eligibility , https://onlinevidyaa.com/blog/phd-students-stipend-in-india-2025-has-it-risen
 - PMRF guidelines: https://pmrf.in/documents/PMRF-Overall-guideline-document_-19-January-2026.pdf , https://www.pmrf.in/documents/PMRF%20Overall%20Guideline%20Document_%20(27%20July%202026).pdf
