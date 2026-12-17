@@ -1,0 +1,165 @@
+# Placement tiers for GATE EE: core vs non-core, IITs and NITs
+
+Builds on [Placement_Ratings_EE.md](Placement_Ratings_EE.md), [IIT_MTech_Placements_EE.md](IIT_MTech_Placements_EE.md) and [NIT_MTech_Placements_EE.md](NIT_MTech_Placements_EE.md). Cutoffs come from [Last_Round_Cutoffs_EE.md](Last_Round_Cutoffs_EE.md).
+
+## 1. Rating definitions
+
+I didn't use a strict formula. These are the rough thresholds I applied, mainly **median salary** and **% placed** for core EE M.Tech students, and I adjusted for how reliable the data was.
+
+| Label | Median CTC (core EE M.Tech) | % placed | What it means for you |
+|---|---|---|---|
+| **Strong** | **18+ LPA** | **85%+** | Most students get a good core or core-adjacent job on campus. Low risk. |
+| **Good** | **14–18 LPA** | **65–85%** | A solid job is likely, but about 1 in 4 may need to look off campus. |
+| **Decent** | **10–14 LPA** | **55–75%** | You'll probably get a job, often a modest one. Plan seriously for off-campus hunting. |
+| **Weak** | **below 10 LPA** | any | Low pay or very small batches. A PSU job through GATE often beats it. |
+
+**How each IIT fits**
+
+| IIT | Median | % placed | Label | Caveat |
+|---|---|---|---|---|
+| Madras | 22.1 (EE dept) | 95% (whole IIT) | Strong | Fits fully |
+| Hyderabad | 20.35 (EE dept) | 89% (51/57) | Strong | 2021-22 data, now old |
+| Kanpur | 15.7 (whole IIT) | 94% (EE dept) | Strong | Salary from the institute median, so the label rests on placement % |
+| Bombay | 20.4 (whole IIT) | about 73% (EE dept, 232/319) | Strong | Label mostly rests on brand; strictly it's on the Strong/Good line |
+| Guwahati | 15.7 (Power Engg) | 64% (9/14) | Good | Fits |
+| Delhi | 16.0 (whole IIT) | 80% (whole IIT) | Good | No EE-specific data at all |
+| Roorkee | about 12 (whole IIT) | 70% (EE dept) | Decent | Fits |
+| Mandi | 12.75 (all M.Tech) | 77% | Decent | Fits |
+| Kharagpur | 13.5 (whole IIT) | 42% (whole IIT) | Decent at best | Placement % is in Weak territory |
+| Bhubaneswar | 7–9 (power courses) | 73–91% | Weak | High %, low pay |
+
+**Two honest caveats**
+1. **Only Madras, Guwahati and Hyderabad publish EE-specific salary data.** For Kanpur, Bombay, Delhi, Roorkee and Kharagpur I used whole-institute medians, which mix in CSE and AI. Their real core EE medians are probably **2–5 LPA lower**.
+2. **These are medians, not guarantees.** Core power students get fewer offers than VLSI or AI students at the same IIT. Even in a Strong programme, your result depends on skills, internships and interview prep.
+
+## 2. IITs: core EE
+
+For core EE (power systems, power electronics, drives, control), 6 IITs are worth targeting. Below them, placements get thin. This is based on the placement data in your repo, the same data behind `Placement_Ratings_EE.md`.
+
+### Tier 1: strong core EE placements
+
+| Rank | IIT | Core programme for you | Placement evidence | Cutoff (General, last regular round) |
+|---|---|---|---|---|
+| 1 | **Madras** | EE2 Power Systems & PE | EE dept M.Tech **median 22.1 LPA** (2024-25), 95% placed institute-wide | 672–730 |
+| 2 | **Bombay** | EE1/EE2/EE5 | Highest IIT median (20.4); EE dept placed 232/319 | not published (minimum 510) |
+| 3 | **Kanpur** | Power Engineering | EE dept **94% placed** | 618 (R7, 2025) |
+| 4 | **Hyderabad** | PE & Power Systems | EE dept **51/57 placed, median 20.35** (older RTI data) | 580 (R10, 2026) |
+
+### Tier 2: good, the realistic sweet spot
+
+| Rank | IIT | Core programme | Placement evidence | Cutoff |
+|---|---|---|---|---|
+| 5 | **Delhi** | EES Smart & Sustainable Power Systems | Institute median 16.0; no EE-only data | 582 |
+| 6 | **Guwahati** | Power Engineering | **Median about 15.7 LPA**, steady for 3 years, 65–85% placed | 559 |
+
+### Tier 3: decent brand, weaker core placements
+
+- **Kharagpur** (EE1/EE3): great name, but only 42% placed institute-wide. Cutoff 465–526.
+- **Roorkee** (Drives & PE, Power Systems, EV Tech): about 70% of the EE dept placed, median about 12.
+- **Mandi** (PE&D): median about 12.75, cutoff 461.
+
+### Avoid for core EE, unless it's your only option
+
+Bhubaneswar, BHU, ISM, Ropar, Jodhpur, and the newer IITs (Palakkad, Dharwad, Goa, Bhilai, Tirupati, Jammu). Their power programmes have **7–10 LPA medians**, small batches or no graduates yet. An NIT Warangal power seat is about as good as most of these.
+
+### Three things that will clear the confusion
+
+1. **IIT Madras, Bombay, Kanpur and Hyderabad** are the only IITs where a core EE M.Tech reliably leads to a good job.
+2. **Delhi and Guwahati give the most for your likely score**: a top brand for about 559–582 (about 44–46 marks).
+3. **Even at the best IITs, about 1 in 3 core power students doesn't get placed on campus.** Core companies (power utilities, T&D and drives firms) hire fewer people than software and VLSI firms do. Build skills, an internship and a project wherever you go. Also note that **PSU jobs (NTPC, POWERGRID and others) come straight from your GATE score, not through campus placement**, so a high GATE score helps twice.
+
+**For your 70-mark target (about 870 score):** aim for **IIT Madras EE2 first**, then Bombay, Kanpur and Hyderabad. With 70 marks you also stand a strong chance of a PSU call, which many core EE students prefer to any campus offer.
+
+## 3. NITs: core EE
+
+By the same definitions I used for IITs, **no NIT core EE programme is Strong or Good**. The best one, NIT Warangal PE&D, sits at the top of Decent. Core power M.Tech at NITs mostly pays **7–13 LPA**. Figures below are from `NIT_MTech_Placements_EE.md` in your repo; cutoffs are CCMT 2026 OPEN, round 1 and last regular round.
+
+### Ranked by core EE placements
+
+| Rank | NIT · Programme | Median | % placed | Label | Cutoff R1 → last regular |
+|---|---|---|---|---|---|
+| 1 | **Warangal · PE&D** | **13** (12.5 the year before) | 59–81% | **Decent+** | 549 → 518 |
+| 2 | **Warangal · Smart Electric Grid** | 11 (9 before) | 67% | Decent | 434 → 400 |
+| 3 | Warangal · Power Systems | 9.3 (8 before) | 75–92% | Weak pay, but very reliable | 469 → 449 |
+| 4 | Kurukshetra · Control System | 10.4 | 5/9 (56%) | Decent / Weak | 451 → (see file) |
+| 5 | SVNIT Surat · PE & Drives | 10 (7 before) | 6/6, 15/16 | Decent / Weak | 438 → 406 |
+| 6 | MNIT Jaipur · PE&D | avg 10.8 (older) | 6/9, 15/20 | Weak / Decent | 445 → 419 |
+| 7 | Kurukshetra · Power System / PE&D | 10 / 10.5 | 4/8, **1/8** | Weak (low %) | 388 → 357 / 434 → 401 |
+| ? | NITK · Power & Energy | no salary data | 20/28 (unverified) | Can't judge | 488 → 472 |
+| ? | Trichy · Energy Engg / Process Control | no salary data | 78–93% / 80–100% | Probably Decent | 446 → 429 / 481 → 449 |
+
+### Weak right now (avoid for core EE)
+- **NIT Rourkela EE:** only **29/76 placed** (38%) in 2024-25, down from 50/68. Strong brand, but falling.
+- **NIT Calicut Power Systems:** **3/8 placed, median 7.5** (2024-25, unverified), down from 17/20.
+- **NIT Raipur:** 3/13 placed. **NIT Goa:** average 6 LPA.
+- **Smaller NITs** (Silchar, Hamirpur, Durgapur, Jamshedpur, Patna, Srinagar, Puducherry, Uttarakhand, Sikkim, North-East): only 0–3 students placed a year, or no data at all.
+
+### What this means for you
+1. **NIT Warangal is the only NIT worth choosing for core EE.** Its PE&D is better than IIT Bhubaneswar, Ropar and ISM for power jobs.
+2. **A PSU job beats almost every NIT core seat.** NTPC, POWERGRID and similar PSUs pay about **12–15 LPA starting, with job security**. That's more than most NIT power medians, and it comes straight from your GATE score. With 70 marks, a PSU call is likely.
+3. **If you go to an NIT, the money is in VLSI and embedded, not power.** These programmes are open to you with GATE EE:
+   - Kurukshetra VLSI and Embedded: median **24**
+   - SVNIT VLSI & Embedded: median **22**
+   - Jalandhar VLSI: median **20**
+   
+   But their placement % fell in 2025-26 (Kurukshetra VLSI placed only 11/46), and they aren't core power.
+4. **My order of preference for core EE:** top IITs (Madras, Bombay, Kanpur, Hyderabad, Delhi, Guwahati), then a **PSU**, then **NIT Warangal PE&D or Smart Grid**, then the weaker IITs and other NITs.
+
+## 4. IITs: non-core (VLSI, signal processing, AI, electronics)
+
+Outside core EE there are two clear patterns in your repo data: **VLSI, signal processing/ML and AI programmes pay more than power at most IITs**, and IITs publish even less course-level data for them. Below are the non-core programmes open to you with GATE EE, rated on the same scale (Strong = 18+ LPA median and 85%+ placed, Good = 14–18 and 65–85%, Decent = 10–14, Weak = under 10). Cutoffs are General, last regular round, from `Last_Round_Cutoffs_EE.md`.
+
+### Strong (18+ LPA median)
+
+| IIT · Programme | Median | Placed | Cutoff (Gen) | Note |
+|---|---|---|---|---|
+| **Hyderabad · AI** | **21.75** | 17/18 | 772 (R10, 2025) | 2023 data |
+| **Hyderabad · Smart Mobility** | **20.75** | 16/19 | **487** (R9, 2025) | **Best value on this list**, but the data is from 2023 |
+| **Hyderabad · Microelectronics & VLSI** | about 20 (EE dept) | 51/57 (EE dept) | 808 (R10, 2026) | Department figure, not course |
+| **Guwahati · Signal Processing & ML** | **18.7–22** | 7/14, 4/11, 13/15 | 588 | Good pay, but a falling placement % |
+| **Madras · EE4 / EE5 / EE6 / EE7** | 22.1 (EE dept) | – | EE6 901, EE4 851, EE5 723, EE7 718 | Department figure, includes EE2 |
+| **Madras · PH1** | 23.7 | – | 710 | One year only; it was 12.5 the year before |
+
+### Good (14–18 LPA)
+
+| IIT · Programme | Median | Placed | Cutoff (Gen) | Note |
+|---|---|---|---|---|
+| Kanpur · Management Sciences | about 17–19.5 | **16/16** | not published | Non-technical (management) |
+| Jodhpur · AI | 14.2–15 | 12/13 | 739 | Reliable |
+| Palakkad · System-on-Chip Design | average 14.3–16 | 9/13, 11/15 | **494** | Very good value; no median published |
+| Indore · EE (VLSI) | average 23–37 (unverified) | – | not published | Don't trust it without checking |
+| Patna · all M.Tech | average 14.5 | about 80% | not published | No course data |
+
+### Decent (10–14 LPA)
+
+| IIT · Programme | Median | Placed | Cutoff (Gen) |
+|---|---|---|---|
+| Guwahati · Data Science | 12–16.5 | 9/15 | 806 |
+| Guwahati · Robotics & AI | 12–13 | 14/22 | 747 |
+| Delhi · JOP Opto-Electronics | 11 (20 in earlier years) | 14 placed | 531 |
+| Jodhpur · Quantum Tech ⚠️ | 13 | 6/6 | 613 |
+| Jodhpur · Microelectronics & VLSI | 13 | **5/12** | no General offer in 2026 |
+| Mandi · VLSI ⚠️ | 23 (unverified, may be all M.Tech) | 10/18 | 605 |
+| Madras · MA1 / ME3 / MM2 | 12–13 | – | 879 / 674 / 717 |
+
+### Unclear: good placement %, no salary data
+- **Bombay:** EE dept 92/113 for M.Tech, Systems & Control 5/5, IEOR 16/19, Energy 22/25 (unverified M.Tech split). Cutoffs aren't published; the minimum is 500–700.
+- **Kanpur:** EE dept 94% (includes VLSI and Optoelectronics), Cognitive Systems 100%, Photonics 100%. Avoid Materials (14%) and Space Science (33%).
+- **Roorkee:** ECE dept (VLSI, RF, Terahertz, Semiconductor) 15/20, AI 7/11, Data Science 7/12.
+- **Kharagpur:** EE4 Instrumentation 7/12, EE5 SP&ML 7/13 (unverified). Cutoffs 595 / 530.
+
+### Weak or avoid
+Bhubaneswar Signal Processing & Comm (median 7.3), Guwahati Environmental, Rural Tech and Medical Devices (8–10), Roorkee Hydro, Solid State and Nanotech (0–3 placed), ISM Industrial Engg (4/21), and the tiny batches at Bhilai, Goa and Dharwad.
+
+### My take
+1. **Best value for your likely score (500–600):**
+   - **IIT Hyderabad Smart Mobility** (487 → about 20 LPA, old data)
+   - **IIT Palakkad System-on-Chip** (494 → about 15)
+   - **IIT Guwahati SP&ML** (588 → about 19–22)
+   - **IIT Delhi JOP** (531 → 11–20)
+2. **At a high score (750+):** IIT Hyderabad AI or VLSI, the IIT Madras EE programmes, and Guwahati Data Science.
+3. **The catch with VLSI and AI:** pay is high, but **placement % has been falling** (Guwahati SP&ML 50%, Jodhpur VLSI 42%). These jobs also want strong programming or chip-design skills, which a power-background B.Tech has to build during the M.Tech.
+4. **Compared with core EE:** at the same IIT, non-core usually pays **5–10 LPA more**, but core power gives you the PSU route and steadier, less competitive jobs.
+
+---
+*Saved 2026-12-17 from a Claude Code session, based on repo placement, cutoff and eligibility data as of that date.*

@@ -13,15 +13,15 @@ Seat numbers are for 2026-27, from official brochures and the CCMT 2026 seat mat
 | Roorkee | Power System Engineering | **15** | 6 |
 | Roorkee | Electric Vehicle Technology | **15** | 6 |
 | Guwahati | Power Engineering | **15** | 7 |
-| Kharagpur | EE1 Machine Drives & PE | 22 ⚠️ | – |
-| Kharagpur | EE3 Power & Energy Systems | 22 ⚠️ | – |
+| Kharagpur | EE1 Machine Drives & PE | **22** | – |
+| Kharagpur | EE3 Power & Energy Systems | **22** | – |
 | Delhi | Smart & Sustainable Power Systems | not published | – |
 | Kanpur | Power Engineering | not published | – |
 | Bombay | — | **No EE-only programme** (EE3 also takes EC and IN) | – |
 
-⚠️ The Kharagpur figure of 22 comes from your repo's notes. I couldn't confirm it this time because the seat table is missing from the archived brochure and the live site didn't respond. IIT Delhi and IIT Kanpur don't publish seats for each programme.
+Kharagpur's 22 seats each are confirmed by the [JMP 2026 eligibility PDF (Wayback)](http://web.archive.org/web/20260520163115/https://gateoffice.iitkgp.ac.in/jmp/d/docs/Eligibility_Criteria_2026.pdf) (update 2026-12-17). IIT Delhi and IIT Kanpur don't publish seats for each programme.
 
-**Confirmed total: 74 seats** (Madras, Roorkee, Guwahati). Adding Kharagpur's 44 would make about 118.
+**Confirmed total: 118 seats** (Madras 14, Roorkee 45, Guwahati 15, Kharagpur 44).
 
 ## Mid-tier IITs
 
@@ -33,7 +33,7 @@ Seat numbers are for 2026-27, from official brochures and the CCMT 2026 seat mat
 | Hyderabad | Power Electronics & Power Systems | not published |
 | Mandi | Power Electronics & Drives | not published |
 | Jodhpur | Power Systems & Power Electronics | not published |
-| ISM, Indore, Patna | — | No EE-only programme |
+| ISM, Indore, Patna | — | No EE-only programme. ISM still has 60 power and control seats open to you (20 each, GEN 8) that also accept EC/IN/DA; see [EE_EC_Seats_IIT.md](EE_EC_Seats_IIT.md) |
 | Gandhinagar | M.Tech EE | Not clear which GATE papers it accepts, and seats aren't published |
 
 **Confirmed total: 35 seats** (Bhubaneswar, Ropar), plus BHU's department pool.
