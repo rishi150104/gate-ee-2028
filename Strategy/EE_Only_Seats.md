@@ -59,14 +59,14 @@ Kharagpur's 22 seats each are confirmed by the [JMP 2026 eligibility PDF (Waybac
 
 | Tier | Confirmed seats | Open seats |
 |---|---|---|
-| Top IITs | 74 (about 118 with Kharagpur) | 31+ |
+| Top IITs | 118 | 25+ (Kharagpur and Madras give no category split) |
 | Mid IITs | 35 (+ BHU's department pool) | – |
 | Top NITs | 209 | 84 |
 
 **What this means for you:**
 - Seats are small: most IIT programmes have **15 seats with only 6–7 Open**. That's why cutoffs are high.
 - **NIT Warangal alone has 100 EE-only seats** across 4 programmes, which makes it your safest large pool.
-- Not counted above: programmes that also accept the EC or IN paper, such as IIT Bombay EE3 and NIT Rourkela Control & Automation (25 seats). You can apply to those too; you'd just face more competition.
+- Not counted above: programmes that also accept the EC or IN paper, such as IIT Bombay EE3 and NIT Rourkela Control & Automation (25 seats). For the full IIT EE + EC seat list, see [EE_EC_Seats_IIT.md](EE_EC_Seats_IIT.md). You can apply to those too; you'd just face more competition.
 
 Figures can change for 2028, so check the 2028-29 brochures and the CCMT 2028 seat matrix when they come out (around Feb–Apr 2028).
 
