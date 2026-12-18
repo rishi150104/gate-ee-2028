@@ -24,7 +24,11 @@ Inputs are [Last_Round_Cutoffs_EE.md](Last_Round_Cutoffs_EE.md), [../Placements/
 - Cutoffs also rise by about 27 points a year on average (±50).
 - A 65 still reaches Great courses in a hard year. A 57 reaches them only in an easy one.
 
-**Track mocks by percentile, not raw marks.** A raw 65 in a hard mock series is worth more than a 65 in an easy one. Aim to be in the **top 1–2%** of the test series. That roughly matches a score of 750–800 in real GATE.
+**Track your mock rank, not just raw marks.** A raw 65 in a hard mock series is worth more than a 65 in an easy one.
+
+**The real target is a GATE score of about 800, which is AIR about 100–150, the top 0.2% of about 64,000 candidates.** A score of 750 is about AIR 230.
+
+Your test-series rank is only a rough guide here, because test-series takers are stronger than the average GATE candidate (see section 15).
 
 ## 2. Course shortlist
 
@@ -83,7 +87,7 @@ Rank courses by **expected salary** (corrected placement % × median), then adju
 
 | # | Rule | Why (data) |
 |---|---|---|
-| C1 | **Don't freeze in rounds 1–3 unless it's your dream course.** Use **Retain & Wait**. | Cutoffs drop a mean of **129 points (about 10 marks)** from round 1 to the last round (95% CI 111–148) |
+| C1 | **Don't freeze in rounds 1–3 unless it's your dream course.** Use **Retain & Wait**. But **expect high-demand courses to fall only about half as much**: AI and electronics drop 73–78 points (about 6 marks), while materials, biomedical and EV drop 160–184. | Cutoffs drop a mean of **129 points (about 10 marks)** from round 1 to the last round (95% CI 111–148). Hyderabad drops the most (mean 163, n = 15) |
 | C2 | **Expect courses with high round-1 cutoffs to fall the most.** | Drop ≈ 0.2 × round-1 cutoff (p = 0.017). Hyderabad courses fell 220–294 points |
 | C3 | **Hold your best offer until round 8–10** if your marks are within about 10 marks of a dream course's round-1 cutoff. | A round-1 cutoff of 850 typically ends near 680–720 |
 | C4 | Register for **CCMT (NITs) at the same time** as COAP, and take part in its special and spot rounds. | Both run May–Aug; NIT seats fill late |
@@ -288,8 +292,137 @@ The hours behind this are my assumptions (section 10 of the stats file). Compare
 | 20 Mar 2027 | Subjects finished so far: T1 at 80% or above, T2 at 70% or above, on held-back PYQs |
 | 14 Aug 2027 | Whole syllabus: T1 85%, T2 75%; silly errors under 7% |
 | 31 Oct 2027 | T1 90%, T2 80%, T3 65%; silly errors under 5% |
-| 31 Dec 2027 | Mock average 65 or above, top 2% of the test series; silly errors under 4% |
+| 31 Dec 2027 | Mock average 65 or above, and a test-series rank you'd expect to be within GATE AIR 300; silly errors under 4% |
 | Jan 2028 | Mock average 70–75 or above; silly errors under 3%. **That is the 94%-chance-of-65 zone** |
 
 ---
-*Saved 2026-12-18 from a Claude Code session. Part 1 is based on the IIT cutoff and placement analysis. Part 2 is based on `ocr_text/scripts/pyq_stats.py` (re-run after GATE 2027).*
+
+# Part 3: Insights from combining the data (2026-12-18)
+
+This part joins three data sets:
+- the IIT cutoffs and placements
+- the 1,653 PYQs
+- the GATE EE marks → score → AIR tables for 2022–2026 in [../Careers/PSU_Guide_EE.md](../Careers/PSU_Guide_EE.md)
+
+The script is `Strategy/scripts/insights.py`, run as `py -3.13 Strategy/scripts/insights.py Strategy/scripts/iit_stats.py .`
+
+## 14. Twenty insights
+
+**Rank and score**
+1. **Your score and rank are what matter, not raw marks.** For the same AIR, raw marks varied 3.2× more across 2022–26 than scores did (CV 17% vs 5%). For example, AIR 100 needed 50–78 marks depending on the year, but a score of 782–855.
+2. **A hard paper isn't a risk to your seat if you are well prepared.** When the paper is hard, everyone scores less, and the score formula rescales by the toppers' marks. Your seat depends on your rank, so the ±7-mark swing only matters when you read raw mock marks.
+3. **Each mark is worth about 14–18% fewer people ahead of you.** Fitted per year, log(AIR) against marks gives r² of 0.93–0.997.
+   - Around AIR 100–200, one mark is about 25 ranks.
+   - Around AIR 300–500, one mark is about 57 ranks.
+   - Around AIR 1,000–2,000, one mark is about 159 ranks.
+4. **One raw mark is worth about 13 score points on average.** It ranged from 10.8 (2022, easy) to 17.1 (2023, hard), so marks count for more in a hard year.
+5. **General Aptitude is worth about 193 score points.** Going from 11/15 to 14/15 in Aptitude moves a 700 score from about AIR 395 to about AIR 252. Few subjects give that much rank per hour of study.
+
+**Courses and seats**
+6. **What rank each target course needs** (last round, General, 5-year score → AIR curve):
+
+   | Course | Last-round cutoff | Average marks | AIR needed |
+   |---|---|---|---|
+   | Madras EE6 | 901 | 71 | about 27 |
+   | Madras EE4 | 851 | 67 | about 56 |
+   | Hyderabad AI | 772 | 60 | about 168 |
+   | Jodhpur AI | 739 | 58 | about 251 |
+   | Hyderabad VLSI | 736 (2025) | 58 | about 260 |
+   | Hyderabad VLSI | 808 (2026) | — | about 110 |
+   | Madras EE2 | 730 | 57 | about 278 |
+   | Madras EE7 | 718 | 56 | about 319 |
+   | Kanpur C&A | 682 | 53 | about 488 |
+   | Kanpur Power | 618 | 48 | about 905 |
+   | Guwahati SP&ML | 588 | 46 | about 1,182 |
+   | Delhi EES | 582 | 45 | about 1,244 |
+   | Guwahati Power | 559 | 43 | about 1,513 |
+   | Palakkad SoC | 494 | 38 | about 2,597 |
+   | Smart Mobility | 487 | 38 | about 2,748 |
+
+   **The median Great/Good course needs about AIR 320, the top 0.5%.**
+7. **Most courses open up before 60 marks.**
+
+   | Marks (5-year average mapping) | Courses open (of 147) |
+   |---|---|
+   | 45 | 75 |
+   | 50 | 104 |
+   | 55 | 117 |
+   | 60 | 134 |
+   | 65 | 143 |
+
+   Up to 60 marks, **each extra mark opens 3–4 more courses**. Above 65 almost nothing new opens; extra marks only move you up within the top courses. The busiest band is 45–50 marks, with 29 courses.
+8. **One extra mark is worth about +2.2% in median salary** through better course choice. That's about ₹32,000 a year at a 15 LPA median, and **10 marks is about +24%**.
+9. **Going from 60 to 75% solve rate** takes you from about AIR 380 to about AIR 36. In the end-to-end simulation (section 16), that raises your chance at Madras EE2 from 29% to 90%.
+
+**COAP**
+10. **How much a course's cutoff falls from round 1 to the last round depends on demand.**
+
+    | Course type | Mean drop |
+    |---|---|
+    | AI | 78 points |
+    | Electronics | 73 points |
+    | Materials | 184 points |
+    | Biomedical | 178 points |
+    | EV | 162 points |
+
+    **Popular courses (AI, VLSI) fall about 6 marks; unpopular ones about 14.**
+11. **Hyderabad falls the most** (mean 163, n = 15), then Goa (137), Jodhpur (135) and Bhubaneswar (128). For Hyderabad, staying in COAP until round 9–10 pays off most.
+12. **The EWS advantage depends on the IIT tier** (Kruskal-Wallis p = 0.018):
+
+    | IIT tier | Median gap (EWS below General) |
+    |---|---|
+    | Top | 48 points |
+    | New | 36 points |
+    | Mid | 24 points |
+
+    By subject, electronics is 49, biomedical 62 and energy 81, while core EE is 28 and materials 20.
+13. **Madras without TA is a lower bar.** TA is the teaching-assistantship seat with a stipend.
+
+    | Course | With TA | Without TA | Difference |
+    |---|---|---|---|
+    | EE2 | 730 (AIR ~278) | 672 (AIR ~540) | 4.6 marks |
+    | ED1 EV | 751 | 584 | 13.3 marks |
+    | AM2 | 811 | 744 | 5.3 marks |
+
+    The cost is about ₹3 lakh of stipend forgone (₹12,400 a month for 24 months), plus full fees. **That's worth it if it's the difference between Madras and a Decent course:** the Madras EE department median is 22 LPA, against 10–12 LPA for Decent.
+
+**The paper**
+14. **Hard years have more NAT questions and more S&S.** Across 2022–26, the toppers' average mark was lower when there were more NATs (ρ = −0.70) and more S&S marks (−0.67), and higher when there were more Machines marks (+0.60). 2023 was the hardest year: 43% NAT and 15 S&S marks. With only 5 years this is a hint, not a fact. **In practice, practise S&S and NATs in hard, timed sets.**
+15. **One method in these topics pays 2 marks at a time.** Their questions average 1.73–1.88 marks each, so they're mostly 2-markers: Three-Phase, DC Machines, DC-DC Converters, Transformers, Transients and Op-Amps. Network Theorems (1.35), Fourier (1.33) and Power Devices (1.33) are mostly 1-markers.
+16. **Many topics are almost all multiple-choice.** Only 11–25% of questions in Routh/Root Locus, Time Response, Op-Amps, Boolean/K-map and S&S basics are NATs. Eliminating options pays most there.
+17. **Some topics are almost all numerical answers.** NATs make up 79% of DC-DC Converters, 72% of AC Steady State and 71% of Inverters. Accurate calculator work matters most there.
+
+**The plan itself**
+18. **The marks target of 65 means about AIR 100 in a typical year.** The 5-year average for AIR 100 is 63.9 marks, a score of about 810. **Getting into the top 100 nationally is the real goal.**
+19. **Solve rate is the single number to track.** End to end, 0.75 means AIR about 36 (10–167) in a typical year, and 0.70 means AIR about 85 (19–340). See section 16.
+20. **Correction to Part 1:** "top 1–2% of candidates" is AIR 640–1,270, a score of about 600–690. The real target, a score of 750–800, is the **top 0.2–0.35%**. Section 1 has been fixed.
+
+## 15. Test-series rank vs GATE rank
+
+Test series are taken by serious candidates, so your rank there is usually worse than your GATE AIR would be. Until you have a calibration, trust **solve rate on held-back PYQs** and **raw marks on real PYQ papers taken as full mocks** more than test-series rank.
+
+**Calibrate it yourself:** take 2–3 complete past papers (2024, 2025, 2026) in exam conditions. Convert your marks to AIR with that year's table in the PSU guide.
+
+## 16. End to end: solve rate → rank → seat
+
+**How this was simulated:**
+- 3,000 runs at each solve rate, on real papers from 2016–2026.
+- Paper difficulty comes from a random 2022–26 year, scaling your marks with that year's toppers.
+- Next year's cutoffs shift by a random amount, normal with mean +27 and sd 50.
+
+| Solve rate | Mean score | AIR, median (p10–p90) | Smart Mob. 487 | Guw. Power 559 | Kanpur Power 618 | Kanpur C&A 682 | **Madras EE2 730** | Jodhpur AI 739 | **Hyd AI 772** | **Hyd VLSI 808** | Madras EE4 851 |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 0.60 | 701 | 380 (108–1,132) | 97% | 88% | 72% | 48% | 29% | 25% | 15% | 8% | 3% |
+| 0.65 | 761 | 193 (45–630) | 99% | 96% | 88% | 72% | 53% | 50% | 36% | 22% | 11% |
+| 0.70 | 819 | 85 (19–340) | 100% | 99% | 96% | 88% | 75% | 72% | 60% | 44% | 28% |
+| **0.75** | 876 | 36 (10–167) | 100% | 100% | 99% | 96% | **90%** | 88% | **80%** | **69%** | 50% |
+| 0.80 | 927 | 15 (10–71) | 100% | 100% | 100% | 99% | 97% | 97% | 93% | 87% | 74% |
+
+**Reading it:**
+- **0.75 is the knee of the curve.** It gives 80–90% at Madras EE2 and Hyderabad AI.
+- **0.80 opens Hyderabad VLSI at the 2026 cutoff (87%) and Madras EE4 (74%).**
+- These are upper bounds. The model gives everyone the same silly-error rate and leaves out time pressure, and your real solve rate in the exam is usually 5–10 points below your practice rate.
+- **So aim for 0.80 or above in practice** to land at 0.75 on exam day.
+
+---
+*Saved 2026-12-18 from a Claude Code session. Part 1 is based on the IIT cutoff and placement analysis, Part 2 on `ocr_text/scripts/pyq_stats.py`, and Part 3 on `Strategy/scripts/insights.py` (re-run all three after GATE 2027).*
