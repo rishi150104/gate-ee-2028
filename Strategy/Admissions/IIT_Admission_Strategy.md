@@ -195,4 +195,101 @@ Rank courses by **expected salary** (corrected placement % × median), then adju
 - EWS-above-General cases come from single seats.
 
 ---
-*Saved 2026-12-18 from a Claude Code session. The PYQ-based study strategy (which topics to study for these marks targets) will be added after the PYQ statistical analysis.*
+
+# Part 2: Study strategy to reach 65 marks (from the PYQ statistics)
+
+The evidence is in [../PYQ_Analysis/PYQ_Advanced_Statistics.md](../PYQ_Analysis/PYQ_Advanced_Statistics.md). This part sets **priorities and accuracy targets**. It does not change the order of the video course: keep [../Plans/Video_Course_Plan.md](../Plans/Video_Course_Plan.md) for pace and order.
+
+## 9. The marks budget: plan for about 73 to reliably get 65
+
+A target of exactly 65 fails in a hard paper or on a bad day. Plan for an expected **73–75**.
+
+The simulation backs this up. Being able to solve 90% in GA and Maths and 78% everywhere else averages **74.5**, and reaches 65 in **94%** of real papers. If you can solve only 70% everywhere, the mean is 64.2 and you reach 65 just 47% of the time.
+
+| Subject | 2028 forecast (marks) | **Target: share of questions you can solve** | Expected marks | Why this target |
+|---|---|---|---|---|
+| General Aptitude | 15 | **90%** | 13.5 | Fixed 15 marks; the cheapest marks in the paper |
+| Maths | 13.6 (rising) | **90%** | 12.2 | Most stable (CV 0.15), best marks per hour, rising. Skipping it costs **−10.5** |
+| Machines | 10.4 | **80%** | 8.3 | Skipping it costs −8.5; mostly 2-mark NATs |
+| S&S | 10.3 | **80%** | 8.2 | 2nd-best marks per hour; mostly MCQs |
+| PS | 9.0 | **85%** | 7.6 | Most stable subject (CV 0.12); many 1-mark theory questions |
+| PE | 9.4 | **80%** | 7.5 | 3rd-best marks per hour; 65% NAT |
+| Circuits | 8.4 | **80%** | 6.7 | Base for Machines, PS and Control |
+| Analog | 7.0 | **75%** | 5.3 | Most volatile (4–14 marks); BJT/MOSFET alone ranges 2–10 |
+| Control | 6.0 | **80%** | 4.8 | Overlaps S&S |
+| EMF | 4.6 (rising) | **75%** | 3.5 | Cheap to learn, rising; trades off against Measurements |
+| Digital | 2.6 (falling) | **60%** | 1.6 | Worst marks per hour |
+| Measurements | 1.9 (falling) | **60%** | 1.1 | Worst marks per hour |
+| **Total** | **100** | | **≈ 80 → ≈ 74 after silly errors** | |
+
+"Can solve" means solving a held-back PYQ on your own within the time limit (3 min for a 1-mark question, 5 min for a 2-mark one). **Raise the plan's 60% "subject finished" rule to 75%** for every subject except Digital and Measurements.
+
+## 10. Topic tiers: how deep to study each topic
+
+The 55 topics are ranked by their 2016–26 average marks. Figures in brackets are each tier's share of core marks.
+
+| Tier | Topics | Depth |
+|---|---|---|
+| **T1: must master (52%)**<br>14 topics, about 44 marks | • S&S: LTI basics (incl. Fourier/Laplace/Z inside it)<br>• Maths: Calculus, Linear Algebra<br>• Analog: BJT & MOSFET<br>• Machines: Transformers, Induction, Synchronous<br>• PE: DC-DC<br>• EMF: Electrostatics<br>• Circuits: Network Theorems, Transients<br>• PS: Per-Unit/Y-bus/Load Flow, Faults<br>• Control: Block Diagram/SFG/TF | **90% solve.** Every PYQ since 2007, plus extra practice sets. Each is asked in 73–92% of papers (most 92%) |
+| **T2: core (next 29%)**<br>15 topics | • Digital: Boolean/K-map, Sequential<br>• PE: Inverters, Rectifiers, Power Devices<br>• Machines: DC<br>• Circuits: AC Steady State<br>• Maths: Probability, Complex Variables, Differential Equations<br>• PS: Transmission Lines, Stability/ED<br>• S&S: Fourier<br>• Analog: Diodes, Op-Amps | **75–80% solve.** All PYQs since 2010 |
+| **T3: standard (next 13%)**<br>11 topics | • Control: Routh/Root Locus, Frequency Response, State Space, Time Response<br>• Circuits: Three-Phase, Two-Port<br>• Measurements: Instruments<br>• Maths: Vector Calculus<br>• EMF: Magnetostatics<br>• Analog: Amplifiers/Oscillators<br>• PS: Protection | **About 65% solve.** PYQs since 2014 |
+| **T4: formula level (6%)**<br>13 topics, plus Laplace and Z (see the note below) | • Digital: Number Systems/ADC<br>• Control: Compensators<br>• Measurements: Errors/CRO, Bridges, Power & Energy, CT/PT<br>• Machines: Special Machines<br>• Circuits: Coupled Circuits<br>• EMF: Maxwell<br>• PE: Drives<br>• Maths: Numerical Methods<br>• S&S: Sampling<br>• Digital: Combinational | **One page of formulas each, plus the last 5 years of PYQs.** Cut first if you fall behind |
+
+> **Don't skip Laplace or Z-transform** even though they rank low as separate topics. Most of their questions are counted inside "LTI basics" (T1) and Control.
+
+## 11. Eleven rules from the statistics
+
+| # | Rule | Evidence |
+|---|---|---|
+| S1 | **Prioritise by the 10-year average, never by last year's paper or a trend.** After GATE 2027, don't reshuffle your priorities. | Simple averages beat trend lines by 27%. Topic weight shows no year-to-year memory (p = 0.82). "Not asked recently" doesn't predict a return |
+| S2 | **The only trends to act on:** give EMF a little more time and Digital and Measurements a little less. | The only trends that survive the FDR correction (q < 0.04) |
+| S3 | **Prepare both subjects in each trade-off pair, at least to tier T2:** EMF + Measurements, Digital + PE, Analog + Maths. | Correlations −0.53 to −0.66; when one subject is light the other is heavy, so covering both keeps your total steady |
+| S4 | **PE, Circuits and Machines (58–65% NAT): practise to the final number on the virtual calculator.** Never stop at "I know the method". | No options to check against; every arithmetic slip costs the full mark |
+| S5 | **S&S, Control and Digital (68–75% MCQ): practise elimination.** Check properties against the options, test limiting cases, plug in values. | With 2 options left, a guess is worth +0.33 per mark |
+| S6 | **Silly errors are the biggest single lever.** Tag every ✗ in the log as *silly* or *concept*. Target: silly errors under 5% by Oct 2027 and under 3% by Jan 2028. | Cutting them from 7% to 3% adds +3.9 marks, more than all of EMF |
+| S7 | **Guessing rule:** guess an MCQ only if you can eliminate at least 1 option. Always attempt NATs and MSQs. | Break-even is a 25% chance of being right |
+| S8 | **Order to cut if you fall behind:** T4 topics, then Digital and Measurements down to T1 topics only, then T3. **Never cut** Maths, Machines, S&S, Circuits or PS. | Skipping a big subject costs 6.4–10.5 marks; skipping Digital, Measurements or EMF costs 1.9–2.8 |
+| S9 | **Analog is the swing subject.** Get BJT/MOSFET to T1 depth even though Analog's average is only 7. | Range 4–14; BJT/MOSFET's worst year was 10 marks |
+| S10 | **Lock in PS early.** It's the most reliable source of marks. | CV 0.12; 7–10 marks every year |
+| S11 | **Treat 2026 as an unusual paper.** Don't over-weight Circuits or Maths, or under-weight S&S or Analog, because of it. | Second most unusual paper in 16 years (JS distance 0.20) |
+
+## 12. Use the weekly practice hours by marks per hour
+
+The video course sets the pace of the lectures. Your **6 hours of practice a week** (PYQs, ✗ redo, monthly tests) is where you choose the split.
+
+| Practice share | Subjects |
+|---|---|
+| **About 40%** | Maths and GA (once their course parts are done), plus T1 topics of the current subject |
+| **About 45%** | Current subject: T1 and T2 PYQs |
+| **About 15%** | Old subjects: ✗ redo and held-back PYQs; Digital and Measurements only in rotation |
+
+**Split of about 800 total study hours by marks per hour:**
+
+| Subject | Hours |
+|---|---|
+| Maths | 105 |
+| Machines | 110 |
+| PS | 95 |
+| Circuits | 90 |
+| S&S | 80 |
+| PE | 80 |
+| Analog | 70 |
+| Control | 65 |
+| EMF | 45 |
+| Digital | 35 |
+| Measurements | 25 |
+
+The hours behind this are my assumptions (section 10 of the stats file). Compare it with how the course splits time across subjects. If the course spends much more on Digital or Measurements, play those parts at 2x.
+
+## 13. Checkpoints, measured by solve rate
+
+| Date | Target |
+|---|---|
+| 20 Mar 2027 | Subjects finished so far: T1 at 80% or above, T2 at 70% or above, on held-back PYQs |
+| 14 Aug 2027 | Whole syllabus: T1 85%, T2 75%; silly errors under 7% |
+| 31 Oct 2027 | T1 90%, T2 80%, T3 65%; silly errors under 5% |
+| 31 Dec 2027 | Mock average 65 or above, top 2% of the test series; silly errors under 4% |
+| Jan 2028 | Mock average 70–75 or above; silly errors under 3%. **That is the 94%-chance-of-65 zone** |
+
+---
+*Saved 2026-12-18 from a Claude Code session. Part 1 is based on the IIT cutoff and placement analysis. Part 2 is based on `ocr_text/scripts/pyq_stats.py` (re-run after GATE 2027).*

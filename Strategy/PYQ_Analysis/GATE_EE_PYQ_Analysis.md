@@ -1,5 +1,7 @@
 # GATE EE PYQ Analysis (2007–2026)
 
+> ⚠️ **Some numbers here are out of date (noted 2026-12-18).** This file was written on 30 Oct, before the Circuits labels were corrected on 14 Nov. The corrected data gives **Circuits 9.1 a year in 2016–26, not 11.2** (2026: 12, not 16), with the difference moving to PE, Analog, Machines and EMF. For the corrected figures, forecasts and tests, see [PYQ_Advanced_Statistics.md](PYQ_Advanced_Statistics.md).
+
 Based on **all 21 papers in `EE/`**: 28 question sets and **1,624 questions**. In 2013 only one of the four booklet codes was counted; 2014 has 3 sessions, 2015 and 2016 have 2, and 2017 has 2 files. Every question was tagged with a subject and topic, and the marks were added up.
 
 **How to read the numbers**
