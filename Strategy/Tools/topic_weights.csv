@@ -1,0 +1,56 @@
+topic,subject,forecast_marks,hours,target
+GA,General Aptitude,15.0,33.0,0.8
+Signal Basics & LTI Systems,Signals & Systems,7.54,18.1,0.8
+Network Theorems & DC,Electric Circuits,4.47,11.9,0.8
+Calculus,Engineering Mathematics,4.17,11.3,0.8
+"BJT & MOSFET (Biasing, Small-Signal)",Analog Electronics,3.44,9.9,0.8
+Linear Algebra,Engineering Mathematics,3.33,9.7,0.8
+Electrostatics,Electromagnetic Fields,3.21,9.4,0.8
+Transformers,Electrical Machines,3.12,9.2,0.8
+"Per-Unit, Ybus & Load Flow",Power Systems,2.79,8.6,0.8
+DC-DC Converters (Choppers),Power Electronics,2.75,8.5,0.8
+Induction Machines,Electrical Machines,2.65,8.3,0.8
+Synchronous Machines,Electrical Machines,2.35,7.7,0.8
+Phase-Controlled Rectifiers,Power Electronics,2.22,7.4,0.8
+"Block Diagram, SFG & Transfer Function",Control Systems,2.16,7.3,0.8
+Faults & Symmetrical Components,Power Systems,2.12,7.2,0.8
+Power Devices,Power Electronics,2.04,7.1,0.8
+Probability & Statistics,Engineering Mathematics,2.04,7.1,0.8
+Inverters & AC Controllers,Power Electronics,2.04,7.1,0.8
+Fourier Series & Transform,Signals & Systems,1.92,6.8,0.8
+DC Machines,Electrical Machines,1.84,6.7,0.8
+Transmission Lines & Parameters,Power Systems,1.73,6.5,0.8
+Transients (RL/RC/RLC),Electric Circuits,1.57,6.1,0.8
+"Stability, Economic Dispatch & Control",Power Systems,1.54,6.1,0.8
+Complex Variables,Engineering Mathematics,1.54,6.1,0.8
+Diode Circuits,Analog Electronics,1.5,6.0,0.8
+Boolean Algebra & Logic Gates,Digital Electronics,1.36,5.7,0.8
+Op-Amp Circuits,Analog Electronics,1.29,5.6,0.8
+Differential Equations,Engineering Mathematics,1.29,5.6,0.8
+Magnetostatics & Inductance,Electromagnetic Fields,1.07,5.1,0.8
+Vector Calculus,Engineering Mathematics,1.04,5.1,0.8
+Stability: Routh & Root Locus,Control Systems,0.95,4.9,0.8
+Three-Phase Circuits,Electric Circuits,0.89,4.8,0.8
+Frequency Response (Bode/Nyquist/Polar),Control Systems,0.84,4.7,0.8
+Two-Port Networks,Electric Circuits,0.82,4.6,0.8
+Protection & Switchgear,Power Systems,0.82,4.6,0.8
+Sequential Circuits,Digital Electronics,0.8,4.6,0.8
+"Amplifiers, Feedback & Oscillators",Analog Electronics,0.77,4.5,0.8
+State Space,Control Systems,0.76,4.5,0.8
+Time Response & Steady-State Error,Control Systems,0.76,4.5,0.8
+Instruments (PMMC/MI/Dynamometer),Electrical & Electronic Measurements,0.72,4.4,0.8
+Laplace Transform,Signals & Systems,0.64,4.3,0.8
+Compensators & Controllers,Control Systems,0.53,4.1,0.8
+AC Steady State & Resonance,Electric Circuits,0.51,4.0,0.8
+"Number Systems, ADC/DAC & Microprocessor",Digital Electronics,0.43,3.9,0.8
+Electromechanical Energy Conversion & Special,Electrical Machines,0.43,3.9,0.8
+"Errors, CRO & Digital Instruments",Electrical & Electronic Measurements,0.39,3.8,0.8
+Bridges,Electrical & Electronic Measurements,0.36,3.7,0.8
+Electric Drives,Power Electronics,0.36,3.7,0.8
+Maxwell's Equations & Waves,Electromagnetic Fields,0.32,3.6,0.8
+Power & Energy Measurement,Electrical & Electronic Measurements,0.3,3.6,0.8
+Numerical Methods,Engineering Mathematics,0.2,3.4,0.8
+Magnetically Coupled Circuits,Electric Circuits,0.14,3.3,0.8
+Instrument Transformers,Electrical & Electronic Measurements,0.12,3.2,0.8
+Sampling,Signals & Systems,0.1,3.2,0.8
+Z-Transform,Signals & Systems,0.1,3.2,0.8

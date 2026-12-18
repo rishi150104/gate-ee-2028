@@ -46,6 +46,7 @@ Built on 2026-12-18 from **everything in this repo**, combined in one place:
 - [12. The decision tree after the result](#12)
 - [13. Risks and contingency plans](#13)
 - [14. Checkpoints and what to track](#14)
+- [14b. Advanced analyses: official reports, A–D](#14b)
 - [15. Corrections to older repo files](#15)
 - [16. Data gaps and what to tell me](#16)
 
@@ -829,6 +830,139 @@ Marks are average-year equivalent (use your score or AIR). X = your AI salary in
 | 31 Oct 2027 | 634 incl. triage | T1 90%, T2 80%, T3 65%; silly errors < 5% |
 | 31 Dec 2027 | – | 4-mock rolling average ≥ 68 (on PYQ-paper mocks); silly errors ≤ 4% |
 | 25 Jan 2028 | – | Rolling average ≥ 72; silly ≤ 3%; GA/Maths ≥ 90%, core ≥ 78% |
+
+---
+
+<a id="14b"></a>
+## 14b. Advanced analyses (added 2026-12-18)
+
+The full write-ups are in [Advanced_Analysis/](Advanced_Analysis/). The analysis scripts are in `Strategy/scripts/adv_A`, `adv_B`, `adv_CD` and `gate_reports`; the personal tools are in `Strategy/Tools/`.
+
+### O. Official GATE EE reports 2023–2026 ([Official_GATE_Reports_EE.md](Advanced_Analysis/Official_GATE_Reports_EE.md))
+| Score | AIR 2023 | 2024 | 2025 | 2026 | Marks needed 2023 / 24 / 25 / 26 |
+|---|---|---|---|---|---|
+| 900 | 19 | 22 | 23 | 23 | 57 / 68 / 72 / 76 |
+| 800 | 78 | 92 | 116 | 88 | 51 / 60 / 63 / 67 |
+| 700 | 239 | 316 | 415 | 278 | 46 / 52 / 55 / 58 |
+| 600 | 622 | 885 | 1,096 | 871 | 40 / 45 / 46 / 49 |
+
+- **The top of the field is very stable.** A score of 800 is about AIR 90 on average. Across 2023–26, AIR at a fixed score rises about 6–8% a year, so in 2028 a score of 800 ≈ AIR ~115.
+- **The paper is drifting easier:** the top 0.1% averaged 57 → 67 → 72 → 75 marks. **Plan for a score of 800 to need about 67–70 marks in 2028**, a little above the 5-year mean of 63 in section 2.
+- **Your EWS category rank** (EWS candidates nationally above a score in EE, 2023–26):
+
+  | Score | EWS candidates above it |
+  |---|---|
+  | 800 | 7–12 |
+  | 700 | 25–41 |
+  | 600 | 78–100 |
+
+  - EWS candidates are 8–9% of both the people who appear and the top scorers, so they're as strong as the field.
+  - EWS appearance grew +34% from 2023 to 2026 (General +8%).
+  - General candidates make up about 50% of those scoring 700+ (2026).
+- **The field and its tail:** the average is only 14–17 marks; 0.18% scored 65+ in 2026; about 20% of registrants don't turn up. 141,799 appeared for EE in 2014; about 66,000 do now.
+
+### A. The paper ([A_PYQ_Advanced.md](Advanced_Analysis/A_PYQ_Advanced.md))
+1. **Near-repeats are worth about 21 marks a paper** (95% interval 15–31), and about 8 of those are strong repeats.
+   - Questions repeated with the same numbers essentially never happen. The repeats are *the same problem with new numbers*.
+   - Control, S&S and Maths recycle most (29–34%); Analog, EMF and Measurements least (about 17%).
+   - Block diagram/TF recycles 43% of the time.
+   - The EC, IN and CE papers raise strong repeats from 5.6% to 8.8%, mostly in Maths, S&S, Control and Digital.
+   - **Rule:** solve every PYQ family to the method level, then do the same problem with changed numbers.
+2. **Bayesian forecast for 2028** (better calibrated than EWMA: CRPS −7% to −8%):
+
+   | Subject | Forecast | 80% interval |
+   |---|---|---|
+   | Maths | 12.1 | 9–14 |
+   | Machines | 10.9 | |
+   | S&S | 9.4 | |
+   | Circuits | 9.3 | |
+   | PS | 8.9 | |
+   | PE | 8.4 | |
+   | Control | 7.5 | |
+   | Analog | 7.1 | 3–11 |
+   | Digital | 4.3 | |
+   | EMF | 3.7 | |
+   | Measurements | 3.5 | |
+
+   These pull section 3.2's figures toward long-run means, and all differences are within the back-test error of about 1.7 marks. **Use the range of the two tables, not one figure.**
+3. **Study hours, 800 h optimised:** mean 74.8, P(≥ 65) = 95%, P(≥ 60) = 99%.
+
+   | Total hours | P(≥ 65) |
+   |---|---|
+   | 500 | 42% |
+   | 650 | 81% |
+   | ~700 | ~90% |
+   | 800 | 95% |
+   | 1,000 | 99% |
+
+   - **GA deserves about 72 h, not 47.**
+   - **Never skip a whole subject.** Skipping Analog cuts P(≥ 65) to 85%; skipping Maths to 70%. Underweight small, volatile subjects instead.
+   - Your risk is your own hit-or-miss on each question (SD about 6 marks), not the paper's mix (about 0.3).
+4. **Study blocks across subjects:** complex-frequency toolkit (about 14 marks), AC power + three-phase (13), circuit-element analysis (17), time-domain signals + state (11), matrices everywhere (6).
+5. **Microtopics have no memory either.** "Not asked for 3 years, so it's due" makes predictions worse (Brier 0.178 vs 0.165). Expect about 26 of the top 60 microtopics in 2028.
+
+### B. Admissions ([B_Admissions_Advanced.md](Advanced_Analysis/B_Admissions_Advanced.md))
+1. **Cutoff drift:** +18 points a year (95% interval −51 to +76). **One course swings about ±75 points in a year**, so its 2028 80% band is about ±12 marks.
+2. **Expected 2028 cutoffs as EWS** (average-year marks; P(seat) at 60):
+
+   | Course | Marks | P(seat) at 60 |
+   |---|---|---|
+   | Hyd VLSI | 57 | 63% |
+   | Hyd AI | 58 | 60% |
+   | Madras EE2 TA | 52 | 76% |
+   | Madras EE2 no-TA | 46 | 85% |
+   | Madras EE7 | 51 | 77% |
+   | Madras EE6 | 65 | 36% |
+   | Kanpur Power | 44 | 89% |
+   | Delhi EES | 42 | 91% |
+   | IIIT-B | 45 | 89% |
+   | Smart Mobility | 39 | 95% |
+
+3. **Salary with risk taken into account** (certainty-equivalent, γ = 1): Hyd VLSI 24.4 > IIIT-B 19.4 > Hyd AI 18.6 > Madras EE 18.2 > Smart Mobility 16.2 > Goa VLSI 14.5 > Jalandhar VLSI 13.7 > Kanpur 13.5. Risk drops Guwahati SP&ML and the Kurukshetra courses.
+4. **Application list:** the first two applications give 85–95% of the value.
+   - **Below 55 marks:** IIIT-B → Hyd VLSI → Smart Mobility.
+   - **55 marks and above:** Hyd VLSI → IIIT-B.
+   - **Then:** Madras EE2 no-TA → EE7 → EE2 TA → Hyd AI.
+   - The EWS certificate is worth about ₹3–4 L.
+5. **COAP rounds** (decay curve: 40% of the drop is done by round 3, 67% by round 5):
+   - **Freeze in round 1 only for Hyd VLSI.**
+   - Otherwise Retain & Wait; most upgrades come in rounds 2–4.
+   - **Never Reject & Wait**: an 18–28% chance the course never returns.
+   - **CCMT:** float through round 3 at 40–50 marks; freeze at 60+; always pay the CCMT fee.
+
+### C. Your tools ([CD_Performance_and_Career.md](Advanced_Analysis/CD_Performance_and_Career.md); files in `Strategy/Tools/`)
+| Tool | Log in | Gives |
+|---|---|---|
+| `mock_tracker.py` | `mock_template.csv`: each mock | True level ± band, exam-day forecast, P(≥ 60/65/70), AIR, P(seat) as EWS and General |
+| `topic_ability.py` | `attempts_template.csv`: each attempt | Ability per topic, next topic by marks per hour (put your real hours in `topic_weights.csv`) |
+| `forgetting.py` | `recall_template.csv`: each ✗ re-attempt | Your own revision due dates |
+| `pace.py` | `pace_template.csv`: weekly hours + videos | P(finish by 31 Oct 2027), videos to skip |
+
+**Pace with the plan prior:** P(finish by 31 Oct) = 0.36, and about **110 videos** must be cut for 0.8. At about 7 a week it's 0.03 and about 180. **Section 6.3's ~100 is the minimum.**
+
+### D. Career decision
+| X (₹ L) | 8 | 10 | 12 | 14 | 16 | 18 |
+|---|---|---|---|---|---|---|
+| Value of full GATE prep, net of cost (₹ L) | 67 | 43 | 19 | 5 | 2 | −2 |
+
+- **Prepare fully unless X ≥ about 17 L.** The cut-off stays between 15.7 and 18.4 L under every assumption tested.
+- **After the result**, choose by X:
+
+  | Option | Beats the AI job if X is below |
+  |---|---|
+  | Great IIT | 13.9 L |
+  | PSU | 13.3 L |
+  | Good IIT | 7.1 L |
+  | NIT | 5.4 L |
+
+  A PSU offer always beats a Good M.Tech.
+- **The EWS ₹8 L cliff barely matters with full prep** (−0.6 L). With light prep it costs 8–13 L.
+- **PSU vs AI at 12 L is a coin flip.** Pin down these first:
+  1. AI salary growth (hike histories at target employers)
+  2. Real PSU post-probation CTC
+  3. X itself
+
+  Placement % and stipend barely matter.
 
 ---
 

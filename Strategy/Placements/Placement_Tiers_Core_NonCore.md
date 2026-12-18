@@ -432,5 +432,305 @@ No EWS figure: Madras ED2, MA1, ME3, MM2, PH1; Guwahati SP & ML and Systems, Con
 6. **At the 70-mark target,** almost every R1 cutoff is cleared in either category; category matters only at 45–55 marks.
 7. **R1 samples are small** (2–6 courses a label); treat those rows as rough.
 
+## 8. All NITs: every programme open to you rated Great, Good, Decent or Weak (2026-12-18)
+
+This covers all **106 NIT programmes open to T483 in CCMT 2026**, from `../Admissions/NIT_MTech_Eligibility_EE.md` and `Last_Round_Cutoffs_EE.md`. Placements come from [NIT_MTech_Placements_EE.md](NIT_MTech_Placements_EE.md).
+
+**The criteria are the same as for IITs** (section 5):
+
+| Label | Median CTC | % placed |
+|---|---|---|
+| **Great** | 18+ LPA | 85%+ |
+| **Good** | 14–18 LPA | 65–85% |
+| **Decent** | 10–14 LPA | 55–75% |
+| **Weak** | under 10 LPA | any |
+
+The median sets the label. If % placed is below that label's band, the programme drops one level.
+
+**How to read the table:**
+- **% placed** is pooled over the years listed, to steady small batches.
+- **Data level:**
+  - **Course** = the programme's own figures.
+  - **Department** = the department's figure applied to each of its programmes.
+  - **Institute** = NIRF all-PG figures (\*). The real programme figure is usually lower for core courses and higher for VLSI.
+- **Cutoffs** are CCMT 2026 OPEN, last regular round.
+- **Marks** use the same 5-year score→marks table as section 7, with 350 ≈ 26.8 (the average qualifying mark).
+- Script: `../scripts/nit/tiers.py`.
+
+| # | NIT · Programme | Type | Median LPA | % placed (pooled) | Placed / batch (year) | Data level | Label | Last cutoff Gen (≈ marks) | Note |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | Jalandhar · SP & ML | elec | 20.00 | 100% | 5/5 (23-25) | Course | **Great** | 455 (35.9) | small batch |
+| 2 | Kurukshetra · VLSI & Embedded | elec | 24.00 | 41% | 11/46 (25-26) + 27/47 (24-25) | Course | **Good** | 623 (48.8) |  |
+| 3 | Kurukshetra · Embedded System Design | elec | 24.00 | 33% | 6/26 (25-26) + 10/23 (24-25) | Course | **Good** | 534 (41.9) |  |
+| 4 | Goa · VLSI | elec | 21.00 | 71% | 7/8 (25-26) + 5/9 (24-25) | Course | **Good** | 483 (38.1) | average, not median |
+| 5 | Jalandhar · VLSI Design | elec | 20.00 | 83% | 33/42 (23-25) + 19/21 (22-24) | Course | **Good** | 540 (42.3) |  |
+| 6 | Jalandhar · EV Design | core | 20.00 | 40% | 2/5 (23-25) | Course | **Good** | 393 (30.4) | small batch |
+| 7 | Warangal · PE&D | core | 13.00 | 70% | 16/27 (25-26) + 22/27 (24-25) | Course | **Decent** | 518 (40.8) |  |
+| 8 | MNIT · Power Systems Mgmt | core | 12.10 | 64% | 7/11 (23-24) | Course | **Decent** | 357 (27.4) | median = EE dept |
+| 9 | MNIT · PE&D | core | 12.00 | 72% | 6/9 (24-25) + 15/20 (23-24) | Course | **Decent** | 419 (32.7) | median = EE dept |
+| 10 | Warangal · Smart Electric Grid | core | 11.00 | 67% | 18/27 (25-26) + 12/18 (24-25) | Course | **Decent** | 400 (31.0) |  |
+| 11 | Kurukshetra · Renewable Energy Systems | energy | 10.50 | 67% | 3/5 (25-26) + 3/4 (24-25) | Course | **Decent** | 357 (27.4) | small batch |
+| 12 | Kurukshetra · Control System | core | 10.40 | 57% | 5/9 (25-26) + 3/5 (24-25) | Course | **Decent** | 389 (30.1) |  |
+| 13 | SVNIT · PE & Drives | core | 10.00 | 95% | 6/6 (24-25) + 15/16 (23-24) | Course | **Decent** | 406 (31.5) |  |
+| 14 | Rourkela · VLSI & Embedded | elec | 17.75 | 48% | 43/84 (24-25) + 38/84 (23-24) | Department | **Decent** | 682 (53.6) | unverified |
+| 15 | Rourkela · ML & Signal Processing | elec | 17.75 | 48% | 43/84 (24-25) + 38/84 (23-24) | Department | **Decent** | 623 (48.8) | unverified |
+| 16 | Rourkela · Electronics & Instrumentation | elec | 17.75 | 48% | 43/84 (24-25) + 38/84 (23-24) | Department | **Decent** | 564 (44.1) | unverified |
+| 17 | Rourkela · Signal & Image Processing | elec | 17.75 | 48% | 43/84 (24-25) + 38/84 (23-24) | Department | **Decent** | 558 (43.6) | unverified |
+| 18 | Rourkela · Communication & Networks | elec | 17.75 | 48% | 43/84 (24-25) + 38/84 (23-24) | Department | **Decent** | 548 (42.9) | unverified |
+| 19 | Rourkela · RF & Microwave | elec | 17.75 | 48% | 43/84 (24-25) + 38/84 (23-24) | Department | **Decent** | 545 (42.6) | unverified |
+| 20 | Jalandhar · IC & RF System | elec | 16.00 | 41% | NIRF all-PG 121/292 | Institute | **Decent*** | 479 (37.8) |  |
+| 21 | Jalandhar · Energy & Environmental | energy | 16.00 | 41% | NIRF all-PG 121/292 | Institute | **Decent*** | 378 (29.2) |  |
+| 22 | Durgapur · Operations Research | other | 13.98 | 63% | NIRF all-PG 91/145 | Institute | **Decent*** | 476 (37.6) |  |
+| 23 | Durgapur · Robotics & AI | ai | 13.98 | 63% | NIRF all-PG 91/145 | Institute | **Decent*** | 403 (31.3) |  |
+| 24 | Durgapur · PE & Machine Drives | core | 13.98 | 63% | NIRF all-PG 91/145 | Institute | **Decent*** | 376 (29.0) |  |
+| 25 | Durgapur · Instrumentation & Control | core | 13.98 | 63% | NIRF all-PG 91/145 | Institute | **Decent*** | 373 (28.7) |  |
+| 26 | Durgapur · Power System | core | 13.98 | 63% | NIRF all-PG 91/145 | Institute | **Decent*** | 353 (27.1) |  |
+| 27 | Puducherry · CSE | ai | 13.90 | 60% | 4/6 (25-26) + 2/4 (24-25) | Department | **Decent** | 536 (42.0) |  |
+| 28 | Rourkela · Semiconductor Devices | elec | 13.50 | 79% | NIRF all-PG 329/416 | Institute | **Decent*** | 622 (48.8) |  |
+| 29 | Rourkela · Biomedical | other | 13.50 | 79% | NIRF all-PG 329/416 | Institute | **Decent*** | 523 (41.1) |  |
+| 30 | Jamshedpur · Data Science & Engg | ai | 12.50 | 65% | NIRF all-PG 73/113 | Institute | **Decent*** | 583 (45.6) |  |
+| 31 | Jamshedpur · PE&D | core | 12.50 | 65% | NIRF all-PG 73/113 | Institute | **Decent*** | 374 (28.8) |  |
+| 32 | Jamshedpur · Power Systems | core | 12.50 | 65% | NIRF all-PG 73/113 | Institute | **Decent*** | 353 (27.1) |  |
+| 33 | Calicut · Sustainable Energy | energy | 11.28 | 89% | NIRF all-PG 384/430 | Institute | **Decent*** | 350 (26.8) |  |
+| 34 | Trichy · VLSI System | elec | 11.00 | 92% | 91.7% / 93.1% | Course % + institute median | **Decent*** | 726 (57.1) |  |
+| 35 | Trichy · Industrial Automation | core | 11.00 | 56% | 42.9% / 70.0% | Course % + institute median | **Decent*** | 484 (38.2) |  |
+| 36 | Trichy · Process Control & Instrumentation | core | 11.00 | 90% | 100% / 80% | Course % + institute median | **Decent*** | 449 (35.4) |  |
+| 37 | Trichy · Energy Engg | energy | 11.00 | 85% | 77.8% / 92.9% | Course % + institute median | **Decent*** | 429 (33.6) |  |
+| 38 | MNIT · Semiconductor Materials & Devices | elec | 10.50 | 75% | NIRF all-PG 157/210 | Institute | **Decent*** | 515 (40.5) |  |
+| 39 | MNIT · Industrial Engg | other | 10.50 | 75% | NIRF all-PG 157/210 | Institute | **Decent*** | 469 (37.0) |  |
+| 40 | MNIT · Materials Engg | other | 10.50 | 75% | NIRF all-PG 157/210 | Institute | **Decent*** | 357 (27.4) |  |
+| 41 | MANIT · Automation & Robotics | other | 10.39 | 65% | NIRF all-PG 143/219 | Institute | **Decent*** | 504 (39.8) |  |
+| 42 | MANIT · Semiconductor & Quantum | elec | 10.39 | 65% | NIRF all-PG 143/219 | Institute | **Decent*** | 488 (38.5) |  |
+| 43 | MANIT · Smart Manufacturing | other | 10.39 | 65% | NIRF all-PG 143/219 | Institute | **Decent*** | 419 (32.7) |  |
+| 44 | MANIT · Industrial Engg & Mgmt | other | 10.39 | 65% | NIRF all-PG 143/219 | Institute | **Decent*** | 380 (29.3) |  |
+| 45 | MANIT · Renewable Energy | energy | 10.39 | 65% | NIRF all-PG 143/219 | Institute | **Decent*** | 357 (27.4) |  |
+| 46 | NITK · SP & ML | elec | 10.00 | 87% | NIRF all-PG 555/641 | Institute | **Decent*** | 633 (49.6) |  |
+| 47 | Warangal · Artificial Intelligence | ai | 10.00 | 66% | NIRF all-PG 356/539 | Institute | **Decent*** | 553 (43.2) |  |
+| 48 | Puducherry · VLSI Design | elec | 10.00 | 67% | 3/5 (25-26) + 3/4 (24-25) | Department | **Decent** | 463 (36.5) | small batch |
+| 49 | Warangal · EV | core | 10.00 | 66% | NIRF all-PG 356/539 | Institute | **Decent*** | 442 (34.8) |  |
+| 50 | MNIT · Power Systems | core | 12.00 | 48% | 3/8 (24-25) + 7/13 (23-24) | Course | **Weak** | 373 (28.7) | median = EE dept |
+| 51 | Kurukshetra · PE&D | core | 10.50 | 11% | 1/8 (25-26) + 0/1 (24-25) | Course | **Weak** | 401 (31.1) | small batch |
+| 52 | SVNIT · Control & Automation | core | 10.00 | 40% | 1/3 (24-25) + 3/7 (23-24) | Course | **Weak** | 406 (31.5) |  |
+| 53 | Kurukshetra · Power System | core | 10.00 | 40% | 4/8 (25-26) + 0/2 (24-25) | Course | **Weak** | 357 (27.4) |  |
+| 54 | Warangal · Power Systems | core | 9.30 | 82% | 24/32 (25-26) + 22/24 (24-25) | Course | **Weak** | 449 (35.4) |  |
+| 55 | MNIT · Renewable Energy | energy | 8.75 | 75% | 4/6 (24-25) + 8/10 (23-24) | Course | **Weak** | 374 (28.8) |  |
+| 56 | Jalandhar · Artificial Intelligence | ai | 8.50 | 52% | 13/25 (23-25) + 3/6 (22-24) | Course | **Weak** | 552 (43.2) |  |
+| 57 | Calicut · Power Systems | core | 7.50 | 71% | 3/8 (24-25) + 17/20 (22-23) | Course | **Weak** | 415 (32.4) | unverified |
+| 58 | SVNIT · Power System | core | 7.00 | 70% | 0/1 (24-25) + 7/9 (23-24) | Course | **Weak** | 382 (29.5) | median from older year |
+| 59 | Jalandhar · Machine Intelligence & Automation | ai | 6.00 | 30% | 3/5 (23-25) + 0/5 (22-24) | Course | **Weak** | 516 (40.6) |  |
+| 60 | Jalandhar · Renewable Energy | energy | 6.00 | 7% | 0/11 (23-25) + 1/4 (22-24) | Course | **Weak** | 369 (28.4) | median from older year |
+| 61 | Goa · PE & Power Systems | core | 6.00 | 60% | 6/8 (25-26) + 0/2 (24-25) | Course | **Weak** | 353 (27.1) | average, not median |
+| 62 | Calicut · HV & Renewable | core | 4.80 | 69% | 1/1 (24-25) + 8/12 (22-23) | Course | **Weak** | 361 (27.7) | unverified |
+| 63 | VNIT · Biomedical | other | 3.54 | 50% | 0/1 (24-25) + 1/1 (23-24) | Course | **Weak** | 432 (33.9) | median from older year, small batch |
+| 64 | Rourkela · PE&D | core | 9.00 | 43% | 29/76 (24-25) + 36/76 (23-24) | Department | **Weak** | 472 (37.3) |  |
+| 65 | Rourkela · Control & Automation | core | 9.00 | 43% | 29/76 (24-25) + 36/76 (23-24) | Department | **Weak** | 434 (34.1) |  |
+| 66 | Rourkela · Power System | core | 9.00 | 43% | 29/76 (24-25) + 36/76 (23-24) | Department | **Weak** | 415 (32.4) |  |
+| 67 | Raipur · Power System & PE | core | 9.00 | 35% | 3/13 (25-26) + 6/13 (24-25) | Department | **Weak** | 384 (29.7) |  |
+| 68 | MNNIT · Signal Processing | elec | 8.80 | 81% | NIRF all-PG 216/267 | Institute | **Weak*** | 491 (38.8) |  |
+| 69 | MNNIT · Geoinformatics | other | 8.80 | 81% | NIRF all-PG 216/267 | Institute | **Weak*** | 426 (33.3) |  |
+| 70 | Srinagar · Power & Energy System | core | 8.75 | 61% | NIRF all-PG 93/152 | Institute | **Weak*** | 353 (27.1) |  |
+| 71 | Raipur · VLSI & Embedded | elec | 8.63 | 15% | 5/22 (25-26) + 0/12 (24-25) | Department | **Weak** | 463 (36.5) |  |
+| 72 | Hamirpur · Condition Monitoring | core | 8.62 | 41% | NIRF all-PG 76/184 | Institute | **Weak*** | 388 (30.0) |  |
+| 73 | Hamirpur · Energy Technology | energy | 8.62 | 41% | NIRF all-PG 76/184 | Institute | **Weak*** | 361 (27.7) |  |
+| 74 | Hamirpur · Signal Processing & Control | core | 8.62 | 41% | NIRF all-PG 76/184 | Institute | **Weak*** | 358 (27.5) |  |
+| 75 | Hamirpur · Power System | core | 8.62 | 41% | NIRF all-PG 76/184 | Institute | **Weak*** | 357 (27.4) |  |
+| 76 | Arunachal · Innovation & Entrepreneurship | other | 8.50 | 57% | NIRF all-PG 4/7 | Institute | **Weak*** | 357 (27.4) |  |
+| 77 | AP · PE&D | core | 7.85 | 53% | NIRF all-PG 8/15 | Institute | **Weak*** | 362 (27.8) |  |
+| 78 | Meghalaya · VLSI & Embedded | elec | 7.50 | 54% | NIRF all-PG 13/24 | Institute | **Weak*** | 393 (30.4) |  |
+| 79 | Patna · Power System | core | 7.20 | 9% | NIRF all-PG 9/104 | Institute | **Weak*** | 361 (27.7) |  |
+| 80 | Patna · Control System | core | 7.20 | 9% | NIRF all-PG 9/104 | Institute | **Weak*** | 358 (27.5) |  |
+| 81 | Patna · Intelligent Transport | other | 7.20 | 9% | NIRF all-PG 9/104 | Institute | **Weak*** | 357 (27.4) |  |
+| 82 | Silchar · Comm & SP | elec | 6.80 | 45% | NIRF all-PG 107/240 | Institute | **Weak*** | 398 (30.8) |  |
+| 83 | Silchar · Design & Manufacturing | other | 6.80 | 45% | NIRF all-PG 107/240 | Institute | **Weak*** | 363 (27.9) |  |
+| 84 | Silchar · Control & Industrial Automation | core | 6.80 | 45% | NIRF all-PG 107/240 | Institute | **Weak*** | 361 (27.7) |  |
+| 85 | Silchar · PE&D | core | 6.80 | 45% | NIRF all-PG 107/240 | Institute | **Weak*** | 357 (27.4) |  |
+| 86 | Silchar · Power & Energy Systems | core | 6.80 | 45% | NIRF all-PG 107/240 | Institute | **Weak*** | 357 (27.4) |  |
+| 87 | Silchar · Renewable Energy | energy | 6.80 | 45% | NIRF all-PG 107/240 | Institute | **Weak*** | 355 (27.2) |  |
+| 88 | Silchar · Material & Manufacturing | other | 6.80 | 45% | NIRF all-PG 107/240 | Institute | **Weak*** | 355 (27.2) |  |
+| 89 | Silchar · Instrumentation | core | 6.80 | 45% | NIRF all-PG 107/240 | Institute | **Weak*** | 353 (27.1) |  |
+| 90 | Silchar · CAD-CAM & Automation | other | 6.80 | 45% | NIRF all-PG 107/240 | Institute | **Weak*** | 353 (27.1) |  |
+| 91 | Uttarakhand · Power System & RE | core | 6.50 | 25% | NIRF all-PG 3/12 | Institute | **Weak*** | 350 (26.8) |  |
+| 92 | Uttarakhand · PE & EV | core | 6.25 | 33% | 1/3 (25-26) | Department | **Weak** | 350 (26.8) | small batch |
+| 93 | Puducherry · Power Electronics | core | 6.00 | 50% | 0/1 (25-26) + 1/1 (24-25) | Department | **Weak** | 374 (28.8) | median from older year, small batch |
+| 94 | Raipur · Industrial Engg & Mgmt | other | 5.50 | 32% | NIRF all-PG 33/102 | Institute | **Weak*** | 403 (31.3) |  |
+| 95 | Raipur · Medical Devices | other | 5.50 | 32% | NIRF all-PG 33/102 | Institute | **Weak*** | 396 (30.7) |  |
+| 96 | NITK · VLSI Design | elec | – | 83% | 25/30 (24-25) | Course | **No data** | 743 (58.4) | unverified |
+| 97 | NITK · Power & Energy Systems | core | – | 71% | 20/28 (24-25) | Course | **No data** | 472 (37.3) | unverified |
+| 98 | Jalandhar · Industrial Engg & Data Analytics | other | – | 0% | 0/3 (23-25) | Course | **No data** | 452 (35.7) | small batch |
+| 99 | NITK · Computational & Data Science | ai | – | 73% | 20/27 (25-26) + 24/33 (24-25) | Department | **No data** | 682 (53.6) |  |
+| 100 | Sikkim · AI & ML | ai | – | 0% | NIRF all-PG 0/10 | Institute | **No data*** | 463 (36.5) |  |
+| 101 | Uttarakhand · Microelectronics & VLSI | elec | – | 0% | 0/5 (25-26) + 0/1 (24-25) | Department | **No data** | 430 (33.7) | small batch |
+| 102 | Sikkim · VLSI & Embedded | elec | – | 0% | NIRF all-PG 0/10 | Institute | **No data*** | 392 (30.3) |  |
+| 103 | Sikkim · Comm & SP | elec | – | 0% | NIRF all-PG 0/10 | Institute | **No data*** | 387 (29.9) |  |
+| 104 | Sikkim · Power & Energy Systems | core | – | 0% | NIRF all-PG 0/10 | Institute | **No data*** | 365 (28.1) |  |
+| 105 | Sikkim · PE&D | core | – | 0% | NIRF all-PG 0/10 | Institute | **No data*** | 354 (27.1) |  |
+| 106 | Raipur · Energy & Environment | energy | – | 14% | 0/3 (25-26) + 1/4 (24-25) | Department | **No data** | 352 (27.0) | small batch |
+
+Counts: Great 1 (1 on course data), Good 5 (5 on course data), Decent 43 (7 on course data), Weak 46 (14 on course data), no data 11.
+
+## 9. Cutoffs of the section 8 programmes: round 1 and last round, General and EWS, with raw marks (2026-12-18)
+
+CCMT 2026 cutoffs: round 1 and the last regular round (R3 at most), OPEN and EWS. "–" means the programme had no EWS seat. Numbering follows section 8.
+
+| # | NIT · Programme | Label | R1 Gen | R1 ≈ marks | Last Gen | Last ≈ marks | R1 EWS | R1 EWS ≈ marks | Last EWS | Last EWS ≈ marks | Last round (Gen / EWS) |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | Jalandhar · SP & ML | Great | 495 | 39.1 | 455 | 35.9 | 459 | 36.2 | 418 | 32.6 | R3 / R3 |
+| 2 | Kurukshetra · VLSI & Embedded | Good | 649 | 50.9 | 623 | 48.8 | 613 | 48.0 | 580 | 45.4 | R3 / R3 |
+| 3 | Kurukshetra · Embedded System Design | Good | 556 | 43.5 | 534 | 41.9 | 556 | 43.5 | 520 | 40.9 | R3 / R2 |
+| 4 | Goa · VLSI | Good | 516 | 40.6 | 483 | 38.1 | 487 | 38.5 | 451 | 35.6 | R3 / R3 |
+| 5 | Jalandhar · VLSI Design | Good | 572 | 44.8 | 540 | 42.3 | 552 | 43.2 | 515 | 40.5 | R3 / R3 |
+| 6 | Jalandhar · EV Design | Good | 445 | 35.0 | 393 | 30.4 | 435 | 34.1 | 385 | 29.7 | R3 / R3 |
+| 7 | Warangal · PE&D | Decent | 549 | 42.9 | 518 | 40.8 | 503 | 39.7 | 484 | 38.2 | R3 / R2 |
+| 8 | MNIT · Power Systems Mgmt | Decent | 369 | 28.4 | 357 | 27.4 | 330 | 26.8 | 330 | 26.8 | R2 / R1 |
+| 9 | MNIT · PE&D | Decent | 445 | 35.0 | 419 | 32.7 | 423 | 33.1 | 374 | 28.8 | R3 / R3 |
+| 10 | Warangal · Smart Electric Grid | Decent | 434 | 34.1 | 400 | 31.0 | 409 | 31.8 | 376 | 29.0 | R3 / R3 |
+| 11 | Kurukshetra · Renewable Energy Systems | Decent | 373 | 28.7 | 357 | 27.4 | 334 | 26.8 | 334 | 26.8 | R2 / R1 |
+| 12 | Kurukshetra · Control System | Decent | 451 | 35.6 | 389 | 30.1 | 434 | 34.1 | 402 | 31.2 | R3 / R2 |
+| 13 | SVNIT · PE & Drives | Decent | 438 | 34.4 | 406 | 31.5 | 390 | 30.2 | 357 | 27.4 | R3 / R3 |
+| 14 | Rourkela · VLSI & Embedded | Decent | 702 | 55.2 | 682 | 53.6 | 687 | 54.0 | 645 | 50.6 | R3 / R3 |
+| 15 | Rourkela · ML & Signal Processing | Decent | 659 | 51.7 | 623 | 48.8 | 605 | 47.4 | 578 | 45.2 | R3 / R3 |
+| 16 | Rourkela · Electronics & Instrumentation | Decent | 597 | 46.8 | 564 | 44.1 | 568 | 44.4 | 556 | 43.5 | R3 / R3 |
+| 17 | Rourkela · Signal & Image Processing | Decent | 602 | 47.2 | 558 | 43.6 | 578 | 45.2 | 512 | 40.3 | R3 / R3 |
+| 18 | Rourkela · Communication & Networks | Decent | 580 | 45.4 | 548 | 42.9 | 532 | 41.7 | 507 | 40.0 | R3 / R3 |
+| 19 | Rourkela · RF & Microwave | Decent | 597 | 46.8 | 545 | 42.6 | 524 | 41.2 | 524 | 41.2 | R3 / R1 |
+| 20 | Jalandhar · IC & RF System | Decent* | 512 | 40.3 | 479 | 37.8 | 453 | 35.7 | 453 | 35.7 | R3 / R1 |
+| 21 | Jalandhar · Energy & Environmental | Decent* | 454 | 35.8 | 378 | 29.2 | 379 | 29.2 | 345 | 26.8 | R3 / R2 |
+| 22 | Durgapur · Operations Research | Decent* | 495 | 39.1 | 476 | 37.6 | 440 | 34.6 | 403 | 31.3 | R2 / R3 |
+| 23 | Durgapur · Robotics & AI | Decent* | 458 | 36.1 | 403 | 31.3 | 377 | 29.1 | 377 | 29.1 | R3 / R1 |
+| 24 | Durgapur · PE & Machine Drives | Decent* | 400 | 31.0 | 376 | 29.0 | 362 | 27.8 | 323 | 26.8 | R2 / R3 |
+| 25 | Durgapur · Instrumentation & Control | Decent* | 400 | 31.0 | 373 | 28.7 | 323 | 26.8 | 323 | 26.8 | R2 / R1 |
+| 26 | Durgapur · Power System | Decent* | 380 | 29.3 | 353 | 27.1 | – | – | – | – | R2 / – |
+| 27 | Puducherry · CSE | Decent | 579 | 45.3 | 536 | 42.0 | 518 | 40.8 | 500 | 39.5 | R3 / R3 |
+| 28 | Rourkela · Semiconductor Devices | Decent* | 664 | 52.1 | 622 | 48.8 | 613 | 48.0 | 613 | 48.0 | R2 / R1 |
+| 29 | Rourkela · Biomedical | Decent* | 559 | 43.7 | 523 | 41.1 | 517 | 40.7 | 454 | 35.8 | R2 / R2 |
+| 30 | Jamshedpur · Data Science & Engg | Decent* | 608 | 47.6 | 583 | 45.6 | 585 | 45.8 | 557 | 43.6 | R3 / R2 |
+| 31 | Jamshedpur · PE&D | Decent* | 407 | 31.6 | 374 | 28.8 | 357 | 27.4 | 342 | 26.8 | R3 / R3 |
+| 32 | Jamshedpur · Power Systems | Decent* | 373 | 28.7 | 353 | 27.1 | 338 | 26.8 | 338 | 26.8 | R3 / R1 |
+| 33 | Calicut · Sustainable Energy | Decent* | 376 | 29.0 | 350 | 26.8 | – | – | – | – | R2 / – |
+| 34 | Trichy · VLSI System | Decent* | 755 | 59.4 | 726 | 57.1 | 678 | 53.2 | 674 | 52.9 | R3 / R2 |
+| 35 | Trichy · Industrial Automation | Decent* | 511 | 40.3 | 484 | 38.2 | 392 | 30.3 | 392 | 30.3 | R2 / R1 |
+| 36 | Trichy · Process Control & Instrumentation | Decent* | 481 | 38.0 | 449 | 35.4 | 422 | 33.0 | 400 | 31.0 | R3 / R2 |
+| 37 | Trichy · Energy Engg | Decent* | 446 | 35.1 | 429 | 33.6 | 419 | 32.7 | 326 | 26.8 | R2 / R3 |
+| 38 | MNIT · Semiconductor Materials & Devices | Decent* | 532 | 41.7 | 515 | 40.5 | 503 | 39.7 | 475 | 37.5 | R3 / R2 |
+| 39 | MNIT · Industrial Engg | Decent* | 495 | 39.1 | 469 | 37.0 | 427 | 33.4 | 398 | 30.8 | R2 / R2 |
+| 40 | MNIT · Materials Engg | Decent* | 422 | 33.0 | 357 | 27.4 | 330 | 26.8 | 321 | 26.8 | R3 / R2 |
+| 41 | MANIT · Automation & Robotics | Decent* | 518 | 40.8 | 504 | 39.8 | 488 | 38.5 | 488 | 38.5 | R3 / R1 |
+| 42 | MANIT · Semiconductor & Quantum | Decent* | 518 | 40.8 | 488 | 38.5 | 503 | 39.7 | 438 | 34.4 | R3 / R2 |
+| 43 | MANIT · Smart Manufacturing | Decent* | 464 | 36.6 | 419 | 32.7 | 433 | 34.0 | 375 | 28.9 | R2 / R2 |
+| 44 | MANIT · Industrial Engg & Mgmt | Decent* | 452 | 35.7 | 380 | 29.3 | 427 | 33.4 | 379 | 29.2 | R3 / R2 |
+| 45 | MANIT · Renewable Energy | Decent* | 426 | 33.3 | 357 | 27.4 | 353 | 27.1 | 346 | 26.8 | R3 / R2 |
+| 46 | NITK · SP & ML | Decent* | 670 | 52.6 | 633 | 49.6 | 627 | 49.2 | 606 | 47.5 | R3 / R2 |
+| 47 | Warangal · Artificial Intelligence | Decent* | 618 | 48.4 | 553 | 43.2 | 607 | 47.6 | 411 | 32.0 | R3 / R3 |
+| 48 | Puducherry · VLSI Design | Decent | 495 | 39.1 | 463 | 36.5 | 487 | 38.5 | 455 | 35.9 | R3 / R2 |
+| 49 | Warangal · EV | Decent* | 495 | 39.1 | 442 | 34.8 | 411 | 32.0 | 392 | 30.3 | R3 / R2 |
+| 50 | MNIT · Power Systems | Weak | 385 | 29.7 | 373 | 28.7 | 342 | 26.8 | 334 | 26.8 | R3 / R2 |
+| 51 | Kurukshetra · PE&D | Weak | 434 | 34.1 | 401 | 31.1 | 384 | 29.7 | 362 | 27.8 | R2 / R2 |
+| 52 | SVNIT · Control & Automation | Weak | 430 | 33.7 | 406 | 31.5 | 350 | 26.8 | 341 | 26.8 | R3 / R2 |
+| 53 | Kurukshetra · Power System | Weak | 388 | 30.0 | 357 | 27.4 | 384 | 29.7 | 327 | 26.8 | R3 / R2 |
+| 54 | Warangal · Power Systems | Weak | 469 | 37.0 | 449 | 35.4 | 423 | 33.1 | 423 | 33.1 | R3 / R1 |
+| 55 | MNIT · Renewable Energy | Weak | 403 | 31.3 | 374 | 28.8 | 326 | 26.8 | 326 | 26.8 | R3 / R1 |
+| 56 | Jalandhar · Artificial Intelligence | Weak | 586 | 45.9 | 552 | 43.2 | 556 | 43.5 | 544 | 42.6 | R3 / R3 |
+| 57 | Calicut · Power Systems | Weak | 430 | 33.7 | 415 | 32.4 | 413 | 32.2 | 388 | 30.0 | R3 / R3 |
+| 58 | SVNIT · Power System | Weak | 398 | 30.8 | 382 | 29.5 | 341 | 26.8 | 341 | 26.8 | R3 / R1 |
+| 59 | Jalandhar · Machine Intelligence & Automation | Weak | 556 | 43.5 | 516 | 40.6 | 548 | 42.9 | 514 | 40.5 | R2 / R2 |
+| 60 | Jalandhar · Renewable Energy | Weak | 411 | 32.0 | 369 | 28.4 | 345 | 26.8 | 345 | 26.8 | R3 / R1 |
+| 61 | Goa · PE & Power Systems | Weak | 393 | 30.4 | 353 | 27.1 | 357 | 27.4 | 321 | 26.8 | R3 / R2 |
+| 62 | Calicut · HV & Renewable | Weak | 396 | 30.7 | 361 | 27.7 | 365 | 28.1 | 323 | 26.8 | R3 / R2 |
+| 63 | VNIT · Biomedical | Weak | 469 | 37.0 | 432 | 33.9 | 454 | 35.8 | 317 | 26.8 | R2 / R3 |
+| 64 | Rourkela · PE&D | Weak | 495 | 39.1 | 472 | 37.3 | 488 | 38.5 | 465 | 36.7 | R3 / R2 |
+| 65 | Rourkela · Control & Automation | Weak | 483 | 38.1 | 434 | 34.1 | 390 | 30.2 | 342 | 26.8 | R3 / R3 |
+| 66 | Rourkela · Power System | Weak | 446 | 35.1 | 415 | 32.4 | 400 | 31.0 | 384 | 29.7 | R3 / R2 |
+| 67 | Raipur · Power System & PE | Weak | 384 | 29.7 | 384 | 29.7 | 342 | 26.8 | 342 | 26.8 | R2 / R1 |
+| 68 | MNNIT · Signal Processing | Weak* | 516 | 40.6 | 491 | 38.8 | 479 | 37.8 | 463 | 36.5 | R3 / R2 |
+| 69 | MNNIT · Geoinformatics | Weak* | 462 | 36.5 | 426 | 33.3 | 385 | 29.7 | 335 | 26.8 | R3 / R3 |
+| 70 | Srinagar · Power & Energy System | Weak* | 353 | 27.1 | 353 | 27.1 | – | – | – | – | R1 / – |
+| 71 | Raipur · VLSI & Embedded | Weak | 510 | 40.2 | 463 | 36.5 | 467 | 36.9 | 439 | 34.5 | R3 / R2 |
+| 72 | Hamirpur · Condition Monitoring | Weak* | 388 | 30.0 | 388 | 30.0 | – | – | – | – | R1 / – |
+| 73 | Hamirpur · Energy Technology | Weak* | 406 | 31.5 | 361 | 27.7 | 388 | 30.0 | 316 | 26.8 | R3 / R2 |
+| 74 | Hamirpur · Signal Processing & Control | Weak* | 406 | 31.5 | 358 | 27.5 | 357 | 27.4 | 321 | 26.8 | R3 / R2 |
+| 75 | Hamirpur · Power System | Weak* | 357 | 27.4 | 357 | 27.4 | 323 | 26.8 | 323 | 26.8 | R1 / R1 |
+| 76 | Arunachal · Innovation & Entrepreneurship | Weak* | 396 | 30.7 | 357 | 27.4 | 381 | 29.4 | 381 | 29.4 | R3 / R1 |
+| 77 | AP · PE&D | Weak* | 376 | 29.0 | 362 | 27.8 | – | – | – | – | R2 / – |
+| 78 | Meghalaya · VLSI & Embedded | Weak* | 447 | 35.2 | 393 | 30.4 | 395 | 30.6 | 340 | 26.8 | R3 / R3 |
+| 79 | Patna · Power System | Weak* | 361 | 27.7 | 361 | 27.7 | – | – | – | – | R1 / – |
+| 80 | Patna · Control System | Weak* | 358 | 27.5 | 358 | 27.5 | – | – | – | – | R1 / – |
+| 81 | Patna · Intelligent Transport | Weak* | 357 | 27.4 | 357 | 27.4 | – | – | – | – | R1 / – |
+| 82 | Silchar · Comm & SP | Weak* | 461 | 36.4 | 398 | 30.8 | 426 | 33.3 | 342 | 26.8 | R3 / R3 |
+| 83 | Silchar · Design & Manufacturing | Weak* | 363 | 27.9 | 363 | 27.9 | – | – | – | – | R1 / – |
+| 84 | Silchar · Control & Industrial Automation | Weak* | 380 | 29.3 | 361 | 27.7 | 330 | 26.8 | 330 | 26.8 | R3 / R1 |
+| 85 | Silchar · PE&D | Weak* | 420 | 32.8 | 357 | 27.4 | 392 | 30.3 | 329 | 26.8 | R3 / R2 |
+| 86 | Silchar · Power & Energy Systems | Weak* | 357 | 27.4 | 357 | 27.4 | 329 | 26.8 | 329 | 26.8 | R1 / R1 |
+| 87 | Silchar · Renewable Energy | Weak* | 411 | 32.0 | 355 | 27.2 | 373 | 28.7 | 373 | 28.7 | R2 / R1 |
+| 88 | Silchar · Material & Manufacturing | Weak* | 355 | 27.2 | 355 | 27.2 | – | – | – | – | R1 / – |
+| 89 | Silchar · Instrumentation | Weak* | 396 | 30.7 | 353 | 27.1 | 321 | 26.8 | 321 | 26.8 | R2 / R1 |
+| 90 | Silchar · CAD-CAM & Automation | Weak* | 353 | 27.1 | 353 | 27.1 | – | – | – | – | R1 / – |
+| 91 | Uttarakhand · Power System & RE | Weak* | 350 | 26.8 | 350 | 26.8 | – | – | – | – | R1 / – |
+| 92 | Uttarakhand · PE & EV | Weak | 373 | 28.7 | 350 | 26.8 | 323 | 26.8 | 323 | 26.8 | R2 / R1 |
+| 93 | Puducherry · Power Electronics | Weak | 374 | 28.8 | 374 | 28.8 | – | – | – | – | R1 / – |
+| 94 | Raipur · Industrial Engg & Mgmt | Weak* | 443 | 34.9 | 403 | 31.3 | – | – | – | – | R2 / – |
+| 95 | Raipur · Medical Devices | Weak* | 419 | 32.7 | 396 | 30.7 | 362 | 27.8 | 362 | 27.8 | R3 / R1 |
+| 96 | NITK · VLSI Design | No data | 751 | 59.1 | 743 | 58.4 | 731 | 57.5 | 694 | 54.5 | R3 / R2 |
+| 97 | NITK · Power & Energy Systems | No data | 488 | 38.5 | 472 | 37.3 | 449 | 35.4 | 449 | 35.4 | R2 / R1 |
+| 98 | Jalandhar · Industrial Engg & Data Analytics | No data | 472 | 37.3 | 452 | 35.7 | 426 | 33.3 | 411 | 32.0 | R3 / R2 |
+| 99 | NITK · Computational & Data Science | No data | 724 | 56.9 | 682 | 53.6 | 699 | 54.9 | 672 | 52.8 | R3 / R3 |
+| 100 | Sikkim · AI & ML | No data* | 506 | 39.9 | 463 | 36.5 | – | – | – | – | R3 / – |
+| 101 | Uttarakhand · Microelectronics & VLSI | No data | 487 | 38.5 | 430 | 33.7 | 438 | 34.4 | 402 | 31.2 | R3 / R3 |
+| 102 | Sikkim · VLSI & Embedded | No data* | 472 | 37.3 | 392 | 30.3 | – | – | – | – | R3 / – |
+| 103 | Sikkim · Comm & SP | No data* | 430 | 33.7 | 387 | 29.9 | – | – | – | – | R3 / – |
+| 104 | Sikkim · Power & Energy Systems | No data* | 365 | 28.1 | 365 | 28.1 | – | – | – | – | R1 / – |
+| 105 | Sikkim · PE&D | No data* | 354 | 27.1 | 354 | 27.1 | – | – | – | – | R1 / – |
+| 106 | Raipur · Energy & Environment | No data | 352 | 27.0 | 352 | 27.0 | – | – | – | – | R1 / – |
+
+### 9a. Summary by label
+
+| Label | Courses | Round | General avg / median (range) | General ≈ marks avg / median (range) | EWS courses | EWS avg / median (range) | EWS ≈ marks avg / median (range) |
+|---|---|---|---|---|---|---|---|
+| **Great** | 1 | R1 | 495 / 495 (495–495) | 39.1 / 39.1 (39.1–39.1) | 1 | 459 / 459 (459–459) | 36.2 / 36.2 (36.2–36.2) |
+| **Great** | 1 | Last | 455 / 455 (455–455) | 35.9 / 35.9 (35.9–35.9) | 1 | 418 / 418 (418–418) | 32.6 / 32.6 (32.6–32.6) |
+| **Good** | 5 | R1 | 548 / 556 (445–649) | 43.0 / 43.5 (35.0–50.9) | 5 | 529 / 552 (435–613) | 41.5 / 43.2 (34.1–48.0) |
+| **Good** | 5 | Last | 515 / 534 (393–623) | 40.3 / 41.9 (30.4–48.8) | 5 | 490 / 515 (385–580) | 38.4 / 40.5 (29.7–45.4) |
+| **Decent** | 43 | R1 | 506 / 495 (369–755) | 39.7 / 39.1 (28.4–59.4) | 41 | 466 / 434 (323–687) | 36.5 / 34.1 (26.8–54.0) |
+| **Decent** | 43 | Last | 470 / 463 (350–726) | 36.7 / 36.5 (26.8–57.1) | 41 | 436 / 402 (321–674) | 34.3 / 31.2 (26.8–52.9) |
+| **Weak** | 46 | R1 | 415 / 400 (350–586) | 32.3 / 31.1 (26.8–45.9) | 34 | 389 / 382 (321–556) | 30.6 / 29.5 (26.8–43.5) |
+| **Weak** | 46 | Last | 390 / 371 (350–552) | 30.2 / 28.5 (26.8–43.2) | 34 | 364 / 341 (316–544) | 29.0 / 26.8 (26.8–42.6) |
+
+Course-level data only (excluding institute-level labels):
+
+| Label | Courses | General last avg / median (range) | ≈ marks | EWS last avg / median (range) | ≈ marks |
+|---|---|---|---|---|---|
+| **Great** | 1 | 455 / 455 (455–455) | 35.9 / 35.9 (35.9–35.9) | 418 / 418 (418–418) | 32.6 / 32.6 (32.6–32.6) |
+| **Good** | 5 | 515 / 534 (393–623) | 40.3 / 41.9 (30.4–48.8) | 490 / 515 (385–580) | 38.4 / 40.5 (29.7–45.4) |
+| **Decent** | 15 | 491 / 518 (357–682) | 38.3 / 40.8 (27.4–53.6) | 462 / 484 (330–645) | 36.3 / 38.2 (26.8–50.6) |
+| **Weak** | 21 | 411 / 401 (350–552) | 32.0 / 31.1 (26.8–43.2) | 375 / 342 (317–544) | 29.8 / 26.8 (26.8–42.6) |
+
+R1 → last-round drop: mean 30, median 31 points. General − EWS (last round): mean 37, median 34; EWS above General in 3 programmes.
+
+### 9b. What this means
+1. **Only 6 NIT programmes reach Good or better, and all but one are electronics/VLSI.**
+   - **Most reliable:** **Jalandhar VLSI** (median 20, 83% placed, 63 students over 2 years) and **Goa VLSI** (average 21, 71%, 17 students).
+   - **Jalandhar SP&ML is "Great" on only 5 students**, and Jalandhar EV Design is "Good" on only 5 (2 placed). Treat both as unproven.
+   - **Kurukshetra VLSI and Embedded have the pay (24) but only 33–41% placed.** That's an expected value of about 8–10 LPA, so "Good" flatters them.
+2. **No NIT core power programme is above Decent.**
+   - **Best:** Warangal PE&D (13 LPA, 70%), then MNIT PE&D and Power Systems Mgmt (about 12, median from the EE department), Warangal Smart Grid (11) and SVNIT PE&D (10, 95%).
+   - **Warangal Power Systems is Weak on pay (9.3) but very reliable (82%).**
+   - Rourkela, Calicut, Raipur, Kurukshetra PE&D and Power System, and Goa PE&PS are Weak.
+3. **NIT seats are cheap compared with IITs.**
+   - **NIT Good:** last-round median 534 (about 42 marks) General, 515 (about 40) EWS.
+   - **IIT Good:** 601 (about 47) / 543 (about 43).
+   - **IIT Great:** 727 (about 57) / 663 (about 52).
+   - **With 45 marks you clear almost every NIT Good seat.**
+4. **CCMT round 1 is nearly final.**
+   - R1 → last drops a median of **31 points (about 2.5 marks)**, against about 110 at IITs.
+   - The General − EWS gap is a median of **34 points (about 3 marks)**; EWS closed above General in 3 programmes.
+5. **Rourkela electronics is the most expensive NIT seat per rupee.**
+   - Its cutoffs are 545–682, among the highest of any NIT.
+   - Yet it's only Decent, on department data (48% placed, unverified, falling).
+   - Jalandhar or Goa VLSI pay as much or more for 140–200 fewer points.
+6. **43 of the 106 programmes are labelled only from institute-level NIRF figures (\*), and 11 have no data.**
+   - Treat those labels as guesses.
+   - Course-level data exists for 42 programmes: 1 Great, 5 Good, 15 Decent, 21 Weak.
+7. **This matches the advanced analysis.** NITs beat IITs on expected salary only below about 44 marks (master guide section 9.4). At the 60–74-mark target, NITs are a safety net, not a goal.
+
+
 ---
 *Saved 2026-12-17 from a Claude Code session, based on repo placement, cutoff and eligibility data as of that date.*
