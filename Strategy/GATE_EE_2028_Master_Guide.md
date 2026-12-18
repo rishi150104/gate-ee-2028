@@ -31,6 +31,7 @@ Built on 2026-12-18 from **everything in this repo**, combined in one place:
 
 ## Contents
 - [0. The 15 decisions this guide makes for you](#0)
+- [0b. Your profile applied: age 22, CGPA 8.05, General-EWS](#0b)
 - [1. Where you stand today](#1)
 - [2. The target: what score, rank and marks you need](#2)
 - [3. The paper: what GATE EE asks, statistically](#3)
@@ -73,6 +74,65 @@ Built on 2026-12-18 from **everything in this repo**, combined in one place:
 
 ---
 
+<a id="0b"></a>
+## 0b. Your profile applied: age 22, CGPA 8.05, General-EWS (added 2026-12-18)
+
+### What each fact changes
+| Fact | Effect |
+|---|---|
+| **Age 22** | **Every PSU age cap is cleared**: GAIL and NPCIL 26, NTPC 27, POWERGRID 28, NHPC/NLC/ESE 30. They stay cleared for GATE 2028, 2029 and 2030 (the age is checked on each notice's cut-off date). EWS gets **no age relaxation** in central jobs, but you don't need any |
+| **CGPA 8.05** | **PMRF: you meet ≥ 8.0 by a thin margin.** Check the current PMRF guideline, because one 2026 version may say 8.5, which you would miss.<br>**65% aggregate** (NTPC, GAIL, IOCL, Grid-India, DVC, IIIT-B): common conversions of 8.05 give about 68–80%, so you very likely clear it. **Get your university's official CGPA→% certificate now**, because IOCL doesn't round 64.99 up |
+| **EWS** | You compete for **open seats first, then EWS seats**. So for every course your effective cutoff is **min(General, EWS)**. Courses where EWS closed *above* General (Smart Mobility 615 vs 487, Hyderabad AI 777 vs 772, Jodhpur AI 751 vs 739) cost you nothing: use the General figure |
+
+### ⚠️ The EWS income limit and your AI job
+- **The EWS limit is gross family income under ₹8 lakh a year, and "family" includes you.** Your own salary counts, plus your parents', siblings under 18, and any spouse or children.
+- **The certificate used for 2028 admissions and PSU jobs is based on the previous financial year's income.** For example, a certificate issued after 1 Apr 2028 uses Apr 2027 – Mar 2028 income.
+- **So an AI job paying about ₹8 L or more from Apr 2027 would very likely end your EWS eligibility for 2028.** That's the same year you'd use it, and the job alone would cross the line.
+- **What EWS is worth:**
+
+  | Where | EWS advantage |
+  |---|---|
+  | Top IITs | median 48 points below General, about 3–4 marks |
+  | NITs | about 39 points |
+  | PSUs | about 3–5 marks easier |
+
+  In the band from 55 to 65 marks, that is about the difference between Kanpur and Madras.
+- **Decision rule:** add the value of EWS to the decision tree (section 12) when you compare AI job offers. A job at X ≥ 8 L means planning with **General** cutoffs for 2028.
+- **Verify the details with your tehsil or issuing authority before you rely on them:** which year's income counts, whether a certificate issued in 2027 is accepted, and how salary is counted. Each COAP, CCMT and PSU notice states which certificate it accepts. Usually it must be issued on or after 1 April of the admission year, or be valid on the application's closing date.
+
+### Your EWS chances of a COAP offer (last round; random 2022–26 year, cutoff drift N(+27, 50); 40,000 runs)
+| Course (EWS last cutoff) | 45 | 50 | 55 | **60** | **65** | 70 |
+|---|---|---|---|---|---|---|
+| Delhi EES (504) | 75% | 93% | 99% | 100% | 100% | 100% |
+| Guwahati Power (527) | 64% | 87% | 97% | 100% | 100% | 100% |
+| Delhi EEA (543) | 56% | 82% | 95% | 99% | 100% | 100% |
+| Madras EE2 without TA (549) | 53% | 80% | 94% | 99% | 100% | 100% |
+| Kanpur Power (555) | 50% | 77% | 93% | 99% | 100% | 100% |
+| Kanpur C&A (596) | 32% | 60% | 83% | 96% | 99% | 100% |
+| **Madras EE7 (614)** | 25% | 51% | 77% | **93%** | 99% | 100% |
+| **Madras EE2 with TA (622)** | 22% | 47% | 74% | **91%** | 98% | 100% |
+| **Hyderabad VLSI (663, 2025 figure)** | 12% | 31% | 56% | **79%** | **94%** | 99% |
+| Madras EE5 RF & Photonics (686) | 7% | 24% | 46% | 71% | 89% | 98% |
+| Madras EE4 (742) | 1% | 12% | 27% | 48% | 72% | 89% |
+| Jodhpur AI (General figure 739 is lower) | – | – | – | about 50% | about 73% | about 90% |
+| Hyderabad AI (General figure 772 is lower) | – | – | – | about 37% | about 60% | about 81% |
+| Smart Mobility (General figure 487 is lower) | about 82% (45) | 96% | 100% | 100% | 100% | 100% |
+
+**Caveat:** EWS lines are 1–3 seats, so EWS cutoffs are noisy. Hyderabad VLSI's 2026 EWS figure isn't in the repo; General jumped 736 → 808, so EWS may have risen too.
+
+### Your targets as EWS
+| Band | Raw marks | What it buys (EWS) |
+|---|---|---|
+| Floor | **50** | Delhi EES 93%, Guwahati Power 87%, Madras EE2 without TA 80%, Kanpur Power 77%, Smart Mobility 96% |
+| **Target** | **60** | **Madras EE2/EE7 91–93%, Kanpur C&A 96%, Hyderabad VLSI about 79% (2025)** |
+| Stretch | 65–70 | Hyderabad VLSI 94%, Madras EE5 89%, Madras EE4 72–89%, Hyderabad AI 60–81% |
+
+- **Keep preparing for an expected 73–75** (section 2.5). The EWS advantage lowers the marks you need for each seat by about 5. If you lose EWS (see the income note above), you fall back on the General table (target 65).
+- **NITs:** EWS round-1 gap is about 39 points. Goa VLSI .92/.99 and Jalandhar VLSI .70/.90 at 45/50 marks (section 9.4). **IIIT-B ECE gives no EWS advantage** (no category lists).
+- **PSUs:** EWS cutoffs are about 3–5 marks easier. For example, POWERGRID 2023 was 44 marks for EWS against 48.33 for UR. At 60 marks, P(POWERGRID call) moves from about .4 (General) to about .7–.8 (EWS, rough).
+
+---
+
 <a id="1"></a>
 ## 1. Where you stand today (18 Dec 2026)
 
@@ -83,7 +143,8 @@ Built on 2026-12-18 from **everything in this repo**, combined in one place:
 | Job | 9:00–6:30 | Realistic study ceiling ≈ 30 h/week |
 | Career plan | AI-engineer job by **1 Apr 2027** | Shapes the whole Jan–May 2027 window and the M.Tech decision |
 | Exam | GATE EE, early Feb 2028 | About 59 weeks left |
-| Category, age, CGPA, current salary | **Not in the repo** | Needed for PSU age caps, PMRF and EWS rows. See section 16 |
+| Age / CGPA / category | **22 / 8.05 / General-EWS** | All PSU age caps cleared; PMRF ≥ 8.0 met narrowly; EWS lowers the marks needed for each seat by about 5. **The EWS income limit counts your own salary** (section 0b) |
+| Current salary | Not in the repo | Needed for the decision tree (section 12) |
 
 ### 1.2 Progress (from git and `Lectures/`)
 **Done:**
@@ -791,7 +852,7 @@ Marks are average-year equivalent (use your score or AIR). X = your AI salary in
 
 | Gap | Why it matters | How to fill it |
 |---|---|---|
-| **Your age, CGPA/aggregate %, category** | PSU age caps, the 65% rule, PMRF, EWS rows | Tell me |
+| ~~Your age, CGPA, category~~ | Received: 22, 8.05, General-EWS (section 0b) | Still needed: the official CGPA→% figure and your family income for the EWS certificate |
 | **Videos actually watched; real minutes per video** | The finish-date projection swings about 2 months | Tell me, or keep a weekly log |
 | **Videos per subject in the course index** | Triage and hour split per subject | Share the course index |
 | **Current salary; AI-job offer X (by Mar 2027)** | The decision tree (section 12) | Tell me when known |
