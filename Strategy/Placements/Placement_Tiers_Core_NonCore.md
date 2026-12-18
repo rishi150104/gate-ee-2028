@@ -259,5 +259,68 @@ No data: Delhi CTE Electric Mobility.
 - **Category 7 is mostly Weak:** materials courses usually place under half at 6–9 LPA; only Madras PH1 has had a strong year.
 - **Most courses have no course-level data;** their labels rest on department figures or are missing.
 
+## 6. All IITs: every eligible course rated Great, Good or Decent (2026-12-18)
+
+Every course type (core EE, electronics, comm, AI, robotics, EV, energy, materials, biomedical, industrial), using the section 5 criteria. ⚠️ = eligibility wording is vague. "Institute-level" = label from the whole-IIT median (section 1), so the real course figure is probably 2–5 LPA lower.
+
+| # | IIT | Course | Type | Median LPA | % placed | Label | Cutoff (Gen) | Data quality |
+|---|---|---|---|---|---|---|---|---|
+| 1 | Madras | EE2 Power Systems & PE | Core EE | 22.1 (EE dept) | – (institute 95%) | **Great** | 672–730 | Department |
+| 2 | Madras | EE4 Electronic Systems & Instrumentation | Electronics | 22.1 (EE dept) | – | **Great** | 851 | Department |
+| 3 | Madras | EE5 RF & Photonics | Electronics | 22.1 (EE dept) | – | **Great** | 723 | Department |
+| 4 | Madras | EE6 Integrated Circuits & Systems | Electronics | 22.1 (EE dept) | – | **Great** | 901 | Department |
+| 5 | Madras | EE7 Control & Optimization | Core EE | 22.1 (EE dept) | – | **Great** | 718 | Department |
+| 6 | Madras | PH1 Functional Materials | Materials | 23.7 / 12.5 | – | **Great** (swings to Decent) | 710 | Department, 2 years |
+| 7 | Hyderabad | Microelectronics & VLSI | Electronics | 27.9 / 27.0 | 94% / 96% | **Great** | 808 | Official RTI, 2021-23 |
+| 8 | Hyderabad | AI | AI | 21.75 | 94% | **Great** | 772 | RTI, 2023 |
+| 9 | Bombay | EE1–EE7, SC Systems & Control | Core EE | 20.4 (whole IIT) | EE M.Tech 81% | **Great** (institute-level) | Not published | Institute-level |
+| 10 | Kanpur | Power Engg, Control & Automation | Core EE | 15.7 (whole IIT) | EE dept 94% | **Great** (institute-level) | 618 | Institute-level |
+| 11 | Hyderabad | Smart Mobility | EV | 20.75 | 84% | **Good** (just short of Great) | **487** | RTI, 2023 |
+| 12 | Guwahati ⚠️ | Power Engineering | Core EE | 15.7 / 15 / 15 | 64% / 83% / 83% | **Good** | 559 | Official, 3 years |
+| 13 | Guwahati ⚠️ | Signal Processing & ML | Comm / SP | 18.7 / 22.1 / 21.5 | 50% / 36% / 87% | **Good** (pay Great, % falling) | 588 | Official, 3 years |
+| 14 | Jodhpur | AI | AI | 14.2 / 15.0 | 92% / 80% | **Good** | 739 | Official |
+| 15 | Jodhpur | Data & Computational Sciences | AI | 14.9 / 9.5 | 80% / 90% | **Good** (swings to Weak) | – | Official, small batch |
+| 16 | Madras | ED1 Electric Vehicles | EV | 15.0 (dept, 2023-24) | – | **Good** | 751 | Department, old |
+| 17 | Madras | ED2 Robotics | Robotics | 15.0 (dept, 2023-24) | – | **Good** | 722 | Department, old |
+| 18 | Kanpur | Management Sciences | Industrial | 17.2–19.5 | 100% (16/16) | **Good** (Great if 19.5 is the median) | Not published | Official |
+| 19 | Palakkad | System-on-Chip Design | Electronics | average 14.3–16 | 69–88% | **Good / Decent** | **494** | Official, small batch |
+| 20 | Delhi | EES, EEP, EEA | Core EE | 16.0 (whole IIT) | 80% (whole IIT) | **Good** (institute-level) | 582 | Institute-level |
+| 21 | Guwahati ⚠️ | Systems, Control & Automation | Core EE | 12.0 / 15 / 15 | 60% / 33% / 100% | **Decent** | – | Official, small batch |
+| 22 | Guwahati ⚠️ | Data Science | AI | 13.2 / 12 / 16.5 | 60–77% | **Decent** | 806 | Official |
+| 23 | Guwahati ⚠️ | Robotics & AI | Robotics | 12.0 / 12 / 13.0 | 64–88% | **Decent** | 747 | Official |
+| 24 | Jodhpur | Microelectronics & VLSI | Electronics | 13.0 | 42–63% | **Decent** | – | Official |
+| 25 | Jodhpur | Cyber Physical Systems | AI | 10.0 / 10.7 | 44% / 83% | **Decent** (Weak in 2025) | – | Official |
+| 26 | Jodhpur | AR & VR ⚠️ | AI | 10.0 | 100% | **Decent** | – | Official, 1 year |
+| 27 | Jodhpur | Quantum Technologies ⚠️ | Physics | 13.0 / 9.6 | 100% / 83% | **Decent** (Weak in 2026) | 613 | Official, 6 students |
+| 28 | Madras | MA1 Industrial Maths | AI | 13.1 (dept) | – | **Decent** | 879 | Department |
+| 29 | Madras | ME3 Manufacturing | Industrial | 12.2 (dept) | – | **Decent** | 674 | Department |
+| 30 | Madras | MM2 Semiconductor Materials | Electronics | 12.0 (dept) | – | **Decent** | 717 | Department |
+| 31 | Madras | AM2 Biomedical | Biomedical | 11.7 (dept) | – | **Decent** | – | Department |
+| 32 | Hyderabad | Energy Science & Technology | Energy | 12.0 | 86% (6/7) | **Decent** | – | RTI, 2022-23 |
+| 33 | Delhi | JOP Opto-Electronics | Electronics | 11 (was 20) | 14 placed | **Decent** (falling) | 531 | Official |
+| 34 | Roorkee | Drives & PE, Power Systems, EV Tech, Instrumentation, Systems & Control | Core EE / EV | about 12 (whole IIT) | EE dept 70% | **Decent** (institute-level) | – | Institute-level |
+| 35 | Dharwad | Microelectronics & VLSI | Electronics | 10.5 (EE dept) | 83% | **Decent** | 350 min | Department |
+| 36 | Dharwad | Comm, SP & ML | Comm / SP | 10.5 (EE dept) | 83% | **Decent** | – | Department |
+| 37 | Dharwad | PE & Power Systems | Core EE | 10.5 (EE dept) | 83% | **Decent** | – | Department |
+| 38 | Tirupati | Microelectronics & VLSI, RF & Microwave, SP Comm & ML | Electronics | average 14.4 (EE dept) | 54% | **Decent** | – | Unverified |
+| 39 | Mandi | Power Electronics & Drives | Core EE | 13 / 7.8 | 67% | **Decent / Weak** | 461 | Unverified |
+| 40 | Indore | EV Technology | EV | average about 10.5 | – | **Decent** | – | Unverified, 2023 |
+| 41 | Indore | Materials Sci & Engg | Materials | average 9.9 or 12 | – | **Decent / Weak** | – | Unverified |
+
+**IITs with no course above Weak**
+
+| IIT | Why |
+|---|---|
+| Kharagpur | Under 60% placed in every course with data; no salary data |
+| ISM Dhanbad | 45–58% placed; median 9.5 |
+| Ropar | 50% placed; median 9.5 |
+| Bhubaneswar | Medians 7–9 |
+| Patna | No course data; all-M.Tech average 14.5, 80% placed |
+| Gandhinagar | EE median 10, 41% placed (unverified) |
+| BHU, Jammu | No reliable data |
+| Goa, Bhilai | Batches too small to judge |
+
+**Best value by cutoff:** Hyderabad Smart Mobility (487), Palakkad SoC (494), Delhi JOP (531), Guwahati Power (559), Guwahati SP & ML (588).
+
 ---
 *Saved 2026-12-17 from a Claude Code session, based on repo placement, cutoff and eligibility data as of that date.*
