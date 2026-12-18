@@ -161,5 +161,103 @@ Bhubaneswar Signal Processing & Comm (median 7.3), Guwahati Environmental, Rural
 3. **The catch with VLSI and AI:** pay is high, but **placement % has been falling** (Guwahati SP&ML 50%, Jodhpur VLSI 42%). These jobs also want strong programming or chip-design skills, which a power-background B.Tech has to build during the M.Tech.
 4. **Compared with core EE:** at the same IIT, non-core usually pays **5–10 LPA more**, but core power gives you the PSU route and steadier, less competitive jobs.
 
+## 5. Course-wise labels for non-core courses open to you (2026-12-18)
+
+Covers every non-core IIT course you're eligible for in categories 1–5 and 7 of the eligibility list (`../Admissions/IIT_MTech_Eligibility_EE.md`): electronics, communication, AI, robotics, EV, and materials/physics. Data comes from [IIT_MTech_Placements_EE.md](IIT_MTech_Placements_EE.md). ⚠️ = eligibility wording is vague.
+
+**Criteria** (same thresholds as section 1; "Strong" is called **Great** here):
+
+| Label | Median CTC | % placed |
+|---|---|---|
+| **Great** | 18+ LPA | 85%+ |
+| **Good** | 14–18 LPA | 65–85% |
+| **Decent** | 10–14 LPA | 55–75% |
+| **Weak** | under 10 LPA | any |
+
+Rule: the median sets the label; if % placed is below that label's band, drop one level. Batches under 10 and third-party figures are flagged.
+
+### 1. Electronics, VLSI and semiconductors
+| Course | Median | % placed | Label | Data |
+|---|---|---|---|---|
+| Hyderabad Microelectronics & VLSI | 27.9 / 27.0 | 94% / 96% | **Great** | Official RTI, 2021-23 (old). Cutoff about 808 |
+| Madras EE4 / EE5 / EE6 / EE7 | 22.1 (EE dept) | not published (institute 95%) | **Great** | Department, includes power |
+| Palakkad System-on-Chip | average 14.3–16 (no median) | 69–88% | **Good / Decent** | Official, small batch |
+| Jodhpur Microelectronics & VLSI | 13.0 | 63% (2026), 42% (2025) | **Decent** | Official |
+| Delhi JOP Opto-Electronics | 11 (was 20) | 14 placed | **Decent**, falling | Official |
+| Madras MM2 Semiconductor Materials | 12.0 (dept) | – | **Decent** | Department |
+| Dharwad Microelectronics & VLSI | 10.5 (EE dept) | 83% | **Decent** | Department, all 3 courses |
+| Hyderabad Semiconductor Materials & Devices | 9.5 (MSME dept) | 79% | **Weak** | Official, 2022-23 |
+| Roorkee Solid State Electronic Tech | – | 0/5, 1/6 | **Weak** | Official |
+
+% only: Delhi EEN 80%, CRF 67% (unverified); Roorkee ECE dept 75%; Roorkee Photonics 4/5; Bombay SMP 86%; Kanpur EE dept 94%; Kharagpur EE4 58% (unverified); Mandi VLSI 56% ("median 23" unverified). No data: Bombay EE5/EE6/EE7, Kanpur VLSI and Optoelectronics, Indore VLSI, Gandhinagar ICDT, Tirupati, Goa, Bhilai.
+
+### 2. Communication, signal processing and ML
+| Course | Median | % placed | Label | Data |
+|---|---|---|---|---|
+| Guwahati SP & ML | 18.7 / 22.1 / 21.5 | 50% / 36% / 87% | **Good**: Great pay, falling % | Official, 3 years |
+| Dharwad Comm, SP & ML | 10.5 (EE dept) | 83% | **Decent** | Department |
+| Bhubaneswar SP & Comm | 7.3 / 19.5 / 11.5 | 56% / 33% / 50% | **Weak** | Official, small batch |
+| Kharagpur EE5 SP & ML | – | 54% | **Weak on %** | Unverified |
+
+No data: Bombay EE1, Tirupati, Goa, Bhilai, Delhi JTM, Roorkee CNSP.
+
+### 3. AI, data science and computing
+| Course | Median | % placed | Label | Data |
+|---|---|---|---|---|
+| Hyderabad AI | 21.75 | 94% | **Great** | RTI, 2023. Cutoff about 772 |
+| Jodhpur AI | 14.2 / 15.0 | 92% / 80% | **Good** | Official |
+| Jodhpur Data & Computational Sci | 14.9 / 9.5 | 80% / 90% | **Good / Weak**, swings | Official, small batch |
+| Guwahati Data Science | 13.2 / 12 / 16.5 | 60–77% | **Decent** | Official |
+| Madras MA1 Industrial Maths | 13.1 (was 20) | – | **Decent** | Department |
+| Jodhpur AR & VR ⚠️ | 10.0 | 100% | **Decent** | Official, 1 year |
+| Jodhpur Cyber Physical Systems | 10.0 / 10.7 | 44% / 83% | **Weak / Decent** | Official |
+| ISM CSE / AI & DS | 9.5 (all M.Tech) | 58% | **Weak** | Interim |
+| Bhilai Data Science & AI, CSE ⚠️ | 7.3 (all M.Tech) | 56–100% | **Weak** | Small batch |
+
+% only: Roorkee AI 64% / 100%, Data Science 58% / 93%; Kanpur Cognitive Systems 100%; Kanpur CSE ⚠️ 99% (all programmes). No data: Kharagpur AI and IM1, Delhi AIB and JCS, Kanpur AI for Sustainability, BHU Decision Sciences, Roorkee Applied Maths.
+
+### 4. Robotics, drones, aerospace and space
+| Course | Median | % placed | Label | Data |
+|---|---|---|---|---|
+| Madras ED2 Robotics | 15.0 (Engg Design dept, 2023-24) | – | **Good** | Department, old; no 2024-25 M.Tech value |
+| Guwahati Robotics & AI ⚠️ | 12.0 / 12 / 13.0 | 64% / 69% / 88% | **Decent** | Official, 3 years |
+| Jodhpur Robotics | 9.5 / 9.4 | 91% / 100% | **Weak** pay, reliable % | Official |
+| Kanpur Space & Planetary Sci | – | 33% | **Weak on %** | Department |
+
+% only: Bombay AE2 (Aerospace M.Tech 65%, unverified); Kanpur Flight Mechanics and UAS (AE dept 80%); Patna Mechatronics (all M.Tech 80%, average 14.5); Indore Space Engg (dept average 14.7 or 26, unverified); Bhilai Mechatronics 1/1, 2/2. No data: Delhi JRB, Kharagpur AT3, Ropar Drones, Roorkee Space Sci; Jodhpur Drones has no graduates yet.
+
+### 5. Electric vehicles
+| Course | Median | % placed | Label | Data |
+|---|---|---|---|---|
+| Hyderabad Smart Mobility | 20.75 | 84% (16/19) | **Good**, just short of Great on % | RTI, 2023. Cutoff about 487, **best value** |
+| Madras ED1 Electric Vehicles | 15.0 (Engg Design dept, 2023-24) | – | **Good** | Department, old |
+| Indore EV Technology | average 10.35–10.7 | – | **Decent** | Unverified, 2023 |
+| Kharagpur AT2 Electric Transportation | – | 4/4 | no pay data | Unverified |
+| Roorkee EV Technology | – | EE dept 70% | probably **Decent** | Department, no salary |
+| Bhilai EV Technology ⚠️ | 7.3 (all M.Tech) | 3/3 | too small | Official |
+
+No data: Delhi CTE Electric Mobility.
+
+### 7. Materials, physics, photonics and quantum
+| Course | Median | % placed | Label | Data |
+|---|---|---|---|---|
+| Madras PH1 Functional Materials | 23.7 / 12.5 | – | **Great / Decent**, swings | Department, 2 years |
+| Jodhpur Quantum Technologies ⚠️ | 13.0 (2025) / 9.6 (2026) | 100% / 83% | **Decent → Weak** | Official, 6 students; cutoff about 613 |
+| Hyderabad ICME | 9.5 (MSME dept) | 79% | **Weak** | RTI, 2022-23 |
+| Bhubaneswar Metallurgical & Materials | 7.2 / 8.7 / 13.1 | 45–50% | **Weak** | Official |
+| Jodhpur Materials Engg | 6.25 / 7.2 | 57% / 88% | **Weak** | Official |
+| Indore Materials Sci & Engg | average 9.9 or 12 | – | **Weak / Decent** | Unverified |
+| Kanpur Materials Science | – | 14% | **Weak** | Department |
+| Kharagpur PH3 Functional Materials | – | 31% (5/16) | **Weak** | Unverified |
+| Roorkee Nanoscience & Nanotech | – | 0/6, 1/2 | **Weak** | Official |
+
+% only: Kanpur Photonics 100%; Roorkee Photonics 4/5, 5/7; Bombay CME/CR/MS (Metallurgy M.Tech 86%, unverified); Indore Applied Optics (dept average 14.7 or 26, unverified); Patna Materials (all M.Tech only). No data: Delhi PHA and PHM, Hyderabad Photonics and QSSD, BHU Materials and Ceramic, Ropar Materials, Bhilai MSME.
+
+### Summary
+- **Great:** Hyderabad VLSI, Hyderabad AI, Madras EE electronics courses (all need about 770–900).
+- **Good:** Hyderabad Smart Mobility (about 487), Guwahati SP & ML (about 588), Jodhpur AI (about 739), Madras ED1/ED2, Palakkad SoC (about 494).
+- **Category 7 is mostly Weak:** materials courses usually place under half at 6–9 LPA; only Madras PH1 has had a strong year.
+- **Most courses have no course-level data;** their labels rest on department figures or are missing.
+
 ---
 *Saved 2026-12-17 from a Claude Code session, based on repo placement, cutoff and eligibility data as of that date.*
