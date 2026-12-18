@@ -2,6 +2,8 @@
 
 All new career data for GATE EE goes in this file (PSU jobs, M.Tech/MS, PhD, government and research jobs, private sector, salaries, cutoffs, placements). Add the newest entry at the top of its section, with the date and source.
 
+The full list of central and Maharashtra government exams is in [Govt_Exams_Central_Maharashtra.md](Govt_Exams_Central_Maharashtra.md).
+
 Earlier research: [Career_Guide_After_GATE_EE.md](Career_Guide_After_GATE_EE.md), and the IIT/NIT/IIIT `../Admissions/*_MTech_Eligibility_EE.md`, `../Admissions/*_MTech_Cutoffs_EE.md`, `../Placements/*_MTech_Placements_EE.md` files.
 
 ## Entries
