@@ -1,4 +1,4 @@
-# Writes ../Strategy/Electric_Circuits.md from classified.json (run from ocr_text/)
+# Writes ../Strategy/Subjects/Electric_Circuits/Electric_Circuits.md from classified.json (run from ocr_text/)
 import json,re,collections
 d=[q for q in json.load(open('classified.json',encoding='utf-8')) if q['subject']=='Electric Circuits']
 by=collections.defaultdict(list)
@@ -9,5 +9,5 @@ for t in sorted(by,key=lambda t:-len(by[t])):
     for q in sorted(by[t],key=lambda q:(q['year'],q['set'],q['q'])):
         txt=re.sub(r'\s*(\([A-D]\))\s*',r'\n- \1 ',q['text'].strip())
         out.append(f"### GATE {q['set']} · Q{q['q']} · {q['marks']} mark{'s'*(q['marks']>1)}\n\n{txt}\n")
-open('../Strategy/Electric_Circuits.md','w',encoding='utf-8').write('\n'.join(out))
+open('../Strategy/Subjects/Electric_Circuits/Electric_Circuits.md','w',encoding='utf-8').write('\n'.join(out))
 print(len(d),{t:len(v) for t,v in by.items()})

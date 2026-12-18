@@ -1,4 +1,4 @@
-"""Split each (subject, topic) into microtopics by keyword -> ../Strategy/GATE_EE_Microtopic_Analysis.md (run from ocr_text/)
+"""Split each (subject, topic) into microtopics by keyword -> ../Strategy/PYQ_Analysis/GATE_EE_Microtopic_Analysis.md (run from ocr_text/)
 Each question gets the FIRST matching microtopic in list order (specific before generic), else 'Other / mixed'."""
 import json, re, collections
 
@@ -338,7 +338,7 @@ for s in sorted(subj_m, key=lambda s: -subj_m[s]):
                 '| Microtopic | Avg marks 16–26 | Years asked | Qs 2016–26 | Qs 2007–26 | Last asked |', '|---|---:|---:|---:|---:|---:|']
         items = sorted(((mt, a) for (s2, t2, mt), a in agg.items() if (s2, t2) == (s, t)), key=lambda x: (x[0] == OTHER, -x[1]['marks16'], -x[1]['q']))
         out += [row(mt, a) for mt, a in items] + ['']
-open('../Strategy/GATE_EE_Microtopic_Analysis.md', 'w', encoding='utf-8').write('\n'.join(out))
+open('../Strategy/PYQ_Analysis/GATE_EE_Microtopic_Analysis.md', 'w', encoding='utf-8').write('\n'.join(out))
 print(f'unmatched {unmatched}/{len(rows)}')
 for (s, t), v in sorted(top_m.items(), key=lambda x: -x[1]):
     o = agg.get((s, t, OTHER), {'q': 0})['q']; tot = sum(a['q'] for k, a in agg.items() if k[:2] == (s, t))
