@@ -322,5 +322,115 @@ Every course type (core EE, electronics, comm, AI, robotics, EV, energy, materia
 
 **Best value by cutoff:** Hyderabad Smart Mobility (487), Palakkad SoC (494), Delhi JOP (531), Guwahati Power (559), Guwahati SP & ML (588).
 
+## 7. Cutoffs of the section 6 courses: round 1 and last round, General and EWS, with raw marks (2026-12-18)
+
+Cutoffs from [../Admissions/Last_Round_Cutoffs_EE.md](../Admissions/Last_Round_Cutoffs_EE.md). **Marks** use the 5-year score-to-marks average in [../Careers/PSU_Guide_EE.md](../Careers/PSU_Guide_EE.md) (900≈71.5, 850≈67, 800≈63, 750≈59, 700≈55, 650≈51, 600≈47, 550≈43, 500≈39.5, 450≈35.5, 400≈31), interpolated; the mapping moves about ±4 marks a year. **Roorkee** publishes normalised marks of the last student admitted; converted to raw marks with the 2026 topper (92), then to a score. Madras, Delhi, Guwahati and Palakkad publish one closing figure, so they have no R1. "CFTI" = round 1 went to IIT graduates on CGPA, no GATE figure. \* = institute-level placement label.
+
+No cutoff at all: Bombay, Kanpur Management Sciences, Jodhpur VLSI and Data & Computational Sciences (no GATE offer in 2026), Tirupati, Indore.
+
+### 7a. General
+
+| # | IIT · Course | Label | R1 score | R1 ≈ marks | Last score | Last ≈ marks | Year / note |
+|---|---|---|---|---|---|---|---|
+| 1 | Madras EE6 IC & Systems | Great | – | – | 901 | 72 | 2026, one figure |
+| 2 | Madras EE4 Electronic Systems | Great | – | – | 851 | 67 | 2026, one figure |
+| 3 | Hyderabad VLSI | Great | 850 | 67 | 808 | 64 | R1 2025, last 2026 (2025 last: 736) |
+| 4 | Hyderabad AI | Great | 905 | 72 | 772 | 61 | 2025, R10 |
+| 5 | Madras EE2 Power Systems & PE | Great | – | – | 730 | 57 | With TA; 672 without |
+| 6 | Madras EE5 RF & Photonics | Great | – | – | 723 | 57 | 2026 |
+| 7 | Madras EE7 Control & Optimization | Great | – | – | 718 | 56 | 2026 |
+| 8 | Madras PH1 | Great | – | – | 710 | 56 | 2026 |
+| 9 | Kanpur Control & Automation | Great* | 799 | 63 | 682 | 54 | 2025, R7 |
+| 10 | Kanpur Power Engg | Great* | 728 | 57 | 618 | 48 | 2025, R7 |
+| 11 | Madras ED1 EV | Good | – | – | 751 | 59 | With TA; 584 without |
+| 12 | Jodhpur AI | Good | 799 | 63 | 739 | 58 | 2026, R10 |
+| 13 | Madras ED2 Robotics | Good | – | – | 722 | 57 | 2026 |
+| 14 | Delhi EEA Systems, Learning & Control | Good* | – | – | 635 | 50 | 2025, one figure |
+| 15 | Delhi EEP Power Electronics | Good* | – | – | 614 | 48 | 2025 |
+| 16 | Guwahati SP & ML | Good | – | – | 588 | 46 | 2025, lowest offered |
+| 17 | Delhi EES Power Systems | Good* | – | – | 582 | 46 | 2025 |
+| 18 | Guwahati Power Engg | Good | – | – | 559 | 44 | 2025 |
+| 19 | Palakkad SoC | Good/Decent | – | – | 494 | 39 | 2026, all rounds |
+| 20 | Hyderabad Smart Mobility | Good | 649 | 51 | 487 | 38 | 2025, R9 |
+| 21 | Madras MA1 | Decent | – | – | 879 | 70 | 2026 |
+| 22 | Madras AM2 Biomedical | Decent | – | – | 811 | 64 | With TA; 744 without |
+| 23 | Guwahati Data Science | Decent | – | – | 806 | 63 | 2025 |
+| 24 | Guwahati Robotics & AI | Decent | – | – | 747 | 59 | 2025 |
+| 25 | Madras MM2 | Decent | – | – | 717 | 56 | 2026 |
+| 26 | Roorkee Instrumentation & AI | Decent* | – | – | ≈688 | 54 | 2026, last admitted |
+| 27 | Madras ME3 | Decent | – | – | 674 | 53 | 2026 |
+| 28 | Jodhpur AR & VR ⚠️ | Decent | CFTI | – | 643 | 50 | 2026, R10 |
+| 29 | Roorkee Drives & PE | Decent* | – | – | ≈633 | 50 | 2026 |
+| 30 | Roorkee Systems & Control | Decent* | – | – | ≈621 | 49 | 2026 |
+| 31 | Jodhpur Quantum ⚠️ | Decent | CFTI | – | 613 | 48 | 2026, R10 |
+| 32 | Guwahati Systems, Control & Automation | Decent | – | – | 598 | 47 | 2025 |
+| 33 | Jodhpur Cyber Physical Systems | Decent | 718 (R3) | 56 | 588 | 46 | 2026, R9 |
+| 34 | Roorkee EV Tech | Decent* | – | – | ≈588 | 46 | 2026 |
+| 35 | Roorkee Power System | Decent* | – | – | ≈571 | 45 | 2026 |
+| 36 | Dharwad VLSI | Decent | ~590 | 46 | 534 | 42 | 2026, R10 |
+| 37 | Delhi JOP | Decent | – | – | 531 | 42 | 2025 |
+| 38 | Hyderabad Energy Sci | Decent | 629 | 49 | 521 | 41 | 2025, R8 |
+| 39 | Dharwad Comm, SP & ML | Decent | 560 | 44 | 463 | 37 | 2026, R10 |
+| 40 | Mandi PE & Drives | Decent/Weak | 545 | 43 | 461 | 36 | 2026, R10 |
+| 41 | Dharwad PE & Power Systems | Decent | 568 | 44 | 426 | 33 | 2026, R10 |
+
+### 7b. EWS
+
+| # | IIT · Course | Label | R1 score | R1 ≈ marks | Last score | Last ≈ marks | General last | Note |
+|---|---|---|---|---|---|---|---|---|
+| 1 | Madras EE6 IC & Systems | Great | – | – | 844 | 67 | 901 | 2026, one figure |
+| 2 | Hyderabad AI | Great | 880 | 70 | 777 | 61 | 772 | 2025, last at R6 |
+| 3 | Madras EE4 Electronic Systems | Great | – | – | 742 | 58 | 851 | 2026 |
+| 4 | Madras EE5 RF & Photonics | Great | – | – | 686 | 54 | 723 | 2026 |
+| 5 | Hyderabad VLSI | Great | – | – | 663 | 52 | 808 | 2025, R6 (no 2026 EWS figure) |
+| 6 | Madras EE2 Power Systems & PE | Great | – | – | 622 | 49 | 730 | With TA; 549 without |
+| 7 | Madras EE7 Control & Optimization | Great | – | – | 614 | 48 | 718 | 2026 |
+| 8 | Kanpur Control & Automation | Great* | 752 | 59 | 596 | 47 | 682 | 2025, R7 |
+| 9 | Kanpur Power Engg | Great* | 653 | 51 | 555 | 43 | 618 | 2025, R7 |
+| 10 | Jodhpur AI | Good | 804 | 63 | 751 | 59 | 739 | 2026, R5; **above General** |
+| 11 | Hyderabad Smart Mobility | Good | 704 | 55 | 615 | 48 | 487 | 2025, R7; **above General** |
+| 12 | Madras ED1 EV | Good | – | – | 588 | 46 | 751 | With TA; 484 without |
+| 13 | Delhi EEA | Good* | – | – | 543 | 43 | 635 | 2025 |
+| 14 | Guwahati Power Engg | Good | – | – | 527 | 41 | 559 | 2025 |
+| 15 | Delhi EEP | Good* | – | – | 519 | 41 | 614 | 2025 |
+| 16 | Delhi EES | Good* | – | – | 504 | 40 | 582 | 2025 |
+| 17 | Guwahati Data Science | Decent | – | – | 744 | 59 | 806 | 2025 |
+| 18 | Guwahati Robotics & AI | Decent | – | – | 718 | 56 | 747 | 2025 |
+| 19 | Madras AM2 Biomedical | Decent | – | – | 689 | 54 | 811 | With TA |
+| 20 | Jodhpur Cyber Physical Systems | Decent | – | – | 621 | 49 | 588 | 2026, R4; **above General** |
+| 21 | Jodhpur Quantum ⚠️ | Decent | – | – | 598 | 47 | 613 | 2026, R7 |
+| 22 | Jodhpur AR & VR ⚠️ | Decent | – | – | 573 | 45 | 643 | 2026, R10 |
+| 23 | Roorkee Drives & PE | Decent* | – | – | ≈566 | 44 | ≈633 | 2026, last admitted |
+| 24 | Roorkee Power System | Decent* | – | – | ≈558 | 44 | ≈571 | 2026 |
+| 25 | Roorkee EV Tech | Decent* | – | – | ≈540 | 42 | ≈588 | 2026 |
+| 26 | Dharwad VLSI | Decent | 576 | 45 | 495 | 39 | 534 | 2026, R10 |
+| 27 | Delhi JOP | Decent | – | – | 479 | 38 | 531 | 2025 |
+| 28 | Dharwad Comm, SP & ML | Decent | 503 | 40 | 459 | 36 | 463 | 2026, R10 |
+| 29 | Mandi PE & Drives | Decent/Weak | 495 | 39 | 433 | 34 | 461 | 2026, R10 |
+| 30 | Dharwad PE & Power Systems | Decent | 499 | 39 | 409 | 32 | 426 | 2026, R10 |
+| 31 | Hyderabad Energy Sci | Decent | 611 | 48 | 323 | 25 | 521 | 2025, R10 |
+
+No EWS figure: Madras ED2, MA1, ME3, MM2, PH1; Guwahati SP & ML and Systems, Control & Automation; Palakkad SoC; Roorkee Systems & Control and Instrumentation.
+
+### 7c. Summary by label
+
+| Label | Round | General: courses | General avg / median (range) | General ≈ marks avg / median (range) | EWS: courses | EWS avg / median (range) | EWS ≈ marks avg / median (range) |
+|---|---|---|---|---|---|---|---|
+| **Great** | R1 | 4 | 820 / 825 (728–905) | 65 / 65 (57–72) | 3 | 762 / 752 (653–880) | 60 / 59 (51–70) |
+| **Great** | Last | 10 | 751 / 727 (618–901) | 59 / 57 (48–72) | 9 | 678 / 663 (555–844) | 53 / 52 (43–67) |
+| **Good** | R1 | 2 | 724 / 724 (649–799) | 57 / 57 (51–63) | 2 | 754 / 754 (704–804) | 59 / 59 (55–63) |
+| **Good** | Last | 10 | 617 / 601 (487–751) | 48 / 47 (38–59) | 7 | 578 / 543 (504–751) | 45 / 43 (40–59) |
+| **Decent** | R1 | 6 | 602 / 579 (545–718) | 47 / 45 (43–56) | 5 | 537 / 503 (495–611) | 42 / 40 (39–48) |
+| **Decent** | Last | 21 | 624 / 613 (426–879) | 49 / 48 (33–70) | 15 | 547 / 558 (323–744) | 43 / 44 (25–59) |
+
+### 7d. What this means
+1. **R1 → last round usually drops 60–160 points (typically about 110, or 8–12 marks).** R1 is the safe mark; the last round is what you get by staying in COAP until R10.
+2. **General marks targets:** Great about 65 for R1 / 57 waiting; Good about 57 / 47; Decent about 45–48.
+3. **EWS last-round cutoffs run about 40–75 points (4–5 marks) below General:** Great about 52, Good about 43, Decent about 44.
+4. **EWS is not always lower:** Jodhpur AI, Hyderabad Smart Mobility and Jodhpur CPS closed higher for EWS (1–2 seats that fill early). Cheapest Good seats for EWS: Delhi EES/EEP/EEA (504–543) and Guwahati Power (527).
+5. **Decent's General average is above Good's** because of high-cutoff Madras and Guwahati courses (MA1, AM2, Data Science), where brand drives demand.
+6. **At the 70-mark target,** almost every R1 cutoff is cleared in either category; category matters only at 45–55 marks.
+7. **R1 samples are small** (2–6 courses a label); treat those rows as rough.
+
 ---
 *Saved 2026-12-17 from a Claude Code session, based on repo placement, cutoff and eligibility data as of that date.*
