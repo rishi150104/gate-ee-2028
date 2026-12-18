@@ -303,6 +303,86 @@ Official whole-IIT NIRF only (table above). The placement report and RTI links o
 
 ---
 
+### Course-wise search for core EE courses at the 7 old IITs (2026-12-18)
+
+Web search for course-level figures (placed/sat, median) for power, drives and control M.Tech courses. Result: **only IIT Guwahati publishes them officially** (see its table above). Everything else is department-level, unverified third-party, or a chart reading.
+
+| IIT | Course | Year | Placed / sat | % placed | Median LPA | Source |
+|---|---|---|---|---|---|---|
+| Madras | EE2 Power Systems & Power Electronics | 2024-25 | about 10 graduated, read from a bar chart; no placed count | – | – | [CPC report 2024-25](https://placement.iitm.ac.in/downloads/CPC_REPORT_2024_25.pdf) p.11, OFFICIAL chart. The chart counts "career path chosen", not jobs. 2023-24 report has no course page. |
+| Delhi | EEP Power Electronics, Machines & Drives | 2024-25 | 2/5 | 40% | – | [usemynotes.com](https://usemynotes.com/iit-delhi-mtech-placements-record-2024-25-highest-package-average-package-top-companies/), UNVERIFIED; base is students who registered with OCS; placements were still running |
+| Delhi | Power Systems | 2024-25 | 0/1 | 0% | – | same, UNVERIFIED |
+| Delhi | Control & Automation | 2024-25 | 2/6 | 33% | – | same, UNVERIFIED |
+| Kharagpur | EE1, EE2, EE3 | 2024 | 0/1, 3/4, 0/2 | – | – | collegesearch.in, UNVERIFIED (already listed above); nothing better found |
+| Bombay | SC Systems & Control | 2023-24 | 5 placed | 83% | – | Official 2023-24 report (CollegeDekho mirror); EE2/EE3 not split, all EE M.Tech 92/113 (81%). From 2024-25 IITB stopped publishing average and highest packages. |
+| Kanpur | Power Engineering, Control & Automation | – | no data | – | – | Only EE department 94% (all degrees). EE recruiter brochure (spo.iitk.ac.in/assets/Brochures26_27/EE.pdf) is image-only, not checked. Shiksha marks Power Engineering "discontinued Jul 2023", which conflicts with the EE department page (UNVERIFIED). |
+| Roorkee | all 5 EE courses | – | no data | – | – | Only department totals (above). Collegedunia shows Drives & PE median 11 and "Power System & Control" average 18, with no year or counts: not usable. |
+
+- Tiny counts (0/1, 2/5) mean most students skipped placements (PhD, PSU, opting out) or the data is incomplete. They don't show a course can't place people.
+- Real course-wise figures need an RTI to each IIT's placement office, or asking current students.
+- Not checked: IIT Delhi EE placement brochure 2022, RTI replies, student magazines that didn't show up in search.
+
+### Course-wise search for core EE courses at the mid-tier IITs (2026-12-18)
+
+Same search as above, for power, drives and control M.Tech courses. **Only IIT Bhubaneswar publishes official course figures every year** (its table is above). Ropar's official EE figure is effectively course-level because EE runs one M.Tech (Power Engineering).
+
+| IIT | Course | Year | Placed / sat | % placed | Median LPA | Source |
+|---|---|---|---|---|---|---|
+| Bhubaneswar | Power System Engg / Power Electronics & Drives | 2024–2026 | see table above | 64–100% | 7–12.5 | OFFICIAL |
+| Ropar | Power Engineering (only EE M.Tech) | 2024-25 | 19/38 | 50% | – | OFFICIAL (above) |
+| Ropar | EE M.Tech | 2022-23 | 9/28 | 32% | – | [collegedekho](https://www.collegedekho.com/news/iit-ropar-records-82-placement-drop-in-packages-45233/), UNVERIFIED. Same page's "2025-26: 66.67%, avg 11.96" row is likely wrong (11.96 is the 2024 PG-wide average). |
+| ISM Dhanbad | Power System Engg | 2025-26 | 5/8 | 63% | – | [Careers360](https://www.careers360.com/university/indian-institute-of-technology-indian-school-of-mines-dhanbad/placement), UNVERIFIED |
+| ISM Dhanbad | Power Electronics & Electrical Drives | 2025-26 | 3/8 | 38% | – | same, UNVERIFIED. No row for Intelligent Control & Instrumentation. |
+| ISM Dhanbad | EE department M.Tech | 2023-24 | – | 65% | – | [Official report](https://www.iitism.ac.in/storage/files/placement-report-2024.pdf), chart only |
+| ISM Dhanbad | All M.Tech | 2025-26 | 199/349 | 57% | 9.5 (avg 11.02) | iitianvibes.com quoting the official report as on 30.06.2026, UNVERIFIED (PDF not found) |
+| Hyderabad | Power Electronics & Power Systems (PEPS) | 2020 / 2021 / 2021-22 | 5 placed / 4/11 / 8/11 | – | medians unreadable | [RTI reply](https://www.iith.ac.in/assets/files/pdf/rti/2022/10.Reply.pdf), OFFICIAL, old; 2021-22 as of Feb 2022 |
+| Hyderabad | Systems & Control | 2020 / 2021 / 2021-22 | 4/6 / 2/3 / 1/1 | – | 6.3 (2021-22) | same RTI, OFFICIAL, old |
+| Gandhinagar | M.Tech EE (no split) | 2025 | 7/17 | 41% | 10 (avg 11.79) | [getmyuni](https://www.getmyuni.com/college/indian-institute-of-technology-iit-gandhinagar-placements), UNVERIFIED; conflicts with the official 78% all-M.Tech rate |
+| Mandi | Power Electronics & Drives | 2025 | 6/9 | 67% | 13 (no source) | [Careers360](https://www.careers360.com/university/indian-institute-of-technology-mandi/placement) (cites NIRF 2025) and getmyuni, UNVERIFIED; sites call it "Devices" |
+| Mandi | Power Electronics & Drives | 2024 | 7 placed (7/7 per CollegeSearch) | – | 7.8 | Careers360 / CollegeSearch, UNVERIFIED and self-contradictory |
+| Patna | Power and Control System Engg | 2024 | 2/7 | 29% | – | [getmyuni](https://www.getmyuni.com/college/indian-institute-of-technology-iit-patna-placements), UNVERIFIED |
+| BHU | Power Systems, Machines & Drives, Control, Power Electronics | – | no data | – | – | Course brochures have no stats. A "2024: 25/77, median 7.5" figure (Smart Achievers) names no course and conflicts with NIRF: not used. |
+| Indore | Power Systems & Power Electronics | – | no data | – | – | Only all-M.Tech totals (above) |
+| Jodhpur | Power Systems & Power Electronics | – | no batch yet | – | – | First listed in the 2026-27 admission advert; first graduates likely 2028 |
+
+- **Pattern:** where course data exists, core power courses at mid-tier IITs sit around **7–13 LPA medians** and roughly **30–65% placed** (Bhubaneswar is the exception at 64–100%).
+- **RTI leads at IIT Hyderabad:** its RTI logs show requests (08-04-2024 and 14-04-2025) asking for course-wise placed %, and average CTC for PEPS and Systems & Control, batches 2020-22 to 2023-25. No replies are published. Quoting those requests in your own RTI is the quickest route.
+- Not checked: ISM annual report 2024-25, ISM Electrical brochure (403), IIT Patna CCDC and IIT BHU EEE brochure (sites unreachable), Indore annual report 2023-24 (403), Jodhpur EE newsletter 2025-26 (too large).
+
+### Course-wise search for electronics courses open to you, top and mid IITs (2026-12-18)
+
+Programmes from [../Admissions/Electronics_Programmes_IIT_EE.md](../Admissions/Electronics_Programmes_IIT_EE.md). Rows already in the tables above (Guwahati SPML, Bhubaneswar SPC, Jodhpur 2024-25, Roorkee department rows) are not repeated except where new data was found.
+
+| IIT | Course | Year | Placed / sat | % placed | Median LPA (avg) | Source |
+|---|---|---|---|---|---|---|
+| Hyderabad | Microelectronics & VLSI | 2022-23 | 17 of 18 eligible sat | 94% | **27.88** (33.67) | [RTI 2023-24-91](https://www.iith.ac.in/assets/files/pdf/rti/2023-24/RTI-2023-24-91.Reply.pdf), OFFICIAL |
+| Hyderabad | Microelectronics & VLSI | 2021-22 | 25 of 25 eligible sat | 96% | **27.0** (30.75) | same RTI, OFFICIAL. No data from 2023-24 on; RTI requests for it are logged but replies not published |
+| Jodhpur | Intelligent VLSI | 2026 | 5/8 | 63% | 13.0 (12.92) | [Official 2026 table](https://iitj.ac.in/PageImages/Gallery/07-2026/Data-for-Placement-TP-Portal-2026-B-Tech-and-M-Tech-639186739192248631.pdf), July 2026, may not be final; average equals the Robotics row, possibly a typo |
+| Jodhpur | Quantum Technologies | 2026 | 5/6 | 83% | 9.6 (9.56) | same, OFFICIAL |
+| Delhi | JOP Opto-Electronics & Optical Comm | 2025-26 / 2023-24 / 2022-23 | 14 placed / – / – | – | 11 (25.71) / 20 (18) / 20 (18) | [JOP brochure](https://oeoc.iitd.ac.in/jop/wp-content/uploads/2026/10/Jop_Placement_Brochure.pdf), OFFICIAL. 2025-26 average skewed by one 1.2 Cr offer; 7 of 14 went to one firm; 2024-25 missing from the brochure |
+| Delhi | JOP | 2024-25 | 3/16 | 19% | – | [usemynotes](https://usemynotes.com/iit-delhi-mtech-placements-record-2024-25-highest-package-average-package-top-companies/), UNVERIFIED, placements still running |
+| Delhi | EEN Integrated Electronics & Circuits | 2024-25 | 8/10 | 80% | – | same, UNVERIFIED |
+| Delhi | CRF RF Design & Technology | 2024-25 | 10/15 | 67% | – | same, UNVERIFIED |
+| Delhi | JVL VLSI Design Tools (industry-sponsored) | 2024-25 | 2/2 | – | – | same, UNVERIFIED |
+| Kharagpur | EE4 Instrumentation & Integrated Electronics | "2024" | 7/12 | 58% | – | collegesearch.in, UNVERIFIED (above) |
+| Kharagpur | EE5 Signal Processing & ML | "2024" | 7/13 | 54% | – | same |
+| Mandi | VLSI | 2025 | 10/18 | 56% | – | [Careers360](https://www.careers360.com/university/indian-institute-of-technology-mandi/placement) (cites NIRF 2025), UNVERIFIED |
+| Mandi | VLSI | 2024 / 2023 | 10/15 or 15/15 / 7/14 or 4 placed | – | 23 / 21.5 (may be all M.Tech) | Shiksha snippets, UNVERIFIED and conflicting |
+| Patna | VLSI & Embedded Systems | 2022 | 10 offers | – | avg 23.17 | upGrad, UNVERIFIED. getmyuni's "2024: 2/7" repeats across three courses: not used |
+| Bombay | SMP (Metallurgy department, all M.Tech) | 2023-24 | 30/35 | 86% | – | collegesearch.in, department-level, likely from the official report |
+| Bombay | EE1, EE5, EE6 | – | no data | – | – | getmyuni "EE5 median 13" has no year or source: not used |
+| Madras | EE4, EE5, EE6, MM2, PH1 | – | no data | – | – | Only department medians above. A student review says RF & Photonics "about 75% placed, 15 LPA": anecdote |
+| Kanpur | Microelectronics & VLSI, Optoelectronics, Photonics | – | no data | – | – | Department % only (EE 94%, Photonics 100%). Two sites say the VLSI M.Tech was discontinued Jul 2023; EE department still lists it (unresolved) |
+| Roorkee | all 8 electronics courses | – | no course split | – | – | ECE total and Photonics/SSEM/Nanotech rows above. 2024-25 annual report not checked (timed out) |
+| Indore | VLSI Design & Nanoelectronics | – | no data | – | – | – |
+| Hyderabad | Semiconductor Materials & Devices, Photonics | – | no new data | – | – | MSME department 2022-23 11/14, median 9.5 (above) |
+| ISM | Intelligent Control & Instrumentation | – | no data | – | – | Official report and EE brochure blocked (403) |
+| Gandhinagar | IC Design & Technology | – | no data | – | – | Only an unverified EE-wide 2025 figure (7/17, median 10) |
+
+- **Best documented electronics option open to you:** IIT Hyderabad VLSI, median about 27–28 LPA with 94–96% placed (2021-23), but its cutoff is about 808.
+- **Typical range elsewhere:** 11–23 LPA medians where any figure exists; small batches (6–18) make % placed jump around.
+- Electronics and VLSI courses out-earn power courses at the same IIT wherever both are known (Hyderabad VLSI 27.9 vs Systems & Control 6.3; Guwahati SPML 18.7 vs Power 15.7).
+
 ## What stands out (for core EE courses)
 - **Best-documented EE placements:**
   - **IIT Guwahati:** Power Engineering, median about 15 LPA with 65–85% placed. Signal Processing & ML: 18–22 LPA.
