@@ -1,6 +1,6 @@
 # Agent instructions (Claude Code, Antigravity, any coding agent)
 
-GATE EE 2028 study repo. `Strategy/` = `Plans/`, `Study_Methods/`, `PYQ_Analysis/`, `Subjects/<Subject>/` (topic guides + PYQ sets), `Admissions/` (eligibility, cutoffs, seats), `Placements/`, `Careers/` (incl. `PhD/`); `EE/` = PYQ papers, `ocr_text/` = PYQ text + classification,
+GATE EE 2028 study repo. `Revision/<Subject>/` = end-to-end revision sheets; `Strategy/` = `Plans/`, `Study_Methods/`, `PYQ_Analysis/`, `Subjects/<Subject>/` (topic guides + PYQ sets), `Admissions/` (eligibility, cutoffs, seats), `Placements/`, `Careers/` (incl. `PhD/`); `EE/` = PYQ papers, `ocr_text/` = PYQ text + classification,
 `Lectures/<Subject>/<Lecture N>/` = one folder per lecture (videos stay local, never commit them).
 
 **Engineering Maths topic guides** ("do the same as limits", "next topic: X"): follow `Strategy/Study_Methods/Topic_Guide_Workflow.md` exactly. Its topic log says what's done and what's next.
