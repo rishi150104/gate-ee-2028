@@ -1,0 +1,1158 @@
+=== PAGE 1 ===
+Graduate Aptitude Test in Engineering 2017
+QuestionPaperName:
+Civil Engineering 12th feb 2017 session 2
+SubjectName:
+Civil Engineering
+Duration:
+180
+Total Marks:
+100
+百中
+Organizing
+ Institute:
+Indian Institute of Technology Roorkee
+=== PAGE 2 ===
+Question Number :1
+Correct : 1 Wrong : -0.33
+Consider the following simultaneous equations(with c and cbeing constants):
+3x1+2.x2=C1
+4x1+x2=C2
+Thecharacteristic equationfor thesesimultaneousequations is
+(A)x²-4-5=0
+(B)²-4+5=0
+(C)x²+4-5=0
+(D)²+4+5=0
+Question Number : 2
+Correct : 1 Wrong : -0.33
+dw
+Let w = f (x, y), where x and y are functions of t. Then, according to the chain rule.
+is equal
+dt
+to
+dw dx
+dwdt
+(A)
+dxdt
+dy dt
+dw dx
+dw dy
+(B)
+dxdt
+dydt
+dw dx
+dw dy
+(C)
+dx dt
+dy dt
+dwdx
+dw dy
+(D)
+dxdt
+dy dt
+Question Number :3
+Correct : 1 Wrong : -0.33
+Given that thescope of the constructionwork iswell-definedwithall its drawings,specifications,
+quantities and estimates, which one of the following types of contract would be most preferred?
+(A)EPCcontract
+(B)Percentageratecontract
+(C)Item rate contract
+(D) Lump sum contract
+=== PAGE 3 ===
+Question Number : 4
+Correct : 1 Wrong : -0.33
+Let G be the specific gravity of soil solids,w the water content in the soil sample,y the unit
+weight of water, and y, the dry unit weight of the soil. The equation for the zero air voids line in a
+compaction testplotis
+Gyw
+Gyw
+(A) Ya = 1+Gw
+“+I=(0)
+Gnv
+(D) Ya=1-yw
+Gw
+(B) ya=
+Gnv
+Question Number : 5
+Correct : 1 Wrong : -0.33
+Consider the following statements related to the pore pressure parameters, A and B:
+P.A alwayslies between 0 and 1.0
+Q.A can be less than 0 or greater than 1.0
+R.Balwaysliesbetween O and1.0
+S.B canbeless than O or greater than1.0
+Forthesestatements.which one ofthefollowingoptionsiscoirect?
+(A) P and R
+(B) P and S
+(C) Q and R
+(D) Q and S
+Question Number : 6
+Correct : 1 Wrong : -0.33
+Consider a rigid retainingwall with partially submerged cohesionless backfill with a surcharge.
+Which one of thefollowingdiagrams closelyrepresents theRankine'sactive earthpressure
+distribution againstthiswall?
+(A)
+(B)
+(C)
+(D)
+=== PAGE 4 ===
+Question Number : 7
+Correct : 1 Wrong : -0.33
+If a centrifugal pump has an impeller speed of N (in rpm), discharge Q (in m?/s) and the total head
+H (in m). the expression for the specific speed N, of the pump is given by
+NQ0.5
+NQ0.5
+NQ0.5
+NQ
+(B) Ns =
+(C) Ns =
+(D) Ns =
+(A) Ns =
+H0.75
+H0.75
+H0.5
+H
+Question Number : 8
+Correct : 1 Wrong : -0.33
+Asper NoisePollution(Regulation and Control)Rules 2000 ofIndia,the day timenoise limit for a
+residential zone, expressed in dB(A) Leq. is
+(A) 55
+(B) 65
+(C) 75
+(D) 85
+Question Number : 9
+Correct : 1 Wrong : -0.33
+Followingobservationshavebeenmadefortheelevationand temperaturetoascertain thestability
+of the atmosphere:
+Elevation (in m)
+Temperature (in°C)
+10
+15.5
+60
+15.0
+130
+14.3
+Theatmosphereisclassified as
+(A) Stable
+(B) Unstable
+(C) Neutral
+(D) Inverse
+Question Number : 10
+Correct : 1 Wrong : -0.33
+Themost important type of species involved in the degradation of organicmatter in the case of
+activatedsludgeprocessis
+(A) autotrophs
+(B)heterotrophs
+(C) prototrophs
+(D) photo-autotrophs
+=== PAGE 5 ===
+Question Number : 11
+Correct : 1 Wrong : -0.33
+For a broad gauge railway track on a horizontal curve of radius R (in m).the equilibrium cant e
+requiredforatrainmoving at aspeed ofV(inkmperhour)is
+V2
+(A) e= 1.676
+R
+(B) e = 1.315
+R
+(C) e = 0.80
+R
+(D) e = 0.60
+R
+Question Number :12
+Correct : 1 Wrong : -0.33
+The safety within a roundabout and the efficiency of a roundabout canbeincreased.respectively.
+by
+(A)increasingtheentryradiusandincreasingtheexitradius
+（B)increasingtheentryradiusanddecreasingtheexitradius
+(C)decreasingtheentryradiusandincreasingtheexitradius
+(D) decreasing the entry radius and decreasing the exit radius
+Question Number : 13
+Correct : 1 Wrong : -0.33
+Themethod of orientationused,when theplane table occupies aposition notyetlocated on the
+map. is called as
+(A) traversing
+(B) radiation
+(C) levelling
+(D) resection
+=== PAGE 6 ===
+Question Number : 14
+Correct : 1 Wrong : -0.33
+Consider theframeshownin thefigure:
+If theaxial and sheardeformations in differentmembersof theframe are assumed tobenegligible
+thereductioninthedegreeofkinematicalindeterminacywould beequal to
+(A) 5
+(B) 6
+(C) 7
+(D) 8
+Question Number : 15
+Correct : 1 Wrong : -0.33
+Letthe characteristicstrengthbedefined as thatvalue,belowwhichnotmorethan 5o%of the
+results are expected to fall.Assuming a standard deviation of 4 MPa, the target mean strength (in
+MPa)tobeconsideredinthemixdesignofaM25concretewouldbe
+(A) 18.42
+(B) 21.00
+(C) 25.00
+(D) 31.58
+=== PAGE 7 ===
+Question Number : 16
+Correct : 1 Wrong : -0.33
+Inamaterialunderastateofplanestrain,a10x10mmsquarecentered atapointgetsdeformed as
+shown in the figure.
+10 mm
+10mm
+π一
++0.0005rad
+2
+0.004mm
+If the shear strain y at this point is expressed as 0.001k (in rad). the value of k is
+(A) 0.50
+(B) 0.25
+(C) -0.25
+(D) -0.50
+Question Number : 17
+Correct : 1 Wrong : -0.33
+Theplateload testwasconductedon aclayeystratabyusingaplateof0.3mx0.3m dimensions,
+and the ultimate load per unitarea for the plate was found to be 180kPa.The ultimate bearing
+capacity(inkPa) of a 2m wide squarefootingwould be
+(A) 27
+(B) 180
+(C) 1200
+(D) 2000
+Question Number : 18
+Correct : 1 Wrong : 0
+Foraconstructionproject,themeanandstandarddeviationofthecompletiontimeare2oodays
+and 6.1 days, respectively.Assume normal distribution and use the value of standard normal
+deviate=1.64 for the 95% confidence level.The maximum time required (in days) for the
+completion of theprojectwould be
+=== PAGE 8 ===
+QuestionNumber :19
+Correct : 1 Wrong : 0
+is
+Question Number : 20
+Correct : 1 Wrong : 0
+A two-faced faircoinhasitsfacesdesignated ashead(H)and tail(T).Thiscoinistossed threetimes
+in succession to record the following outcomes:H, H,H.If the coin is tossed one more time. the
+probability (up to one decimal place) of obtaining H again.given the previous realizations of H. H
+and H.would be
+Question Number : 21
+Correct : 1 Wrong : 0
+Asheetpilehasanembedmentdepthof12mina homogeneoussoil stratum.Thecoefficientof
+permeability of soil is 10-° m/s. Difference in the water levels between the two sides of the sheet pile
+is4m.Theflownetisconstructedwithfivenumberofflowlinesandelevennumberof
+equipotential lines. The quantity of seepage (in cm’/s per m, up to one decimal place) under the
+sheet pile is
+Question Number : 22
+Correct : 1 Wrong : 0
+TheVPI(verticalpointofintersection)is100maway(whenmeasuredalong thehorizontal)from
+theVPC(vertical point of curvature).If thevertical curveisparabolic,thelengthof the curve (in
+metersandmeasured alongthehorizontal)is
+QuestionNumber:23
+Correct : 1 Wrong : 0
+During a storm eventin a certainperiod.therainfall intensity is 3.5cm/hourand the Φ-indexis
+1.5 cm/hour.The intensity ofeffective rainfall (in cm/hour,up to one decimal place) for this period
+is
+=== PAGE 9 ===
+Question Number : 24
+Correct : 1 Wrong : 0
+During an experiment, the initial infiltration capacity was observed to be 200 mm/h. After a long
+time,theinfiltrationcapacitywasreduced to25mm/h.Iftheinfiltration capacity after1 hourwas
+90 mm/h, the value of the decay rate constant, k (in h-1, up to two decimal places)
+is
+Question Number : 25
+Correct : 1 Wrong : 0
+While aligningahillroadwitharulinggradientof6%,ahorizontalcurveofradius50m is
+thiscasewouldbe
+Question Number : 26
+Correct : 2 Wrong : -0.66
+The tangent to the curverepresented byy=xln.xisrequired tohave 45°inclinationwith the
+x-axis.Thecoordinatesof thetangentpointwouldbe
+(A) (1,0)
+(B) (0.1)
+(C) (1,1)
+(D) (V2,√2)
+=== PAGE 10 ===
+Question Number : 27
+Correct : 2 Wrong : -0.66
+Consider thefollowing definiteintegral:
+Thevalue of the integral is
+π
+π
+π
+π
+(A)
+(B)
+(C)
+(D)
+24
+12
+48
+64
+Question Number : 28
+Correct : 2 Wrong : -0.66
+[1
+51
+IfA=
+and B =
+3
+ABT is equal to
+6
+2
+8
+[38
+28]
+[3
+401
+(A)
+(B)
+32
+56]
+[42
+8
+[43
+271
+[38
+321
+(D)
+34
+50l
+28
+56
+Question Number : 29
+Correct : 2 Wrong : -0.66
+Considerthefollowingsecond-orderdifferential equation:
+y"-4y'+3y=2t-3t²
+The particular solution of the differential equation is
+(A)-2-2t-t²
+(B)-2t-t²
+(C) 2t - 3f2
+(D) -2 -2t -3f²
+=== PAGE 11 ===
+Question Number : 30
+Correct : 2 Wrong : -0.66
+Group I gives a list of test methods and test apparatus for evaluating some of the properties of
+OrdinaryPortland Cement(OPC) and concrete.GroupIIgives thelist of theseproperties.
+Group I
+Group II
+P.Le Chatelier test
+1.Soundness of OPC
+Q.Vee-Bee test
+2.Consistency and setting time of OPC
+R.Blaine airpermeabilitytest
+3.Consistency orworkability ofconcrete
+S.TheVicat apparatus
+4.Fineness of OPC
+The correctmatch of theitemsin GroupI with theitems in GroupIIis
+(A)P-1,Q-3,R-4,S-2
+(B) P-2.Q-3,R-1.S-4
+(C) P-4, Q-2, R-4, S-1
+(D) P-1, Q-4,R-2, S-3
+Question Number : 31
+Correct : 2 Wrong : -0.66
+Twoprismaticbeamshavingthesameflexuralrigidityof100okN-m²areshowninthefigures
+6 kN/m
+4 m
+120 kN
+S
+1m
+1m
+If themid-span deflectionsof thesebeams aredenoted by andS(asindicated in thefigures),the
+correct optionis
+(A) o = 02
+(B) o<02
+(C) o >82
+(D) >>
+=== PAGE 12 ===
+Question Number : 32
+Correct : 2 Wrong : -0.66
+Consider the three prismatic beams with the clamped supports P, Q,and R as shown in the figures.
+80 N
+20 N/m
+640 N.m
+E.I
+E.I
+EI
+8m
+8 m
+8m
+Given that the modulus of elasticity, E is 2.5x104 MPa; and the moment of inertia, Iis 8x10* mm4,
+the correct comparison of themagnitudes of the shear force S and the bending moment M
+developed at the supports is
+(A) Sp<S<SR:Mp=M=MR
+(B)Sp=S>SR;
+Mp=M>MR
+(C)SP
+<SO>SR:
+Mp=M。=MR
+(D) Sp<S<SR;Mp<M<MR
+Question Number : 33
+Correct : 2 Wrong : -0.66
+Consider thefollowingstatements:
+P.Wallsofonebrickthickaremeasuredinsquaremeters.
+Q. Walls of one brick thick are measured in cubic meters.
+R. No deduction in the brickwork quantity is made for openings in walls up to 0.1 m² area.
+S.For the measurement of excavationfrom the borrow pit in a fairly uniform ground,deadmen are
+left atsuitableintervals.
+For the abovestatements,the correct option is
+(A)P-False;Q-True;R-False;S-True
+(B)P-False;Q-True;R-False;S-False
+(C) P-True;
+；Q-False;R-True;S-False
+(D)P-True;Q-False;R-True;S-True
+=== PAGE 13 ===
+Question Number : 34
+Correct : 2 Wrong : -0.66
+Twoidenticalconcretepileshaving the plandimensions50cm×50cmaredrivenintoa
+homogeneous sandy layer as shown in the figures. Consider the bearing capacity factor Nq for
+Φ= 30° as 24.
+Dry Sand
+Saturated Sand
+y= 18 kN/m²
+Ysat = 19 kN/m²
+Φ=300
+Φ=30°
+If Qp1 and Qp2 represent the ultimate point bearing resistances of the piles under dry and
+submergedconditions,respectively,whichoneofthefollowingstatementsiscorrect?
+(A) Qp1 > Qp2 by about 100%
+(B) Qp1 <Qp2 by about 100%
+(C) Qp1 > Qp2 by about 5%
+D) Qp1 <Qp2 by about 5%
+Question Number : 35
+Correct : 2 Wrong : -0.66
+Followingare thestatementsrelated tothestresspathsinatriaxial testingofsoils:
+P.If o =o3. the stress point lies at the origin of the p-q plot.
+Q. If o = o3, the stress point lies on the p-axis of the p-q plot.
+R.If o >o,both the stresspointsp and q are positive.
+Forthe abovestatements.thecorrect combinationis
+(A)P-False:Q-True:R-True
+(B）P-True:Q-False:R-True
+（C)P-False:Q-True:R-False
+(D)P-True:Q-False:R-False
+=== PAGE 14 ===
+Question Number : 36
+Correct : 2 Wrong : -0.66
+Two carsP and Qaremovingin aracingtrackcontinuouslyfortwohours.Assume thatnoother
+vehiclesareusingthetrack during this time.The expressionsrelating thedistance travelled d(in
+km)and time t(inhour)forboth thevehiclesaregiven as
+P:d=60t
+Q: d = 60 t2
+Within thefirstone hour,themaximumspace headwaywould be
+（A)15kmat30minutes
+(B)15km at 15minutes
+(C) 30km at 30 minutes
+(D)30 km at 15 minutes
+Question Number : 37
+Correct : 2 Wrong : -0.66
+For theconstruction of a highway,a cut is tobemadeasshownin thefigure.
+Potential
+shear surface
+X
+X
+Point A
+The soilexhibitsc′=20 kPa.Φ'=18°,and theundrained shear strength=80kPa.Theunit
+weight of water is 9.81 kN/m². The unit weights of the soil above and below the ground water table
+are 18and 20 kN/m²,respectively.If the shear stress atPointA is50kPa,the factors of safety
+against the shear failure at this point, considering the undrained and drained conditions,
+respectively,would be
+(A) 1.6 and 0.9
+(B) 0.9 and 1.6
+(C) 0.6 and 1.2
+(D) 1.2 and 0.6
+=== PAGE 15 ===
+QuestionNumber:38
+Correct : 2 Wrong : 0
+Two towers, A and B, standing vertically on a horizontal ground. appear in a vertical aerial
+photographasshowninthefigure.
+B
+The length of the image of the tower A on the photograph is 1.5 cm and of the tower B is 2.0 cm.
+Thedistanceof thetopof thetowerA(asshownbythe arrowhead)is4.0cm and thedistanceof
+thetopof thetowerBis6.0cm,asmeasuredfrom theprincipalpointpof thephotograph.If the
+height of the towerB is80 m,the height(in meters) of the tower Ais
+QuestionNumber:39
+Correct : 2 Wrong : 0
+Ahollowcircularshafthasanouterdiameterof1o0mmandinnerdiameterof50mm.Ifthe
+allowable shear stress is 125 MPa.the maximum torque (in kN-m) that the shaft can resist
+is
+Question Number : 40
+Correct : 2 Wrong : 0
+Asimplysupportedrectangularconcretebeamofspan8mhastobeprestressedwithaforceof
+1600 kN. The tendon is of parabolic profile having zero eccentricity at the supports. The beam has
+tocarry anexternaluniformlydistributed loadofintensity30kN/m.Neglecting theself-weightof
+the beam, the maximum dip (in meters, up to two decimal places) of the tendon at the mid-span to
+balancetheexternalloadshouldbe
+=== PAGE 16 ===
+Question Number : 41
+Correct : 2 Wrong : 0
+Twoplatesof8mmthicknesseachareconnectedbyafilletweldof6mmthicknessasshownin
+the figure.
+50 mm
+100 mm
+100 mm →
+Thepermissible stressesintheplateand theweldare150MPaand 110MPa,respectively
+Assuming the length of the weld shown in the figure tobe the effective length, the permissible load
+P (in kN) is
+QuestionNumber:42
+Correct : 2 Wrong : 0
+Consider the portal frame shown in the figure and assume the modulus of elasticity,
+E = 2.5×104 MPa and the moment of inertia, I = 8x10* mm for all the members of the frame.
+2000kN
+1650kN/m
+2m
+EI
+EI
+S
+EI
+4m
+R
+The rotation (in degrees, up to one decimal place) at the rigid joint Q would be
+=== PAGE 17 ===
+QuestionNumber:43
+Correct : 2 Wrong : 0
+A 2 m long, axially loaded mild steel rod of 8 mm diameter exhibits the load-displacement (P-8)
+behaviorasshowninthefigure.
+14000
+12000
+Axial Load, P (kN)
+10000
+8000
+6000
+4000
+2000
+5
+8
+10
+Displacement,(mm)
+Assume the yield stress of steel as 250 MPa. The complementary strain energy (in N-mm) stored in
+thebaruptoitslinearelasticbehaviorwillbe
+Question Number : 44
+Correct : 2 Wrong : 0
+Considerasquare-shaped areaABCDon thegroundwithitscentreatM asshownin thefigure.
+Four concentratedvertical loads of P=5oookN are applied on this area,one ateachcorner.
+P
+m
+m
+The vertical stress increment (in kPa, up to one decimal place) due to these loads according to the
+Boussinesq's equation,at apoint5mrightbelowM,is
+=== PAGE 18 ===
+Question Number : 45
+Correct : 2 Wrong : 0
+The figure shows a U-tube having a 5 mm × 5 mm square cross-section filled with mercury
+(specific gravity = 13.6) up to a height of 20 cm in each limb (open to the atmosphere).
+50 cm
+Mercury
+20 cm
+If 5 cm² of water is added to the right limb, the new height (in cm. up to two decimal places) of
+mercuryintheLEFTlimbwillbe
+QuestionNumber:46
+Correct : 2 Wrong : 0
+A 1 m wide rectangular channel carries a discharge of 2 m?/s. The specific energy-depth diagram is
+prepared for the channel. It is observed in this diagram that corresponding to a particular specific
+energy, the subcritical depth is twice the supercritical depth. The subcritical depth (in meters, up to
+twodecimalplaces)isequalto
+=== PAGE 19 ===
+Question Number : 47
+Correct : 2 Wrong : 0
+A catchment is idealized as a 25kmx 25km square.It has fiveraingauges,one ateach corner and
+one at the center, as shown in the figure.
+G1 Q
+G5
+During a month,theprecipitation at these gauges ismeasured as G=300mm,G=285mm,
+G3 = 272 mm, G4 = 290 mm and G = 288 mm. The average precipitation (in mm, up to one decimal
+place) over the catchment during this month by using the Thiessen polygon method
+is
+Question Number : 48
+Correct : 2 Wrong : 0
+The culturable command area of a canal is 10.oo0 ha. The area grows only two crops—rice in the
+Kharif season and wheat in theRabi season.The design discharge of the canal isbased on the rice
+requirements,whichhas anirrigated areaof2500ha,baseperiodof 150days and deltaof 130cm.
+Themaximumpermissibleirrigated area(inha)forwheat,with a baseperiodof 120 days and delta
+of 50 cm,is
+Question Number : 49
+Correct : 2 Wrong : 0
+Water is pumped at a steady uniform flow rate of 0.01 m?/s through a horizontal smooth circular
+pipe of 100 mm diameter. Given that the Reynolds number is 800 and g is 9.81 m/s2, the head loss
+(in meters.upto one decimal place)perkm length due tofriction would be
+=== PAGE 20 ===
+Question Number: 50
+Correct : 2 Wrong : 0
+Thecompositionofamunicipalsolidwastesampleisgivenbelow:
+Percent by
+Moisture Content
+Energy Content
+Component
+Mass
+(%)
+(kJ/kg,on as-discarded basis)
+Food Waste
+20
+70
+2500
+Paper
+10
+4
+10000
+Cardboard
+10
+4
+8000
+Plastics
+10
+1
+14000
+Garden Trimmings
+40
+60
+3500
+Wood
+5
+20
+14000
+Tin Cans
+5
+2
+100
+The difference between the energy content of the waste sample calculated on dry basis and as-
+discarded basis (in kJ/kg)would be
+Question Number : 51
+Correct : 2 Wrong : 0
+For agivenwatersample,theratiobetweenBODs-day,2ocand theultimateBODis 0.68.Thevalue
+of the reaction rate constant k (on base e) (in day-,up to two decimal places)is
+Question Number : 52
+Correct : 2 Wrong : 0
+Amunicipalcorporationisrequired totreat1o00m/dayofwater.It isfound thatanoverflowrate
+of20m/daywillproduceasatisfactoryremovalof thediscretesuspendedparticlesatadepthof
+3m.The diameter（inmeters,rounded tothenearestinteger)of acircularsettling tankdesigned for
+theremovaloftheseparticleswouldbe
+=== PAGE 21 ===
+Question Number : 53
+Correct : 2 Wrong : 0
+The analysis of awater sampleproducesthefollowingresults:
+Ion
+milligrampermilli-equivalent
+Concentration
+for the ion
+(mg/L)
+Ca2+
+20.0
+60
+Mg2+
+12.2
+36.6
+Na+
+23.0
+92
+K+
+39.1
+78.2
+C1-
+35.5
+71
+SO42-
+48.0
+72
+HCO;-
+61.0
+122
+The total hardness(inmg/L as CaCO:)of thewater sampleis
+Question Number : 54
+Correct : 2 Wrong : 0
+The radii of relative stiffness of the rigid pavements P and Q are denoted by lp and lo.respectively.
+Thegeometric and material propertiesof the concreteslab andunderlying soil aregivenbelow:
+Concrete
+Soil
+Subgrade
+Pavement
+Length of
+Breadth
+Thickness
+Modulus of
+Poisson's
+Reaction
+Slab
+of Slab
+of Slab
+Elasticity
+Ratio
+Modulus
+P
+L
+B
+h
+E
+n
+K
+Q
+L
+B
+0.5h
+E
+n
+2K
+The ratio (up to one decimal place) of lp /lq is
+=== PAGE 22 ===
+Question Number : 55
+Correct : 2 Wrong : 0
+Anobseiverstandingon thedeckofa shipjustseesthetopofalighthouse.The topof the
+lighthouseis40mabovethesealeveland theheightoftheobseiverseyeis5mabovethesea
+level.The distance (in km,up to one decimal place) of the observer from the lighthouse
+is
+Question Number : 56
+Correct : 1 Wrong : -0.33
+The eventwould have been successful if you
+able to come.
+(A) are
+(B) had been
+(C) have been
+(D) would have been
+Question Number :57
+Correct : 1 Wrong : -0.33
+Therewasnodoubtthattheirworkwasthorough
+Which of thewords below is closest in meaning to the underlined word above?
+(A) pretty
+(B) complete
+(C) sloppy
+(D) haphazard
+Question Number : 58
+Correct : 1 Wrong : -0.33
+Fourcardslie on a table.Eachcardhasanumberprinted onone sideand a colour on the other.The
+faces visible on the cards are 2.3.red.and blue.
+Proposition: If a card has an even value on one side, then its opposite face is red.
+ThecardswhichMUsTbeturnedovertoverifytheaboveproposition are
+(A) 2,red
+(B) 2. 3.red
+(C) 2. blue
+(D) 2,red, blue
+=== PAGE 23 ===
+Question Number : 59
+Correct : 1 Wrong : -0.33
+x+2
+2x+4
+Whatisthevalue ofxwhen81x
+=144?
+(A) 1
+(B) -1
+(C)-2
+(D) Cannot be determined
+Question Number : 60
+Correct : 1 Wrong : -0.33
+Twodice are thrown simultaneously.Theprobability that theproduict of thenumbers appearing on
+the topfacesof thediceisaperfectsquareis
+(A) 1/9
+(B) 2/9
+(C) 1/3
+(D) 4/9
+Question Number : 61
+Correct : 2 Wrong : -0.66
+Bhaichungwasobservingthepatteinofpeopleenteringandleavingacarservicecentre.Therewas
+asinglewindowwherecustomerswerebeingserved.Hesawthatpeopleinevitablycameoutof the
+centrein the order that theywent in.However.the time they spentinsideseemed tovary alot:
+somepeoplecame outin a matter ofminuteswhilefor others it tookmuch longer.
+From this.what can one conclude?
+(A) The centre operates on a first-come-first-served basis. but with variable service times,
+depending on specific customer needs.
+(B) Customers were served in an arbitrary order.since they tookvarying amounts of time for
+servicecompletionin thecentre.
+(C) Since somepeople came out within a fewminutes ofentering the centre.the system is likely to
+operate on a last-come-first-served basis.
+(D)Enteringthecentreearlyensured thatonewouldhaveshorterservicetimes andmostpeople
+attempted to do this.
+=== PAGE 24 ===
+Question Number : 62
+Correct : 2 Wrong : -0.66
+A map shows the elevations of Darjeeling.Gangtok,Kalimpong.Pelling.and Siliguri.
+Kalimpong is at a lower elevation than Gangtok.Pelling is at a lower elevation than Gangtok.
+Pelling is at a higherelevation than Siliguri.Darjeeling is at a higher elevation than Gangtok.
+Which ofthefollowingstatementscanbeinferredfrom theparagraph above?
+i
+Pelling is at a higher elevation than Kalimpong
+Kalimpong is at a lower elevation than Darjeeling
+Kalimpong is at a higher elevation than Siliguri
+iv.
+Siliguri is at a lower elevation than Gangtok
+(A) Only ii
+(B) Only i and ii
+(C) Only ii and iv
+(D) Only ili and iv
+Question Number : 63
+Correct : 2 Wrong : -0.66
+P.Q.R,S.T and U are seated around a circular table.R is seated twoplaces to theright of Q.P is
+seated threeplacesto theleftofR.Sisseated oppositeU.If Pand Unowswitchseats.which of
+the following must necessarily be true?
+（A)Pisimmediatelyto therightofR
+（B)TisimmediatelytotheleftofP
+（C)Tisimmediatelytotheleftof PorPisimmediatelytotherightofQ
+(D) Uisimmediatelyto theright of RorPisimmediatelyto theleft of T
+Question Number : 64
+Correct : 2 Wrong : -0.66
+Budhan coversa distanceof19kmin 2hoursbycyclingonefourthof thetimeandwalking the
+rest.The next day hecycles (at the same speed asbefore) for half thetime and walks therest (at the
+samespeedasbefore)andcovers26kmin2hours.Thespeedinkm/h atwhichBudhanwalksis
+(A)1
+(B) 4
+(C) 5
+(D) 6
+=== PAGE 25 ===
+Question Number: 65
+Correct : 2 Wrong : -0.66
+Thepoints in the graph below represent the halts of a lift for durations of 1 minute. over a period of
+1 hour.
+5
+FloorNumber
+3
+000
+2
+0
+5
+10
+15
+20
+25
+30
+35
+40
+45
+50
+55
+60
+Time (min)
+Which of thefollowingstatements are correct?
+Theelevator never moves directlyfrom any non-ground floor to another non-ground floor
+overtheonehourperiod
+i
+Theelevatorstaysonthefourthfloorforthelongestdurationovertheonehourperiod
+(A)) Only i
+(B) Only ii
+(C) Both i and ii
+(D) Neither i nor ii
+=== PAGE 26 ===
+Q. No.
+Type
+Section
+Key
+Marks
+1
+MCQ
+CE-2
+A
+1
+2
+MCQ
+CE-2
+C
+1
+3
+MCQ
+CE-2
+D
+1
+4
+MCQ
+CE-2
+A
+1
+5
+MCQ
+CE-2
+C
+1
+6
+MCQ
+CE-2
+Mark to all
+1
+7
+MCQ
+CE-2
+C
+1
+8
+MCQ
+CE-2
+A
+1
+9
+MCQ
+CE-2
+B
+1
+10
+MCQ
+CE-2
+B
+1
+11
+MCQ
+CE-2
+B
+1
+12
+MCQ
+CE-2
+C
+1
+13
+MCQ
+CE-2
+D
+1
+14
+MCQ
+CE-2
+B
+1
+15
+MCQ
+CE-2
+C
+1
+16
+MCQ
+CE-2
+A or D
+1
+17
+MCQ
+CE-2
+B
+1
+18
+NAT
+CE-2
+209 to 219
+1
+19
+NAT
+CE-2
+133.9 to 134.1
+1
+20
+NAT
+CE-2
+0.5 to  0.5
+1
+21
+NAT
+CE-2
+1.6 to 1.6
+1
+22
+NAT
+CE-2
+199.99 to 200.01
+1
+23
+NAT
+CE-2
+1.9 to 2.1
+1
+24
+NAT
+CE-2
+0.98 to 1.00
+1
+25
+NAT
+CE-2
+1.49 to 1.51
+1
+26
+MCQ
+CE-2
+A
+2
+27
+MCQ
+CE-2
+A
+2
+28
+MCQ
+CE-2
+A
+2
+29
+MCQ
+CE-2
+A
+2
+30
+MCQ
+CE-2
+A
+2
+31
+MCQ
+CE-2
+A
+2
+32
+MCQ
+CE-2
+C
+2
+33
+MCQ
+CE-2
+D
+2
+34
+MCQ
+CE-2
+A
+2
+35
+MCQ
+CE-2
+A
+2
+36
+MCQ
+CE-2
+A
+2
+
+=== PAGE 27 ===
+37
+MCQ
+CE-2
+A
+2
+38
+NAT
+CE-2
+89 to 91
+2
+39
+NAT
+CE-2
+20 to 25
+2
+40
+NAT
+CE-2
+0.14 to 0.16 
+2
+41
+NAT
+CE-2
+59 to 61  
+2
+42
+NAT
+CE-2
+0.9 to 1.1 
+2
+43
+NAT
+CE-2
+Mark to all
+2
+44
+NAT
+CE-2
+187.0 to 192.0
+2
+45
+NAT
+CE-2
+20.70 to 20.76 
+2
+46
+NAT
+CE-2
+1.06 to 1.08
+2
+47
+NAT
+CE-2
+286.9 to 287.9
+2
+48
+NAT
+CE-2
+5150 to 5250 
+2
+49
+NAT
+CE-2
+65.0 to 69.0 
+2
+50
+NAT
+CE-2
+3850 to 3900
+2
+51
+NAT
+CE-2
+0.22 to 0.24
+2
+52
+NAT
+CE-2
+8 to 8
+2
+53
+NAT
+CE-2
+300 to 300 
+2
+54
+NAT
+CE-2
+1.9 to 2.1 
+2
+55
+NAT
+CE-2
+32.5 to 33.5 
+2
+56
+MCQ
+GA
+B
+1
+57
+MCQ
+GA
+B
+1
+58
+MCQ
+GA
+C
+1
+59
+MCQ
+GA
+B
+1
+60
+MCQ
+GA
+B
+1
+61
+MCQ
+GA
+A
+2
+62
+MCQ
+GA
+C
+2
+63
+MCQ
+GA
+C
+2
+64
+MCQ
+GA
+D
+2
+65
+MCQ
+GA
+D
+2

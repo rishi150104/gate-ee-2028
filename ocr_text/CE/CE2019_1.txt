@@ -1,0 +1,1496 @@
+=== PAGE 1 ===
+GATE2019GeneralAptitude(GA)Set-7
+Q. 1 -Q. 5 carry one mark each.
+Q.1
+The lecture was attended by quite
+students, so the hall was not very
+(A) a few, quite
+(B) few, quiet
+(C) a few, quiet
+(D) few, quite
+Q.2
+They have come a long way in
+trust among the users.
+(A) creating
+(B) created
+(C) creation
+(D) create
+On a horizontal ground, the base of a straight ladder is 6 m away from the base of a vertical
+pole. The ladder makes an angle of 45° to the horizontal. If the ladder is resting at a point
+located at one-fifth of the height of the pole from the bottom, the height of the pole is
+meters.
+(A) 15
+(B) 25
+(C) 30
+(D) 35
+IfE=10; J=20; O=30; and T = 40,what will be P +E + S + T?
+(A) 51
+(B) 82
+(C) 120
+(D) 164
+Q.5
+The CEO's decision to quit was as shocking to the Board as it was to
+(A) 1
+(B) me
+(C) my
+(D) myself
+GA
+1/3
+=== PAGE 2 ===
+GATE 2019 GeneralAptitude(GA) Set-7
+Q.6-Q.10 carrytwomarks each.
+Q.6
+The newcotton technology,Bollgard-Il,withherbicide tolerant traits hasdeveloped intoa
+thrivingbusiness inIndia.However, the commercial use of this technology is notlegal in
+India.Notwithstandingthat,reportsindicatethattheherbicidetolerantBtcottonhadbeen
+purchased byfarmersatanaverageof Rs200more thanthecontrolpriceofordinary
+cotton,and planted in15%of the cottongrowing area inthe 2017Kharif season.
+Whichoneof thefollowingstatementscanbeinferredfrom thegivenpassage?
+(A)Farmerswant toaccess thenewtechnology if Indiabenefitsfrom it
+(B) Farmers want to access the new technology even if it is not legal
+(C) Farmers want to access the new technology for experimental purposes
+(D)Farmers want to access the new technology by paying high price
+Q.7
+In a sports academy of 300 people, 105 play only cricket, 70 play only hockey, 50 play
+only football, 25 play both cricket and hockey, 15 play both hockey and football and 30
+play both cricket and football. The rest of them play all three sports. What is the percentage
+of people who play at least two sports?
+(A) 23.30
+(B) 25.00
+(C) 28.00
+(D) 50.00
+Q.8
+"The increasing interest in tribal characters might be a mere coincidence, but the timing is
+of interest. None of this, though, is to say that the tribal hero has arrived in Hindi cinema,
+or that the new crop of characters represents the acceptance of the tribal character in the
+industry. The films and characters are too few to be described as a pattern."
+What does the word ^arrived' mean in the paragraph above?
+(A) reached a terminus
+(B) came to a conclusion
+(C) attained a status
+(D) went to a place
+0.9
+A square has sides 5 cm smaller than the sides of a second square. The area of the larger
+square is four times the area of the smaller square. The side of the larger square is 
+cm.
+(A) 18.50
+(B) 15.10
+(C) 10.00
+(D) 8.50
+GA
+2/3
+=== PAGE 3 ===
+GATE2019GeneralAptitude(GA)Set-7
+Q.10P, Q,R, S and T are related and belong to the same family.P is the brother of S.Q is the
+wife of P. R and T are the children of the siblings P and S respectively.Which one of the
+followingstatementsisnecessarilyFALSE?
+(A)S is the aunt of R
+(B) S is the aunt of T
+(C)Sisthesister-in-lawofQ
+(D)S is the brother of P
+END OF THE QUESTIONPAPER
+GA
+3/3
+=== PAGE 4 ===
+GATE2019
+CE-(Set No 1) Stage 2
+Q.1-Q.25carryonemarkeach.
+Q.1
+Whichoneofthefollowingiscorrect?
+(sin4x）
+lim
+tanx
+(A) lim
+2and
+x→0
+（sin2x）
+x→0
+sin4x）
+lim
+tanx
+(B) lim
+and
+x→0
+(sin2x
+x→0
+sin4x
+lim
+lim
+tanx
+(C)
+8and
+x→0
+（sin2x）
+x→0
+(sin4x）
+(D) lim
+tanx
+2and
+lim
+x→0
+(sin2x）
+x→0
+Q.2
+Consider a two-dimensional flow through isotropicsoil along x directionand
+z direction. If h is the hydraulic head, the Laplace's equation of continuity is expressed as
+h
+oh
+oh
+oh
+oh
+oh
+(A)
+(B）
+ox
+ax
+0
+Oz
+ax
+oz
+02h
+0²h
+0h
+dh
+0h
+(C)
+Ox
+az
+Ox
+z0x0
+022
+0.3
+A simple mass-spring oscillatory system consists of a mass m, suspended from a spring of
+stiffness k. Considering z as the displacement of the system at any time t, the equation of
+motion for the free vibration of the system is mz + kz = O . The natural frequency of the
+system is
+k一
+k
+m-k
+(A)
+(C)
+m
+(B)
+(D)
+m
+m
+k
+For a small value of h, the Taylor series expansion for f (x + h) is
+(A) f(x)+hf'(x)+
++...0
+3！
+h3
+(B) f(x)-hf’(x)+
+31
+h3
+(C) f(x)+hf'(x)+
+(x)+...
+3
+(D) f(x)-hf'(x)+"
++...
+CE- Set 1 (Stage 2)
+1/16
+=== PAGE 5 ===
+GATE2019
+CE-(Set No1) Stage 2
+Q.5
+Aplanetrussisshowninthefigure(notdrawntoscale).
+20 kN L 20 kN
+20 kN
+K
+N
+20kN
+m
+P
+m
+m
+F
+H
+J
+M
+R
+2 m
+2m
+2m
+2m
+2m
+2m
+m
+Which one of the options contains ONLY zero force members in the truss?
+(A) FG, FI, HI, RS
+(B) FG, FH, HI, RS
+(C) FI, HI, PR, RS
+(D) FI, FG, RS, PR
+Q.6
+An element is subjected to biaxial normal tensile strains of 0.0030 and 0.0020. The normal
+strain in the plane of maximum shear strain is
+(A) Zero
+(B) 0.0010
+(C) 0.0025
+(D) 0.0050
+Q.7
+Consider the pin-jointed plane truss shown in the figure (not drawn to scale). Let Rp, Ro, and
+Rr denote the vertical reactions (upward positive) applied by the supports at P, Q, and R,
+respectively, on the truss. The correct combination of (Rp, Ro, Rr) is represented by
+2m
+3m
+R
+30 kN
+3m
+3m
+3m
+(A) (30, -30, 30) kN
+(B) (20, 0, 10) kN
+(C) (10, 30, -10) kN
+(D) (0, 60, -30) kN
+CE- Set 1 (Stage 2)
+2/16
+=== PAGE 6 ===
+GATE2019
+CE-(Set No1) Stage 2
+Q.8
+Assumingthat there isnopossibility of shear bucklingintheweb,themaximumreduction
+permitted by IS 800-2007 in the (low-shear) design bending strength of a semi-compact steel
+sectionduetohighshearis
+(A) zero
+(B) 25%
+(C) 50%
+(D) 
+govermedbytheareaoftheflange
+Inthereinforcedbeamsectionshowninthefigure(notdrawntoscale),thenominalcover
+provided at the bottom of the beam as per IS 456-2000, is
+2-28
+↑50
+2- legged, 12Φ
+stirrups @90 c/c
+150
+50
+3-16p
+350
+Alldimensionsareinmm
+(A) 30 mm
+(B) 36 mm
+(C) 42 mm
+(D) 50 mm
+Q.10Theinterior anglesoffourtrianglesaregivenbelow:
+Triangle
+Interior Angles
+P
+85°,50°,45°
+Q
+100°,55°,25°
+R
+100°, 45°,35°
+S
+130°,30°,20°
+Which of the triangles are ill-conditioned and should be avoided inTriangulation surveys?
+(A) Both P and R
+(B) Both Q and R
+(C) Both P and S
+(D) Both Q and S
+CE- Set 1 (Stage 2)
+3/16
+=== PAGE 7 ===
+GATE2019
+CE-(Set No1) Stage 2
+Q.11
+The coefficient of average rolling friction of a road is f and its grade is +G%. If the grade of
+thisroad is doubled,whatwill be thepercentagechangein thebrakingdistance(for the
+designvehicletocometoastop)measured alongthehorizontal(assume all otherparameters
+arekeptunchanged)?
+0.01G
+×100
+fr
+(A)
+(B)
+×100
+fr+0.02G
+fr+0.02 G
+0.02G
+2fr
+× 100
+C
+(D)
+×100
+fr+0.01G
+fr+0.01G
+Q.12 An isolated concrete pavement slab of length L is resting on a frictionless base. The
+temperature of the top and bottom fibre of the slab are Tt and Tb, respectively. Given: the
+coefficient of thermal expansion = a and the elastic modulus = E. Assuming Tt > T, and the
+unit weight of concrete as zero, the maximum thermal stress is calculated as
+(A) La(Tt -Tb)
+(B) Eα(Tt -Tb)
+Eα(Tt-Tb)
+(C)
+2
+(D) zero
+Q.13
+In a rectangular channel, the ratio of the velocity head to the flow depth for critical flow
+condition, is
+1
+2-3
+(A)
+3
+(B)
+(C)
+(D)2
+12
+2
+Q.14 If the path of an irigation canal is below the bed level of a natural stream, the type of cross-
+drainage structure provided is
+(A) Aqueduct
+(B) Level crossing
+(C) Sluice gate
+(D) Super passage
+Q.15A catchment may be idealised as a rectangle. There are three rain gauges located inside the
+catchment at arbitrary locations. The average precipitation over the catchment is estimated
+by two methods: (i) Arithmetic mean (Pa), and (ii) Thiessen polygon (Pr). Which one of the
+following statements is correct?
+(A) Pa is always smaller than PT
+(B) PA is always greater than PT
+(C) PA is always equal to PT
+(D) There is no definite relationship between Pa and PT
+CE- Set 1 (Stage 2)
+4/16
+=== PAGE 8 ===
+GATE2019
+CE-(Set No1) Stage 2
+Q.16
+A retainingwall of height Hwith smoothvertical backface supports a backfill inclined at an
+angleβwiththehorizontal.Thebackfill consistsofcohesionlesssoil having angle of
+internalfriction.Iftheactivelateral thrustactingonthewall isPa,whichoneof the
+followingstatementsisTRUE?
+(A)Paactsat a heightH/2fromthebaseofthewall and atan angleβwith thehorizontal
+(B)Paacts at a height H/2from thebase of thewall and at anangleΦwith thehorizontal
+（C)PaactsataheightH/3fromthebaseofthewalland atanangleβwiththehorizontal
+D)Paactsat aheightH/3fromthebaseofthewall andatananglewiththehorizontal
+Q.17 In a soil specimen, the total stress, effective stress, hydraulic gradient and critical hydraulic
+gradient are o, o', i and ic, respectively. For initiation of quicksand condition, which one of
+the following statements is TRUE?
+(A) o'≠0 andi=ic
+(B) o'=0 andi=ic
+(C) o'≠0 andiic
+(D) o = 0 andi= ic
+Q.18 Which one of the following is a secondary pollutant?
+(A) Ozone
+(B) Carbon Monoxide
+(C) Hydrocarbon
+(D) Volatile Organic Carbon (VOC)
+Q.19  For a given loading on a rectangular plain concrete beam with an overall depth of 500 mm,
+the compressive strain and tensile strain developed at the extreme fibers are of the same
+magnitude of 2.5x104. The curvature in the beam cross-section (in m-', round off
+to 3 decimal places), is
+Q.20 A completely mixed dilute suspension of sand particles having diameters 0.25, 0.35, 0.40,
+0.45 and 0.50 mm are filled in a transparent glass column of diameter 10 cm and height 2.50
+m. The suspension is allowed to settle without any disturbance. It is observed that all particles
+of diameter 0.35 mm settle to the bottom of the column in 30 s. For the same period of 30 s,
+the percentage removal (round off to integer value) of particles of diameters 0.45 and 0.50
+mmfrom the suspension is
+Q.21The maximum number of vehicles observed in any five minute period during the peak hour
+is 160. If the total flow in the peak hour is 1000 vehicles, the five minute peak hour factor
+(round off to 2 decimal places) is
+CE- Set 1 (Stage 2)
+5/16
+=== PAGE 9 ===
+GATE2019
+CE-(Set No1) Stage 2
+Q.22Acircularduct carryingwatergradually contractsfrom a diameter of 30cm to15cm.The
+figure (not drawn to scale) shows the arrangement of differential manometer attached to the
+duct.
+30 cm
+15cm
+8 cm
+Mercury
+When the water flows, the differential manometer shows a deflection of 8 cm of mercury
+(Hg). The values of specific gravity of mercury and water are 13.6 and 1.0, respectively.
+Consider the acceleration due to gravity, g = 9.81 m/s2. Assuming firictionless flow, the flow
+rate (in m²/s, round off to 3 decimal places) through the duct is
+Q.23
+The probability that the annual maximum flood discharge will exceed 25000 m?/s, at least
+once in next 5 years is found to be 0.25. The return period of this flood event (in years, round
+off to 1 decimal place) is
+Q.24 A soil has specific gravity ofits solids equal to 2.65. The mass density of water is 1000 kg/m?.
+Considering zero air voids and 10% moisture content of the soil sample, the dry density (in
+kg/m², round offto 1 decimal place) would be
+Q.25A concentrated load of 500 kN is applied on an elastic half space. The ratio of the increase
+in vertical normal stress at depths of 2 m and 4 m along the point of the loading, as per
+Boussinesq's theory, would be
+CE- Set 1 (Stage 2)
+6/16
+=== PAGE 10 ===
+GATE2019
+CE-(Set No1) Stage 2
+Q.26-Q.55carrytwomarkseach.
+Q.26Which one of the following is NOT a correct statement?
+(A) The function *x, (x>0), has the global maxima at x = e
+（B)The functionx,（x>0),has the global minima at x=e
+(C) The function x² has neither global minima nor global maxima
+(D) The function |x| has the global minima at x = 0
+Q.27A one-dimensional domain is discretized intoNsub-domains of width Ax with node numbers
+i = 0, 1, 2,3,.., N . If the time scale is discretized in steps of t, the forward-time and centered-
+space finite difference approximation at ith node and nth time step, for the partial differential
+0v
+equation
+1e
+△t
+71+1
+7
+(B)
+i+1
+△t
+2△x
+△t
+I-
+(D)
+2△t
+2△x
+Q.28A rectangular open channel has a width of 5 m and a bed slope of 0.001. For a uniform flow
+of depth 2 m, the velocity is 2 m/s. The Manning'’s roughness coefficient for the channel is
+(A) 0.002
+(B) 0.017
+(C) 0.033
+(D) 0.050
+CE- Set 1 (Stage 2)
+7/16
+=== PAGE 11 ===
+GATE2019
+CE-(Set No1) Stage 2
+Q.29
+Forthefollowingstatements:
+P-
+Thelateralstressinthesoilwhilebeingtestedinanoedometerisalwaysat-rest.
+For a perfectly rigid strip footing at deeper depths in a sand deposit, the vertical
+normalcontactstress at thefootingedgeisgreater thanthat atitscentre.
+R-
+The correctionsfor overburdenpressure and dilatancy arenot appliedtomeasured
+SPT-Nvaluesincaseofclaydeposits.
+Thecorrectcombinationofthestatementsis
+(A) P-TRUE;
+Q-TRUE;
+R-TRUE
+(B) P-FALSE;
+Q-FALSE;
+;R-TRUE
+(C) P -TRUE;
+Q-TRUE;
+R-FALSE
+(D) P -FALSE;
+Q-FALSE; R-FALSE
+Q.30 Consider two functions: x =y lnΦ and y= Φlny . Which one of the following is the
+ay
+correct expression for
+Ox
+xlny
+xlnΦ
+Inp
+Iny
+(A)
+(B)
+(C)
+D
+InΦlny -1
+InΦny-1
+Inplny -1
+InΦlny-1
+Q.31 The cross-section of a built-up wooden beam as shown in the figure (not drawn to scale) is
+subjected to a vertical shear force of 8 kN. The beam is symmetrical about the neutral axis
+(N.A.) shown, and the moment of inertia about N.A. is 1.5x10? mm*. Considering that the
+nails at the location P are spaced longitudinally (along the length of the beam) at 60 mm,
+each of the nails at P will be subjected to the shear force of
+50↓
+300
+50
+100
+100
+50
+N.A.
+400
+P
+All dimensions are in mm
+(A) 60 N
+(B) 120 N
+(C) 240 N
+(D) 480 N
+CE- Set 1 (Stage 2)
+8/16
+=== PAGE 12 ===
+GATE2019
+CE-(Set No1) Stage 2
+Q.32
+Therigid-jointedplaneframeQRSshowninthefigureissubjectedtoaloadPatthejoint
+R.Let the axial deformations in the frame be neglected.If the support S undergoes a
+PL3
+settlementof=
+theverticalreactionatthesupportSwillbecomezerowhenβis
+βEI
+equal to
+R
+EI
+EI
+(A) 0.1
+(B) 3.0
+(C) 7.5
+(D) 48.0
+Q.33If the section shown in the figure turns from fully-elastic to fully-plastic, the depth of neutral
+axis (N.A.), y, decreases by
+60
+N.A.
+60
+Figure not to scale
+All dimensions are in mm
+(A) 10.75 mm
+(B) 12.25 mm
+(C) 13.75 mm
+(D) 15.25 mm
+CE- Set 1 (Stage 2)
+9/16
+=== PAGE 13 ===
+GATE2019
+CE-(SetNo1)Stage2
+Q.34
+Sedimentationbasinin awatertreatment plant isdesignedfor aflowrate ofO.2m²/s.The
+basin is rectangular with alength of 32m,width of 8m,and depth of 4 m.Assume that the
+settlingvelocityoftheseparticlesisgovernedbytheStokes'law.Given:densityofthe
+particles = 2.5 g/cm²; density of water = 1 g/cm²; dynamic viscosity of water = 0.01 g/(cm.s);
+gravitational acceleration = 980 cm/s2. If the incoming water contains particles of diameter
+25pum(sphericalanduniform),theremovalefficiencyoftheseparticlesis
+(A) 51%
+(B) 65%
+(C) 78%
+(D) 100%
+Q.35A survey line was measured to be 285.5 m with a tape having a nominal length of 30 m. On
+checking, the true length of the tape was found to be 0.05 m too short. If the line lay on a
+slope of 1 in 10, the reduced length (horizontal length) of the line for plotting of survey work
+would be
+(A) 283.6 m
+(B) 284.5 ml
+(C) 285.0 m
+(D) 285.6 m
+Q.36 A 16 mm thick gusset plate is connected to the 12 mm thick flange plate of an I-section using
+fillet welds on both sides as shown in the figure (not drawn to scale). The gusset plate is
+subjected to a point load of 350 kN acting at a distance of 100 mm from the flange plate. Size
+of fillet weld is 10 mm.
+350kN
+100mm
+16mm thick
+gusset plate
+500mm
+500mm
+Fillet weld
+Fillet weld
+I-section
+Flange (12mm thick)
+(Front view)
+(Side view)
+The maximum resultant stress (in MPa, round off to 1 decimal place) on the fillet weld along
+theverticalplanewould be
+CE- Set 1 (Stage 2)
+10/16
+=== PAGE 14 ===
+GATE2019
+CE-(SetNo1)Stage2
+Q.37
+Thenetworkofasmall constructionproject awardedtoacontractorisshowninthefollowing
+figure.The normal duration, crash duration,normal cost, and crash cost of all the activities
+are shown in the table.Theindirect cost incurred by the contractor isINR5000per day.
+S
+R
+Activity
+Normal
+Crash
+Normal
+Crash
+Duration
+Duration
+Cost
+Cost
+(days)
+(days)
+(INR)
+(INR)
+P
+6
+4
+15000
+25000
+Q
+5
+2
+6000
+12000
+R
+5
+3
+8000
+9500
+S
+6
+3
+7000
+10000
+T
+3
+2
+6000
+9000
+U
+2
+1
+4000
+6000
+V
+4
+2
+20000
+28000
+If the project is targeted for completion in 16 days, the total cost (in INR) to be incurred by
+the contractor would be
+Q.38 A box measuring 50 cm × 50 cm × 50 cm is filled to the top with dry coarse aggregate of
+mass 187.5 kg. The water absorption and specific gravity of the aggregate are 0.5% and 2.5,
+respectively. The maximum quantity of water (in kg, round off to 2 decimal places) required
+to fill the box completely is
+CE- Set 1 (Stage 2)
+11/16
+=== PAGE 15 ===
+GATE2019
+CE-(Set No 1) Stage 2
+Q.39
+Aportalframeshowninfigure(notdrawntoscale)hasahingesupportatjointPandaroller
+support at joint R.A point load of 50kVis acting at joint R in the horizontal direction.The
+flexural rigidity, El, of each member is 10°kNm².Under the applied load, the horizontal
+displacement(inmm,roundoffto1 decimal place)ofjointRwould be
+P
+5m
+EI
+EI
+10 m
+R
+50 kN
+Q.40 A sample of air analysed at 0°C and 1 atm pressure is reported to contain 0.02 ppm (parts
+per million) of NO2. Assume the gram molecular mass of NO2 as 46 and its volume at 0°C
+and 1 atm pressure as 22.4 litres per mole. The equivalent NO2 concentration (in microgram
+percubicmeter,roundoffto2decimalplaces)wouldbe
+Q.41A0.80mdeepbedofsandfilter(length4mandwidth3m)ismadeofuniformparticles
+（diameter =0.40 mm,specific gravity=2.65,shape factor=0.85)with bed porosity of0.4.
+Thebedhastobebackwashed at a flowrateof 3.60m²/min.Duringbackwashing,if the
+terminal settling velocity of sand particles is 0.05m/s,the expandedbed depth (in ,
+roundoffto2decimalplaces)is
+Q.42Awastewater is tobe disinfectedwith 35 mg/Lof chlorine toobtain 99%kill of micro-
+organisms.Thenumberofmicro-organismsremaining alive(N)attimef,ismodelledby
+Thewastewaterflowrateis36mr/h,andk=0.23min.If thedepthandwidthofthe
+chlorination tank are 1.5 m and 1.0 m, respectively, the length of the tank (in m, round off to
+2decimal places)is
+CE- Set 1 (Stage 2)
+12/16
+=== PAGE 16 ===
+GATE2019
+CE-(SetNo1)Stage2
+Q.43 A staff is placed on a benchmark (BM) of reduced level (RL) 100.000 m and a theodolite is
+placedatahorizontaldistanceof50mfromtheBMtomeasurethevertical angles.The
+measuredverticalanglesfromthehorizontalatthestaffreadingsof0.400mand2.400mare
+found to be the same.Taking the height of the instrument as 1.400 m, the RL (in m) of the
+theodolite station is
+Q.44
+dy
+Considertheordinarydifferentialequationx
++2y = 0.Giventhe values ofy(1)
+dx
+= 0 and y(2) = 2, the value of y(3) (round off to 1 decimal place), is
+Q.45
+Average free flow speed and the jam density observed on a road stretch are 60 km/h and 120
+vehicles/km, respectively. For a linear speed-density relationship, the maximum flow on the
+road stretch (in vehicles/h) is
+Q.46 Traffic on a highway is moving at a rate of 360 vehicles per hour at a location. If the number
+of vehicles arriving on this highway follows Poisson distribution, the probability (round off
+to 2 decimal places) that the headway between successive vehicles lies between 6 and 10
+seconds is
+Q.47A parabolic vertical curve is being designed to join a road of grade +5% with a road of grade
+-3%. The length of the vertical curve is 400 m measured along the horizontal. The vertical
+point of curvature (VPC) is located on the road of grade +5%. The difference in height
+between VPC and vertical point of intersection (VPI) (in m, round off to the nearest integer)
+is
+Q.48 Tie bars of 12 mm diameter are to be provided in a concrete pavement slab. The working
+tensile stress of the tie bars is 230 MPa, the average bond strength between a tie bar and
+concrete is 2 MPa, and the joint gap between the slabs is 10 mm. Ignoring the loss of bond
+and the tolerance factor, the design length of the tie bars (in mm, round off to the nearest
+integer) is
+CE- Set 1 (Stage 2)
+13/16
+=== PAGE 17 ===
+GATE2019
+CE-(SetNo1)Stage2
+Q.49The hyetograph of a storm event of duration 140 mimutes is shown in the figure.
+InfiltrationCapacity (mm/hour)
+".InfiltrationCapacity
+Rainfall Intensity (mm/hour)
+RainfallIntensity
+10
+8
+0
+20
+40
+60
+80
+100120140
+Time, t (minutes)
+The infiltration capacity at the start of this event (t = 0) is 17 mm/hour, which linearly
+decreases to 10 mm/hour after 40 minutes duration. As the event progresses, the infiltration
+ratefurtherdropsdownlinearlytoattainavalueof 4mm/hourat t =1o0minutesand
+remains constant thereafter till the end of the storm event. The value of the infiltration index,
+Φ (in mm/hour, round off to 2 decimal places), is
+Q.50 Two water reservoirs are connected by a siphon (running full) of total length 5000 m and
+diameter of 0.10 m, as shown below (figure not drawn to scale).
+Summit
+11
+ Inlet leg lengthr
+= 2000 m
+The inlet leg length of the siphon to its summit is 2000 m. The difference in the water surface
+levels of the two reservoirs is 5 m. Assume the permissible minimum absolute pressure at
+the summit of siphon to be 2.5 m of water when running full. Given: friction factor f = 0.02
+throughout, atmospheric pressure = 10.3 m of water, and acceleration due to gravity g = 9.81
+m/s2. Considering only major loss using Darcy-Weisbach equation, the maximum height of
+the summit of siphon from the water level of upper reservoir, h (in m, round off to 1 decimal
+place) is
+CE- Set 1 (Stage 2)
+14/16
+=== PAGE 18 ===
+GATE2019
+CE-(SetNo1)Stage2
+Q.51
+Consideralaminarflowinthe.x-directionbetweentwoinfiniteparallelplates(Couetteflow).
+The lower plate is stationary and the upper plate is moving with a velocity of 1 cm/s in the
+x-direction.Thedistancebetweentheplatesis5mmandthedynamicviscosityofthefluid
+is 0.01 N-s/m2. If the shear stress on the lower plate is zero, the pressure gradient, 
+dp
+(in
+dx'
+N/m²perm,roundoffto1decimalplace)is
+Q.52A reinforced concrete circular pile of 12 m length and 0.6m diameter is embedded in stiff
+claywhichhas anundrainedunit cohesion of110kN/m².The adhesionfactoris0.5.TheNet
+Ultimate Pullout (uplift) Load for the pile (in kN, round off to 1 decimal place) is
+Q.53 A granular soil has a saturated unit weight of 20 kN/m? and an effective angle of shearing
+resistance of 30°. The unit weight of water is 9.81 kN/nr?. A slope is to be made on this soil
+deposit in which the seepage occurs parallel to the slope up to the free surface. Under this
+seepage condition for a factor of safety of 1.5, the safe slope angle (in degree, round off to 1
+decimal place)would be
+Q.54 A 3 m × 3 m square precast reinforced concrete segments to be installed by pushing them
+through an existing railway embankment for making an underpass as shown in the figure.
+A reaction arrangement using precast PCC blocks placed on the ground is to be made for the
+jacks.
+Precast PCC
+Railway
+blocks
+7.5m
+embankment
+Precast
+RCC
+Jacks
+segment
+NatiralGround
+Not to Scale
+At each stage, the jacks are required to apply a force of 1875 kN to push the segment. The
+jacks will react against the rigid steel plate placed against the reaction arrangement. The
+footprint area of reaction arrangement on natural ground is 37.5 m2. The unit weight of PCC
+block is 24 kN/m?. The properties of the natural ground are: c = 17 kPa; Φ = 25° and
+ y= 18 kN/m?. Assuming that the reaction arrangement has rough interface and has the same
+properties that of soil, the factor of safety (round off to 1 decimal place) against shear failure
+is
+CE-Set 1 (Stage 2)
+15/16
+=== PAGE 19 ===
+GATE2019
+CE-(SetNo1)Stage2
+Q.55
+A square footing of 4 m side is placed at 1 m depth in a sand deposit.The dryunit weight ()
+of sand is 15 kN/m?. This footing has an ultimate bearing capacity of 600 kPa. Consider the
+depth factors:dq=dy=1.0 and the bearingcapacityfactor:Ny=18.75.Thisfooting is placed
+at a depthof 2min thesamesoildeposit.For afactorofsafetyof 3.0asperTerzaghi’s
+theory,the safebearing capacity (in kPa) of thisfootingwould be
+ENDOFTHEQUESTIONPAPER
+CE- Set 1 (Stage 2)
+16/16
+=== PAGE 20 ===
+Q.No.
+Type
+Section
+Key
+Marks
+1
+MCQ
+GA
+C
+1
+2
+MCQ
+GA
+A
+1
+3
+MCQ
+GA
+C
+1
+4
+MCQ
+GA
+C
+1
+5
+MCQ
+GA
+B
+1
+6
+MCQ
+GA
+B
+2
+7
+MCQ
+GA
+B
+2
+8
+MCQ
+GA
+C
+2
+６
+MCQ
+GA
+C
+2
+10
+MCQ
+GA
+B
+2
+1
+MCQ
+CE
+A
+1
+2
+MCQ
+CE
+C
+1
+3
+MCQ
+CE
+B
+L
+4
+MCQ
+CE
+A
+1
+5
+MCQ
+CE
+D
+1
+6
+MCQ
+CE
+C
+1
+7
+MCQ
+CE
+A
+1
+8
+MCQ
+CE
+A
+1
+9
+MCQ
+CE
+A
+1
+10
+MCQ
+CE
+D
+1
+11
+MCQ
+CE
+A
+1
+12
+MCQ
+CE
+D
+1
+13
+MCQ
+CE
+A
+1
+=== PAGE 21 ===
+Q.No.
+Type
+Section
+Key
+Marks
+14
+MCQ
+CE
+D
+1
+15
+MCQ
+CE
+D
+1
+16
+MCQ
+CE
+C
+1
+17
+MCQ
+CE
+B
+1
+18
+MCQ
+CE
+A
+1
+19
+NAT
+CE
+0.001 to 0.001
+1
+20
+NAT
+CE
+100 to 100
+1
+21
+NAT
+CE
+0.51 to 0.53
+1
+22
+NAT
+CE
+0.078 to 0.085
+1
+23
+NAT
+CE
+17.8 to 18.0
+1
+24
+NAT
+CE
+2086.6 to 2095.0
+1
+25
+NAT
+CE
+4 to 4
+1
+26
+MCQ
+CE
+B
+2
+27
+MCQ
+CE
+A
+2
+28
+MCQ
+CE
+B
+2
+29
+MCQ
+CE
+A
+2
+30
+MCQ
+CE
+D
+2
+31
+MCQ
+CE
+C
+2
+32
+MCQ
+CE
+C
+2
+33
+MCQ
+CE
+C
+2
+34
+MCQ
+CE
+B
+2
+35
+MCQ
+CE
+A
+2
+36
+NAT
+CE
+78.0 to 78.2 OR 105.3 to 105.5
+2
+=== PAGE 22 ===
+Q.No.
+Type
+Section
+Key
+Marks
+37
+NAT
+CE
+149500to149500
+2
+38
+NAT
+CE
+50.50 to 51.20
+2
+39
+NAT
+CE
+24.9 to 25.1
+2
+40
+NAT
+CE
+41.00 to 41.10
+2
+41
+NAT
+CE
+1.15 to 1.25
+2
+42
+NAT
+CE
+7.95 to 8.15
+2
+43
+NAT
+CE
+100 to 100
+2
+44
+NAT
+CE
+5.9 to 6.1
+2
+45
+NAT
+CE
+1800 to 1800
+2
+46
+NAT
+CE
+0.17 to 0.19
+2
+47
+NAT
+CE
+10 to 10 OR -10 to -10
+2
+48
+NAT
+CE
+700 to 700
+2
+49
+NAT
+CE
+7.00 to 7.30
+2
+50
+NAT
+CE
+5.7 to 5.9
+2
+51
+NAT
+CE
+7.9 to 8.1
+2
+52
+NAT
+CE
+1240.0 t0 1250.0
+2
+53
+NAT
+CE
+10.8 to 11.3
+2
+54
+NAT
+CE
+1.8 to 2.1
+2
+55
+NAT
+CE
+240 to 240 OR 250 to 250 OR 270 to 270
+2
+=== PAGE 23 ===
+Q.No.
+Type
+Section
+Key
+Marks
+1
+MCQ
+GA
+C
+1
+2
+MCQ
+GA
+A
+1
+3
+MCQ
+GA
+C
+1
+4
+MCQ
+GA
+C
+1
+5
+MCQ
+GA
+B
+1
+6
+MCQ
+GA
+B
+2
+7
+MCQ
+GA
+B
+2
+8
+MCQ
+GA
+C
+2
+６
+MCQ
+GA
+C
+2
+10
+MCQ
+GA
+B
+2
+1
+MCQ
+CE
+A
+1
+2
+MCQ
+CE
+C
+1
+3
+MCQ
+CE
+B
+L
+4
+MCQ
+CE
+A
+1
+5
+MCQ
+CE
+D
+1
+6
+MCQ
+CE
+C
+1
+7
+MCQ
+CE
+A
+1
+8
+MCQ
+CE
+A
+1
+9
+MCQ
+CE
+A
+1
+10
+MCQ
+CE
+D
+1
+11
+MCQ
+CE
+A
+1
+12
+MCQ
+CE
+D
+1
+13
+MCQ
+CE
+A
+1
+=== PAGE 24 ===
+Q.No.
+Type
+Section
+Key
+Marks
+14
+MCQ
+CE
+D
+1
+15
+MCQ
+CE
+D
+1
+16
+MCQ
+CE
+C
+1
+17
+MCQ
+CE
+B
+1
+18
+MCQ
+CE
+A
+1
+19
+NAT
+CE
+0.001 to 0.001
+1
+20
+NAT
+CE
+100 to 100
+1
+21
+NAT
+CE
+0.51 to 0.53
+1
+22
+NAT
+CE
+0.078 to 0.085
+1
+23
+NAT
+CE
+17.8 to 18.0
+1
+24
+NAT
+CE
+2086.6 to 2095.0
+1
+25
+NAT
+CE
+4 to 4
+1
+26
+MCQ
+CE
+B
+2
+27
+MCQ
+CE
+A
+2
+28
+MCQ
+CE
+B
+2
+29
+MCQ
+CE
+A
+2
+30
+MCQ
+CE
+D
+2
+31
+MCQ
+CE
+C
+2
+32
+MCQ
+CE
+C
+2
+33
+MCQ
+CE
+C
+2
+34
+MCQ
+CE
+B
+2
+35
+MCQ
+CE
+A
+2
+36
+NAT
+CE
+78.0 to 78.2 OR 105.3 to 105.5
+2
+=== PAGE 25 ===
+Q.No.
+Type
+Section
+Key
+Marks
+37
+NAT
+CE
+149500to149500
+2
+38
+NAT
+CE
+50.50 to 51.20
+2
+39
+NAT
+CE
+24.9 to 25.1
+2
+40
+NAT
+CE
+41.00 to 41.10
+2
+41
+NAT
+CE
+1.15 to 1.25
+2
+42
+NAT
+CE
+7.95 to 8.15
+2
+43
+NAT
+CE
+100 to 100
+2
+44
+NAT
+CE
+5.9 to 6.1
+2
+45
+NAT
+CE
+1800 to 1800
+2
+46
+NAT
+CE
+0.17 to 0.19
+2
+47
+NAT
+CE
+10 to 10 OR -10 to -10
+2
+48
+NAT
+CE
+700 to 700
+2
+49
+NAT
+CE
+7.00 to 7.30
+2
+50
+NAT
+CE
+5.7 to 5.9
+2
+51
+NAT
+CE
+7.9 to 8.1
+2
+52
+NAT
+CE
+1240.0 t0 1250.0
+2
+53
+NAT
+CE
+10.8 to 11.3
+2
+54
+NAT
+CE
+1.8 to 2.1
+2
+55
+NAT
+CE
+240 to 240 OR 250 to 250 OR 270 to 270
+2

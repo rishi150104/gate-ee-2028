@@ -1,0 +1,1840 @@
+=== PAGE 1 ===
+SESSION - 1
+=== PAGE 2 ===
+Graduate Aptitude Test in Engineering
+Notations :
+1.Options shown in green color and with
+icon are correct.
+2.Options shown in red color and with  icon are incorrect.
+QuestionPaper Name:
+CE:CIVILENGINEERING8thFebShift1
+Number of Questions:
+65
+Total Marks:
+100.0
+Wrong answer for MCQ will result in negative marks, (-1/3) for 1 mark Questions and (-2/3) for 2 marks Questions.
+General Aptitude
+Number of Questions:
+10
+Section Marks:
+15.0
+Q.1toQ.5carry1markeach&Q.6toQ.10carry2markseach.
+QuestionNumber:1QuestionType:MCQ
+Extremefocusonsyllabusandstudyingfortestshasbecomesuchadominantconcern ofIndian
+studentsthat theyclosetheirmindsto anything
+totherequirementsoftheexam.
+(A)related
+(B)extraneous
+(C) outside
+(D) useful
+Options :
+1. ∞ A
+2
+B
+3. xC
+.口
+4.
+QuestionNumber :2 Question Type:MCQ
+Selectthepair thatbestexpressesarelationshipsimilarto thatexpressedin thepair:
+Children:Pediatrician
+(A)Adult:Orthopaedist
+(B)Females:Gynaecologist
+(C)Kidney:Nephrologist
+(D) Skin : Dermatologist
+Options :
+1.∞A
+2.VB
+3. × C
+4.¥D
+QuestionNumber:3QuestionType:MCQ
+=== PAGE 3 ===
+The Tamil version of
+JohnAbraham-starrerMadras Cafe
+cleared bythe
+CensorBoardwithnocutslastweek,but thefilm'sdistributors
+no takers among the
+exhibitorsforareleaseinTamilNadu
+this Friday.
+(A) Mr., was, found, on
+(B) a, was, found, at
+（C)the,was,found,on
+(D) a, being, find at
+Options :
+1. ∞ A
+2. B
+3.Vc
+4.D
+Question Number : 4 Question Type : MCQ
+IfROADiswritten asURDG,thenSWANshould bewritten as:
+(A)
+VXDQ
+(B)
+VZDQ
+(C)
+VZDP
+UXDQ
+Options :
+1. ∞ A
+2.VB
+3. ∞ C
+4.¥D
+QuestionNumber:5QuestionType:MCQ
+A function f(x) is linear and has a value of29 at x =-2 and 39 at x=3.Find its value at x =5.
+(A)59
+(B) 45
+(C)43
+(D)35
+Options :
+1. ∞A
+2. ∞B
+3. Vc
+4.D
+Question Number : 6 Question Type : MCQ
+AlexanderturnedhisattentiontowardsIndia,sincehehadconqueredPersia
+Which oneofthestatementsbelowislogicallyvalid and canbeinferredfrom the abovesentence?
+(A)Alexanderwouldnothaveturnedhis attention towardsIndiahad henotconqueredPersia
+(B)Alexanderwasnotready to rest onhislaurels,andwanted to march toIndia.
+(C)Alexanderwas completelyin controlofhisarmy and could commandit tomove towardsIndia
+(D)Since Alexander'skingdom extended toIndianborders after the conquestof Persia,hewas
+keentomovefurther.
+Options :
+=== PAGE 4 ===
+2. ∞ B
+3. ∞C
+4.D
+Question Number : 7 Question Type : MCQ
+Mostexpertsfeel thatin spiteofpossessingall thetechnical skillsrequiredtobe abatsmanof the
+highestorder,heis unlikelytobe sodue tolackofrequisite temperament.He was guilty of
+throwingawayhiswicketseveraltimesafterworkinghard tolay astrongfoundation.Hiscritics
+pointedoutthatuntil he addressed thisproblemsuccess atthehighestlevelwill continue toelude
+him
+Which of the statement(s)belowis/are logically valid and can be inferred from the above passage?
+)Hewas already a successful batsman at thehighest level.
+(i)Hehastoimprovehistemperamentinordertobecome agreatbatsman.
+(ii)Hefailed tomakemany ofhisgood startscount.
+(iv)Improvinghistechnical skillswillguarantee success.
+(A) (ii) and (iv)
+(B)(i) and ()
+(C) (i). (i) and (iii)
+(D) (i) only
+Options :
+1. ∞A
+2.
+B
+3. xC
+口
+QuestionNumber:8QuestionType:NAT
+The exports andimports(incroresof Rs.)ofacountryfrom theyear2000 to2007aregiveninthe
+following bar chart.Inwhich year is the combinedpercentage increase inimports and exports the
+highest?
+120
+110
+Exports
+Imports
+100
+90
+80
+70
+60
+50
+40
+30
+20
+10
+2000
+2001
+2002
+2003
+2004
+2005
+2006
+2007
+=== PAGE 5 ===
+Correct Answer:
+2006
+Question Number : 9 Question Type : MCQ
+Choose the most appropriate equation for the function drawn as a thick line, in the plot below.
+(2, 0)
+(0,-1)
+(A)x=y-lyl
+(B)x=-(y-ly)
+(C)x=y+lyl
+(D)x=-(y+lyl)
+Options :
+1. ∞A
+2.VB
+3. ∞C
+4.D
+QuestionNumber:10QuestionType:MCQ
+The head of a newly formed government desires to appoint five of the six selected members P, Q
+R, S, T, and U to portfolios of Home, Power, Defense, Telecom, and Finance. U does not want any
+portfolio if S gets one of the five. R wants either Home or Finance or no portfolio. Q says that if S
+gets either Power or Telecom, then she must get the other one. T insists on a portfolio if P gets one.
+Whichisthevaliddistributionofportfolios?
+(A)P-Home,Q-Power,R-Defense,S-TelecomT-Finance
+(B)R-Home,S-Power,P-Defense,Q-Telecom,T-Finance
+(C)P-Home,Q-Power,T-Defense,S-TelecomU-Finance
+(D)Q-Home,U-Power,T-Defense,R-Telecom,P-Finance
+Options :
+1.A
+2.VB
+3. × C
+4.D
+Civil Engineering
+Number of Questions:
+55
+Section Marks:
+85.0
+Q.11 to Q.35 carry 1 mark each & Q.36 to Q.65 carry 2 marks each.
+=== PAGE 6 ===
+Question Number : 11 Question Type :NAT
+For what value of p the following set of equations will have no solution?
+2x+3y=5
+3x+py=10
+CorrectAnswer:
+4.49 to 4.51
+QuestionNumber:12QuestionType:MCQ
+The integral J*2 x2dx with x2 > x1 > 0 is evaluated analytically as well as numerically using a
+singleapplication of the trapezoidalrule.If Iistheexactvalueof theintegral obtainedanalytically
+and J is the approximate value obtained using the trapezoidal rule, which of the following
+statementsiscorrectabouttheirrelationship?
+(A)J>1
+(B)J<I
+(C) J = 1
+(D)Insufficient data to determine therelationship
+Options :
+1.VA
+2. B
+3. ∞C
+4.D
+QuestionNumber:13QuestionType:NAT
+Consider the following probability mass function (p.m.f.) of a random variable X:
+ifX=0
+b
+p(x,q)=
+b-
+ifX=1
+0
+otherwise
+Ifq=0.4,thevariance of Xis
+CorrectAnswer:
+0.23 to 0.25
+QuestionNumber:14QuestionType:MCQ
+=== PAGE 7 ===
+Workability of concretecanbemeasured usingslump,compactionfactorandVebe time.Consider
+thefollowingstatementsforworkabilityofconcrete:
+Astheslumpincreases,theVebetimeincreases
+As theslumpincreases,thecompactionfactorincreases
+Which of the following is TRUE?
+(A)Both (i) and (ii)are True
+(B)Both (i) and (i)areFalse
+(C) (i)is True and (ii)isFalse
+(D)①)isFalse and (ii)is True
+Options :
+1. ∞A
+2.  B
+3. C
+4.
+Question Number:15 Question Type:MCQ
+Considerthefollowingstatementsforair-entrained concrete:
+Air-entrainmentreducesthewaterdemandforagivenlevelofworkability
+1
+1
+Use of air-entrained concrete is required in environmentswhere cyclicfreezing and
+thawingisexpected
+Whichof thefollowingisTRUE?
+(A)Both (i)and (ii)areTrue
+(B)Both (i) and (ii)areFalse
+(C) (i) is True and (i)is False
+(D) (i) is False and (i) is True
+Options :
+2. B
+3. ×C
+4.D
+Question Number : 16 Question Type :MCQ
+=== PAGE 8 ===
+Considerthe singly reinforced beam shown in thefigure below:
+P
+X
+Atcross-sectionXX,whichofthefollowingstatementsisTRUEatthelimitstate?
+(A)Thevariationofstressislinearand thatofstrainisnon-linear
+（B)Thevariationofstrainislinearandthatofstressisnon-linear
+(C)Thevariationofbothstressandstrainislinear
+(D)Thevariation of both stress andstrain isnon-linear
+Options :
+1. ∞A
+2.VB
+3. ∞C
+4.D
+QuestionNumber:17QuestionType:MCQ
+Forthebeamshownbelow,thestiffnesscoefficientK22canbewritten as
+2
+Note:1,2 and3
+are the d.o.f
+L
+3
+A,E,I
+6E1
+12EI
+3E1
+EI
+(A)
+(B)
+(C)
+(D)
+2
+3
+L
+6L2
+Options :
+1. ∞ A
+2.VB
+3. ×C
+4.∞D
+QuestionNumber:18 Question Type:NAT
+The development length of a deformed reinforcement bar can be expressed as (1/k) (pos/tbd).
+FromtheIS:456-2000,thevalueofkcanbecalculatedas
+=== PAGE 9 ===
+Correct Answer:
+6.38 to 6.42
+QuestionNumber:19QuestionType:NAT
+Forthebeamshownbelow,thevalueofthesupportmomentMis
+kN-m.
+20 kN
+M
+3m
+m
+1m
+3m
+EI
+EI
+EI
+Internal hinge
+Correct Answer:
+5
+QuestionNumber :20 QuestionType :NAT
+Two triangular wedges are glued together as shown in the following figure. The stress acting
+normal to the interface,On is
+MPa.
+100MPa
+100MPa
+100MPa
+45
+100MPa
+Correct Answer:
+0
+QuestionNumber:21QuestionType:MCQ
+=== PAGE 10 ===
+Afine-grained soil has 60%(byweight)silt content.The soilbehavesassemi-solidwhenwater
+contentisbetween15%and28%.Thesoilbehavesfluid-likewhenthewatercontentismorethan
+40%.The^Activity'ofthesoilis
+(A) 3.33
+(B) 0.42
+(C) 0.30
+(D) 0.20
+Options :
+1. ∞A
+2. ¥ B
+3.Vc
+4.D
+QuestionNumber:22QuestionType:MCQ
+Which of the following statements is TRUE for the relation between discharge velocity and seepage
+velocity?
+(A)Seepagevelocity is always smaller than dischargevelocity
+(B)Seepagevelocity can neverbe smaller than dischargevelocity
+(C)Seepagevelocityis equal tothedischargevelocity
+(D) No relation between seepage velocity and discharge velocity can be established
+Options :
+1.A
+2.VB
+3. xC
+4.D
+QuestionNumber:23QuestionType:MCQ
+Whichof thefollowingstatements isTRUEfordegree of disturbanceof collected soilsample?
+(A)Thinnerthesamplerwall,lowerthedegreeofdisturbanceofcollectedsoilsample
+（B)Thickerthesamplerwall,lowerthedegreeofdisturbanceofcollectedsoilsample
+(C) Thickness of the samplerwall and the degree of disturbance of collectedsoil sample are
+unrelated
+(D)Thedegree ofdisturbance of collectedsoil sampleisproportional to theinner diameter of the
+samplingtube
+Options :
+1.VA
+2.∞B
+3. x C
+4.D
+Question Number : 24 Question Type : MCQ
+Inanunconsolidatedundrainedtriaxialtest,itisobserved thatanincreaseincellpressurefrom150
+kPa to 250 kPa leads to a pore pressure increase of 80 kPa. It is further observed that, an increase of
+50kPaindeviatoricstressresultsinanincreaseof 25kPaintheporepressure.Thevalueof
+Skempton'sporepressureparameterBis:
+(A) 0.5
+(B) 0.625
+(C) 0.8
+(D) 1.0
+=== PAGE 11 ===
+Options :
+1.∞A
+2. ∞B
+3. Vc
+4.∞D
+Question Number : 25 Question Type : MCQ
+WhichofthefollowingstatementsisNOTcorrect?
+(A)
+Loosesandexhibitscontractivebehavior uponshearing
+(B)
+Densesandwhenshearedunderundrainedcondition,mayleadtogenerationofnegative
+porepressure
+(C)
+Blackcottonsoilexhibitsexpansivebehavior
+D
+Liquefactionis thephenomenon where cohesionless soil near the downstream side of dams
+orsheet-pileslosesitsshearstrengthduetohighupwardhydraulicgradient
+Options :
+1. ∞A
+2. ∞ B
+3. C
+4.
+D
+Question Number : 26 Question Type : MCQ
+In a two-dimensional steady flowfield,inacertainregionof the x-y plane,thevelocity component
+in the x-direction is given by Vx = x² and the density varies as p =
+.Which of the following is a
+X
+valid expression for the velocity component in the y-direction, vy?
+(A)vy=-x/y
+(B)vy=x/y
+(C)vy = -xy
+(D) vy = xy
+Options :
+1.A
+2. ∞B
+3. Vc
+4.D
+QuestionNumber:27QuestionType:MCQ
+Forsteadyincompressibleflowthrough aclosed-conduitofuniform cross-section,thedirection of
+flow will always be:
+(A)fromhigher tolowerelevation
+(B)from higher to lower pressure
+(C) from higher to lower velocity
+(D) from higher to lower piezometric head
+Options :
+1. ∞A
+2.  B
+3. ×C
+4.
+QuestionNumber:28QuestionType:MCQ
+=== PAGE 12 ===
+A circularpipehas a diameter of 1 m,bed slope of 1 in10o0,andManning’sroughness coefficient
+equal to 0.o1. It may be treated as an open channel flow when it is flowing just full, i.e.,thewater
+level just touches the crest. The discharge in this condition is denoted by Qfu. Similarly, the
+discharge when the pipe is flowing half-full, i.e., with a flow depth of 0.5 m, is denoted by Qhaf.
+The ratio Qfun / Qhalf is:
+(A) 1
+(B) v2
+(C) 2
+(D) 4
+Options :
+1. ∞ A
+2. B
+3.Vc
+4.¥D
+Question Number : 29 Question Type : MCQ
+Thetwocolumnsbelowshowsomeparametersandtheirpossiblevalues.
+Parameter
+Value
+P-GrossCommandArea
+I-100hectares/cumec
+Q-PermanentWiltingPoint
+Ⅱ-6°℃
+R-Duty of canalwater
+III-1000hectares
+S-Deltaofwheat
+IV-1000cm
+V-40 cm
+VI-0.12
+Which of the following options matches the parameters and the values correctly?
+(A) P-I, Q-II, R-III, S-IV
+(B) P-III, Q-VI, R-I, S-V
+(C) P-I, Q-V, R-VI, S-II
+(D) P-IL, Q-II, R-V, S-IV
+Options :
+1. ∞A
+2.VB
+3. ∞C
+4.D
+Question Number : 30 Question Type : MCQ
+Total Kjeldahl Nitrogen (TKN) concentration (mg/L as N)in domestic sewage is the sum of the
+concentrations of:
+(A) organic and inorganic nitrogen in sewage
+(B) organic nitrogen and nitrate in sewage
+(C)organicnitrogen and ammoniainsewage
+(D)ammonia andnitrateinsewage
+Options :
+1. ∞A
+2. ∞B
+3. Vc
+4.D
+=== PAGE 13 ===
+Question Number : 31 Question Type : MCQ
+Solidwastegeneratedfrom anindustry containsonly twocomponents,XandY asshown in the
+tablebelow
+Component
+Composition
+Density
+(% weight)
+(kg/m3)
+X
+C1
+P1
+Y
+C2
+P2
+Assuming (c + c2) = 100, the composite density of the solid waste (p) is given by:
+100
+(A)
+(B)100
+C,
+D
+P1P2
+(C)100(cP1 +c2P2)
+(D)
+100
+CP+CP2
+Options :
+A
+2. ∞B
+3. x C
+4.D
+Question Number : 32 Question Type : NAT
+Thepenetrationvalueofabitumensampletested at25°Cis80.Whenthissampleisheatedto60°C
+andtested again,theneedleof thepenetrationtestapparatuspenetratesthebitumensamplebyd
+mm.ThevalueofdCANNOTbelessthan
+mm.
+Correct Answer :
+8
+Question Number : 33 Question Type : MCQ
+Whichof thefollowingstatementsCANNOTbeused todescribefreeflowspeed(u,)of atraffic
+stream?
+(A) ufis the speed when flow is negligible
+(B)ufisthespeedwhen densityisnegligible
+(C) ufis affectedby geometry and surface conditions of the road
+(D)ufisthespeedatwhichflowismaximum anddensityisoptimum
+Options :
+1. ∞ A
+2.∞B
+3. ×C
+4.
+Question Number : 34 Question Type : MCQ
+=== PAGE 14 ===
+WhichofthefollowingstatementsisFALSE?
+(A)Plumb line is along the direction of gravity
+(B)MeanSeaLevel(MSL)isused asareferencesurfaceforestablishing thehorizontalcontrol
+(C)MeanSeaLevel(MSL)isasimplificationoftheGeoid
+(D)Geoidisanequi-potentialsurfaceofgravity
+Options :
+1. ∞A
+2.VB
+3. x C
+4.D
+Question Number : 35 Question Type : MCQ
+In a closed loop traverse of 1 km total length, the closing errors in departure and latitude are 0.3 m
+and 0.4 m,respectively.The relative precision of this traverse will be:
+(A) 1:5000
+(B) 1:4000
+(C) 1: 3000
+(D) 1: 2000
+Options :
+1.∞A
+2.  B
+3. ×C
+4.√D
+Question Number : 36 Question Type : MCQ
+Thesmallest andlargestEigenvaluesofthefollowingmatrixare:
+3
+-2
+2
+4
+一
+4
+6
+2
+3
+(A) 1.5and 2.5
+(B) 0.5 and 2.5
+(C) 1.0 and 3.0
+(D) 1.0 and 2.0
+Options :
+1. ∞A
+2.  B
+3. ∞C
+Question Number : 37 Question Type : NAT
+The quadratic equation x² - 4x + 4 = 0 is to be solved numerically, starting with the initial guess
+X。 = 3. The Newton-Raphson method is applied once to get a new estimate and then the Secant
+methodis applied once using theinitial guess and this new estimate.The estimated value of the root
+afterthe application of theSecantmethod is
+=== PAGE 15 ===
+CorrectAnswer:
+2.32 to 2.34
+QuestionNumber:38QuestionType:MCQ
+Considerthefollowingdifferentialequation:
+X
+x
+Which of the following is the solution of the above equation (c is an arbitrary constant)?
+cos
+(A)
+(B) sin= c
+(C) xy cos = C
+(D) xy sin = c
+y
+x
+y
+x
+X
+X
+Options :
+1. ∞A
+2.B
+3.Vc
+4.D
+Question Number : 39 Question Type : MCQ
+Considerthefollowingcomplexfunction:
+f(z)=-
+(z-1)(z+ 2)²
+Which of the following is one of the residues of the above function?
+(A) -1
+(B) 9/16
+(C) 2
+(D) 9
+Options :
+1.√A
+2. ∞B
+3. xC
+4.¥D
+Question Number : 40 Question Type : NAT
+The directional derivative of the field u(x, y,z) = x2 - 3yz in the direction of the vector
+(i +j-2k)atpoint(2,-1,4) is
+CorrectAnswer:
+-5.72 to -5.70
+QuestionNumber:41QuestionType:NAT
+=== PAGE 16 ===
+Thecompositionofanair-entrainedconcreteisgivenbelow：
+Water
+184 kg/m?
+Ordinary Portland Cement (OPC) :  368 kg/m²
+Sand
+606 kg/m²
+Coarse aggregate
+: 1155 kg/m3
+Assume the specific gravity of OPC, sand and coarse aggregate to be 3.14, 2.67 and 2.74,
+respectively.The aircontentis
+liters/ m'.
+CorrectAnswer:
+49.5 to 51.0
+QuestionNumber:42QuestionType:NAT
+A bracket plate connected to a column flange transmits a load of 100 kN as shown in the following
+figure.The maximum force for which thebolts should be designed is
+kN.
+100 kN
+600
+75751
+Alldimensions areinmm
+CorrectAnswer:
+155 to 156.3
+QuestionNumber:43QuestionType:NAT
+=== PAGE 17 ===
+Considerthesinglyreinforcedbeamsectiongivenbelow(leftfigure).Thestressblockparameters
+for the cross-section from IS:456-2000 are also given below (right figure). The moment of
+resistancefor thegivensectionby thelimitstatemethodis
+kN-m.
+M25
+0.42xu
+Xu
+0.36 fkxu
+300mm
+4-12Φ
+Fe415
+Xu,max = 0.48d
+forFe415
+200mm
+CorrectAnswer:
+42 to 43
+Question Number:44 Question Type :NAT
+Forformation ofcollapsemechanisminthefollowingfigure,theminimumvalueof PiscMp/L
+M, and 3M, denote theplastic moment capacities of beam sections asshown in thisfigure.The
+valueofcis
+m
+m
+Mp
+3 Mp
+2 m
+CorrectAnswer:
+3.30 to 3.40
+QuestionNumber:45QuestionType:NAT
+=== PAGE 18 ===
+Ataperedcircularrodofdiametervaryingfrom20mmto10mmisconnectedtoanotheruniform
+circular rodof diameter 10mm asshown in thefollowingfigure.Bothbars aremadeof same
+material with the modulusof elasticity,E=2x10²MPa.When subjected to a load P=30πkN,the
+deflection atpoint A is
+mm.
+d=20mm
+2m
+d=10mm
+1.5 m
+P=30πkN
+CorrectAnswer:
+14.5 to 15.5
+Question Number:46 Question Type : NAT
+Two beams are connected by a linear spring as shown in the following figure.For a load P as
+shown in the figure, the percentage of the applied load P carried by the spring is
+P
+L
+EI
+K, = 3EI/(2L")
+EI
+CorrectAnswer:
+25
+Question Number:47QuestionType:NAT
+=== PAGE 19 ===
+For the 2Dtrusswiththe appliedloadsshownbelow,thestrainenergyin thememberXYis
+kN-m.For member XY,assume AE=30kN,where Ais cross-section area and E
+isthemodulusofelasticity.
+5kN
+10kN
+3m
+3m
+3m
+QQQ
+3m
+CorrectAnswer:
+QuestionNumber:48QuestionType:MCQ
+=== PAGE 20 ===
+Anearthembankmentistobeconstructedwithcompactedcohesionlesssoil.Thevolumeof the
+embankment is 5000 mand the target dry unit weight is 16.2kN/m². Three nearby sites (see
+figurebelow)havebeenidentifiedfromwheretherequiredsoilcanbetransported tothe
+construction site.The void ratios (e)of different sites are shown in the figure.Assume the
+specific gravity of soil to be 2.7 for all three sites. If the cost of transportation per km is twice the
+costofexcavationpermof borrowpits,which sitewouldyou choose asthemost economic
+solution? (Use unit weight of water =10 kN/m3)
+(A) Site X
+(B) Site Y
+(C) Site Z
+(D)Any ofthesites
+SiteX
+e=0.6
+140km
+Construction
+Site
+100 km
+80km
+Site Z
+Site Y
+e=0.64
+e=0.7
+Options :
+1.VA
+2.B
+3. xC
+QuestionNumber:49QuestionType:NAT
+=== PAGE 21 ===
+A water tank is to be constructed on the soil deposit shown in thefigure below. A circular footing
+ofdiameter 3m anddepthofembedment1mhasbeendesignedtosupportthetank.Thetotal
+vertical load to be taken by the footing is 1500 kN. Assume the unit weight of water as 10 kN/m²
+andtheloaddispersionpatternas2V:1H.Theexpectedsettlementofthetankduetoprimary
+consolidationof theclaylayeris
+mm.
+GL
+7X
+2m
+Silty Sand
+Bulk unit weight = 15 kN/m
+GWT
+6m
+Sand
+Saturatedunit weight =18kN/m²
+Normally
+Saturated unit weight =18kN/m?
+10m
+consolidated
+Compression index= 0.3
+clay
+Initialvoidratio=0.7
+Coefficientofconsolidation=0.004cm²/s
+Dense Sand
+Correct Answer:
+50 to 55
+QuestionNumber:50QuestionType:NAT
+A 20 m thick clay layer is sandwiched between a silty sand layer and a gravelly sand layer. The
+layerexperiences30mmsettlementin 2years.
+Given:
+for U≤60%
+1.781 -0.933log1o(100 -U)
+for U >60%
+whereTisthetimefactor andUisthedegreeofconsolidationin%.
+If the coefficient of consolidation of thelayer is 0.003cm²/s,the deposit will experience a total of
+50mmsettlementinthenext
+years.
+CorrectAnswer:
+4.0 to 5.0
+Question Number : 51 Question Type : NAT
+=== PAGE 22 ===
+Anon-homogeneoussoildepositconsistsof a siltlayersandwichedbetween afine-sandlayer at
+topand a claylayerbelow.Permeabilityof thesilt layer is10 times thepermeabilityof theclay
+layerandone-tenthof thepermeabilityof thesandlayer.Thicknessof thesiltlayeris2timesthe
+thicknessof the sand layer and two-third of the thickness of the clay layer.The ratio of equivalent
+horizontalandequivalentverticalpermeabilityofthedepositis
+Correct Answer :
+10.0 to 12.0
+Question Number : 52 Question Type : NAT
+Asquarefooting(2mx 2m)issubjected toaninclinedpointload,Passhowninthefigurebelow.
+The water table is located well below the base of the footing. Considering one-way eccentricity, the
+net safe load carrying capacity of the footing for a factor of safety of 3.0 is
+kN.
+Thefollowingfactorsmaybeused:
+   1 = =   2 =  =  A 
+=Fd=1.113;Inclinationfactors:Fq=0.444,Fi=0.02
+GL
+309
+lm
+0.85 m
+Unit weight =18 kN/m3
+Cohesion=0
+2m
+Frictionangle=35°
+Correct Answer :
+434 to 444
+Question Number : 53 Question Type : NAT
+Two reservoirs are connected through a 930mlong, 0.3 m diameter pipe, whichhas a gate valve.
+The pipe entrance is sharp (loss coefficient =0.5) and the valve is half-open (loss coefficient =5.5).
+Thehead differencebetween thetworeservoirsis 20m.Assume thefrictionfactorforthepipe as
+0.03 and g =10 m/s. The discharge in the pipe accounting for all minor and major losses is
+m'/s.
+=== PAGE 23 ===
+Correct Answer:
+0.140 to 0.142
+Question Number:54QuestionType :NAT
+A hydraulic jump is formed in a 2 m widerectangular channel which is horizontal and frictionless.
+The post-jump depth and velocity are 0.8 m and 1 m/s, respectively. The pre-jump velocity is
+m/s. (use g = 10 m/s)
+CorrectAnswer:
+4.75 to 4.85
+Question Number : 55 Question Type : NAT
+Ashortreachof a 2mwiderectangular openchannelhasitsbedlevelrisingin thedirection of
+flow at a slope of 1 in 10oo0. It carries a discharge of 4 m/s and its Manning's roughness
+coefficient is 0.01. The flow in this reach is gradually varying. At a certain section in this reach, the
+depth of flowwas measured as 0.5 m.The rate of change of the water depth with distance, dy/dx, at
+this section is
+(use g = 10 m/s²).
+CorrectAnswer:
+0.0031 to 0.0033
+Question Number :56 Question Type : MCQ
+The drag force, FD, on a sphere kept in a uniform flowfield depends on the diameter of the sphere,
+D, flow velocity, V; fluid density, p; and dynamic viscosity, μ. Which of the following options
+representsthenon-dimensionalparameterswhichcouldbeusedtoanalyzethisproblem?
+FD
+μ
+FD
+PVD
+(A)
+and
+(B)
+and
+VD
+pVD
+pVD2
+L
+FD
+pVD
+FD
+(C)
+and
+(D)
+and
+pV2D2
+pV3D3
+pVD
+Options :
+1. ∞A
+2. ∞ B
+3.
+VC
+4.D
+QuestionNumber:57QuestionType:NAT
+=== PAGE 24 ===
+In a catchment, there are four rain-gauge stations, P, Q, R, and S. Normal annual precipitation
+values at thesestationsare780mm,850mm,920mm,and980mm,respectively.In theyear2013
+stations,R,andS,wereoperativebutPwasnot.Using thenormalratiomethod,theprecipitation
+atstationPfortheyear2013hasbeenestimatedas860mm.Iftheobservedprecipitationat
+stationsQandR for theyear 2013were930mm and1010mm,respectively;what was the
+observedprecipitation(inmm)atstationSforthatyear?
+CorrectAnswer:
+1093 to 1094
+QuestionNumber:58 Question Type:NAT
+The4-hrunithydrographfor a catchmentisgiveninthetablebelow.Whatwouldbethemaximum
+ordinate of the S-curve (in m’/s) derived from this hydrograph?
+Time (hr)
+0
+2
+4
+6
+8
+10
+12
+14
+16
+18
+20
+22
+24
+Unit hydrograph
+0
+0.6
+3.1
+10
+13
+9
+5
+2
+0.7
+0.3
+0.2
+0.1
+0
+ordinate (m²/s)
+CorrectAnswer:
+21.9 to 22.1
+Question Number : 59 Question Type : NAT
+The concentration of Sulfur Dioxide (SO2) in ambient atmosphere was measured as 30 μg/m?.
+Under thesameconditions,theaboveSOconcentrationexpressedinppmis
+Given: P/(RT)=41.6 mol/m; where, P=Pressure; T=Temperature; R =universal gas constant;
+MolecularweightofSO2=64.
+CorrectAnswer:
+0.010 to 0.012
+Question Number:60 Question Type : NAT
+Consideraprimarysedimentation tank(PsT)inawater treatmentplantwithSurface Overflow
+Rate (SOR)of 40 m/m²/d.The diameter of the spherical particle which will have 90percent
+theoreticalremovalefficiencyinthistankis
+μum.Assume thatsettlingvelocity
+oftheparticlesinwaterisdescribedbyStokes'sLaw.
+Given: Density of water = 1000 kg/m²; Density of particle = 2650 kg/m²; g = 9.81 m/s²; Kinematic
+viscosity of water (v) = 1.10 x 10m²/s
+=== PAGE 25 ===
+Correct Answer :
+20.0 to 24.0
+Question Number: 61 Question Type : NAT
+Theacceleration-timerelationshipfor avehiclesubjectedtonon-uniform accelerationis,
+dv
+=(α-βvo)e-Bt
+dt
+where,vis the speed inm/s,tisthe time in s,aandβareparameters,andvisthe initial speedin
+m's. If the accelerating behavior of a vehicle, whose driver intends to overtake a slow moving
+vehicle ahead,is described as,
+dv
+(a-βv)
+dt
+Considering α= 2 m/s², β= 0.05 s- and
+dv
+1.3m/s²at t =3s,the distance (in m) travelled by
+dt
+thevehiclein35sis
+Correct Answer:
+895 to 905
+QuestionNumber:62QuestionType:MCQ
+On acircularcurve,therate ofsuperelevationise.Whilenegotiating thecurve avehicle comes to a
+stop.It is seen that the stopped vehicle does not slide inwards (in the radial direction). The
+coefficient of sidefrictionisfWhich of thefollowingis true:
+(A) e≤f
+(B)f<e<2f(C)e≥2f
+(D) none of the above
+Options :
+2. B
+3. ∞C
+4.D
+QuestionNumber:63QuestionType:NAT
+=== PAGE 26 ===
+Asignisrequiredtobeputupaskingdriverstoslowdown to30km/hbeforeenteringZoneY(see
+figure).On thisroad,vehiclesrequire 174 m toslowdown to30km/h(thedistance of 174 m
+includes the distance travelled during theperception-reaction time of drivers).The sign can be read
+by6/6visiondriversfromadistanceof48m.Thesignisplacedatadistanceofxmfrom thestart
+ofZoneYsothatevena6/9visiondrivercanslowdownto30km/hbeforeenteringthezone.The
+minimum value of x is
+m.
+Directionofvehiclemovement
+Sign
+Start of Zone Y
+Road
+ZoneY
+x
+Correct Answer:
+141.84 to 142.32
+Question Number :64 Question Type :MCQ
+In a survey work, three independent angles X, Y and Z were observed with weights Wx, Wy, Wz,
+respectively.The weight of the sum of angles X, Y and Zis given by:
+(A)
+1/(
+(B)
+(C)
+Wx+Wy+Wz
+(D)
+W+W²+W2
+Options :
+1.
+2.  B
+3. xC
+4.D
+QuestionNumber:65QuestionType:MCQ
+In a regionwith magneticdeclination of 2°E,themagneticForebearing(FB)of a lineABwas
+measured as N79°50'E. There was local attraction at A. To determine the correct magnetic bearing
+of the line, a point Owas selected at which therewas nolocal attraction.The magneticFBof line
+AOand OAwereobserved tobeS52°40'EandN50°20'W,respectively.Whatis thetrueFBof line
+AB?
+(A) N81°50'E
+(B) N82°10E
+(C) N84°10'E
+(D) N77°50E
+Options :
+1.∞ A
+2. ∞B
+3.Vc
+=== PAGE 27 ===
+4.D
+=== PAGE 28 ===
+SESSION - 2
+=== PAGE 29 ===
+Graduate Aptitude Test in Engineering
+Notations :
+1.Options shown in green color and with 
+icon are correct.
+2.Options shown in red color and with  icon are incorrect.
+QuestionPaperName:
+CE:CIVILENGINEERING8thFebShift2
+Number ofQuestions:
+65
+Total Marks:
+100.0
+Wrong answerfor MCQwill result in negative marks,(-1/3)for1 markQuestions and(-2/3)for 2 marks Questions.
+General Aptitude
+Number of Questions:
+10
+Section Marks:
+15.0
+Q.1toQ.5 carry1 mark each&Q.6 toQ.10 carry2 markseach.
+QuestionNumber:1QuestionType:MCQ
+Choose the most appropriate word fom the options given below to complete the following
+sentence.
+Theofficialanswered
+thatthecomplaintsofthecitizenwouldbelookedinto.
+(A)respectably
+(B) respectfully
+(C) reputably
+(D) respectively
+Options :
+1. ∞A
+2.
+VB
+3. ×C
+4.¥D
+QuestionNumber:2QuestionType:MCQ
+Choose thestatementwhereunderlinedwordisused correctly.
+(A)Theministerinsured thevictimsthateverythingwouldbe allright.
+(B)He ensured that the company will not have tobear anyloss.
+(C)The actor got himselfensured against any accident.
+(D)The teacher insured students ofgood results.
+Options :
+1. x A
+2.VB
+3. C
+4.
+QuestionNumber:3QuestionType :MCQ
+=== PAGE 30 ===
+Whichwordisnotasynonymfor thewordveracular?
+(A)regional
+(B)indigenous
+(C) indigent
+(D) colloquial
+Options :
+1. ∞A
+2. ∞ B
+3.Vc
+4.¥D
+QuestionNumber:4QuestionType:MCQ
+Mr.Vivekwalks 6metersNorth-east,then turns and walks6metersSouth-east,both at 60 degrees
+toeast.Hefurthermoves 2metersSouth and 4metersWest.What is the straight distance in metres
+between thepoint hestartedfrom and thepointhefinallyreached?
+(A) 2V2
+(B) 2
+(C) V2
+(D) 1/V2
+Options :
+2. ∞B
+3. ∞C
+4.D
+Question Number : 5 Question Type : MCQ
+Four cards are randomly selected from apack of 52cards.Ifthefirst two cards arekings,what is
+theprobabilitythat thethirdcardis aking?
+(A) 4/52
+(B) 2/50
+(C) (1/52)×(1/52)
+(D) (1/52)x(1/51) ×(1/50)
+Options :
+1.∞A
+2.VB
+3. ×C
+4.D
+QuestionNumber:6QuestionType:MCQ
+The word similar in meaning todreary’is
+(A) cheerful
+(B)dreamy
+(C) hard
+(D) dismal
+Options :
+1.A
+2.B
+3. xC
+=== PAGE 31 ===
+Question Number : 7 Question Type : MCQ
+Thegivenquestionisfollowedbytwostatements;select themostappropriateoption thatsolves the
+question.
+Capacityofasolution tankA is70%ofthe capacity of tankB.Howmanygallonsof solution are in
+tankA and tankB?
+Statements:
+①)Tank A is 80% fiull and tank B is 40% full.
+(Il)TankA if full contains14,000gallonsofsolution.
+(A)
+Statement I alone is sufficient.
+(B)
+StatementII alone is sufficient.
+(C)
+Eitherstatement Ior alone issufficient.
+(D)
+Both thestatementsIand I together aresufficient.
+Options :
+1.∞A
+2. ∞ B
+3. ∞C
+4.
+厂
+Question Number:8Question Type :NAT
+How many four digit numbers canbe formed with the 10 digits 0,1, 2,,9ifno number can start
+with O and if repetitions are not allowed?
+CorrectAnswer:
+4536
+Question Number:9QuestionType:MCQ
+Read thefollowingtablegivingsalesdataoffivetypesofbatteriesforyears2006to2012:
+Year
+Type I
+TypeII
+Type III
+TypeIV
+Type V
+2006
+75
+144
+114
+102
+108
+2007
+90
+126
+102
+84
+126
+2008
+96
+114
+75
+105
+135
+2009
+105
+90
+150
+90
+75
+2010
+90
+75
+135
+75
+90
+2011
+105
+60
+165
+45
+120
+2012
+115
+85
+160
+100
+145
+Out of the following.which type of battery achieved highest growth between theyears 2006and
+2012?
+(A) Type V
+(B)TypeIII
+(C)
+Type II
+(D)Type I
+Options :
+=== PAGE 32 ===
+1.∞A
+2.  B
+3. ×C
+Question Number : 10 Question Type : MCQ
+There are16 teacherswhocanteachThermodynamics（TD),11whocan teachElectrical Sciences
+(ES),and 5who can teach both TDand Engineering Mechanics (EM).There are a total of 40
+teachers.6 cannot teach anyof the three subjects,ie.EMESorTD.6can teach onlyES.4can
+teach all three subjects,i.e.EM,ES and TD.4 can teach ESand TD.How many can teach both ES
+andEMbutnotTD?
+(A)1
+(B)2
+(C)3
+(D) 4
+Options :
+2. B
+3. x C
+4.D
+Civil Engineering
+Number of Questions:
+55
+Section Marks:
+85.0
+Q.11toQ.35carry1markeach&Q.36toQ.65carry2markseach.
+Question Number : 11 Question Type : MCQ
+While minimizing the function f(x), necessary and sufficient conditions for a point, xo to be a
+mnima are:
+(A) f"(x)>0 and f"(x)=0
+(B) f'(x)<0 and f"(x)= 0
+(C) f'(x) =0 and f"(x)<0
+(D) f'(x。)=0 and f"(x)>0
+Options :
+1. ∞ A
+2. B
+3. × C
+QuestionNumber:12QuestionType:NAT
+In Newton-Raphson iterative method,the initial guess value (xmi)is considered as zero while
+finding the roots of the equation: f(x) = -2 + 6x - 4x² + 0.5x². The correction, △x, to be added to
+Xini in the first iteration is
+=== PAGE 33 ===
+CorrectAnswer:
+0.3 to 0.4
+QuestionNumber:13QuestionType:MCQ
+N/2
+cosx+isinx
+Given, i = √-1 , the value ofthe definite integral, I =
+dx is:
+cosx-isinx
+(A) 1
+(B)-1
+(C)i
+(D)-i
+Options :
+1. ∞ A
+2.  B
+3. √c
+4.¥D
+Question Number : 14 Question Type : MCQ
+lim
+1
+is equal to
+X→→00
+x
+(A) e-2
+(B)e
+(C) 1
+(D) e2
+Options :
+1. ∞A
+2.B
+3. ∞C
+Question Number : 15 Question Type : MCQ
+Let A =[ay], 1<i, j ≤n with n ≥3 and a =i.j. The rank of A is:
+(A)0
+(B)1
+(C) n-1
+(D) n
+Options :
+1. ∞A
+2.
+B
+3. ∞C
+4.D
+Question Number : 16 Question Type : NAT
+=== PAGE 34 ===
+AhorizontalbeamABCisloaded asshown in thefigurebelow.Thedistanceof thepointof
+contraflexurefromendA(inm)is
+10 kN
+0.75 m
+B
+1m
+Correct Answer:
+0.25
+QuestionNumber:17QuestionType:MCQ
+For theplanestresssituation shown in thefigure,themaximumshearstressand theplane onwhich
+it actsare:
+y=50MPa
+Ox=50MPa
+0x=50MPa
+Cy=50 MPa
+(A) -50 MPa, on a plane 45° clockwise w.r.t. x-axis
+(B)-50 MPa, on a plane 45°anti-clockwise w.r.f. x-axis
+(C)50MPa,at all orientations
+(D)Zero,atallorientations
+Options :
+1.∞A
+2.  B
+3. ∞C
+Question Number : 18 Question Type : MCQ
+Aguided support asshowninthefigurebelowisrepresented by threesprings(horizontal,vertical
+and rotational)with stiffnessk,kyandkgrespectively.Thelimitingvalues ofk,kyandkg are:
+(A)∞,0,∞0
+(B)∞,,
+(C) 0,∞,
+D)8,8,0
+Options :
+1.VA
+2. ∞B
+3. ∞C
+=== PAGE 35 ===
+4.D
+Question Number:19QuestionType:MCQ
+Acolumnof size450mm×600mmhasunsupportedlengthof3.0m andisbracedagainst side
+swayinboth directions.According toIS 456:2000,theminimum eccentricities（inmm)with
+(A)20.0 and 20.0
+(B) 26.0 and 21.0
+(C) 26.0 and 20.0
+(D) 21.0 and 15.0
+Options :
+1. ∞A
+2.VB
+3. × C
+4.D
+Question Number: 20 Question Type : MCQ
+Prying forces are:
+(A)shearingforceson theboltsbecauseofthejoints
+(B)tensileforcesduetotheflexibility ofconnectedparts
+(C)bendingforcesontheboltsbecauseofthejoints
+(D)forcesduethefrictionbetweenconnectedparts
+Options :
+1.∞A
+2.VB
+3. × C
+4.D
+Question Number : 21 Question Type : MCQ
+AsteelmemberMhas reversalof stress due tolive loads,whereas anothermemberNhas
+reversalof stress due towindloadAsperIS800:2007,themaximum slendernessratiopermitted
+is:
+(A)lessformemberMthanthatofmemberN
+(B)more formemberMthan for memberN
+(C) same for both the members
+(D)not specified in the Code
+Options :
+1.VA
+2. ∞B
+3. × C
+4.D
+Question Number :22 Question Type:MCQ
+=== PAGE 36 ===
+Ifthewatercontent of afully saturatedsoil mass is100%,thevoidratioof the sample is:
+(A) less than specific gravity of soil
+(B) equal to specific gravity of soil
+(C)greater than specific gravity of soil
+(D) independent of specific gravity of soil
+Options :
+1. ∞A
+2.VB
+3. × C
+4.D
+Question Number : 23 Question Type : MCQ
+Infriction circle method of slope stability analysis,ifr defines the radius of the slip circle,the
+radius offriction circle is:
+(A) r sinΦ
+(B) r
+(C) r cos Φ
+(D) r tan
+Options :
+2.  B
+3. ∞C
+4.D
+QuestionNumber:24QuestionType:MCQ
+Net ultimate bearing capacity of a footing embedded in a clay stratum
+(A)increaseswith depth of footingonly
+(B)increaseswithsize of footingonly
+(C) increases with depth and size of footing
+(D) is independent of depth and size of footing
+Options :
+1. ∞A
+2. B
+3. ∞C
+4.
+D
+Question Number:25Question Type :MCQ
+Surchargeloadingrequiredtobeplacedonthehorizontalbackfillofasmoothretainingvertical
+wall soastocompletelyeliminatetensilecrackis:
+(A)2 c
+(B)2cka
+(C) 2c√k。
+/ (@)
+Options :
+1. ∞ A
+2. B
+3. ×C
+4
+=== PAGE 37 ===
+QuestionNumber : 26 Question Type :MCQ
+Therelationshipbetween thelengthscaleratio（L）and thevelocity scaleratio（V）inhydraulic
+models,in whichFroude dynamic similarityismaintained,is:
+(A)V=Lr
+(B) Lr =√V
+(C) V, = L↓,5
+(D)  =√Lr
+Options :
+1. ∞ A
+2.  B
+3. x C
+QuestionNumber:27QuestionType:NAT
+A nozzleis so shaped that the average flowvelocity changes linearly from 1.5 m/s at the beginning
+to15m/s atits end in adistance of 0.375mThemagnitudeof the convective acceleration（in
+m/s²)at the end of the nozzleis
+CorrectAnswer:
+540
+Question Number: 28 Question Type :MCQ
+A hydraulic jump takes place in a frictionless rectangular channel. The pre-jump depth is yp. The
+relationship among yp , ya and ys is:
+(A) ya<ys<yp
+(B)yp<ys<ya
+(C) yp <ys = ya
+(D)yp=ys=ya
+Options :
+1.A
+2.VB
+3. x C
+4.D
+QuestionNumber:29QuestionType:MCQ
+The relationship between porosity (n), specific yield (Sy) and specific retention (S) of an
+unconfined aquifer is:
+(A) Sy+S=n
+(B)Sy+n=S
+(C)S+=Sy
+(D)Sy+S+n=1
+Options :
+1.VA
+2. ∞B
+3. ∞C
+=== PAGE 38 ===
+4.D
+Question Number:30 Question Type :NAT
+A groundwater sample was found to contain 500 mg/L total dissolved solids (TDS). TDS (in %)
+present in the sample is
+Correct Answer:
+0.05
+Question Number : 31 Question Type : MCQ
+SOandCOadverselyaffect
+(B)functioningoftherespiratory system andbrainrespectively
+(C)functioningoftherespiratory systemandoxygen carryingcapacityofbloodrespectively
+(D)functioningofairpassagesandchestrespectively
+Options :
+1. ∞ A
+2. ∞B
+3.c
+4.
+QuestionNumber:32QuestionType:MCQ
+AsuperspeedwayinNewDelhihas among thehighestsuper-elevationrates ofany trackon the
+IndianGrandPrixcircuit.Thetrackrequiresdrivers tonegotiateturnswith aradiusof 335mand
+33°banking.Given thisinformationthecoefficientof sidefrictionrequired in order toallow a
+vehicle to travel at 320km/h alongthecurve is:
+(A) 1.761
+(B) 0.176
+(C) 0.253
+(D) 2.530
+Options :
+1.VA
+2.B
+3. xC
+4.D
+QuestionNumber:33 Question Type :MCQ
+=== PAGE 39 ===
+Thefollowingstatements aremaderelated to thelengthsof turninglanesatsignalised intersections:
+1.5 times the average number of vehicles (by vehicle type) that would store in turming lane per
+cycleduringthepeakhour
+2times the averagenumberofvehicles(byvehicletype)thatwouldstorein turninglaneper
+cycleduringthepeakhour
+(ii)Averagenumberofvehicles(byvehicle type) thatwouldstorein the adjacent throughlaneper
+cycleduringthepeakhour
+(iv)Averagenumber ofvehicles(by vehicle type) thatwould store inall lanesper cycleduring the
+peak hour
+AspertheIRCrecommendations,the correctchoicefor designlengthof storagelanesis:
+(A) Maximum of (ii and iii)
+(B) Maximum of (i and ii)
+(C) Average of (i and i)
+(D) Only (iv)
+Options :
+1. ∞A
+√B
+3. x C
+4.D
+Question Number:34 Question Type : NAT
+Inalevelingwork,sumof theBackSight(B.S.)and ForeSight(F.S.)have been found tobe3.085
+m and 5.645m respectively.If theReduced Level (R.L.) of the startingstation is 100.000 m the
+R.L.(in m)ofthelast station is
+Correct Answer:
+97.44
+QuestionNumber:35QuestionType:MCQ
+Thecombinedcorrectiondue tocurvatureandrefraction（inm)foradistance of 1km on the
+surface ofEarth is:
+(A) 0.0673
+(B) 0.673
+(C) 7.63
+(D) 0.763
+Options :
+2.B
+3. ∞C
+4.D
+Question Number:36 Question Type :NAT
+=== PAGE 40 ===
+Theprobability densityfunctionofa randomvariable,xis
+f(x)=-
+for0≤x≤2
+4
+=0otherwise
+Themean,jlof the random variable is
+CorrectAnswer:
+1.06 to 1.07
+QuestionNumber:37QuestionType:NAT
+Consider the following second orderlinear differential equation
+d²y
+-12x²+24x-20
+dx²
+Theboundary conditions are:at x=0,y=5and at x=2,y=21
+Thevalueofyat x=1is
+CorrectAnswer:
+18
+QuestionNumber:38 Question Type:MCQ
+The twoEigenvalues of thematrix
+havearatioof3:1forp=2.What isanothervalueofp
+for which the Eigen values have the same ratio of 3:1?
+(A)-2
+(B) 1
+(C) 7/3
+(D) 14/3
+Options :
+1. ∞A
+2.B
+3. ∞C
+Question Number : 39 Question Type : NAT
+For step-size,△x=0.4,thevalue offollowing integralusingSimpsons 1/3rule is
+0.8
+{(0.2+25x-200x²+675x²-900x++400x²dx
+CorrectAnswer:
+=== PAGE 41 ===
+1.36 to 1.37
+Question Number:40QuestionType:MCQ
+In a systemtwo connectedrigidbarsACandBCare ofidentical length,Lwith pin supports at A
+andB.Thebars areinterconnected at Cby a frictionless hinge.Therotationof thehinge is
+restrained by a rotational spring of stiffness,k.The system initially assumes a straight line
+configuration,ACB.Assumingboth thebars as weightless,therotation at supports,Aand B,due to
+a transverseload,PappliedatCis:
+PL
+PL
+P
+Pk
+(A)
+(B)
+(C)
+(D)
+4k
+2k
+4k
+4L
+Options :
+1.VA
+2.B
+3. ×C
+4.¥D
+Question Number :41 Question Type :NAT
+A simply supported reinforced concrete beam of length 10 m sags while undergoing shrinkage.
+Assuming a uniform curvature of 0.004 m- along the span, the maximum deflection (in m) of the
+beam atmid-spanis
+Correct Answer :
+0.05
+Question Number:42Question Type :NAT
+Asteel strip oflength,L=200mm isfixed at end Aandrests at Bon a vertical spring of stiffness,
+k=2 N/mm.The steel strip is 5mmwide and 10mm thick.Avertical 1oad,P=50 Nis applied at
+B, as shown in the figure. Considering E = 200 GPa, the force (in N) developed in the spring is
+B
+L
+Correct Answer :
+3.0 to 3.3
+Question Number:43QuestionType:NAT
+=== PAGE 42 ===
+Asimply supportedbeamABofspan,L=24missubjected to twowheelloadsactingata
+distance,d=5m apart as shown in thefigurebelow.Each wheel transmits a load,P=3 kNand
+may occupy any position along the beam.If the beam is an I-section having section modulus, S=
+16.2
+cm",
+the
+maximum
+bending
+stress
+(inGPa)duetothewheelloadsis
+P
+P
+L
+Correct Answer :
+1.78 to 1.79
+QuestionNumber:44QuestionType:NAT
+Accordingtotheconceptof LimitStateDesignasperIS456:2000,theprobabilityoffailureofa
+structure is
+Correct Answer:
+0.09 to 0.10
+QuestionNumber :45QuestionType :MCQ
+In apre-stressedconcretebeam section shownin thefigure,thenetloss is10%and thefinalpre-
+stressingforce applied at Xis750kN.The initial fiberstresses（inN/mm)at the topand bottom of
+the beam were:
+b=250mm
+d=200mm
+d
+d=100mm
+d
+X
+Id2
+(A)4.166 and 20.833
+(B)-4.166 and -20.833
+(C)4.166and-20.833
+(D)-4.166 and 20.833
+Options :
+1.A
+2.∞B
+3. ∞C
+=== PAGE 43 ===
+QuestionNumber:46QuestionType:MCQ
+Afixedendbeamissubjected toaload,Wat1/3rdspanfromtheleftsupportasshowninthe
+figure.The collapseload of thebeam is:
+W
+2Mp
+Mp
+L/2
+L/2
+(A) 16.5 Mp/L
+(B) 15.5 Mp/L
+(C) 15.0 Mp/L
+(D) 16.0 Mp/L
+Options :
+1. ∞A
+2.∞B
+3.Vc
+4.D
+Question Number:47 Question Type : NAT
+A 588cmvolume of moist sandweighs 1010gmIts dry weight is 918gm and specificgravity of
+solids,Gis2.67.Assuming densityofwateras 1gm/cm,thevoidratio is
+Correct Answer:
+0.70 to 0.72
+Question Number :48 Question Type : NAT
+A 4m thicklayerofnormally consolidated clayhasan averagevoidratioof1.30.Its compression
+index is 0.6 and coefficient of consolidation is 1m²/yr.If theincrease inverticalpressure due to
+foundationloadontheclaylayerisequaltotheexistingeffective overburdenpressure,thechange
+in the thickness oftheclaylayer is
+mm
+CorrectAnswer:
+313.0 to 316.0
+Question Number : 49 Question Type:NAT
+=== PAGE 44 ===
+Apileofdiameter0.4m isfullyembeddedinaclaystratumhaving5layers,each5m thickas
+shown in the figurebelow.Assume aconstantunitweight of soil as 18kN/mforall thelayers.
+Using-method(=0.15for25m embedmentlength) and neglecting the end bearing component,
+theultimatepilecapacity(inkN)is
+G
+S
+7X
+5m
+PileDia.=0.4m,L=25m
+c=40kPa
+5m
+c=50kPa
+=18kN/m3
+5m
+c=60kPa
+for all layers
+5m
+c=70kPa
+5m
+c=80kPa
+Correct Answer :
+1620.0 to 1630.0
+QuestionNumber:50QuestionType:MCQ
+Stress path equation for tri-axial test upon application of deviatoric stress is, q =10√3 +0.5 p.
+The respectivevalues of cohesion,c(inkPa) and angleofinternal friction,are:
+(A) 20 and 20°
+(B) 20 and 30°
+(C) 30 and 30°
+(D) 30 and 20°
+Options :
+1. ∞A
+2.VB
+3. ∞C
+4.D
+Question Number : 51 Question Type : MCQ
+A6mhighretainingwallhavingasmoothverticalbackfaceretains alayeredhorizontalbackfill.
+Top3mthicklayerofthebackfillissandhavinganangleofinternalfriction=30°whilethe
+bottomlayeris3m thick clay with cohesion,c=20kPa.Assumeunit weight forboth sand and
+clay as 18 kN/m². The total active earth pressure per unit length of the wall (in kN/m) is:
+(A) 150
+(B)216
+(C) 156
+(D) 196
+Options :
+1.VA
+2. ∞B
+3. x C
+4.D
+QuestionNumber:52QuestionType:NAT
+=== PAGE 45 ===
+Afieldchannelhascultivablecommanded areaof 2ooohectares.Theintensitiesofirrigationfor
+gram and wheat are 30% and 50% respectively. Gram has a kor period of 18 days, kor depth of 12
+cimwhilewheathasakorperiodof18daysandakordepthof15cmThedischarge(inm²/s)
+requiredinthefieldchanneltosupplywater tothecommanded areaduringthekorperiod is
+CorrectAnswer:
+1.4 to 1.5
+QuestionNumber:53 Question Type:NAT
+A triangular gate with a base width of 2m and a height of 1.5 m lies in a vertical plane.The top
+vertexof thegate is 1.5mbelowthesurfaceof a tankwhich containsoilof specificgravity 0.8
+Considering the density of water and acceleration due to gravity to be 1000 kg/m and 9.81 m/s
+respectively,thehydrostaticforce(inkN)exertedbytheoil on thegateis
+CorrectAnswer:
+29.3 to 29.5
+Question Number : 54 Question Type : MCQ
+The velocity components ofa two dimensional plane motion of a fluid are:u =
+y3
++2x-x²yand
+3
+v=xy²-2y-
+x3
+3
+The correct statement is:
+(A)Fluidisincompressible and flowis inrotational
+(B)Fluidisincompressible and flowisrotational
+(C) Fluid is compressible and flow is irrotational
+(D)Fluidis compressible andflowisrotational
+Options :
+1.VA
+2.B
+3. C
+4.
+QuestionNumber:55QuestionType:MCQ
+The average surface area of a reservoir in the month of June is 20 km².In the same month, the
+average rate of inflow is 10 m*/s, outflow rate is 15 m’/s, monthly rainfall is 10 cm, monthly
+seepage loss is 1.8 cm and the storage change is 16 million m. The evaporation (in cm) in that
+month is:
+(A) 46.8
+(B) 136.0
+(C)13.6
+(D) 23.4
+Options :
+1. ∞A
+=== PAGE 46 ===
+2.∞B
+3. x C
+Question Number:56 Question Type :NAT
+Apipe of 0.7m diameterhasalengthof 6km andconnects tworeservoirsA and B.Thewater
+level in reservoirAis at an elevation30m above thewaterlevelin reservoirB.Halfway along the
+pipe line, there is a branch through which water can be supplied to a third reservoir C.The friction
+factor of the pipe is 0.024. The quantity of water discharged into reservoir C is 0.15 m²/s.
+Considering the acceleration due togravity as 9.81m/s²andneglecting minorlosses,the discharge
+(in m²/s) into the reservoir B is
+Correct Answer :
+0.56 to 0.58
+Question Number:57QuestionType:NAT
+A landfill is to be designed to serve a population of 200000 for a period of 25years.The solid
+waste (SW) generation is 2 kg/person/day. The density of the un-compacted SW is 100 kg/m² and a
+compactionratioof4issuggested.Theratioof compactedfill(i.e.,SW+cover)tocompacted SW
+is 1.5.Thelandfillvolume（inmillionm) required is
+CorrectAnswer:
+13.6 to 13.8
+QuestionNumber:58QuestionType:NAT
+Awater treatmentplant ofcapacity,1m/shasfilterboxes of dimensions6m×10mLoading rate
+to the filters is 120 m²/day/m².When two of the filters are out of service for back washing.the
+loading rate (in m²/day/m²) is
+Correct Answer:
+144
+QuestionNumber:59QuestionType:MCQ
+Ultimate BOD of a river water sample is 20 mg/L. BOD rate constant (natural log) is 0.15 day-.
+Therespectivevalues ofBOD(in%)exerted andremainingafter7daysare:
+(A) 45 and 55
+(B) 55 and 45
+(C) 65 and 35
+(D) 75 and 25
+Options :
+=== PAGE 47 ===
+1.∞A
+2. ∞B
+3.Vc
+4.D
+QuestionNumber:60QuestionType:NAT
+In awastewatertreatment plant,primarysedimentation tank(PsT)designedatanoverflowrate of
+32.5 m/day/m² is 32.5 m long , 8.0 m wide and liquid depth of 2.25 m If the length of the weir is
+75mtheweirloadingrate(inm²/day/m)is
+Correct Answer:
+112.0 to 113.0
+QuestionNumber:61QuestionType:NAT
+Therelationbetweenspeedu(inkm/h) and densityk(numberofvehicles/km)fora trafficstream
+on a roadisu=70-0.7k.The capacityon thisroadis
+vph (vehicles/hour).
+Correct Answer:
+1750
+Question Number : 62 Question Type : MCQ
+Match the information related to tests on aggregates given in Group-I with that in Group-II
+Group-I
+Group-I
+P.Resistance to impact
+1.Hardness
+Q.Resistance towear
+2. Strength
+R.Resistance to weathering action
+3.Toughness
+S.Resistance to crushing
+4. Soundness
+(A)P-1,Q-3,R-4, S-2
+(B)P-3,Q-1,R-4,S-2
+(C) P-4,Q-1,R-3,S-2
+(D) P-3,Q-4,R-2,S-1
+Options :
+1. ∞A
+2.
+√B
+3. xC
+4.D
+QuestionNumber:63QuestionType:MCQ
+=== PAGE 48 ===
+In Marshall method of mix design the coarse aggregate,fine aggregate,fines and bitumen having
+respective values of specific gravity 2.60, 2.70, 2.65 and 1.01, are mixed in the relative proportions
+(%by weight)of 55.0,35.8,3.7and 5.5respectively.The theoretical specific gravity of the mix
+and theeffective specificgravity oftheaggregatesin themix respectively are:
+(A)2.42and2.63
+(B) 2.42 and 2.78
+(C)2.42 and 2.93
+(D) 2.64 and 2.78
+Options :
+2.  B
+3. x C
+4.¥D
+QuestionNumber:64QuestionType :MCQ
+The bearings of two inaccessible stations,S (Easting 500 m Northing 500 m) and S (Easting 600
+m Northing 450 m) from a station S; were observed as 225° and 153° 26' respectively. The
+independentEasting（inm)ofstation S;is:
+(A)450.000
+(B)570.710
+(C)550.000
+(D)650.000
+Options :
+1.xA
+2. B
+3.Vc
+4.D
+QuestionNumber:65QuestionType:NAT
+TwoPegsA and Bwerefixedon oppositebanks of a50mwideriver.Thelevelwassetupat A
+and the staff readings on Pegs A and B were observed as 1.350 m and 1.550 m, respectively.
+Thereafter the instrumentwas shifted and set up at B.The staffreadings onPegsBand A were
+observed as 0.750 m and 0.550 m respectively. If the R.L. of Peg A is 100.200 m the R.L. (in m)
+of Peg B is
+CorrectAnswer:
+100

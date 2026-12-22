@@ -1,0 +1,1276 @@
+=== PAGE 1 ===
+GATE 2020
+IT Delhi
+Organising Institute
+GraduateAptitudeTestinEngineering2020
+Home
+Information Brochure
+GATE International
+Pre Examination
+Important Dates
+FAQs
+Contact Us
+CE2: Civil Engineering
+GA - General Aptitude
+Q1 - Q5 carry one mark each.
+Q.No. 1
+Rescue teamsdeployed
+disasterhitareascombat
+alotofdifficultiestosavethe
+people.
+(A)
+with, at
+(B)
+in,with
+(C)
+with,with
+(D)
+to,to
+Q.No.2
+Select themost appropriateword that canreplace theunderlinedwordwithout changing
+themeaningofthesentence:
+Now-a-days,mostchildrenhave a tendencytobelittle thelegitimate concerns of their
+parents.
+(A)
+disparage
+(B)
+applaud
+(C)
+reduce
+(D)
+begrudge
+Q.No.3
+Select theword thatfitsthe analogy:
+Partial:Impartial::Popular:
+(A)
+Impopular
+(B)
+Dispopular
+(C)
+Mispopular
+(D)
+Unpopular
+Q.No. 4
+Aftertheinaugurationofthenewbuilding,theHeadof theDepartment(HoD)collatedfaculty
+preferencesforofficespace.Pwanted aroomadjacent tothelab.Qwantedtobeclosetothelift.R
+wantedaviewoftheplaygroundandSwantedacorneroffice.
+Assumingthateveryonewassatisfied,which amongthefollowingshows apossibleallocation?
+(A)
+PLAYGROUND
+HoD
+Q
+R
+S
+ROAD
+P
+LIFT
+LAB
+(B)
+=== PAGE 2 ===
+PLAYGROUND
+S
+R
+P
+HoD
+ROAD
+Q
+LIFT
+LAB
+(C)
+PLAYGROUND
+S
+R
+HoD
+Q
+ROAD
+P
+LIFT
+LAB
+(D)
+PLAYGROUND
+HoD
+S
+R
+Q
+ROAD
+P
+LIFT
+LAB
+Q.No.5
+((x)
+If f(x)=x²foreachx ∈(-∞o,∞o),then
+is equal to
+f(x)
+(A)
+f(x)
+(B)
+(f(x)²
+(C)
+(f(x))3
+(D)
+(f(x))4
+Q6 - Q10carry two marks each.
+Q.No. 6
+Nominalinterestrateisdefined astheamountpaid bytheborrowertothelenderforusing
+theborrowed amountfora specificperiod oftime.Real interestratecalculatedonthebasis
+of actual value(inflation-adjusted),is approximately equal to the differencebetween
+nominal rate and expected rate of inflationin the economy.
+Which of thefollowing assertions is best supported by the above information?
+(A)
+Underhighinflation,real interestrateis low andborrowersgetbenefited.
+(B)
+Under low inflation,real interest rate ishigh and borrowers get benefited.
+(C)
+Underhighinflation,real interestrateis low andlendersgetbenefited.
+(D)
+Underlowinflation,real interest rateis low andborrowersget benefited.
+=== PAGE 3 ===
+Q.No.7
+For theyear2019,whichof thepreviousyear’scalendarcanbeused?
+(A)
+2011
+(B)
+2012
+(C)
+2013
+(D)
+2014
+Q.No.8
+Theratioof‘thesumof theoddpositiveintegersfrom1to100'to‘thesumoftheeven
+positiveintegersfrom150 to200'is
+(A)
+45:95
+(B)
+1:2
+(C)
+50:91
+(D)
+1:1
+Q.No. 9
+In a school of1000students,300studentsplaychess and600studentsplayfootball.If 50
+studentsplaybothchessandfootball,thenumberofstudentswhoplayneitheris
+(A)
+200
+(B)
+150
+(C)
+100
+(D)
+50
+Q.No.10
+Themonthlydistributionof9WattLEDbulbssoldbytwofirmsXandYfromJanuaryto
+June2018isshowninthepie-chartandthecorrespondingtable.Ifthetotalnumberof
+LEDbulbs soldby twofirms duringApril-June 2018is 50000, then the number of LED
+bulbssoldbythefirmYduringApril-June2018is
+Percentageof9WattLEDbulbssold
+bythefirmsXandYfromJanuary
+2018toJune,2018
+Month
+RatioofLEDbulbs
+soldbytwofirms
+10%
+15%
+(X: Y)
+January(15%)
+January
+7:8
+10%
+February
+February(20%)
+2:3
+March (30%)
+March
+2:1
+20%
+April
+3:2
+15%
+April (15%)
+May
+1:4
+May(10%)
+June
+9:11
+June (10%)
+30%
+(A)
+11250
+(B)
+9750
+(C)
+8750
+(D)
+8250
+CE2: Civil Engineering
+Q1-Q25carryonemarkeach.
+Q.No. 1
+The ordinarydifferential equation
+d²u
+- 2x²u+ sinx = 0 is
+dx2
+(A)
+linear andhomogeneous
+(B)
+linearandnonhomogeneous
+(C)
+nonlinearandhomogeneous
+(D)
+nonlinearandnonhomogeneous
+Q.No.2
+√9x2+2020
+The value of lim
+is
+x→
+x+7
+(A)
+7
+9
+=== PAGE 4 ===
+(B)
+1
+(C)
+3
+(D)
+indeterminable
+Q.No.3
+The integral
+(5x3+4x²+3x+2)dx
+isestimatednumericallyusingthreealternativemethodsnamelytherectangular,
+trapezoidalandSimpson’sruleswitha commonstepsize.Inthiscontext,which
+one of the following statements is TRUE?
+(A)
+Simpson’sruleaswellasrectangularruleofestimationwillgive
+NON-zero error.
+(B)
+Simpson’srule,rectangularruleaswell astrapezoidalruleofestimationwillgive
+NON-zero error.
+(C)
+Onlytherectangularruleofestimationwillgivezeroerror.
+(D)
+OnlySimpson’sruleofestimationwill givezeroerror.
+Q.No.4
+The following partial differential equationis defined for u:u (x,y)
+ne
+a²u
+y≥0;x1≤x≤x2
+dy
+dx2;
+Theset of auxiliary conditionsnecessary to solve the equationuniquely,is
+(A)
+threeinitialconditions
+(B)
+threeboundaryconditions
+(C)
+twoinitialconditionsandoneboundarycondition
+(D)
+oneinitialconditionandtwoboundaryconditions
+Q.No.5
+Theratioof theplasticmomentcapacityofabeamsectiontoitsyieldmoment
+capacity is termed as
+(A)
+aspect ratio
+(B)
+loadfactor
+(C)
+shape factor
+(D)
+slendernessratio
+Q.No. 6
+Thestateof stressrepresented byMohr’scircle shownin thefigure is
+Shear
+stress
+(0,0)
+Normal
+stress
+(A)
+uniaxialtension
+(B)
+biaxial tensionofequalmagnitude
+=== PAGE 5 ===
+(C)
+hydrostaticstress
+(D)
+pure shear
+Q.No.7
+Aweightlesscantileverbeam of spanLis loaded as shownin thefigure.For the
+entirespanofthebeam,thematerialpropertiesareidenticalandthecrosssection
+is rectangular with constant width.
+From theflexure-critical perspective,themost economical longitudinal profile of
+thebeam tocarry thegivenloads amongst the optionsgivenbelow,is
+(A)
+(B)
+(C)
+(D)
+Q.No.8
+AsperIS456:2000,thepHvalue ofwaterfor concretemix shallNOTbeless
+than
+(A)
+4.5
+(B)
+5.0
+(C)
+5.5
+(D)
+6.0
+Q.No. 9
+Thetrafficstartsdischargingfrom an approach at anintersectionwith thesignal
+turninggreen.Theconstantheadwayconsideredfrom thefourthorfifthheadway
+positionisreferred toas
+(A)
+dischargeheadway
+(B)
+effective headway
+(C)
+intersectionheadway
+(D)
+saturationheadway
+Q.No.10
+Soildepositformedduetotransportationbywindistermedas
+(A)
+aeolian deposit
+(B)
+alluvial deposit
+(C)
+estuarinedeposit
+(D)
+lacustrine deposit
+Q.No.11
+=== PAGE 6 ===
+A sampleof500g dry sand,whenpouredintoa2litrecapacitycylinderwhichis
+partiallyfilledwithwater,displaces188cmofwater.The densityofwateris
+1g/cm².Thespecificgravity of the sandis
+(A)
+2.72
+(B)
+2.66
+(C)
+2.55
+(D)
+2.52
+Q.No.12
+Muskingummethodisusedin
+hydrologic reservoir routing
+(A)
+(B)
+hydrologicchannelrouting
+(C)
+hydraulic channelrouting
+(D)
+hydraulicreservoirrouting
+Q.No.13
+Superpassage is a canal cross-drainage structure in which
+(A)
+naturalstreamwaterflowswithfreesurfacebelowacanal
+(B)
+naturalstreamwaterflowsunderpressurebelowacanal
+(C)
+canalwaterflowswithfreesurfacebelowanaturalstream
+(D)
+canalwaterflowsunderpressurebelowanaturalstream
+Q.No.14A triangular direct runoff hydrograph due to a storm has a time base of 90hours.
+Thepeakflowof60m3/s occurs at 20hoursfrom thestart of the storm.The area
+of catchment is 300km².The rainfall excess of the storm(in cm),is
+(A)
+2.00
+(B)
+3.24
+(C)
+5.40
+(D)
+6.48
+Q.No.15
+Thevelocitycomponentsinthexandydirectionsforanincompressiblefloware
+given as u=（-5+6x)andv=-(9+6y),respectively.The equation of the
+streamlineis
+(A)
+（-5+6x)-（9+6y)=constant
+(B)
+-5+6x
+9+6y
+constant
+(C)
+（-5+6x)（9+6y）=constant
+(D)
+K9+6
+-5+6x
+constant
+Q.No.16
+=== PAGE 7 ===
+Therelationshipbetweenoxygenconsumptionandequivalentbiodegradable
+organicremoval(i.e.,BOD)inaclosedcontainerwithrespecttotimeisshownin
+the figure
+Equivalent organicremoval
+BODExerted
+L Remaining
+0
+2
+4
+6
+8
+10
+12
+Time, Days
+Assume that therateofoxygenconsumptionis directlyproportional totheamount
+dLt
+ofdegradableorganicmatterandisexpressedas
+=-kLt,where,
+dt
+L(inmg/litre) is the oxygen equivalent of the organics remaining at time t and
+k (in d-′) is the degradation rate constant.Lois the oxygen equivalent of organic
+matter attime,1=0.
+In the above context,thecorrectexpressionis
+(A)
+BODs=Ls
+(B)
+BOD=Lo-L
+(C)
+Lo=Lre-k
+(D)
+L=Lo(1-e-k)
+Q.No.17
+50 μm.Amongst the options given below,the most suitable pollution control
+strategyforremoval of theseparticlesis
+(A)
+settlingchamberfollowedbybagfilter
+(B)
+electrostaticprecipitatorfollowedbyventuriscrubber
+(C)
+electrostaticprecipitatorfollowedbycyclonicseparator
+(D)
+bagfilterfollowedbyelectrostaticprecipitator
+Q.No.18
+A fair (unbiased) coin is tossed 15 times.The probability of getting exactly
+8Heads(roundofftothreedecimalplaces),is
+Q.No.19
+Themaximumappliedloadonacylindricalconcretespecimenofdiameter
+150mm andlength300mmtested asperthesplittensilestrengthtestguidelines
+ofIS5816:1999is157kN.The split tensile strength(inMPa,round off toone
+decimalplace)ofthespecimenis
+Q.No.20Foran axleload of 15tonne on a road,theVehicle DamageFactor(round off to
+twodecimalplaces),intermsofthestandardaxleloadof8tonne,is
+Q.No.21
+=== PAGE 8 ===
+24-h trafficcount at aroadsectionwas observed tobe1000vehicles onaTuesday
+in the month of July.If daily adjustment factorfor Tuesday is 1.121 and monthly
+adjustment factor for July is 0.913, the Annual Average Daily Traffic (in veh/day,
+roundofftothenearestinteger)is
+Q.No. 22 A soil has dry unit weight of 15.5 kN/m?, specific gravity of 2.65 and degree of
+saturation of 72%.Considering theunit weight of water as 10kN/m3,thewater
+contentofthesoil(in%,roundofftotwodecimalplaces)is
+Q.No.23A one-dimensional consolidation test is carried out on a standard 19 mm thick clay
+sample.The oedometer's deflection gauge indicates a reading of 2.1 mm, just
+before removal of the load,without allowing any swelling.Thevoid ratio is 0.62
+at thisstage.Theinitialvoid ratio(round offto twodecimal places)ofthe standard
+specimen is
+Q.No.24
+= sin 
+（y
+whereu
+(28）
+is thevelocityat verticalcoordinatey,Uis thefreestreamvelocity andis the
+boundary layer thickness.The values of Uand8 are 0.3m/s and 1.0m,
+respectively The velocity gradient () (in s-,round offto wo decimal places)
+at y = 0,is
+Q.No.25
+Two identicallysizedprimary settlingtanksreceivewaterforType-Isettling
+(discrete particles in dilute suspension）under laminar flow conditions. The
+Surface OverflowRate(SOR)maintained in the two tanks are30m²/m².d and15
+m/m².d.The lowest diameters of the particles,which shall be settled out
+completely under SORs of 30 m3/m².d and 15 m3/m².d are designated as d30 and
+di5,respectively.The ratio,
+Q26-Q55carrytwomarkseach.
+Q.No.26An ordinary differential equationis givenbelow
+d²y+
+dy
+-y=0
+dx2
+dx
+The general solution of the above equation(with constants C and C2),is
+(A)
+y(x) = Ce-3 + C2e2
+(B)
+_x
+y(x) = Ce3+ C2e-2
+(C)
+x
+y(x) = Cxe3+ C2e²
+(D)
+y(x)=Ce-+C2xe²
+Q.No.27
+=== PAGE 9 ===
+A4x4matrix[P]isgivenbelow
+0
+1
+3
+0
+-2
+3
+0
+4
+[P]=
+0
+0
+6
+1
+0
+0
+6
+The eigenvalues of [P] are
+(A)
+0,3,6,6
+(B)
+1,2,3,4
+(C)
+3,4,5,7
+(D)
+1,2,5,7
+Q.No.28
+AprismaticlinearlyelasticbaroflengthL,cross-sectionalareaA,andmadeupofa
+materialwithYoung’smodulus E,is subjected to axial tensileforce as shown in the
+figures.When thebarissubjectedtoaxial tensileforcesPandP2,thestrain energies
+stored in thebar areUandU2,respectively.
+(P+P2)
+If Uis the strain energy stored inthe same barwhensubjected to an axial tensile
+force(P+P2),thecorrectrelationshipis
+U=U+U2
+(A)
+(B)
+-=
+(C)
++>
+(D)
+U>U+U2
+Q.No.29
+=== PAGE 10 ===
+Theplanar structureRSTshown inthefigure isroller-supportedatS and
+pin-supported at R.Members RS and ST have uniform flexural rigidity(EI) and S
+is a rigidjoint.Consider onlybending deformation andneglect effects of self-weight
+and axial stiffening.
+L/2
+Whenthestructureissubjected toaconcentrated horizontalloadPat theendT,the
+magnitudeofrotationatthesupportR,is
+(A)
+PL3
+12EI
+(B)
+PL2
+12EI
+(C)
+PL2
+6EI
+(D)
+PL
+6E1
+Q.No.30
+Joints I,J,K,L,Qand Mof theframe shown in thefigure(not drawn to the scale)
+are pins.Continuous members IQ and LJ are connected through a pin at N.
+Continuous membersJM and KQ are connected through a pin at P.Theframe has
+hinge supports at joints R and S.The loads acting at joints I, J and K are along the
+negativeY direction and the loads acting at joints LandM are along thepositiveX
+direction.
+10kN
+10kN
+10kN
+10KN
+M
+10kN
+m
+Themagnitude of thehorizontal component of reaction(inkN)at S,is
+(A)
+5
+(B)
+10
+(C)
+15
+=== PAGE 11 ===
+(D)
+20
+Q.No.31
+Theflow-densityrelationshipof trafficona highwayisshowninthefigure
+Flow
+Density
+The correct representation of speed-density relationshipof the traffic on this
+highway is
+(A)
+Speed
+Density
+(B)
+Speed
+Density
+(C)
+Speed
+Density
+(D)
+Speed
+Density
+Q.No.32
+Group-I gives a list of test methodsfor evaluatingproperties of aggregates.Group-
+IIgivesthelistofpropertiestobe evaluated.
+Group-I:Testmethods
+Group-II:Properties
+P.Soundness test
+1. Strength
+Q.Crushing test
+2.Resistancetoweathering
+R.LosAngelesabrasiontest
+3.Adhesion
+S. Stripping value test
+4.Hardness
+The correct match of test methods under Group-I to properties under Group-Il, is
+(A)
+P-4;Q-1;R-2;S-3
+(B)
+P-2;Q-1;R-4;S-3
+(C)
+P-3;Q-4;R-1;S-2
+(D)
+P-2;Q-4;R-3;S-1
+Q.No.33
+=== PAGE 12 ===
+For thehottest monthof theyear at theproposed airport site,themonthlymean of
+the average daily temperature is39°C.Themonthlymean of themaximum daily
+temperatureis48°Cforthesamemonthoftheyear.Fromthegiveninformation,the
+calculatedAirport Reference Temperature(in°C),is
+(A)
+36
+(B)
+39
+(C)
+42
+(D)
+48
+Q.No.34
+Permeabilitytestswerecarriedoutonthesamplescollectedfromtwodifferent
+layers asshownin thefigure(notdrawn tothescale).Therelevanthorizontal(kn)
+andvertical (kv)coefficientsof permeability areindicatedforeachlayer.
+Ground level
+X
+X
+kh1=4.4×10m/s
+3m
+kv1 =4×10m/s
+Layer 1
+kh2=6×10m/s
+4m
+kv2 = 5.5×10m/s
+Layer 2
+Theratioof the equivalent horizontal tovertical coefficients of permeability,is
+(A)
+37.29
+(B)
+80.20
+(C)
+68.25
+(D)
+0.03
+Q.No.35
+A 10 mhigh slope of dry clay soil (unit weight =20kN/m²),with a slope angle of
+45°and thecircular slip surface,isshown in thefigure(not drawn to thescale).The
+weight ofthe slipwedgeis denoted byW.The undrained unit cohesion(cu)is 60kPa.
+10m
+X
+Unitweight=20kN/m3
+10m
+Cu=60kPa
+4.48m
+45°
+X
+Thefactor of safetyof the slope against slipfailure,is
+(A)
+1.84
+(B)
+1.57
+(C)
+0.58
+(D)
+1.67
+Q.No.36
+=== PAGE 13 ===
+Cropsaregrowninafieldhavingsoil,whichhasfieldcapacityof30%and
+permanent wilting point of13%.The effective depth of root zoneis 80 cm.Irrigation
+waterissuppliedwhenthe averagesoil moisturedropsto20%.Considerdensityof
+the soil as1500kg/m²and density ofwater as1000kg/m3.If the daily consumptive
+use ofwaterfor the crops is 2mm,thefrequency of irrigating the crops(in days),is
+(A)
+7
+(B)
+10
+(C)
+11
+(D)
+13
+Q.No.37Alkalinity ofwater,inequivalent/litre(eq/litre),isgiven by
+{HCO3}+2{CO²-}+{OH}-{H+}
+Where,{}represents concentration in mol/litre.For a water sample,the
+concentrations of HCO=2x10-3mol/litre,CO²-=3.04x10-4mol/litre and the
+pH ofwater=9.0.The atomicweights are:Ca=40;C=12;and O=16.If the
+concentration of OHandH+areNEGLECTED, the alkalinity of thewater sample
+(in mg/litre as CaCOs), is
+(A)
+130.4
+(B)
+100.0
+(C)
+50.0
+(D)
+65.2
+Q.No.38A theodolitewas set up at a station P.The angle of depression to a vane 2m above
+thefootofastaffheldatanotherstationQwas45°.Thehorizontaldistancebetween
+stationsPandQis20m.ThestaffreadingatabenchmarkSofRL433.050mis
+2.905m.Neglecting the errors due tocurvature andrefraction,theRLofthestation
+Q (in m), is
+(A)
+413.050
+(B)
+413.955
+(C)
+431.050
+(D)
+435.955
+Q.No.39The Fourier series to represent x-x² for -π≤x≤π is given by
+x-x² = +∑a, cos nx +∑b, sin nx
+n=1
+n=1
+Thevalueofao(roundofftotwodecimalplaces),is
+Q.No.40
+Thediameter and height ofaright circular cylinderare3cm and4cm,respectively.
+Theabsoluteerrorineachofthesetwomeasurementsis0.2cm.The absoluteerror
+inthecomputedvolume(incm²,roundofftothreedecimalplaces),is
+Q.No. 41
+=== PAGE 14 ===
+A concretebeamof span15m,150mmwideand350mmdeepisprestressedwith
+aparabolic cable as showninthefigure(not drawn to the scale).Coefficient of
+frictionforthecableis 0.35,andcoefficient ofwaveeffectis0.0015permeter.
+Centroidalaxis
+350mm
+50mm
+OC
+70mm
+7.5m
+15m
+Cable
+If the cableis tensioned from one endonly,thepercentage loss(round off to one
+decimalplace)in thecable force due tofriction,is
+Q.No.42
+Theplane truss hashingesupports at P andW and is subjected to thehorizontal
+forces as shownin thefigure(not drawn to the scale)
+2m2m
+10kN-
+R
+10kN
+10kN-
+Representing the tensileforce with‘+’sign and the compressiveforce with‘-’sign,
+theforceinmemberXW(inkN,round off tothenearest integer),is
+Q.No. 43
+=== PAGE 15 ===
+Thecross-sectionofthereinforcedconcretebeamhavinganeffectivedepthof
+500mm is shown in thefigure(not drawn to the scale).The grades of concrete and
+steelusedareM35andFe550,respectively.The area of tension reinforcement is
+400 mm². It is given that corresponding to 0.2% proof stress, the material safety
+factoris1.15and theyieldstrainofFe550steelis 0.0044.
+500mm
+100mm
+500
+200mm
+Ast=400mm²
+As perIS 456:2000,thelimiting depth(in mm,round off to thenearest integer)of
+theneutralaxismeasuredfromtheextremecompressionfiber,is
+Q.No.44
+Twosteelplates arelapjointedinaworkshopusing6mm thickfilletweld asshown
+in thefigure(not drawn to thescale).The ultimate strength of theweld is 410MPa.
+120 mm
+Fillet
+200 mm
+AsperLimit StateDesign ofIS 800:2007,thedesigncapacity(inkN,round off to
+threedecimalplaces)oftheweldedconnection,is
+Q.No.45
+Thedesignspeedofatwo-lanetwo-wayroadis60km/handthelongitudinal
+coefficient offrictionis 0.36.Thereaction time ofa driveris 2.5seconds.Consider
+acceleration due togravity as9.8m/s².Theintermediate sight distance(inm,round
+offtothenearestinteger)requiredfortheroadis
+Q.No.46
+=== PAGE 16 ===
+Afootingof size2mx2mtransferring a pressureof200kN/m²,is placedat a depth
+of 1.5mbelow theground as shownin thefigure(not drawn to thescale).Theclay
+stratumisnormallyconsolidated.Theclayhasspecificgravityof2.65and
+compressionindexofo.3.
+7XT
+200kN/m²
+1.5m
+GWT
+.1.m.
+Silty Sand
+%=15kN/m3
+at=18kN/m3
+0.5m
+1.5m
+Clay
+Ysat=17kN/m3
+Dense Sand
+Considering2:1(verticaltohorizontal)methodofloaddistribution
+and y=10kN/m²,the primary consolidation settlement(in mm,round off to two
+decimalplaces)oftheclaystratumis
+Q.No.47Aconstant-headpermeability test was conductedona soil specimenunder a
+hydraulic gradient of 2.5. The soil specimen has specific gravity of 2.65 and
+saturatedwatercontentof20%.Ifthecoefficientofpermeabilityofthesoilis
+0.1cm/s,theseepagevelocity(in cm/s,round offto twodecimal places) through the
+soilspecimen is
+Q.No.48A 5 m highverticalwall has a saturated claybackfill.The saturated unit weight and
+cohesionof clayare18kN/m²and20kPa,respectively.The angleofinternalfriction
+ofclayis zero.Inorder toprevent development of tensionzone,theheightof the
+wall is required tobe increased.Dry sand is used asbackfill above theclayfor the
+increased portion of thewall.The unit weight and angle of internal friction of sand
+are16kN/m²and30°,respectively.Assume that thebackof thewall issmooth and
+topof thebackfill ishorizontal.Toprevent thedevelopment of tensionzone,the
+minimumheight(inm,round offto onedecimal place)bywhichthewall hastobe
+raised, is
+Q.No.49
+Acastironpipeofdiameter600mmandlength400mcarrieswaterfromatankand
+dischargesfreely into air at a point 4.5m below thewater surface in the tank.The
+friction factor of the pipe is 0.018.Consider acceleration due togravity as 9.81 m/s².
+Thevelocityofthe flowinpipe(inm/s,round off totwodecimalplaces)is
+Q.No.5oA hydraulic jump occurs in a triangular (V-shaped)channel with side slopes
+1:1 (vertical to horizontal).The sequent depths are 0.5 m and 1.5 m. The flow rate
+(inm3/s,roundoff totwodecimalplaces)inthechannelis
+Q.No.51
+=== PAGE 17 ===
+Aconcretedamholds10mofstaticwaterasshowninthefigure(notdrawntothe
+scale).Theupliftisassumedtovarylinearlyfromfullhydrostaticheadattheheel,
+tozeroatthetoeofdam.Thecoefficientoffrictionbetweenthedamandfoundation
+soil is 0.45. Specific weights of concrete and water are 24 kN/m?and 9.81kN/m²,
+respectively.
+Dam
+10.0m
+Soil
+ForNOsliding condition,therequiredminimumbasewidthBin m,round off to
+twodecimalplaces)is
+Q.No.52The ion product of water (pK) is 14.If a rain water sample has a pH of 5.6, the
+concentration of OH in the sample (in 10 mol/litre, round off to one decimal
+place), is
+Q.No.53A waste to energy plant burns dry solid waste of composition:Carbon =35%,
+Oxygen =26%,Hydrogen =10%,Sulphur =6%,Nitrogen=3%and Inerts =20%.
+Burningrateis1000 tonnes/d.Oxygen in airbyweight is 23%.Assume complete
+conversion of Carbon toCO2,Hydrogen toH2O,Sulphur toSO2 andNitrogen to
+NO2.
+Given Atomicweights:H=1,C=12,N=14,O=16,S=32
+Thestoichiometric(theoretical) amount of air(in tonnes/d,roundoff to thenearest
+integer)requiredforcompleteburningofthiswaste,is
+10°mol/litre. Given that the atomic weight of C = 12 g/mol, H = 1 g/mol, and
+O=16g/mol,thetheoreticaloxygendemandofwater(ingofO2perlitre,round
+offtotwodecimalplaces),is
+Q.No.55A theodolite is set up at station A. The RL of instrument axis is 212.250 m. The
+angle ofelevation to the topofa4mlong staff,heldvertical at stationB,is7°.The
+horizontaldistancebetweenstationsAandBis400m.Neglectingtheerrorsdue
+tocurvatureofearthandrefraction,theRL(inm,roundofftothreedecimalplaces)
+ofstationBis
+Copyright : GATE 2020,IIT Delhi
+=== PAGE 18 ===
+GATE
+2020
+IIT Delhi
+OrganisingInstitute
+Graduate Aptitude Test in Engineering 2020
+Home
+InformationBrochure
+GATEInternational
+PreExamination
+Important Dates
+FAQs
+Contact Us
+Answer Key - CE2: Civil Engineering
+Q.No.
+Session
+Que.Type
+Sec.NameKey
+Marks
+1
+8
+MCQ
+GA
+B
+1
+2
+8
+MCQ
+GA
+A
+1
+3
+8
+MCQ
+GA
+D
+1
+4
+8
+MCQ
+GA
+C
+1
+5
+8
+MCQ
+GA
+1
+6
+8
+MCQ
+GA
+A
+2
+7
+8
+MCQ
+GA
+C
+2
+8
+8
+MCQ
+GA
+C
+2
+9
+8
+MCQ
+GA
+B
+2
+10
+8
+MCQ
+GA
+MTA
+2
+1
+8
+MCQ
+CE
+B
+1
+2
+8
+MCQ
+CE
+C
+1
+3
+8
+MCQ
+CE
+D
+1
+4
+8
+MCQ
+3
+D
+1
+5
+8
+MCQ
+33
+C
+1
+6
+8
+MCQ
+CE
+D
+1
+7
+8
+MCQ
+CE
+C
+1
+8
+8
+MCQ
+CE
+D
+1
+6
+8
+MCQ
+CE
+D
+1
+10
+8
+MCQ
+33
+A
+1
+11
+8
+MCQ
+CE
+B
+1
+12
+8
+MCQ
+33
+B
+1
+13
+8
+MCQ
+CE
+C
+1
+14
+8
+MCQ
+CE
+B
+1
+15
+8
+MCQ
+3
+C
+1
+16
+8
+MCQ
+33
+B
+1
+17
+8
+MCQ
+33
+A
+1
+18
+8
+NAT
+33
+0.190 to 0.200
+1
+19
+8
+NAT
+CE
+2.0 to 2.4
+1
+20 
+8
+NAT
+CE
+12.30 to 12.40
+1
+21 
+8
+NAT
+CE
+1021 to 1024
+1
+22
+8
+NAT
+33
+19.00 to 19.50
+1
+23
+8
+NAT
+33
+0.78 to 0.88
+1
+24
+8
+NAT
+CE
+0.45 to 0.49
+1
+25
+8
+NAT
+3
+1.40 to 1.42
+1
+26 
+8
+MCQ
+CE
+B
+2
+27
+8
+MCQ
+CE
+D
+2
+28
+8
+MCQ
+33
+D
+2
+29
+8
+MCQ
+33
+B
+2
+30
+8
+MCQ
+CE
+C
+2
+31
+8
+MCQ
+3
+C
+2
+32
+8
+MCQ
+CE
+B
+2
+33
+8
+MCQ
+CE
+C
+2
+=== PAGE 19 ===
+34
+8
+MCQ
+CE
+A
+2
+35
+8
+MCQ
+CE
+MTA
+2
+36
+8
+MCQ
+CE
+MTA
+2
+37
+8
+MCQ
+CE
+A
+2
+38
+8
+MCQ
+CE
+B
+2
+39
+8
+NAT
+CE
+-6.61 to -6.55
+2
+40
+8
+NAT
+CE
+5.180 to 5.200
+2
+41
+8
+NAT
+CE
+3.8 to 4.7
+2
+42
+8
+NAT
+CE
+-31 to -29
+2
+43
+8
+NAT
+CE
+220 to 224
+2
+44
+8
+NAT
+CE
+400 to 420
+2
+45
+8
+NAT
+CE
+154 to 178
+2
+46
+8
+NAT
+CE
+74.00 to 76.00
+2
+47
+8
+NAT
+CE
+0.70 to 0.73
+2
+48
+8
+NAT
+CE
+2.4 to 2.6
+2
+49
+8
+NAT
+CE
+2.40 to 2.70
+2
+50
+8
+NAT
+CE
+1.70 to 1.76
+2
+51
+8
+NAT
+CE
+15.00 to 16.00
+2
+52
+8
+NAT
+CE
+3.8 to 4.1
+2
+53
+8
+NAT
+CE
+6963 to 6967
+2
+54
+8
+NAT
+CE
+0.24 to 0.27
+2
+55
+8
+NAT
+CE
+257.200 to 257.600
+2
+Copyright : GATE 2020, IIT Delhi

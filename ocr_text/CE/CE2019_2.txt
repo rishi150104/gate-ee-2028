@@ -1,0 +1,1064 @@
+=== PAGE 1 ===
+GATE 2019 GeneralAptitude(GA) Set-9
+Q. 1 - Q. 5 carry one mark each.
+Q.1
+Daytime temperatures in Delhi can
+40°℃.
+(A) get
+(B) stand
+(C) reach
+(D) peak
+Q.2
+The growth rate of ABC Motors in 2017 was the same
+XYZ Motors in 2016.
+(A) as off
+(B) as those of
+(C) as that off
+(D) as that of
+Suresh wanted to lay a new carpet in his new mansion with an area of 70 × 55 sq. mts.
+However an area of 550 sq. mts. had to be left out for flower pots. If the cost of carpet is
+Rs. 50 per sq. mts., how much money (in Rs.) will be spent by Suresh for the carpet now?
+(A) Rs. 1,65,000
+(B) Rs. 1,92,500
+(C) Rs. 2,75,000
+(D) Rs. 1,27,500
+A retaining wall with measurements 30m × 12m × 6m was constructed with bricks of
+dimensions 8cm × 6cm × 6cm.If 60% of the wall consists ofbricks, the number ofbricks
+used for the construction is
+lakhs.
+(A) 30
+(B) 40
+(C) 45
+(D) 75
+Q.5
+Hima Das was
+only Indian athlete to win
+gold for India.
+(A) the, many
+(B) the, a
+(C) 
+an, a
+(D) an, the
+Q. 6 -Q. 10 carry two marks each.
+Q.6
+Mohan, the manager, wants his four workers to work in pairs. No pair should work for
+more than 5 hours. Ram and John have worked together for 5 hours. Krishna and Amir
+have worked as a team for 2 hours. Krishna does not want to work with Ram. Whom
+should Mohan allot to work with John, if he wants all the workers to continue working?
+(A) Amir
+(B) Krishna
+(C) Ram
+(D) None of the three
+GA
+1/3
+=== PAGE 2 ===
+GATE 2019 GeneralAptitude(GA) Set-9
+Q.7
+PopulationofstateXincreasedbyx%and thepopulationofstateYincreasedbyy%from
+2001to2011.Assumethat xisgreater thany.LetPbe theratioof thepopulationof stateX
+to stateYin agivenyear.ThepercentageincreaseinPfrom2001 to2011 is
+x1
+100(x-y)
+100(x-y)
+(B) x -y
+(A)
+(C)
+(D)
+y
+100+x
+100+y
+Q.8
+The Newspaper reports that over 500 hectares of tribal land spread across 28 tribal
+settlements in Mohinitampuram forest division have already been “alienated". A top forest
+official said, “First the tribals are duped out of their land holdings. Second, the families
+thus rendered landless are oftenforced toencroachfurther intotheforests".
+On the basis of the information available in the paragraph,
+is/are responsible for
+duping the tribals.
+(A)forest officials
+(B) landless families
+(C) The Newspaper
+(D) it cannot be inferred who
+Q.9
+An oil tank can be filled by pipe X in 5 hours and pipe Y in 4 hours, each pump working
+on its own. When the oil tank is full and the drainage hole is open, the oil is drained in 20
+hours. If initially the tank was empty and someone started the two pumps together but left
+the drainage hole open, how many hours will it take for the tank to be filled? (Assume that
+the rate of drainage is independent of the Head)
+(A) 1.50
+(B) 2.00
+(C) 2.50
+(D) 4.00
+Q.10 “Popular Hindi fiction, despite - or perhaps because of - its wide reach, often does not
+appear in our cinema. As ideals that viewers are meant to look up to rather than identify
+with, Hindi film protagonists usually read books of aspirational value: textbooks, English
+books, or high value literature."
+Which one of the following CANNOT be inferred from the paragraph above?
+(A) Though popular Hindi fiction has wide reach, it often does not appear in the movies
+(B) Protagonists in Hindi movies, being ideals for viewers, read only books of aspirational
+value
+(C) Textbooks, English books or high literature have aspirational value, but not popular
+Hindi fiction
+(D) People do not look up to writers of textbooks, English books or high value literature
+GA
+2/3
+=== PAGE 3 ===
+GATE 2019 General Aptitude(GA) Set-9
+END OF THE QUESTIONPAPER
+GA
+3/3
+=== PAGE 4 ===
+GATE2019
+CE(Set No 3) Stage 2
+Q.1-Q. 25 carry one mark each.
+Q.1
+Euclidean norm (length) of the vector [4 -2 -6]T is
+(A) √12
+(B)√24
+(C) v48
+(D) v56
+The Laplace transform of sinh(at) is
+A)
+a
+(B)
+Q
+(D)
+D+
+S
+D+
+Q.3
+The following inequality is true for all x close to 0.
+xsin.x
+3
+1-cos.x
+xsinx
+What is the value of lim
+x->01-cos x
+(A) 0
+(B) 1/2
+C
+(D) 2
+What is curl ofthe vector field 2x2yi + 5z2j - 4yzk ?
+(A) 6zi + 4xj - 2x²k
+(B) 6zi - 8xyj + 2x²yk
+(C) -14zi + 6yj + 2x²k
+(D) -14zi -2x²k
+A closed thin-walled tube has thickness, t, mean enclosed area within the boundary of the
+centerline of tube's thickness, Am, and shear stress, t. Torsional moment of resistance, T, of
+the section would be
+(A) 0.5tAmt
+(B) tAmt
+(C) 2tAmt
+(D) 4tAmt
+CE (Set No 3) Stage 2
+1/16
+=== PAGE 5 ===
+GATE2019
+CE(Set No 3) Stage 2
+Q.6
+Asteelcolumnisrestrainedagainstbothtranslationandrotationatoneendandisrestrained
+only against rotation but free to translate at the other end. Theoretical and design
+（IS:800-2007)values,respectively,ofeffectivelengthfactorofthecolumn are
+(A) 1.0 and 1.0
+(B) 1.2 and 1.0
+(C) 1.2 and 1.2
+(D) 1.0 and 1.2
+If thefinenessmodulusof asampleoffine aggregatesis4.3,themeansizeoftheparticles
+inthesampleisbetween
+(A)150 jum and 300 μm
+(B)300 μum and 600 μm
+(C) 1.18 mm and 2.36 mm
+(D) 2.36 mm and 4.75 mm
+For a channel section subjected to a downward vertical shear force at its centroid, which one
+of the following represents the correct distribution of shear stress in flange and web?
+(B)
+D
+Q.9
+Which one of the following options contains ONLY primary air pollutants?
+(A) Hydrocarbons and nitrogen oxides
+(B) Hydrocarbons and ozone
+(C) Ozone and peroxyacetyl nitrate
+(D) Nitrogen oxides and peroxyacetyl nitrate
+CE (Set No 3) Stage 2
+2/16
+=== PAGE 6 ===
+GATE2019
+CE(Set No 3) Stage 2
+Q.10Analysisof awatersamplerevealed that thesamplecontainsthefollowingspecies.
+CO;²-, Nat, H', PO4²-, A1²+, H2CO3, CI-, Ca²+, Mg2+, HCO3-, Fe2+, OH-
+Concentrationsofwhichofthespecieswillberequired tocomputealkalinity?
+(A) CO²-, H', HCO;-, OH-
+(B) CO²-, H+, H2COs, HCO3-
+(C) CO;²-, H2CO3, HCO;-, OH-
+(D) H', H2CO3, HCO-, OH-
+Q.11Structural failures considered in themechanisticmethod ofbituminous pavement design are
+(A) Fatigue and Rutting
+(B) Fatigue and Shear
+(C) Rutting and Shear
+(D) Shear and Slippage
+Q.12
+A solid sphere of radius, r, and made of material with density, P, is moving through the
+atmosphere(constant pressure,p)with avelocity,v.Thenetforce ONLY dueto atmospheric
+pressure(Fp) acting on the sphere at any time, t,is
+(A) πr²p
+4
+dv
+(B) 4πr²p
+πrPs
+(D) zero
+(C)
+一
+3
+dt
+Q.13The velocityfieldina flowsystem isgiven byv=2i+（x+y)j+（xyz)k.The
+accelerationof the fluid at (1,1,2) is
+(A)2i+ 10k
+(B)4i+12k
+(C)j+ k
+(D)4j + 10k
+Q.14Aninflowhydrographisrouted through areservoirtoproduce anoutflowhydrograph.The
+peak flow of the inflow hydrograph is P1 and the time of occurrence of the peak is tu. The
+peakflowof theoutflowhydrographisPoandthetime ofoccurrence of thepeak isto.Which
+oneofthefollowingstatementsiscorrect?
+(A) P1< Po and tu< to
+(B) P1<Po and tu > to
+(C) P1> Po and t1< to
+(D) P1> Po and t1 > to
+CE (Set No 3) Stage 2
+3/16
+=== PAGE 7 ===
+GATE2019
+CE(SetNo3)Stage2
+Q.15
+AnearthendamofheightHismadeofcohesivesoilwhosecohesionandunitweight
+arecandy,respectively.If thefactor ofsafety againstcohesion isF,theTaylor’sstability
+number (Sh) is
+CF
+FyH
+(A) 
+(B)
+(C)
+C
+(D)
+cF
+yH
+FyH
+C
+Q.16The notation“SC"as per Indian Standard Soil Classification System refers to
+(A) Sandy clay
+(B) Silty clay
+(C) Clayey silt
+(D) Clayey sand
+Q.17An anisotropic soil deposit has coefficient of permeability in vertical and horizontal
+directions as kz and kx, respectively. For constructing a flow net, the horizontal dimension
+of the problem's geometry is transformed by a multiplying factor of
+kx
+Kz
+(B)
+C
+(D
+Kz
+kx
+Q.18 The value of the function f(x) is given at n distinct values of x and its value is to be
+interpolated at the point x*, using all the n points. The estimate is obtained first by the
+Lagrange polynomial, denoted by IL, and then by the Newton polynomial, denoted by Iv.
+Which one of the following statements is correct?
+(A) Ii is always greater than Iv
+(B) I and Iv are always equal
+(C) I1 is always less than IN
+(D) No definite relation exists between I1 and Iv
+Q.19
+The speed-density relationship in a mid-block section of a highway follows the Greenshield's
+model. If the free flow speed is vf and the jam density is kj, the maximum flow observed on
+this section is
+(A) vpkj
+Ufkj
+vfkj
+(B
+(C)
+(D)
+2
+8
+CE (Set No 3) Stage 2
+4/16
+=== PAGE 8 ===
+GATE2019
+CE(SetNo3)Stage2
+Q.20Thedegreeof staticindeterminacy oftheplaneframe asshowninthefigureis
+Hinge
+Q.21The characteristic compressive strength of concrete required in a project is 25 MPa and the
+standard deviation in the observed compressive strength expected at site is 4 MPa. The
+average compressive strength of cubes tested at different water-cement (w/c) ratios using the
+same material as is used for the project is given in the table.
+w/c (%)
+45
+50
+55
+60
+Average compressive strength of cubes (MPa)
+35
+25
+20
+15
+The water-cement ratio (in percent, round off to the lower integer) to be used in the mix is
+Q.22  The data from a closed traverse survey PQRS (run in the clockwise direction) are given in
+the table
+Line
+Included angle
+(in degrees)
+PQ
+88
+QR
+92
+RS
+94
+SP
+89
+The closing error for the traverse PQRS (in degrees) is
+CE (Set No 3) Stage 2
+5/16
+=== PAGE 9 ===
+GATE2019
+CE(SetNo3)Stage2
+Q.23
+Avehicleismovingonaroadofgrade+4%at aspeedof20m/s.Considerthecoefficient
+of rolling friction as 0.46 and acceleration due to gravity as 10 m/s2. On applying brakes to
+reachaspeedof10m/s,therequiredbrakingdistance(inm,roundofftonearestinteger)
+alongthehorizontal,is
+Q.24The command area of a canal grows only one crop,i.e.,wheat.Thebaseperiod of wheat is
+120 days and its total water requirement, 4, is 40 cm. If the canal discharge is 2 m/s, the
+area,inhectares,roundedofftothenearestinteger,whichcouldbeirrigated（neglectingall
+losses) is
+Q.25
+ConstructionofanewbuildingfoundedonaclayeysoilwascompletedinJanuary2010.In
+January2014,theaverageconsolidationsettlementofthefoundationinclaywasrecorded
+as10mm.Theultimateconsolidationsettlementwasestimatedindesignas40mm.
+Consideringdoubledrainagetooccur attheclayeysoilsite,theexpectedconsolidation
+settlement inJanuary 2019 (in mm, round off to the nearest integer) will be
+CE(Set No 3) Stage 2
+6/16
+=== PAGE 10 ===
+GATE2019
+CE(Set No3) Stage2
+Q.26-Q.55carrytwomarkseach.
+Q.26Theprobabilitydensityfunctionof a continuousrandomvariabledistributeduniformly
+between x and y (for y > x) is
+(A)
+(B)
+(C) x-y
+(D) y-x
+x-y
+y-x
+Q.27
+Consider thehemi-spherical tankofradius13masshowninthefigure(not drawntoscale)
+What is the volume of water (in mr') when the depth of water at the centre of the tank is 6 m?
+13m
+6m
+(A) 78π
+(B) 156π
+(C) 396π
+(D) 468π
+Q.28An ordinary differential equation is given below.
+(xlnx) = y
+The solution for the above equation is
+(Note: K denotes a constant in the options)
+(A) y = Kx ln x
+(B) y = Kxex
+(C)y = Kxe-x
+(D) y =Kln x
+CE(Set No3) Stage2
+7/16
+=== PAGE 11 ===
+GATE2019
+CE(SetNo3)Stage2
+Q.29
+Foraplanestressproblem,thestateofstressatapointPisrepresentedbythestresselement
+asshowninfigure.
+20MPa
+25MPa
+80MPa
+P
+80MPa
+25 MPa
+20 MPa
+By how much angle (0) in degrees the stress element should be rotated in order to get the
+planes of maximum shear stress?
+(A) 13.3
+(B) 26.6
+(C) 31.7
+(D) 48.3
+Q.30The critical bending compressive stress in the extreme fibre of a stiuctural steel section is
+1000MPa.It isgiven that theyield strength of the steelis 250MPa,width of flange is
+250mmand thicknessofflangeis 15mm.Asper theprovisions ofIS:800-2007,the
+non-dimensionalslendernessratioofthesteelcross-sectionis
+(A) 0.25
+(B) 0.50
+(C) 0.75
+(D) 2.00
+CE(SetNo3)Stage2
+8/16
+=== PAGE 12 ===
+GATE2019
+CE(SetNo3)Stage2
+Q.31 In the context of provisions relating to durability of concrete, consider the following
+assertions:
+Assertion (1): As per IS 456-2000, air entrainment to the extent of 3% to 6% is required for
+concreteexposedtomarineenvironment.
+Assertion(2):The equivalent alkali content (in termsof Na2Oequivalent)for a cement
+containing 1% and 0.6% of Na2O and K2O,respectively,is approximately 1.4% (rounded to
+1 decimal place).
+Which oneofthefollowingstatementsisCORRECT?
+(A)Assertion(1) is FALSE and Assertion (2) is TRUE
+(B) Assertion (1) is TRUE and Assertion (2)is FALSE
+(C) Both Assertion(1) and Assertion (2) are FALSE
+(D) Both Assertion (1) and Assertion (2) are TRUE
+Q.32Chlorineisusedasthedisinfectant in amumicipalwatertreatmentplant.Itachieves50
+percent of disinfection efficiencymeasuredin terms of killing the indicator microorganisms
+(E-Coli)in 3mimutes.Theminimumtimerequiredtoachieve99percentdisinfection
+efficiencywouldbe
+(A) 9.93 minutes
+(B) 11.93 minutes
+(C) 19.93 mimutes
+(D) 21.93 mimutes
+Q.33A camera with a focal length of 20 cm fitted in an aircraft is used for taking vertical aerial
+photographs of a terrain. The average elevation ofthe teirain is 1200 m above mean sea level
+(MSL). What is the height above MSL at which an aircraft must fly in order to get the aerial
+photographs at a scale of 1:8000?
+(A) 2600 m
+(B) 2800 m
+(C) 3000 m
+(D) 3200 m
+Q.34A flexible pavement has the following class of loads during a particular hour of the day.
+i.
+80buseswith2-axles (each axleload of40kN);
+ii.
+160 trucks with 2-axles (front and rear axle loads of 40 kN and 80 kN,respectively)
+TheequivalentstandardaxleloadrepetitionsforthisvehiclecombinationasperIRC:37-
+2012wouldbe
+(A) 180
+(B) 240
+(C) 250
+(D) 320
+CE(SetNo3)Stage2
+9/16
+=== PAGE 13 ===
+GATE2019
+CE(SetNo3)Stage2
+Q.35
+3
+4
+Theinverseofthematrix
+4
+3
+1
+is
+1
+2
+4
+10
+-4
+-10
+4
+(A)
+-15
+4
+14
+(B)
+15
+-4
+-14
+5
+-1
+6
+1
+6
+4
+9
+4
+6
+-2
+2
+5
+5
+5
+5
+4
+14
+4
+14
+(C)
+3
+(D)
+-3
+-5
+5
+5
+5
+1
+6
+1
+6
+-5
+-5
+5
+Q.36 A long uniformly distributed load of 10 kN/m and a concentrated load of 60 kV are moving
+together on the beam ABCD shown in the figure (not drawn to scale). The relative positions
+of the two loads are not fixed. The maximum shear force (in kN, round off to the nearest
+integer) caused at the internal hinge B due to the two loads is
+internal hinge
+A
+B
+C
+D
+2m
+2m
+4m
+CE(SetNo3)Stage2
+10/16
+=== PAGE 14 ===
+GATE2019
+CE(SetNo3)Stage2
+Q.37
+A plane frame shown in the figure (not to scale) has linear elastic springs at node H. The
+spring constants are kx = ky = 5 × 102 kN/m and ke= 3 × 10 kNm/rad.
+Ke
+Internal
+30 kNm
+hinge
+H
+kx
+ky
+6m
+3m
+3m
+For the externally applied moment of 30 kNm at node F, the rotation (in degrees, round off
+to3 decimals) observed in the rotational spring at node His
+Q.38
+ArolledI-sectionbeamissupportedon a75mmwidebearingplateasshowninthefigure.
+ThicknessesofflangeandweboftheI-sectionare20mmand8mm,respectively.Root
+radiusof theI-sectionis 10mm.Assume:materialyield stress,fy=250MPa andpartial
+safety factor for material, Ymo = 1.10.
+Beam(I-section)
+Bearingplate
+75mm
+As per IS: 800-2007, the web bearing strength (in kN, round off to 2 decimal places) of the
+beam is
+CE (Set No 3) Stage 2
+11/16
+=== PAGE 15 ===
+GATE2019
+CE(SetNo3)Stage2
+Q.39
+WhenaspecimenofM25concreteisloadedtoastresslevelof12.5MPa,astrainof
+500x10-6is recorded.If thisloadis allowedtostandfor a longtime,the strainincreases to
+1000x10-6. In accordance with the provisions of IS:456-2000, considering the long-term
+effects,theeffectivemodulus ofelasticityoftheconcrete（inMPa)is
+Q.40A water treatment plant treats 6000 m of water per day. As a part of the treatment process,
+discreteparticles arerequiredtobesettledin aclarifier.Acolumntestindicatesthatan
+overflowrateof1.5mperhourwouldproducethedesiredremovalofparticlesthrough
+settling in the clarifier having a depth of 3.0 m. The volume of the required clarifier, (in m²,
+round off to 1 decimal place) would be
+Q.41
+Raw municipal solid waste (MSW) collected from a city contains 70% decomposable
+material that can be converted to methane. The water content of the decomposable material
+is 35%. An elemental analysis of the decomposable material yields the following mass
+percent.
+C : H : O : N : other = 44 : 6 : 43 : 0.8 : 6.2
+The methane production of the decomposable material is governed by the following
+stoichiometricrelation
+CaHONa + nH2O →→ mCH4 + sCO2 + dNH3
+Given atomic weights: C = 12, H = 1, O = 16, N = 14. The mass of methane produced (in
+grams, round off to 1 decimal place) per kg of raw MSW will be
+Q.42
+Consider the reactor shown in the figure. The flow rate through the reactor is Q m?/h. The
+concentrations (in mg/L) of a compound in the influent and effluent are Co and C,
+respectively. The compound is degraded in the reactor following the first order reaction. The
+mixing condition of the reactor can be varied such that the reactor becomes either a
+completely mixed flow reactor (CMFR) or a plug-flow reactor (PFR). The length of the
+reactor can be adjusted in these two mixing conditions to LcMFR and LprR while keeping the
+cross-section of the reactor constant. Assuming steady state and for C/Co = O.8, the value of
+LcMFR/LpFR (round off to 2 decimal places) is
+Q, Co
+L
+CE (Set No 3) Stage 2
+12/16
+=== PAGE 16 ===
+GATE2019
+CE(SetNo3)Stage2
+Q.43Aseries ofperpendicularoffsets takenfrom a curvedboundarywall toastraight survey line
+atan intervalof6mare1.22,1.67,2.04,2.34,2.14,1.87,and1.15m.The area（inm²,round
+offto2decimalplaces)boundedbythesurveyline,curvedboundarywall,thefirstandthe
+last offsets, determined using Simpsons rule,is
+Q.44Theuniform arrival and uniformservicerates observed onan approachroad to a signalized
+intersection are20and50vehicles/minute,respectively.Forthissignal,thered timeis30s,
+theeffectivegreentimeis30s,andthecyclelengthis60s.Assumingthatinitiallythere are
+no vehicles in the queue, the average delay per vehicle using the approach road during
+a cycle length (in s, round off to 2 decimal places) is
+Q.45 A broad gauge railway line passes through a horizontal curved section (radius = 875 m) of
+length 200 m. The allowable speed on this portion is 100 km/h. For calculating the cant,
+consider the gauge as centre-to-centre distance between the rail heads, equal to 1750 mm.
+The maximum permissible cant (in mm, round off to 1 decimal place) with respect to the
+centre-to-centre distance between the rail heads is
+Q.46 The speed-density relationship of a highway is given as
+u = 100 - 0.5 k
+where, uu = speed in km per hour, k = density in vehicles per km. The maximum flow (in
+vehicles per hour, round off to the nearest integer) is
+CE(SetNo3)Stage2
+13/16
+=== PAGE 17 ===
+GATE2019
+CE(SetNo3)Stage2
+Q.47Aconfinedaquiferof15mconstantthicknessissandwichedbetweentwoaquicludesas
+shownin thefigure(notdrawn toscale).
+PiezometerP
+Piezometer Q
+PiezometricSurface
+55.2m
+Aquiclude
+34.1 m
+Aquifer
+Aquiclude
+L=2500 m
+Reference Datum
+The heads indicated by two piezometers P and Q are 55.2 m and 34.1 m, respectively. The
+aquifer has a hydraulic conductivity of 80 m/day and its effective porosity is 0.25. If the
+distance between the piezometers is 2500 m, the time taken by the water to travel through
+the aquifer from piezometer location P to Q (in days, round off to 1 decimal place) is
+CE (Set No 3) Stage 2
+14/16
+=== PAGE 18 ===
+GATE2019
+CE(Set No3) Stage 2
+Q.48
+Atthefootofaspillway,waterflowsatadepthof23cmwith avelocityof8.1m/s,asshown
+in the figure.
+Hydraulic
+Spillway
+Jump
+M-3Profile
+23cm
+The flow enters as an M-3 profile in the long wide rectangular channel with bed slope =
+1800
+and Manning's n = 0.015. A hydraulic jump is formed at a certain distance from the foot of
+the spillway. Assume the acceleration due to gravity, g = 9.81 m/s2. Just before the hydraulic
+jump, the depth of flow y1 (in m, round off to 2 decimal places) is
+Q.49
+ Two identical pipes (i.e., having the same length, same diameter, and same roughness) are
+used to withdraw water from a reservoir. In the first case, they are attached in series and
+discharge freely into the atmosphere. In the second case, they are attached in parallel and
+also discharge freely into the atmosphere. Neglecting all minor losses, and assuming that the
+friction factor is same in both the cases, the ratio of the discharge in the parallel arrangement
+to that in the series arrangement (round off to 2 decimal places) is
+Q.50T
+The ordinates, u, of a 2-hour unit hydrograph (i.e., for 1 cm of effective rain), for a catchment
+are shown in the table.
+t (hour)
+0
+1
+2
+3
+4
+5
+6
+8
+9
+10
+11
+12
+u (m2/s)
+0
+2
+8
+18
+32
+45
+30
+19
+12
+7
+3
+0
+A 6-hour storm occurs over the catchment such that the effective rainfall intensity is 1
+cm/hour for the first two hours, zero for the next two hours, and 0.5 cm/hour for the last two
+hours. If the base flow is constant at 5 m2/s, the peak flow due to this storm (in m2/s, round
+off to 1 decimal place) will be
+CE (Set No 3) Stage 2
+15/16
+=== PAGE 19 ===
+GATE2019
+CE(Set No 3) Stage 2
+Q.51The dimensions of a soil sampler are given in the table.
+Parameter
+Cutting edge
+Sampling tube
+Inside diameter (mm)
+80
+86
+Outsidediameter(mm)
+100
+90
+For this sampler,the outside clearance ratio(in percent,round off to2 decimal places) is
+Q.52A 2 m × 4 m rectangular footing has to carry a uniformly distributed load of 120 kPa. As per
+the2:1dispersionmethod ofstressdistribution,theincrementinverticalstress(inkPa)at a
+depth of 2m below the footing is
+Q.53Constant head permeability tests were performed on two soil specimens, S1 and S2. The ratio
+of height of the two specimens (Lsi:Ls2) is 1.5, the ratio of the diameter of specimens
+(Dsi:Ds2)is 0.5,and the ratioof the constant head (hsi:hs2) applied on the specimens is 2.0.
+If the discharge from both the specimens is equal, the ratio of the permeability of the soil
+specimens (ksi:ks2)is
+Q.54 A timber pile of length 8 m and diameter 0.2 m is driven with a 20 kV drop hammer, falling
+freely from a height of 1.5 m. The total penetration of the pile in the last 5 blows is 40 mm.
+Use the Engineering News Record expression. Assume a factor of safety of 6 and empirical
+factor (allowing reduction in the theoretical set, due to energy losses) of 2.5 cm. The safe
+load carrying capacity of the pile (in kN, round off to 2 decimal places) is
+Q.55 A square footing of 2 m sides rests on the surface of a homogeneous soil bed having the
+properties: cohesion c = 24 kPa, angle of internal friction Φ = 25°, and
+unit weight y= 18 kN/m?. Terzaghi's bearing capacity factors for Φ = 25° are Ne = 25.1,
+Nq = 12.7, Ny= 9.7, N' = 14.8, Nq'= 5.6, and Ny' = 3.2. The ultimate bearing capacity of the
+foundation (in kPa, round off to 2 decimal places) is
+ENDOF THE QUESTIONPAPER
+CE(Set No 3) Stage 2
+16/16
+=== PAGE 20 ===
+Q.No.
+Type
+Section
+Key
+Marks
+1
+MCQ
+GA
+C
+1
+2
+MCQ
+GA
+D
+1
+3
+MCQ
+GA
+A
+1
+4
+MCQ
+GA
+C
+1
+5
+MCQ
+GA
+B
+1
+6
+MCQ
+GA
+B
+2
+7
+MCQ
+GA
+D
+2
+8
+MCQ
+GA
+D
+2
+６
+MCQ
+GA
+C
+2
+10
+MCQ
+GA
+B OR D
+2
+1
+MCQ
+CE
+D
+1
+2
+MCQ
+CE
+A
+1
+3
+MCQ
+CE
+D
+1
+4
+MCQ
+CE
+D
+1
+5
+MCQ
+CE
+C
+1
+9
+MCQ
+CE
+COR D
+1
+7
+MCQ
+CE
+C
+1
+8
+MCQ
+CE
+A
+1
+６
+MCQ
+CE
+A
+1
+10
+MCQ
+CE
+A
+1
+11
+MCQ
+CE
+A
+1
+12
+MCQ
+CE
+D
+1
+13
+MCQ
+CE
+D
+1
+=== PAGE 21 ===
+Q.No.
+Type
+Section
+Key
+Marks
+14
+MCQ
+CE
+C
+1
+15
+MCQ
+CE
+C
+1
+16
+MCQ
+CE
+D
+1
+17
+MCQ
+CE
+A
+1
+18
+MCQ
+CE
+B
+1
+19
+MCQ
+CE
+C
+1
+20
+NAT
+CE
+15 to 15
+1
+21
+NAT
+CE
+46 to 46
+1
+22
+NAT
+CE
+3 to 3
+1
+23
+NAT
+CE
+30 to 30
+1
+24
+NAT
+CE
+5180 to 5190
+1
+25
+NAT
+CE
+15 to 15
+1
+26
+MCQ
+CE
+B
+2
+27
+MCQ
+CE
+C
+2
+28
+MCQ
+CE
+D
+2
+29
+MCQ
+CE
+C
+2
+30
+MCQ
+CE
+B
+2
+31
+MCQ
+CE
+A
+2
+32
+MCQ
+CE
+C
+2
+33
+MCQ
+CE
+B
+2
+34
+MCQ
+CE
+A
+2
+35
+MCQ
+CE
+C
+2
+36
+NAT
+CE
+70 to 70 OR -70 to -70
+2
+=== PAGE 22 ===
+Q.No.
+Type
+Section
+Key
+Marks
+37
+NAT
+CE
+0.005 to 0.007
+2
+38
+NAT
+CE
+272.60 to 272.80
+2
+39
+NAT
+CE
+12500to12500
+2
+40
+NAT
+CE
+495.0 to 505.0
+2
+41
+NAT
+CE
+135.0 to 140.0
+2
+42
+NAT
+CE
+1.10 to 1.15
+2
+43
+NAT
+CE
+67.00 to 70.00
+2
+44
+NAT
+CE
+12.00 to 13.00
+2
+45
+NAT
+CE
+157.2 to 157.6
+2
+46
+NAT
+CE
+5000 to 5000
+2
+47
+NAT
+CE
+924.0 to 926.0
+2
+48
+NAT
+CE
+0.41 to 0.43
+2
+49
+NAT
+CE
+2.80 to 2.90
+2
+50
+NAT
+CE
+96.5 to 97.5
+2
+51
+NAT
+CE
+11.10 to 11.12
+2
+52
+NAT
+CE
+40 to 40
+2
+53
+NAT
+CE
+2.95 to 3.05
+2
+54
+NAT
+CE
+151.00 to 152.00
+2
+55
+NAT
+CE
+920.00 to 925.00 OR 350.00 to 356.00
+2

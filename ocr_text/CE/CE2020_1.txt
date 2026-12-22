@@ -1,0 +1,1315 @@
+=== PAGE 1 ===
+GATE 2020
+IIT Delhi
+Organising Institute
+GraduateAptitudeTestinEngineering2020
+Home
+Information Brochure
+GATE International
+Pre Examination
+Important Dates
+FAQs
+Contact Us
+CE1: Civil Engineering
+GA-General Aptitude
+Q1-Q5carry one markeach.
+Q.No. 1
+Itisacommoncriticismthatmostoftheacademiciansliveintheir
+,so,they are not
+awareofthereallifechallenges.
+(A)
+homes
+(B)
+ivorytowers
+(C)
+glass palaces
+(D)
+big flats
+Q.No.2
+His hunger for reading is insatiable.He reads indiscriminately.He is most certainly
+a/an
+reader.
+(A)
+all-round
+(B)
+precocious
+(C)
+voracious
+(D)
+wise
+Q.No.3
+Select theword thatfits the analogy:
+Fuse:Fusion:Use:
+Usage
+(A)
+(B)
+User
+(C)
+Uses
+(D)
+Usion
+Q.No.4
+If0, 1, 2,...,7,8,9 are coded as O,P,Q,...,V,W,X,then 45will be coded as
+(A)
+TS
+(B)
+ST
+(C)
+SS
+(D)
+SU
+Q.No.5
+Thesumoftwopositivenumbersis100.Aftersubtracting5fromeachnumber,the
+product of theresulting numbers is O.One of the original numbers is
+(A)
+80
+(B)
+85
+(C)
+90
+(D)
+95
+Q6-Q10carrytwomarkseach.
+Q.No.6
+TheAmericanpsychologistHoward Gardnerexpoundsthathumanintelligencecanbesub-
+categorised intomultiplekinds,insuch a way thatindividuals differwithrespect totheir
+relative competence in each kind.Based on this theory,modern educationists insist on
+prescribing multi-dimensional curriculumandevaluationparameters that enable
+development and assessmentofmultipleintelligences.
+Which of thefollowing statementscanbeinferredfrom thegiven text?
+(A)
+=== PAGE 2 ===
+Howard Gardnerinsiststhat the teachingcurriculum andevaluationneedstobemulti-
+dimensional.
+(B)
+Howard Gardnerwants todevelop and assess the theoryof multipleintelligences.
+(C)
+Modern educationistswant to develop and assessthe theory of multipleintelligences.
+(D)
+Moderneducationistsinsistthattheteachingcurriculum andevaluationneedstobe
+multi-dimensional.
+Q.No.7
+Fivefriends P,Q,R,Sand Twent camping.Atnight,theyhad to sleepin arowinside the
+tent.P,Qand Trefused to sleep next toR since he snoredloudly.P and Swanted to avoid
+Qasheusuallyhuggedpeopleinsleep.
+Assuming everyone was satisfied with the sleeping arrangements,whatis the order in
+which theyslept?
+(A)
+RSPTQ
+(B)
+SPRTQ
+(C)
+QRSPT
+(D)
+QTSPR
+Q.No.8
+Insert sevennumbersbetween2and34,such that theresultingsequenceincluding2and34
+is an arithmetic progression.The sum of these insertedseven numbers is
+(A)
+120
+(B)
+124
+(C)
+126
+(D)
+130
+Q.No.9
+The unit's place in 26591749110016 is
+(A)
+1
+(B)
+3
+(C)
+6
+(D)
+9
+Q.No.10
+Thetotalexpenditureofafamily,ondifferentactivitiesinamonth,is shownin the
+pie-chart.The extra money spent on education as compared to transport (inpercent)
+is
+5%
+10%
+25%
+Health(5%)
+Transport (10%)
+Household Items(15%)
+15%
+Education(15%)
+Leisure (10%)
+HouseRent(20%)
+Others(25%)
+20%
+15%
+10%
+(A)
+5
+(B)
+33.3
+(C)
+50
+(D)
+100
+CE1: Civil Engineering
+Q1-Q25carryonemarkeach.
+Q.No.1
+=== PAGE 3 ===
+In the following partial differential equation,0is a function of t and z,and
+DandKarefunctionsofθ
+²0
+(a)xe
+00
+D(0)
+=
+0
+ot
+The above equation is
+(A)
+asecondorderlinearequation
+(B)
+aseconddegreelinear equation
+(C)
+a secondordernon-linearequation
+(D)
+aseconddegreenon-linearequation
+Q.No.2
+x²-5x+4
+Thevalue oflim
+is
+x→004x²+2x
+(A)
+0
+(B)
+1
+14
+(C)
+1
+12
+(D)
+1
+Q.No.3
+The true value of In(2)is 0.69.If thevalue of ln(2)is obtained by linear
+interpolation between In(1) and In(6), the percentage of absolute error (round off
+tothenearest integer),is
+(A)
+35
+(B)
+48
+(C)
+69
+(D)
+84
+Q.No.4
+Theareaof anellipserepresentedbyanequation
+1is
+a2
+b2
+(A)
+πab
+4
+(B)
+πab
+2
+(C)
+nab
+(D)
+4πab
+3
+Q.No.5
+Considertheplanartrussshowninthefigure(notdrawntothescale)
+7
+L
+L
+L
+Neglecting self-weight of the members,the number of zero-force members in the
+trussundertheactionoftheloadP,is
+(A)
+6
+=== PAGE 4 ===
+(B)
+7
+(C)
+8
+(D)
+9
+Q.No.6
+Areinforcing steel bar,partially embeddedinconcrete,is subjected toa tensile
+forceP.Thefigure that appropriately represents the distribution of themagnitude
+ofbond stress(represented ashatchedregion),alongthe embeddedlength of the
+bar, is
+(A)
+(B)
+(C)
+(D)
+Q.No.7
+Ina two-dimensionalstress analysis,thestateofstress atapointPis
+Oxx
+[可]=
+txy
+[Txy
+Oyy
+Thenecessaryandsufficient conditionfor existenceof thestateofpureshear at
+the point P,is
+(A)
+Oxxyy-t2y
+(B)
+Txy=0
+(C)
+xx+0yy=0
+(D)
+(xx-y)²+4t2y=0
+Q.No.8
+During theprocessof hydration of cement,duetoincrease inDicalciumSilicate
+(CS) content incement clinker,theheat of hydration
+(A)
+increases
+(B)
+decreases
+(C)
+intiallydecreases and thenincreases
+(D)
+does not change
+Q.No.9
+TheLosAngeles testfor stone aggregatesis used to examine
+(A)
+abrasionresistance
+(B)
+crushingstrength
+(C)
+soundness
+(D)
+specificgravity
+Q.No.10
+WhichoneofthefollowingstatementsisNOTcorrect?
+=== PAGE 5 ===
+(A)
+A clay deposit with a liquidity index greater than unity is in a state of plastic
+consistency.
+(B)
+Thecohesionof normally consolidated clayis zerowhen triaxial test isconducted
+underconsolidatedundrainedcondition.
+(C)
+Theultimatebearing capacity of a stripfoundation supportedon the surface of
+sandy soil increases in direct proportion to thewidth of footing.
+(D)
+In case ofapointload,Boussinesq’s equationpredictshighervalueofvertical
+stress at apointdirectlybeneaththeload ascompared toWestergaard’s equation
+Q.No.11In a soil investigation work at a site, Standard Penetration Test (SPT) was
+conducted atevery1.5mintervalupto30mdepth.At3mdepth,theobserved
+numberof hammerblowsforthreesuccessive150mmpenetrationswere8,6and
+9,respectively.The SPT N-value at 3m depth,is
+(A)
+23
+(B)
+17
+(C)
+15
+(D)
+14
+Q.No.12
+Velocityofflowisproportional tothefirstpowerof hydraulicgradient inDarcy's
+law.This lawis applicable to
+(A)
+laminarflowinporousmedia
+(B)
+transitionalflowinporousmedia
+(C)
+turbulentflowinporousmedia
+(D)
+laminaraswellasturbulentflowinporousmedia
+Q.No.13
+A bodyfloatinginaliquid isina stablestateofequilibrium if its
+(A)
+metacentrelies aboveitscentre ofgravity
+(B)
+metacentreliesbelowitscentreofgravity
+(C)
+metacentrecoincideswithitscentreofgravity
+(D)
+centreofgravityisbelowitscentreofbouyancy
+Q.No.14
+UniformflowwithvelocityUmakesanangle0withthey-axis,asshowninthe
+figure
+X
+Thevelocitypotential(Φ),is
+(A)
+±U(x sinθ + y cosθ)
+(B)
+±U(y sinθ - x cosθ)
+(C)
+±U(x sinθ - y cosθ)
+(D)
+±U(y sinθ + x cosθ)
+Q.No.15
+=== PAGE 6 ===
+Thedataforanagriculturalfieldforaspecificmontharegivenbelow:
+Pan Evaporation
+=100mm
+EffectiveRainfall
+=20mm(after deducting losses due torunoff and
+deep percolation)
+CropCoefficient
+=0.4
+Irrigation Efficiency=0.5
+The amount of irrigationwater(in mm) tobe applied to thefield in that month,is
+(A)
+0
+(B)
+20
+(C)
+40
+(D)
+80
+Q.No.16
+During chlorination process,aqueous(aq) chlorine reactsrapidlywithwater to
+formCI,HOCl,andHasshownbelow
+Cl (aq)+ H2O  HOCI+ CI + H*
+Themost active disinfectant in the chlorinationprocessfrom amongst the
+following,is
+(A)
+H
+(B)
+HOCI
+(C)
+CI
+(D)
+H,O
+Q.No.17
+Anamountof35.67mgHClisaddedtodistilledwaterandthetotalsolution
+volume is made to onelitre.The atomicweights of H and Cl are 1 and35.5,
+respectively.Neglecting the dissociation ofwater,the pH of thesolution,is
+(A)
+3.50
+(B)
+3.01
+(C)
+2.50
+(D)
+2.01
+Q.No.18
+Theprobabilitythat a50yearfloodmayNOToccuratallduring25yearslifeof
+aproject(roundofftotwodecimalplaces),is
+Q.No.19
+Aplanarelasticstructureissubjectedtouniformlydistributedload,asshownin
+thefigure(not drawn to the scale)
+12kN/m
+2.4m
+-Parabolicprofile
+8.0 m
+Neglectingself-weight,themaximumbendingmomentgeneratedinthestructure
+(inkN.m,roundofftothenearestinteger),is
+=== PAGE 7 ===
+Q.No.2oIn an urban area, a median is provided to separate the opposing streams of traffic.
+As per IRC:86-1983,the desirable minimum width(in m,expressed as integer) of
+the median,is
+Q.No.21Aroad in ahilly terrainis tobelaid atagradient of 4.5%.A horizontalcurve of
+radius100mislaidatalocationonthisroad.Gradientneedstobeeaseddueto
+combination ofcurved horizontal andverticalprofilesoftheroad.AsperIRC,the
+compensatedgradient(in%,roundofftoonedecimal place),is
+150kPaunder confining pressure of 50 kPa.The angle of internal friction (in
+degree,roundofftothenearestinteger)ofthesample,is
+Q.No.23Afully submergedinfinite sandyslopehas aninclinationof 30°with the
+horizontal. The saturated unit weight and effective angle of internal friction of
+sand are 18 kN/m? and 38°, respectively. The unit weight of water is 10 kN/m3.
+Assume that theseepageisparallel totheslope.Against shearfailureof theslope
+thefactorofsafety(roundofftotwodecimalplaces)is
+Q.No. 24 A 4 m wide rectangular channel carries 6 m?/s of water. The Manning's *n’ of the
+open channel is 0.02. Considering g = 9.81 m/s²,the critical velocity of flow (in
+m/s,roundofftotwodecimalplaces)inthechannel,is
+Q.No.25A riverhas a flow of 1000million litres per day (MLD),BODs of 5 mg/litre and
+Dissolved Oxygen (DO) level of 8 mg/litre before receiving the wastewater
+discharge at alocation.For the existing environmental conditions,the saturation
+DOlevelis10mg/litreintheriver.Wastewaterdischargeof100MLDwith the
+BODs of 200mg/litre andDOlevel of 2 mg/litrefalls at that location.Assuming
+completemixingofwastewater andriver water,theimmediateDOdeficit(in
+mg/litre,roundoff to twodecimal places),is
+Q26-Q55carrytwomarkseach.
+Q.No.26
+d²x_
++ 6x = 0, with initial
+For theOrdinaryDifferentialEquation
+dt2
+dt
+ (0) = 10, the solution is
+dt
+(A)
+-5e2t + 6e3t
+(B)
+5e2t + 6e3t
+(C)
+-10e2t + 10e3t
+(D)
+10e2t + 10e3t
+Q.No.27Acontinuousfunctionf(x)isdefined.If the thirdderivativeatx;is tobecomputed
+by using the fourth order central finite-divided-difference scheme (with step
+length =h),the correct formula is
+(A)
+8h3
+(B)
+8h3
+=== PAGE 8 ===
+(C)
+8h3
+(D)
+8h3
+Q.No.28
+Distributedload(s)of50kN/mmay occupy anyposition(s)(either continuously or
+in patches)on the girderPQRsT as shownin thefigure(not drawn to the scale)
+P
+Q
+R
+S
+T
+1.5m
+3m
+The maximum negative (hogging) bending moment (in kN.m) that occurs at point
+R, is
+(A)
+22.50
+(B)
+56.25
+(C)
+93.75
+(D)
+150.00
+Q.No.29
+ArigidweightlessplatformPQRSshowninthefigure(notdrawn tothescale)can
+slide freelyin theverticaldirection.Theplatform is held inpositionbythe
+weightlessmember OJ andfourweightless,frictionlessrollers.Points O andJare
+pin connections.A block of 90 kNrests on theplatform as shown in the figure
+1m|
+4m
+Roller(typical)
+W=90kN
+1.5
+Rigid
+O
+platform
+R
+3m
+2m
+4m
+The magnitude of horizontal component of the reaction (in kN) at pin O,is
+(A)
+90
+(B)
+120
+(C)
+150
+(D)
+180
+Q.No.30
+=== PAGE 9 ===
+AcantileverbeamPQofuniformflexuralrigidity（El)issubjectedtoa
+concentratedmomentMatRasshowninthefigure
+L/2
+R
+M
+7
+ThedeflectionatthefreeendQis
+(A)
+ML2
+6E1
+(B)
+ML2
+4EI
+(C)
+3ML2
+8EI
+(D)
+3ML2
+4EI
+Q.No.31
+A dowelbarisplaced at acontractionjoint.When contractionoccurs,theconcrete
+slabcracks at predetermined location(s).Identify the arrangement,which shows the
+correctplacementofdowelbar andtheplaceofoccurrenceofthecontraction
+crack(s).
+(A)
+d/3tod/4
+Dowelbar
+-Contractioncrack
+(B)
+d/2
+d/3tod/4
+Dowelbar
+Contractioncrack
+(C)
+d/3tod/4
+d
+Dowelbar
+Contractioncrack
+(D)
+d/3tod/4
+d/2
+Dowelbar
+-Contractioncrack
+Q.No.32
+=== PAGE 10 ===
+Therelationshipbetweentrafficflowrate(q) and density(D)isshowninthefigure
+Flow
+Rate,q
+6
+3
+5
+Density,D
+The shockwave conditionis depicted by
+(A)
+flowwithrespect topoint 1(qi=qmax)
+(B)
+flow changingfrompoint 2 topoint 6(q2>q6)
+(C)
+flowchangingfrompoint3topoint7(q3<q7)
+(D)
+flowwithrespecttopoint4andpoint5(q4=qs)
+Q.No.33
+TheappropriatedesignlengthofaclearwayiscalculatedonthebasisofNormal
+Take-offcondition.Whichoneofthefollowingoptionscorrectlydepictsthelength
+oftheclearway?(Note:Noneof theoptions aredrawntoscale)
+(A)
+Airplane
+LiftOff
+Flight Path
+Runway
+Point
+10.5m
+Clearway
+875m
+<432m
+1625m
+(B)
+LiftOff
+→Airplane
+FlightPath
+Runway
+Point
+10.5m
+Clearway
+875m
+>432m-
+1625m
+(C)
+LiftOff
+Airplane
+FlightPath_-
+Runway
+Point
+10.5m
+Clearway
+875m
+<244m
+1625m
+(D)
+Airplane
+LiftOff
+FlightPath
+Runway
+Point
+10.5m
+Clearway
+875m
+244m
+1625m
+Q.No.34
+=== PAGE 11 ===
+The total stresspaths corresponding to different loading conditions,for a soil
+specimenundertheisotropicallyconsolidatedstressstate(O),areshownbelow
+q=0-03
+R
+S
++203
+p=
+3
+StressPath
+Loading Condition
+OP
+I-Compression loading(o-increasing;O-constant)
+OQ
+II - Compression unloading (o-constant; O- decreasing)
+OR
+III-Extension unloading（o-decreasing;O-constant)
+OS
+IV-Extensionloading（o-constant;o-increasing)
+Thecorrectmatchbetween thestresspaths and thelistedloadingconditions,is
+(A)
+OP-I,OQ-II,OR-IV,OS-III
+(B)
+OP-IV,OQ-III,OR-I,OS-II
+(C)
+OP-II,OQ-II,OR-I,OS-IV
+(D)
+OP-I,OQ-III,OR-II,OS-IV
+Q.No.35
+Thesoilprofileatasiteuptoadepthof10misshowninthefigure(notdrawn to
+the scale). The soil is preloaded with a uniform surcharge (q) of 70 kN/m² at the
+ground level.The water table is at a depth of 3m below ground level. The soil unit
+weightoftherespectivelayersisshowninthefigure.Considerunitweightofwater
+as 9.81 kN/m? and assume that the surcharge (q) is applied instantaneously.
+q=70kN/m
++++++++++++++
+Groundlevel
+X
+Sand (Bulk unit weight = 18 kN/m3)
+Ground water table
+P
+4m
+Siltyclay(Saturatedunitweight=20kN/m)
+Q
+Clay (Saturated unit weight = 21 kN/m)
+3
+Boulder clay
+Immediately after preloading,the effective stresses (inkPa) at points P and Q,
+respectively, are
+(A)
+124 and204
+(B)
+36 and90
+(C)
+36 and 126
+(D)
+54and95
+=== PAGE 12 ===
+Q.No.36
+Water flows at therate of 12m/sina6mwiderectangular channel.A hydraulic
+jump isformedin the channel at apointwhere the upstream depth is 30 cm(just
+before the jump). Considering acceleration due to gravity as 9.81 m/s² and density
+of water as 1000 kg/m²,the energy loss in the jump is
+(A)
+114.2kW
+(B)
+114.2MW
+(C)
+141.2 h.p.
+(D)
+141.2 J/s
+Q.No.37
+Awatersupplyscheme transports10MLD(MillionLitresperDay)waterthrough a
+450mm diameterpipelinefora distance of2.5km.A chlorine dose of3.50mg/litre
+isapplied at thestartingpoint ofthepipelinetoattainacertainlevelofdisinfection
+atthedownstreamend.Itisdecidedtoincreasetheflowratefrom10MLDto
+13 MLD in the pipeline.Assume exponent for concentration, n = 0.86.With this
+increasedflow,inorderto attainthesamelevelofdisinfection,thechlorine dose
+(inmg/litre)tobe applied atthestartingpoint shouldbe
+(A)
+3.95
+(B)
+4.40
+(C)
+4.75
+(D)
+5.55
+Q.No.38
+AnopentraversePQRSTissurveyedusingtheodoliteandtheconsecutive
+coordinatesobtainedaregiveninthetable
+ConsecutiveCoordinates
+Line
+Northing (m)
+Southing (m)
+Easting (m)
+Westing (m)
+PQ
+110.2
+45.5
+QR
+80.6
+60.1
+RS
+90.7
+70.8
+ST
+105.4
+55.5
+If theindependent coordinates (Northing,Easting)of stationP are(400m,200 m),
+theindependent coordinates (in m) of station T,are
+(A)
+194.7, 370.1
+(B)
+205.3,429.9
+(C)
+394.7,170.1
+(D)
+405.3,229.9
+Q.No.39
+If Crepresents a line segment between (0,0,0) and (1,1,1) in Cartesian coordinate
+system,thevalue(expressedasinteger)ofthelineintegral
+[zp(<+x)+<p(z+x)+xp(z+)]]
+is
+Q.No.40
+=== PAGE 13 ===
+Considerthesystemofequations
+2
+X2
+4
+6
+X3
+Thevalueofx3(roundoff tothenearestinteger),is
+Q.No.41
+A rigid,uniform,weightless,horizontal baris connected to threeverticalmembers
+P,QandRasshowninthefigure(not drawntothescale).All threemembershave
+identical axial stiffnessof10kN/mm.The lower ends ofbarsPandRrest on a rigid
+horizontal surface.WhenNOloadis applied,agapof 2mm existsbetween the
+lowerendof thebarQandtherigidhorizontalsurface.Whenavertical loadWis
+placed on thehorizontal bar in the downward direction,the bar still remains
+horizontal andgetsdisplacedby5mminthevertically downwarddirection.
+RigidUniformWeightlessHorizontalBar
+gap
+Rigid
+Horizontal
+Surface
+The magnitude of the load W(in kN,round off to the nearestinteger),is
+Q.No.42
+=== PAGE 14 ===
+Theflangeandwebplatesofthedoublysymmetricbuilt-upsectionareconnected
+by continuous10mmthickfilletwelds as shownin thefigure(notdrawntothe
+scale).Themomentofinertiaof thesectionaboutitsprincipalaxisX-Xis
+7.73 ×10°mm. The permissible shear stress in the fillet welds is 100 N/mm².The
+designshearstrengthof thesectionisgoverned by thecapacity of thefilletwelds.
+100mm
+10mm
+10mm
+filletweld (typical)
+Themaximum shear force(in kN,round off to onedecimal place)thatcanbe
+carriedbythesection,is
+Q.No.43
+Thesinglyreinforcedconcretebeamsectionshowninthefigure(notdrawntothe
+scale)ismadeofM25gradeconcreteandFe500gradereinforcingsteel.Thetotal
+cross-sectional area of thetension steelis942mm2.
+450mm
+300mm
+As perLimit State Design of IS 456:2000,the design moment capacity (inkN.m,
+roundofftotwodecimalplaces)ofthebeamsection,is
+Q.No.44
+A simply supportedprismaticconcretebeamofrectangularcross-section,havinga
+span of 8 m,is prestressed with an effective prestressing force of 600 kN.The
+eccentricityoftheprestressingtendoniszeroatsupportsandvarieslinearlytoa
+valueofeatthemid-span.Inordertobalanceanexternalconcentratedloadof
+12kNapplied at themid-span,therequiredvalueofe(inmm,round off to the
+nearestinteger)ofthetendon,is
+Q.No.45
+=== PAGE 15 ===
+Trafficvolumecounthasbeencollectedona2-laneroadsectionwhichneeds
+upgradationduetoseveretrafficflowcondition.Maximumserviceflowrateper
+laneisobservedas1280veh/hatlevelofservice‘C'.ThePeakHourFactoris
+reported as 0.78125.Historical trafficvolume countprovides AnnualAverage
+DailyTraffic as12270veh/day.Directional split of thetrafficflowisobserved to
+be 60:40.Assuming that traffic stream consists of^All Cars’and all drivers are
+Regular Commuters’,thenumber of extra lane(s)(roundoff to thenext higher
+integer)tobeprovided,is
+Q.No.46Avertical retaining wall of 5mheight hasto support soilhaving unitweight of
+18kN/m²,effective cohesion of 12 kN/m²,and effective friction angle of 30°.As
+perRankine’s earth pressure theory and assuming that a tension crackhas occurred,
+thelateralactivethrustonthewallpermeterlength(inkN/m,roundofftotwo
+decimalplaces),is
+Q.No.47
+Waterflowsintheupwarddirectioninatankthrough2.5mthicksandlayer as
+showninthefigure.Thevoidratioandspecificgravityofsandare0.58and2.7,
+respectively. The sand is fully saturated.Unit weight of water is 10 kN/m3.
+Outward
+flow
+1.2m
+1m
+water
+Sand
+2.5m
+V.
+1m
+Filtermedia
+Inwardflow>
+Theeffectivestress(inkPa,roundofftotwodecimalplaces)atpointA,located
+1mabovethebaseoftank,is
+Q.No.48
+=== PAGE 16 ===
+A10m thickclaylayerisrestingover a3m thicksand layer and is submerged.
+A fill of2m thicksandwith unitweight of 20kN/m²is placed above the claylayer
+toacceleratetherateofconsolidationoftheclaylayer.Coefficientofconsolidation
+ofclayis9x10-²m2/year andcoefficientofvolume compressibilityofclayis
+2.2×10-4m²/kN.AssumeTaylor's relationbetween timefactor and average degree
+of consolidation.
+Watertable
+10m
+Clay
+3m
+Sand
+Impervious stratum
+Thesettlement(inmm,round off totwodecimal places)oftheclaylayer,10years
+aftertheconstructionofthefill,is
+Q.No.49
+Three reservoirs P,Q,and R are interconnected by pipes as shown in the
+figure(not drawn tothescale).Piezometrichead at thejunctionSof thepipes is
+100m.Assume accelerationduetogravityas9.81m/s²anddensityofwater as
+1000 kg/m3. The length of the pipe from junction S to the inlet of reservoir R is
+180m.
+Diameter=30cm
+Flow velocity
+=1.98 m/s
+Reservoir
+Reservoir
+P
+Q
+10m
+109m
+106m
+S
+Diameter=30cm
+Flow velocity
+90m
+=2.56 m/s
+Reservoir
+Length =180 m
+R
+Diameter=45cm
+Datum
+Consideringhead lossonly duetofriction(withfrictionfactor of 0.03for all the
+pipes), theheight of water level in the lowermost reservoir R(in m,round off to one
+decimalplace)withrespecttothedatum,is
+Q.No.50
+=== PAGE 17 ===
+In a homogeneous unconfined aquifer of area 3.o0 km², the water table was at an
+elevation of102.00 m.After a natural recharge ofvolume 0.90 million cubicmeter
+(Mm3), the water table rose to 103.20 m. After this recharge, ground water pumping
+tookplace and thewater table dropped down to101.20 m.Thevolume of ground
+waterpumpedafterthenaturalrecharge,expressed(inMm?androundofftotwo
+decimal places),is
+Q.No.51A circular water tank of 2 m diameter has a circular orifice of diameter 0.1 m at the
+bottom.Water enters the tank steadilyata flowrate of 20 litre/s andescapes
+through the orifice.The coefficient of discharge of the orifice is O.8.Consider the
+acceleration due to gravity as 9.81 m/s and neglect frictional losses.The height of
+thewater level(inm,roundoff totwodecimalplaces)inthetank atthesteady
+state,is
+Q.No.52Surface Overflow Rate (SOR) of a primary settling tank (discrete settling)is
+20000 litre/m² per day. Kinematic viscosity of water in the tank is 1.01x10-2 cm2/s.
+Specificgravityofthesettlingparticlesis2.64.Accelerationduetogravityis
+9.81 m/s².The minimum diameter(in μm,round off to one decimal place) of the
+particles thatwill be removedwith80%efficiencyin thetank,is
+Q.No.53A gaseous chemical has a concentration of 41.6 μmol/m? in air at 1 atm pressure
+andtemperature293K.TheuniversalgasconstantRis
+82.05x10°(m? atm)/(molK). Assuming that ideal gas law is valid, the
+concentrationof the gaseous chemical(inppm,round off toonedecimal place),is
+Q.No.54A stream with a flow rate of 5 m3/s is having an ultimate BOD of 30 mg/litre.
+Awastewater dischargeof 0.20m²/shavingBODsof500mg/litre joins thestream
+at a location and instantaneously gets mixed up completely.The cross-sectional
+areaofthestreamis40m²whichremainsconstant.BODexertionrateconstantis
+0.3per day(logarithmbasetoe).TheBOD(in mg/litre,roundoff to twodecimal
+places)remaining at3km downstreamfrom themixinglocation,is
+Q.No. 55The lengths and bearings of a traverse PQRS are:
+Segment
+Length（m)Bearing
+PQ
+40
+80°
+QR
+50
+10°
+RS
+30
+210°
+The length of line segment SP (in m,round off to two decimal places),is
+Copyright :GATE 2020,IIT Delhi
+=== PAGE 18 ===
+GATE2020
+IIT Delhi
+OrganisingInstitute
+Graduate Aptitude Test in Engineering 2020
+Home
+InformationBrochure
+GATE International
+Pre Examination
+Important Dates
+FAQs
+Contact Us
+Answer Key - CE1: Civil Engineering
+Q.No.
+Session
+Que.Type
+Sec.NameKey
+Marks
+1
+7
+MCQ
+GA
+B
+1
+2
+7
+MCQ
+GA
+C
+1
+3
+7
+MCQ
+GA
+A
+1
+4
+7
+MCQ
+GA
+B
+1
+5
+7
+MCQ
+GA
+D
+1
+6
+7
+MCQ
+GA
+D
+2
+7
+7
+MCQ
+GA
+A
+2
+8
+7
+MCQ
+GA
+C
+2
+6
+7
+MCQ
+GA
+A
+2
+10
+7
+MCQ
+GA
+C
+2
+1
+7
+MCQ
+CE
+C
+1
+2
+7
+MCQ
+CE
+B
+1
+3
+7
+MCQ
+CE
+B
+1
+4
+7
+MCQ
+3
+C
+1
+5
+7
+MCQ
+33
+C
+1
+6
+7
+MCQ
+CE
+C
+1
+7
+7
+MCQ
+CE
+C
+1
+8
+7
+MCQ
+CE
+B
+1
+6
+7
+MCQ
+CE
+A
+1
+10
+7
+MCQ
+33
+A
+1
+11
+7
+MCQ
+CE
+C
+1
+12
+7
+MCQ
+33
+A
+1
+13
+7
+MCQ
+CE
+A
+1
+14
+7
+MCQ
+CE
+A
+1
+15
+7
+MCQ
+3
+C
+1
+16
+7
+MCQ
+33
+B
+1
+17
+7
+MCQ
+33
+B
+1
+18
+7
+NAT
+33
+0.59 to 0.61
+1
+19
+7
+NAT
+CE
+95 to 97
+1
+20 
+7
+NAT
+CE
+5 to 5
+1
+21
+7
+NAT
+CE
+4.0 to 4.0
+1
+22
+7
+NAT
+3
+36 to 38
+1
+23
+7
+NAT
+33
+0.59 to 0.61
+1
+24
+7
+NAT
+CE
+2.35 to 2.55
+1
+25
+7
+NAT
+3
+2.45 to 2.65
+1
+26 
+7
+MCQ
+CE
+C
+2
+27
+7
+MCQ
+CE
+A
+2
+28
+7
+MCQ
+3
+B
+2
+29
+7
+MCQ
+33
+B
+2
+30
+7
+MCQ
+CE
+C
+2
+31
+7
+MCQ
+3
+B
+2
+32
+7
+MCQ
+CE
+MTA
+2
+33
+7
+MCQ
+CE
+C
+2
+=== PAGE 19 ===
+34
+7
+MCQ
+CE
+B
+2
+35
+7
+MCQ
+CE
+D
+2
+36
+7
+MCQ
+CE
+A
+2
+37
+7
+MCQ
+CE
+C
+2
+38
+7
+MCQ
+CE
+C
+2
+39
+7
+NAT
+CE
+3 to 3
+2
+40
+7
+NAT
+CE
+3 to 3
+2
+41
+7
+NAT
+CE
+129 to 131
+2
+42
+7
+NAT
+CE
+393.5 to 399.1
+2
+43
+7
+NAT
+CE
+158.00 to 158.80
+2
+44
+7
+NAT
+CE
+39 to 41
+2
+45
+7
+NAT
+CE
+MTA
+2
+46
+7
+NAT
+CE
+21.00 to 23.00
+2
+47
+7
+NAT
+CE
+8.70 to 9.30
+2
+48
+7
+NAT
+CE
+18.40 to 19.50 
+2
+49
+7
+NAT
+CE
+97.2 to 97.8
+2
+50
+7
+NAT
+CE
+1.40 to 1.60
+2
+51
+7
+NAT
+CE
+0.50 to 0.54
+2
+52
+7
+NAT
+CE
+14.0 to 15.0
+2
+53
+7
+NAT
+CE
+0.9 to 1.1
+2
+54
+7
+NAT
+CE
+49.00 to 50.00
+2
+55
+7
+NAT
+CE
+44.00 to 45.00
+2
+Copyright : GATE 2020, IIT Delhi

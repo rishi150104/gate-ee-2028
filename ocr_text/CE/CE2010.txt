@@ -1,0 +1,785 @@
+=== PAGE 1 ===
+20-1
+CE: CIVILENGINEERING
+Durunion: Three Hours
+Maxinum Marks:100
+Read tbe following iastructions carefully.
+1. This question paper contains 16 pages including blank pages for rough work. Please check all pages
+and repont discrepancy, if any.
+2. Write your registation number, your name and name of the examinalion centre at the specified
+locations on the right half of the Optical ResponseSheet (ORS).
+3.
+Using HB pencil, darken the appropriate bubble under each digit of your registration number and the
+letters corresponding to your paper code.
+4.  All questions in this paper are of objective type.
+5.
+Questions must be answered on the ORS by darkening the appropriate bubble (marked A, B, C, D)
+using HB pencil against the question number on the left hand side of the ORS. For each question
+darken the bubble of the correct answer. In case you wish to change an answer, erase the old
+answer completely. More than onc answer bubbled against a question will be treated as an incorrect
+responise.
+6.There are a total of 6S questions carying t00 marks.
+7.
+Questions Q.1 - Q.25 will carry I-mark cach. and questions Q.26 - Q.55 will carry 2-marks each.
+L
+8.
+Questions Q.48 - Q.51 (2 pairs) are common data questions and question pairs (Q.52, Q.53) and
+(Q.54, Q.55) are linked answer questions. Tte unswer to the second qucslion of Ue linked answer
+evaluated.
+9.
+Questions Q.56 - Q.65 belong to General Aptitude (GA). Questions Q.56 - Q.60 will carry 1-mark
+each, and questions Q.61 - Q.65 will carry 2-marks each. The GA questions will begin on a fresh
+page starting from page 12.
+10. Un-attempted questions will carry zero marks.
+11. Wrong answers will cafry NEGATIVE marks. For Q.1 - Q.25 and Q.56 - Q.60. % mark will be
+deducted for each wTong answer. For Q.26 - Q.51 and Q.6l - Q.65, % mark will be deducted for each
+There will be negative marks only for wrong answer to the first question of the linked answer queslion
+pair i.e. for Q.52 and Q.54, % mark will be deducted for each wrong answer. There is no negative
+marking for Q.53 and Q.55.
+12. Calculator (withoul data connectivity) is allowed in the examinalion hall.
+I3. Charts, graph sheets or tables are NOT allowed in the examinalion hall.
+|4. Rough work can be done on thc question papcr itself. Addilionally, blank pages are providcd at the
+end of the question paper for rough work.
+1/16
+=== PAGE 2 ===
+2010
+CE
+Q.1 -- Q.25 carry one mark each.
+2
+sin
+x
+3
+Q.1
+is
+x
+(A) %
+(C) %
+(B)1
+(D)o
+Q.2
+Two coins are sitmultaneously tossed. The probability of two heads simultaneously appearing is
+(A) %
+(B) %
+(C) Y
+(D) Y
+Q.3
+The order and degree of the differential equation
+= 0 are respectively
+(A) 3 and 2
+(B) 2 and 3
+(C) 3 ard 3
+(D) 3and 1
+Q.4
+Two people weighing W each are sitting on a plank of length L floating on water at
+from
+either end. Neglecting the weight of the plank. the bending moment at the centre of the plank is
+WL
+WL
+WL
+(A)
+(B)
+(C)
+(D) zero
+8
+16
+32
+Q.5
+For the truss shown in the figure, the force in the member QR is
+R
+P
+(B) %
+(A)zero
+(C) P
+(D) V2P
+Q.6
+The major and minor principal stresses at a point are 3 MPa and -3 MPa respectively. The
+maximum shear stress at the point is
+(A) zero
+(B) 3 MPa
+(C) 6 MPa
+(D) 9 MPa
+Q.7
+The number of independent elastic constants for a linear elastic isotropic and homogeneous
+material is
+(A)4
+(B)3
+(C) 2
+(D)1
+Q.8
+The effective length of a column of length L fixed against rotation and translation al one end and
+free at the other endis
+(A) 0.5 L
+(B) 0.7 L
+(C) 1.414 L
+(D) 2L
+CP.
+9
+=== PAGE 3 ===
+2010
+CE
+Q.9
+As per Indian standard code of practice for prestressed concrete (IS:1343-1980) the minimum
+grades of concrete to be used for post-tensioned and pre-tensioned structural elements are
+respectively
+(A) M20 for both
+(B) M40 and M30
+(C) M15and M20
+(D) M30 and M40
+Q.10
+A solid circular shaft of diarmeter d and length L is fixed at one end and frec at the other end.
+A torque Tis applied at the free end. The shear modulus of the material is G. The angle of twist at
+the free end is
+167L
+327L
+64TL
+1287L
+(A)
+(B)
+(C)
+(D)
+nd'G
+πd'G
+πd'G
+πd*G
+Q.11
+In a compaction test, G, w, S and e represent the specific gravity, water content, degree of saturation
+and void ratio of the soil sarmple, respectively. If y。 represents the unit weight of water and
+Y represents the dry unit weight of the soil, the equation for zero air voids line is
+(A) Ya = 1+ Se
+Gyw
+M+I =(a)
+GYw
+2S+I= ()
+Gw
+(C) y =-
+e+ywS
+Q.12 A fine grained soil has liquid limit of 60 and plastic limit of 20. As per the plasticity chart.
+according to IS classification, the soil is represented by the letter symbols
+(A) CL
+(B) C1
+(C) CH
+(D) CL-ML
+Q.13
+Quick sand condition occurs when
+(A) the void ratio of the soil becomes I.0
+(B) the upward seepage pressure in soil becomes zero
+(C) the upward seepage pressure in soil becomes equal to the saturated unit weight of the soil
+(D) the upward seepage pressure in soil becomes equal to the submerged unit weight of the soil
+Q.14
+The e-log p curve shown in the figure is representative of
+Void ratio, e
+l0gp
+(A) Normally consolidated clay
+(B) Over consolidated clay
+(C) Under consolidated clay
+(D) Normally consolidated clayey sand
+CE
+316
+=== PAGE 4 ===
+2010
+(E
+Q.15 lf o, 、 O, .O, and 0, represent ihe total horizontal strcss. total vertical stress, effective horizontal
+siress and effective vertical stress on a soil clement. respectively, the coefficient of earth pressure at
+rest is given by
+(A)
+(C)
+(B)
+(D)
+O,
+Q.16
+A mild-sloped channel is followed by a slcep-sloped channel. The profiles of gradually varied flow
+in the channel are
+(A) M,.S:
+(B)M, S
+(C) M,. S
+(D) M, S:
+Q.17
+The flow in a rectangular chaanel is subcritical. lf width of the channel is reduccd at a cerlain
+section, the waler swrface under no-choke condition will
+(A) drop at a downstream section
+(B)riseata dowmstream section
+(C)risc at an upstream section
+(D) not undergo any change
+Q.18
+The cortect match of Group-I with Group-II is
+Group-!
+Group-l!
+P. Evapotranspiration
+1. Penman method
+Q. Infiliration
+2. Snyder's method
+R. Synthetic unit hydrograph
+3. Muskingum method
+S. Channel Routing
+4. Horton's method
+(A) P-1.Q-3,R-4,S-2
+(B) P-1.Q-4.R-2.S-3
+(C) P-3.Q-4. R-1. S-2
+(D) P-4.Q-2. R-1.S-3
+Q.19 Group-I gives a list of devices and Group-II gives the list of uses.
+Group-l
+Group-1
+P.Pitot tube
+1. measuring pressure in a pipe
+Q. Manometer
+2. measuring velocity of flow in a pipe
+R.Venturimeter
+3. measuring air and gus velocity
+S. Anemometer
+4. measuring discharge in a pipe
+The corect malch of Group-1 with Group-ll is
+(A) P-1, Q-2, R-4. S-3
+(B) P-2.Q-1, R-3、S-4
+(C)P-2.Q-1.R-4.S-3
+(D) P-4. Q-1. R-3, S-2
+Q.20
+     ( e     s
+materiais, low calorific value and low inorganic materials. The most effective and sustainable
+option for MSw management in that city is
+(A) Composting
+(B) Dumping in sea
+(C) lncineration
+(D) Landfill
+Q.21
+According to lhe Noise Pollution (Regulation and Conlrol) Rules, 2000, of the Ministry of
+Environment and Forests, India, the day lime and night time noise level limits in ambient air for
+residential areas expressed in dB(A) Leq are
+(A) 50 and 40
+(B) 55 and 45
+(C) 65 and 55
+(1)) 75 and 70
+CE
+416
+=== PAGE 5 ===
+2010
+Q.22
+Anl air parcel having 40°C temperature imoves from ground level 1o 500 m elevalion in dry air
+be
+(A) 35"'
+(1)38C
+(()4)"C:
+(D)44℃:
+Q.23
+Aggrcgale impact value indicales tbe following properly of aggrcgales
+(A) Durability
+(B) Toughness
+(C) Hardness
+(D) Strength
+Q.24
+As per 1RC: 67- 200l, a traffic sign indicaling the Speed Limit on a road should be of
+(A) Circular Shapc with White Background and Red Border
+(B) Triangular Shape with White Background and Red Border
+(C) Triangular Shape with Red Background and White Border
+(D) C'ircular Shape with Red Background and White Border
+Q.25
+The local mean time al a place localed in longitude 90° 40' E when the slandard ttme is 6 hours and
+30minutes and the standard meridian is 82° 30'E is
+(A) 5 hours, 2 minutcs and 40 scconds
+(B) 5 hours. 57 minutes and 20 scconds
+(C） 6hoursand30 minutes
+(D) 7hours.02minutes and 40 seconds
+Q.26 - Q.55 carry two marks each.
+Q.261
+Thc solulion to the ordinary differential equation
+dy
+6y=0is
+cr
+rfr
+(A) y=ce' +ce
+-2
+(B) y =Ge' +c,e²i
+(C) y=ce '
+(D) y=ce"s” + ce
+[3+2i
+Q.27The inverse of the matrix
+is
+3-2
+亿+ej
+3-2
+-f
+A
+（B）
+12
+3-2i
+12
+R+E
+[3 + 2i
+-i
+3-2i
+-i
+C
+D
+14
+3-2i
+14
+3+2i
+Q.28 The tablc below gives valnes of a function F(x) obained for values of x at intervals of 0.25.
+1.9
+0.25
+0.5
+0.75
+x
+1.0
+F(x)
+1
+00.9412
+(1.8
+(3.64
+0.50
+The value of the integral of the function berween thc lirmits O to I using Simpson's rule is
+(A)01.7854
+(B) 2.3562
+(C)3.1416
+(1D)7.500)
+CE
+=== PAGE 6 ===
+2010
+CE
+Q.29
+The partial differential equation thal can be forrmed from
+= d u1m) w1og 3y1 set qo+kq+x =2
+2e
+dz
+and4
+a.x
+(A) z= px+qy
+(B)z=px+pq
+(C) z = px+qy + pq
+(D) z= 4y + pq
+x
+supports is L . The sag at the mid-span is h . The equation of the parabola is y = 4h-
+the horizontal coordinale and y is the vertical coordinate with the origin at the centre of the cable.
+The expressionfor the total length of the cable is
+²x？
+hx
+64
+dr
+（B）2
+64
+x
+L
+L
+/7
+h²x
+h²x2
+（C）
+1+64
+dx
+(D)2
+64
+dx
+L*
+0
+D
+Q.31
+Given a function
+f(x,y)=4x²+6y²-8x-4y+8
+The optimal value of f(x. y)
+(A) is a minimum equal to I0/3
+(B) is a maximum equal to 10/3
+(C)isa minirnam equal to8/3
+(D) is a maximum equal to 8/3
+Q-32
+2A double cover butt riveted joint is used to connccl two fla1 plates of 200 mm width and 14 mm
+thickness as shown in the figure. There are twelve power driven rivets of 20 mm diarmeier at a pitch
+of50 mum inboth direclions on eitherside of theplate.Two coverplales of 10 mm thickness are
+used. The capacity of the joint in tension considering bearing and shear ONLY, with permissible
+bearing and shear stresses as 300 MPa and t00 MPa respeclively is
+50mm50mm50mm
+50mm
+50
+tnm
+50
+mm
+50
+(A) 1083.6 kN
+(B) 871.32 kN
+(C) 541.8 kN
+(D) 433.7 kN
+CE
+6/16
+=== PAGE 7 ===
+2010
+CE
+Q.33
+Two plates, subjected to direct tension, each of 10 mm thickness and having widths of 100 mm and
+175 mm, respectively are to be fillei welded with an overlap of 200 mm. Given that the permissible
+weld stress is 110 MPa and the permissible stress in steel is 150 MPa, the length of the weld
+required using the maximum permissibte weld size as per IS:800-1984 is
+100 mm
+175 mm
+200mm
+(A)245.3mm
+(B)229.2mm
+(C)205.5 mm
+(D) 194.8 mm
+Q.34
+ For the simply supported bearm of length L. subjected to a uniformly distributed moment M kN-m
+eaq  yo ueds-p a e (u-ny u) suawo aupus ayn anay sn u uos se aual nun yad
+is
+M dv-m per unlt length
+(A) zeTO
+(B) M
+(C) ML
+(D) M/L
+Q.35
+A disc of radius r has a hole of radius
+cut-oul as shown. The centroid of the remaining disc
+(shaded portion) at a radial distance from the centre “O" is
+r
+(B)
+(C)
+(D)
+3
+6
+2
+CE
+7/16
+=== PAGE 8 ===
+2011
+Q.36A three hinged parabolic arch having a span of 20 m and a rise of 5 m carries a point load of 10 kN
+al quarler span from the left end as shown in the figure. The resultant reaction al the left support
+and its inclination with the horizonlal are respectively
+10 kN
+5 m
+5 m
+10m
+(A) 9.01 kN and 56.31°
+(B) 9.01 kN and 33.69*
+(C) 7.50 kN and 56.31°
+(D) 2.50 kN and 33.69
+Q.37
+The vertical stress at point P, due lo the point load Q on the ground surface as shown in figure is o.
+According to Boussinesq's equation, the vertical stress at point P, shown in figure will be
+32
+A)
+(B) 0:
+(C) 20.
+(D) 40;
+Q.38
+ An opea ended steel barel of I m height and I m diameter is filled with saturated fine sand having
+coefficient of permeability of 10r^ m/s. The barrcl stands on a saturated bed of gravel. The time
+required for the water level in the barel to drop by Q.75 m is
+(A) 58.9 s
+(B) 75 s
+(C)100 s
+(D) 150 s
+Q.39
+The ultimate load capacity of a 10 m long concrele pile of square cross section 500 mm × 500) mm
+driven into a homogeneous clay layer having undraincd cohesion valte of 40 kPa is 700 kN. If the
+cross seclion of the pile is reduced to 250 mm x 250 mm and the length of the pile is increased to
+20 m, the ultimate load capacity will be
+(A) 350 kN
+(B) 632.5 kN
+(()722.5 kN
+(D)1400 kN
+('F
+R/1C
+=== PAGE 9 ===
+2010
+CE.
+Q.40
+For 3 reclangular channel section, Group-l lists geometrical elements and Group-ll gives
+proportions for hydraulically efftcient section.
+Group-1
+Group-!!
+P. Top width
+1. y./2
+Q. Perimeter
+2. Y
+R. Hydraulic Radius
+3. 2 y.
+S. Hydraulic Depth
+4. 4 y.
+y. is the flow depth corresponding to hydraulically efficient sectios. The corrcct match of Group-I
+with Group-II is
+(A) P-2.Q-4,R-1, S-3
+(B) P-3,Q-1,R-4,S-2
+(C) P-3. Q-4, R-1, S-2
+(D) P-3,Q-4,R-2.S-1
+Q.41
+The Froude number of flow in a rectangular channel is 0.8. If the depth of flow is 1.5 m, the critical
+depth is
+(A) 1.80 m
+(B) 1.56 m
+(C) 1.36 m
+(D) 1.29 m
+Q.42
+A well uf diameter 20 cm fully penetrates a confined aquifer. After a long period of pumping at a
+rate of 2720 litresper minute,the observations of drawdown taken at 10 m and100 m distances
+from the center of the well are found to be 3 m and 0.5 m respectively. The transmissivity of the
+aquifer is
+(A) 676 m/day
+(B) 576 m²/day
+(C) 526 mm²/day
+(D) 249 m²/day
+Q.43
+   (           1     
+day. the amount of BOD remaining in the given sample after 10 days is
+(A) 3.21 mg/L
+(B) 3.45 mg/L
+(C) 3.69 mg/L
+(D) 3.92 mg/L
+Q.44
+Considcr the following statements in the contexl of geometric design of roads.
+I : A simple parabolic curve is an acceptablc shape for summit curves
+Il : Comfort lo passengers is an inportant consideration in the design of summit curves
+The correct option evaluating the above statemenis and their relationship is
+(A) I is true, Il is false
+(B) I is true, II is tne, and II is the correct reason for I
+(C) 1 is tnie, II is tue, and LI is NoT the corrccl rcasoa for I
+(D)Iisfaise,Ilis tnue
+Q.45
+The design speed for a two-lane road is 80 kmph. When a design vehicle with a wheelbase of 6.6 m
+is negotialing a horizontal curve on that road, the off-tracking is measured as 0.o96 m. The required
+widening of carriageway of the two-lane road on the curve is approximately
+(A) 0.55 m
+(B)0.65 m
+(C) 0.75 m
+(D) 0.85 m
+Q.46
+Considcr ihe following statements in the context of cement concrete pavements.
+I
+: Warping stresses in cement concrete pavements are caused by the scasonal varialion in
+temperature
+II: Tie bars are generally provided across transverse joints of cemenl concrele pavemenis
+Thc correcl oplion evaluating the above statements is
+(A) I: Truc
+H: False
+(B)I:False
+11: True
+(C} I: True
+11: True
+(D) I: False
+II:Falsc
+CE
+9/1
+=== PAGE 10 ===
+2010
+CE
+Q.47
+A bench mark has been established at the sofftt of an ornamental arch at the known elevation of
+100.0 m above imean sea level. The back siglul used to establish height of instruinent is an inverted
+staff reading of 2.1(05 m. A forward sight reading with normally held staff of 1.105 m is taken on a
+Tecently consiructed plinth. The elevation of the plinth is
+(A) 103.210 m
+(B) 101.000 m
+(C) 99.000 m
+(D) 96.790 m
+Common Data Questions
+Common Data for Queslions 48 and 49:
+Ion concentrations obtained for a groundwater sample (having pH = 8.1) are given below
+Jon
+Ca".
+Mg+
+Na*
+HCO,
+$O,
+CI
+Ion concentration
+100
+6
+15
+250
+45
+39
+(mg/L)
+Atomic Weight
+Ca =40
+Mg = 24
+Na = 23
+H=l,C=12,S=32.
+C=35.5
+0=16
+0=16
+Q.48
+Total hardness (mg/L as CaCO,) present in thc above water sample is
+(A)205
+(B) 250
+(C)275
+(D) 308
+Q.49
+Carbonale hardness (mg/L as CaCOs) present in the above water sample is
+(A) 205
+(B) 250
+(C) 275
+(D)289
+Common Data for Questions 50 and S1:
+The moisture holding capacity of the soil in a lo0 hectare farm is I8 cm/m. The field is to be irrigated
+when 50 percent of the available moisture in the root zonc is depleted. The irrigation water is to be supplied
+planned for cultivation are as follows
+Crop
+Rootzonedepth(m)
+Peak raleof moisture use(mm/day)
+X
+1.0
+5.0
+Y
+0.8
+4.0
+Q.50
+(A) 83 litres/sec
+(B) 67 liues/sec
+(C) 57 litres/sec
+(D) 53 litres/sec
+Q.51
+The area of crop 'Y' that can be irrigated when the available capacity of irrigation system is
+40 litres/sec is
+(A) 40 hectares
+(B) 36 hectares
+(C) 30 hectares
+(D) 27 hectares
+CE
+1016
+=== PAGE 11 ===
+2010
+Linked Answer Questions
+Statement tor Linked Answer Questions 52 and 53:
+A doubly reinforced rectangular concrete beam has a width of 300 mm and an effective depxh of 500 mm.
+The beam is reinforced with 2200 mm? of steel in tension and 628 mm” of steel in compression. The
+off to first 1wo decimal places) for concrete shall be as per 1S 456:2000.
+Q.S2The depth of neutral axis is
+(A) 205.30 mm
+(B) 184.56 mm
+(C) 160.91 mm
+(D) 145.30 mm
+Q.53
+The moment of resistance of the section is
+(A) 206.00 kN-m
+(B) 209.20 kN-m
+(C) 236.80 kN-m
+(D) 251.90 kN-m
+Statement for Linked Answer Questions 54 and 55:
+The unconfined compressive strength of a saturated clay sample is 54 kPa.
+Q.54
+The value of cohesion for the clay is
+(A)zero
+(B) 13.5 kPa
+(C) 27 kPa
+(D) 54 kPa
+Q.55
+lf a square footing of size 4 m x 4 m is resting on the surface of a deposit of the above clay. the
+(A) 1600 kPa
+(B) 3i6 kPa
+(C) 200 kPa
+(D) 100 kPa
+CE
+11/16
+=== PAGE 12 ===
+2010
+CE
+General Aptitude (GA) Questions
+Q.56 - Q.60 carry one mark each.
+Q.56
+Which of rhe fotlowingoptions is the clusesr in meaning to the word befow:
+Circuitous
+(A) cyclic
+(B) indirect
+(C) confusing
+(D) crooked
+Q.57
+The question beiow cousists of a pair of related words followed by four pairs of words. Select the
+pairrhur best expresses fhereiation in rhe original pair.
+Unemployed : Worker
+(A) fallow : land
+(B) unaware : sleeper
+(C) wit : jesler
+(D) renovated : house
+Q.58
+Choose the miost appropriate word from the oprions given beiow to complete ihe following
+sentence:
+If we manage to
+our natural resources, we would leavc a better planet for
+our children.
+(A) uphold
+(B) resuain
+(C) cherish
+(D)conserve
+Q.59
+Choose the most appropriaie word from the options given below to comnplete the following
+sentence:
+His rather casual renarks on politics
+his lack of seriousuess ahout the subject.
+(A) masked
+(B) belied
+(C) betrayed
+(D) suppresscd
+Q.60
+25 persons arc in a room. 15 of them play hockey, 17 of them play foolball and 10 of them play
+both hockey and football. Then the number of persons playing neither hockey nor football is:
+(A)2
+(B) 17
+(C) 13
+(D) 3
+Q.61 - Q.65 carry two marks each.
+Q.61
+Modern warfare has changed from large scale clashes of armies to suppression of civilian
+populalions. Chemical agents that do their work silently appcar to be suited to such warfare;
+and regretfully, therc cxist people in military establishuuents who think thal chemical agents
+are useful tools for their cause.
+Which of the foiowing stafenients besi sumsnp she meaaing of the above passage:
+(A)Modermwarfarehasresulted in civil strife.
+(B) Chemicalagents are useful in nodeni warfare.
+(C) Use of chemical agents in warfare would be undesirable.
+(D) People in military establishments like lo usc chemical agcnts in war.
+CE
+2/16
+=== PAGE 13 ===
+2010
+CE
+Q.62
+2If 137+276=435how much is 731+672?
+(A)534
+(B) 1403
+(C)1623
+(D)1513
+Q.63
+ 5 skilled workers can build u wall in 20 days; 8 semi-skilled workers can build a wall in 25 days;
+10 unskilled workers can build a wall in 30 days. If a team has 2 skilled, 6 seini-skilled and
+5 unskilled workers, how long will it take to build the wall?
+(A) 20 days
+(B) 18 days
+(C) 16 days
+(D) 15 days
+Q.64
+Given digits 2. 2, 3, 3, 3. 4, 4. 4, 4 how many distinct 4 digit numbers greater than 3000 can be
+(A) 50
+(B) 51
+(C) 52
+(D) 54
+Q.65
+Hari (H), Gita (G), Irfan (l) and Saira (S) are siblings (i.e. brothers and sisters). All were borm on
+1" January. The agc difference betwccn any two successive siblings (that is born one after another)
+is less than 3 years. Given the following facts:
+i. Hari's age + Gita's age > Irfan's age + Saira's age.
+ii.
+The age difference between Gita and Saira is I year. However, Gita is not the
+oldest and Saira is not the youngest.
+il.There are no twins.
+In what order were they bom (oldest first)?
+(A) HSIG
+(B) SGHI
+(C) IGSH
+(D) IHSG
+END OF THE QUESTION PAPER
+CE
+13/16
+=== PAGE 14 ===
+2010
+CE
+Space for Rough Work
+CE
+14/16
+=== PAGE 15 ===
+2010
+CE
+Space for Rough Work
+CE
+15/16
+=== PAGE 16 ===
+102
+CE
+Space for Rough Work
+SEAL
+CE
+16/16

@@ -1,0 +1,1282 @@
+=== PAGE 1 ===
+GATE?
+Civil Engineering (CE) Set 2
+General Aptitude (GA)
+Q.1-Q.5Carry ONE markEach
+Q.1
+The line ran
+the page, right through the centre, and divided the page into
+two.
+(A)
+across
+(B)
+of
+(C)
+between
+(D)
+about
+Q.2
+Kind :
+: : Often : Seldom
+(By word meaning)
+(A)
+Cruel
+(B)
+Variety
+(C)
+Type
+(D)
+Kindred
+Page 1 of 43
+Organizing Institute: IIT Kanpur
+=== PAGE 2 ===
+GATE
+Civil Engineering (CE)Set 2
+Q.3
+In how many ways can cells in a 3 x 3 grid be shaded, such that each row and each
+column have exactly one shaded cell? An example of one valid shading is shown.
+(A)
+2
+(B)
+9
+(C)
+3
+(D)
+6
+Page2of 43
+Organizing Institute: IIT Kanpur
+=== PAGE 3 ===
+GATE
+Civil Engineering (CE)Set 2
+Q.4
+There are 4 red, 5 green, and 6 blue balls inside a box. If N number of balls are
+picked simultaneously, what is the smallest value of N that guarantees there will be
+at least two balls of the same colour?
+One cannot see the colour of the balls until they are picked.
+(A)
+4
+(B)
+15
+(C)
+5
+(D)
+2
+Page3of 43
+Organizing Institute: IIT Kanpur
+=== PAGE 4 ===
+GATE?
+Civil Engineering (CE) Set 2
+Q.5
+Consider a circle with its centre at the origin (O), as shown. Two operations are
+allowed on the circle.
+Operation I: Scale independently along the X and y axes.
+Operation 2: Rotation in any direction about the origin.
+Which figure among the options can be achieved through a combination of these
+two operations on the given circle?
+(A)
+(B)
+(C)
+(D)
+Page4of43
+Organizing Institute: IIT Kanpur
+=== PAGE 5 ===
+       Civil Engineering (CE) Set 2 
+Page 5 of 43 
+Organizing Institute: IIT Kanpur 
+Q.6 – Q.10 Carry TWO marks Each 
+Q.6 
+Elvesland is a country that has peculiar beliefs and practices. They express almost 
+all their emotions by gifting flowers. For instance, if anyone gifts a white flower to 
+someone, then it is always taken to be a declaration of one’s love for that person. In 
+a similar manner, the gifting of a yellow flower to someone often means that one is 
+angry with that person. 
+Based only on the information provided above, which one of the following sets of 
+statement(s) can be logically inferred with certainty? 
+(i)  In Elvesland, one always declares one’s love by gifting a white flower. 
+(ii) In Elvesland, all emotions are declared by gifting flowers. 
+(iii) In Elvesland, sometimes one expresses one’s anger by gifting a flower that is 
+not yellow. 
+(iv) In Elvesland, sometimes one expresses one’s love by gifting a white flower. 
+ 
+ 
+(A) 
+only (ii) 
+(B) 
+(i), (ii) and (iii) 
+(C) 
+(i), (iii) and (iv) 
+(D) 
+only (iv) 
+ 
+ 
+ 
+ 
+
+=== PAGE 6 ===
+GATE:
+Civil Engineering (CE)Set 2
+Q.7
+Three husband-wife pairs are to be seated at a circular table that has six identical
+chairs. Seating arrangements are defined only by the relative position of the people.
+How many seating arrangements are possible such that every husband sits next to
+his wife?
+(A)
+16
+(B)
+4
+(C)
+120
+(D)
+720
+Page 6 of 43
+OrganizingInstitute:IITKanpur
+=== PAGE 7 ===
+       Civil Engineering (CE) Set 2 
+Page 7 of 43 
+Organizing Institute: IIT Kanpur 
+Q.8 
+Based only on the following passage, which one of the options can be inferred with 
+certainty? 
+ 
+When the congregation sang together, Apenyo would also join, though her 
+little screams were not quite audible because of the group singing. But 
+whenever there was a special number, trouble would begin; Apenyo would 
+try singing along, much to the embarrassment of her mother. After two or 
+three such mortifying Sunday evenings, the mother stopped going to church 
+altogether until Apenyo became older and learnt to behave. 
+At home too, Apenyo never kept quiet; she hummed or made up silly songs 
+to sing by herself, which annoyed her mother at times but most often made 
+her become pensive. She was by now convinced that her daughter had 
+inherited her love of singing from her father who had died unexpectedly 
+away from home. 
+ 
+[Excerpt from These Hills Called Home by Temsula Ao] 
+ 
+ 
+ 
+(A) 
+The mother was embarrassed about her daughter’s singing at home. 
+(B) 
+The mother’s feelings about her daughter’s singing at home were only of 
+annoyance. 
+(C) 
+The mother was not sure if Apenyo had inherited her love of singing from her father. 
+(D) 
+When Apenyo hummed at home, her mother tended to become thoughtful. 
+ 
+ 
+ 
+ 
+ 
+
+=== PAGE 8 ===
+GATE
+Civil Engineering (CE) Set 2
+Q.9
+If x satisfies the equation 48 = 256,then x is equal to
+(A)
+1
+-2
+(B)
+log16 8
+(C)
+2
+-3
+(D)
+log4 8
+Q.10
+Consider a spherical globe rotating about an axis passing through its poles. There
+are three points P, Q, and R situated respectively on the equator, the north pole,
+and midway between the equator and the north pole in the northern hemisphere. Let
+P, Q, and R move with speeds vp, Vo, and vr, respectively.
+Which one of the following options is CORRECT?
+(A)
+Vp < VR < vQ
+(B)
+Vp < vQ < vr
+(C)
+Vp > Vr > VQ
+(D)
+Vp = Vr ≠ vQ
+Page 8 of 43
+Organizing Institute: IIT Kanpur
+=== PAGE 9 ===
+GATE:
+Civil Engineering (CE) Set 2
+Q.11 - Q.35 Carry ONE mark Each
+Let Φ be a scalar field, and u be a vector field. Which of the following identities is
+Q.11
+true for div(Φu)?
+(A)
+div(Φu) = Φdiv(u) +u · grad(Φ)
+(B)
+div(Φu) = Φdiv(u) +u × grad(Φ)
+(C)
+div(Φu) = Φgrad(u) + u · grad(Φ)
+(D)
+div(Φu) = Φgrad(u) + u × grad(Φ)
+Page9of 43
+Organizing Institute: IIT Kanpur
+=== PAGE 10 ===
+GATE
+Civil Engineering (CE) Set 2
+Q.12
+Which of the following probability distribution functions (PDFs) has the mean greater
+than the median?
+—Function1
+—Function 2
+PDF
+PDF
+X
+X
+Function 3
+Function4
+PDF
+PDF
+(A)
+Function 1
+(B)
+Function 2
+(C)
+Function 3
+(D)
+Function 4
+Page 10 of 43
+Organizing Institute: IIT Kanpur
+=== PAGE 11 ===
+       Civil Engineering (CE) Set 2 
+Page 11 of 43 
+Organizing Institute: IIT Kanpur 
+Q.13 
+A remote village has exactly 1000 vehicles with sequential registration numbers 
+starting from 1000. Out of the total vehicles, 30% are without pollution clearance 
+certificate. Further, even- and odd-numbered vehicles are operated on even- and 
+odd-numbered dates, respectively.  
+If 100 vehicles are chosen at random on an even-numbered date, the number of 
+vehicles expected without pollution clearance certificate is                . 
+(A) 
+15 
+(B) 
+30 
+(C) 
+50 
+(D) 
+70 
+ 
+ 
+Q.14 
+A circular solid shaft of span L = 5 m is fixed at one end and free at the other end. 
+A torque T = 100 kN.m is applied at the free end. The shear modulus and polar 
+moment of inertia of the section are denoted as G and J, respectively. The torsional 
+rigidity GJ is 50,000 kN.m2/rad. The following are reported for this shaft: 
+Statement i) 
+The rotation at the free end is 0.01 rad 
+Statement ii) 
+The torsional strain energy is 1.0 kN.m 
+With reference to the above statements, which of the following is true? 
+(A) 
+Both the statements are correct 
+(B) 
+Statement i) is correct, but Statement ii) is wrong 
+(C) 
+Statement i) is wrong, but Statement ii) is correct 
+(D) 
+Both the statements are wrong 
+ 
+ 
+ 
+ 
+
+=== PAGE 12 ===
+GATE
+Civil Engineering (CE) Set 2
+Q.15
+M20 concrete as per IS 456: 2000 refers to concrete with a design mix having
+(A)
+an average cube strength of 20 MPa
+(B)
+an average cylinder strength of 20 MPa
+(C)
+a 5-percentile cube strength of 20 MPa
+(D)
+a 5-percentile cylinder strength of 20 MPa
+Q.16
+When a simply-supported elastic beam of span L and flexural rigidity El (E is the
+modulus of elasticity and Iis the moment of inertia of the section)is loaded with a
+uniformly distributed load w per unit length, the deflection at the mid-span is
+5wL4
+384EI
+If the load on one half of the span is now removed, the mid-span deflection
+(A)
+reduces to △o/2
+(B)
+reduces to a value less than △o/2
+(C)
+reduces to a value greater than △o/2
+(D)
+remains unchanged at △o
+Page12of 43
+Organizing Institute: IIT Kanpur
+=== PAGE 13 ===
+       Civil Engineering (CE) Set 2 
+Page 13 of 43 
+Organizing Institute: IIT Kanpur 
+Q.17 
+Muller-Breslau principle is used in analysis of structures for _______________. 
+(A) 
+drawing an influence line diagram for any force response in the structure 
+(B) 
+writing the virtual work expression to get the equilibrium equation 
+(C) 
+superposing the load effects to get the total force response in the structure 
+(D) 
+relating the deflection between two points in a member with the curvature diagram 
+in-between  
+ 
+ 
+Q.18 
+A standard penetration test (SPT) was carried out at a location by using a manually 
+operated hammer dropping system with 50% efficiency. The recorded SPT value at 
+a particular depth is 28. If an automatic hammer dropping system with 70% 
+efficiency is used at the same location, the recorded SPT value will be                 .  
+(A) 
+28 
+(B) 
+20 
+(C) 
+40 
+(D) 
+25 
+ 
+ 
+ 
+ 
+
+=== PAGE 14 ===
+GATE
+Civil Engineering (CE) Set 2
+A vertical sheet pile wall is installed in an anisotropic soil having coefficient of
+horizontal permeability, kh and coefficient of vertical permeability, ky. In order to
+Q.19
+draw the flow net for the isotropic condition, the embedment depth of the wall
+should be scaled by a factor of
+_, without changing the horizontal scale.
+KH
+(A)
+kv
+ky
+(B)
+KH
+(C)
+1.0
+kH
+(D)
+ky
+Page14 of 43
+Organizing Institute: IIT Kanpur
+=== PAGE 15 ===
+GATE
+Civil Engineering (CE) Set 2
+Q.20
+Identify the cross-drainage work in the figure.
+HFL
+Drainage / Natural
+Stream
+Pier
+Full Supply Level
+Canal
+Canal
+CanalBottomLevel
+(A)
+Super passage
+(B)
+Aqueduct
+(C)
+Siphon aqueduct
+(D)
+Level crossing
+Page 15 of 43
+Organizing Institute: IIT Kanpur
+=== PAGE 16 ===
+       Civil Engineering (CE) Set 2 
+Page 16 of 43 
+Organizing Institute: IIT Kanpur 
+Q.21 
+Which one of the following options provides the correct match of the terms listed 
+in Column-1 and Column-2? 
+ 
+Column-1 
+Column-2 
+P: Horton equation 
+I: Precipitation 
+Q: Muskingum method 
+II: Flood frequency 
+R: Penman method 
+III: Evapotranspiration 
+ 
+IV: Infiltration 
+ 
+V: Channel routing 
+ 
+ 
+(A) 
+P-IV, Q-V, R-III 
+(B) 
+P-III, Q-IV, R-I 
+(C) 
+P-IV, Q-III, R-II 
+(D) 
+P-III, Q-I, R-IV 
+ 
+ 
+Q.22 
+In the context of Municipal Solid Waste Management, ‘Haul’ in ‘Hauled Container 
+System operated in conventional mode’ includes the _________. 
+(A) 
+time spent by the transport truck at the disposal site 
+(B) 
+time spent by the transport truck in traveling between a pickup point and the 
+disposal site with a loaded container 
+(C) 
+time spent by the transport truck in picking up a loaded container at a pickup point 
+(D) 
+time spent by the transport truck in driving from the depot to the first pickup point 
+ 
+ 
+ 
+ 
+
+=== PAGE 17 ===
+GATE
+Civil Engineering (CE) Set 2
+Q.23
+Which of the following is equal to the stopping sight distance?
+(braking distance required to come to stop) + (distance travelled during the
+(A)
+perception-reaction time)
+(braking distance required to come to stop) - (distance travelled during the
+(B)
+perception-reaction time)
+(C)
+(braking distance required to come to stop)
+(D)
+(distance travelled during the perception-reaction time)
+Q.24
+The magnetic bearing of the sun for a location at noon is 183° 30'. If the sun is
+exactly on the geographic meridian at noon, the magnetic declination of the location
+is
+(A)
+3°30'W
+(B)
+3°30'E
+(C)
+93°30'W
+(D)
+93°30'E
+Page 17of 43
+Organizing Institute: IIT Kanpur
+=== PAGE 18 ===
+GATE
+Civil Engineering (CE) Set 2
+For the matrix
+-1
+0
+Q.25
+[A] =
+-1
+2
+0
+-1
+1
+which of the following statements is/are TRUE?
+(A)
+[A]{x} = {b} has a unique solution
+(B)
+[A]{x} = {b} does not have a unique solution
+(C)
+[A] has three linearly independent eigenvectors
+(D)
+[A] is a positive definite matrix
+Page 18 of 43
+Organizing Institute: IIT Kanpur
+=== PAGE 19 ===
+GATE
+Civil Engineering (CE) Set 2
+In the frame shown in the figure (not to scale), all four members (AB, BC, CD, and
+AD) have the same length and same constant flexural rigidity. All the joints A, B,
+C, and D are rigid joints. The midpoints of AB, BC, CD, and AD, are denoted by
+Q.26
+E, F, G, and H, respectively. The frame is in unstable equilibrium under the shown
+forces of magnitude P acting at E and G. Which of the following statements is/are
+TRUE?
+(A)
+Shear forces at H and F are zero
+(B)
+Horizontal displacements at H and F are zero
+(C)
+Vertical displacements at H and F are zero
+(D)
+Slopes at E, F, G, and H are zero
+Page19of 43
+Organizing Institute: IIT Kanpur
+=== PAGE 20 ===
+       Civil Engineering (CE) Set 2 
+Page 20 of 43 
+Organizing Institute: IIT Kanpur 
+Q.27 
+With regard to the shear design of RCC beams, which of the following statements 
+is/are TRUE? 
+(A) 
+Excessive shear reinforcement can lead to compression failure in concrete 
+(B) 
+Beams without shear reinforcement, even if adequately designed for flexure, can 
+have brittle failure 
+(C) 
+The main (longitudinal) reinforcement plays no role in the shear resistance of 
+beam 
+(D) 
+As per IS456:2000, the nominal shear stress in the beams of varying depth 
+depends on both the design shear force as well as the design bending moment 
+ 
+ 
+Q.28 
+The reason(s) of the nonuniform elastic settlement profile below a flexible footing, 
+resting on a cohesionless soil while subjected to uniform loading, is/are: 
+(A) 
+Variation of friction angle along the width of the footing 
+(B) 
+Variation of soil stiffness along the width of the footing 
+(C) 
+Variation of friction angle along the depth of the footing 
+(D) 
+Variation of soil stiffness along the depth of the footing 
+ 
+ 
+ 
+ 
+
+=== PAGE 21 ===
+       Civil Engineering (CE) Set 2 
+Page 21 of 43 
+Organizing Institute: IIT Kanpur 
+Q.29 
+Which of the following is/are NOT active disinfectant(s) in water treatment? 
+(A) 
+•OH (hydroxyl radical) 
+(B) 
+O3 (ozone) 
+(C) 
+OCl− (hypochlorite ion) 
+(D) 
+Cl− (chloride ion) 
+ 
+ 
+Q.30 
+As per the Indian Roads Congress guidelines (IRC 86: 2018), extra widening 
+depends on which of the following parameters? 
+(A) 
+Horizontal curve radius 
+(B) 
+Superelevation 
+(C) 
+Number of lanes 
+(D) 
+Longitudinal gradient 
+ 
+ 
+Q.31 
+The steady-state temperature distribution in a square plate ABCD is governed by 
+the 2-dimensional Laplace equation. The side AB is kept at a temperature of 100 °C 
+and the other three sides are kept at a temperature of 0 °C. Ignoring the effect of 
+discontinuities in the boundary conditions at the corners, the steady-state 
+temperature at the center of the plate is obtained as T0 °C. Due to symmetry, the 
+steady-state temperature at the center will be same (T0 °C), when any one side of 
+the square is kept at a temperature of 100 °C and the remaining three sides are kept 
+at a temperature of 0 °C. Using the principle of superposition, the value of T0 is 
+_________________________ (rounded off to two decimal places). 
+ 
+ 
+ 
+ 
+
+=== PAGE 22 ===
+GATE
+Civil Engineering (CE) Set 2
+Q.32
+An unconfined compression strength test was conducted on a cohesive soil. The
+test specimen failed at an axial stress of 76 kPa. The undrained cohesion (in kPa,
+in integer) of the soil is
+Q.33
+The pressure in a pipe at X is to be measured by an open manometer as shown in
+figure. Fluid A is oil with a specific gravity of O.8 and Fluid B is mercury with a
+specific gravity of 13.6. The absolute pressure at X is
+kN/m²
+(roundofftoonedecimalplace).
+[Assume density of water as 1000 kg/m? and acceleration due to gravity as
+9.81 m/s² and atmospheric pressure as 101.3 kN/m?]
+25 cm
+Fluid A
+Fluid B
+75cm
+[Note: Figure is not to scale]
+Page 22of 43
+Organizing Institute: IIT Kanpur
+=== PAGE 23 ===
+GATE
+Civil Engineering (CE) Set 2
+Q.34
+For the elevation and temperature data given in the table, the existing lapse rate in
+the environment is
+°C/1o0m(round off totwo decimal places).
+Elevation from ground level (m)
+Temperature (°C)
+5
+14.2
+325
+16.9
+Q.35
+If the size of the ground area is 6 km x 3 km and the corresponding photo size in
+the aerial photograph is 30 cm × 15 cm, then the scale of the photograph
+is 1 :.
+(in integer).
+Page 23 of 43
+OrganizingInstitute:IITKanpur
+=== PAGE 24 ===
+GATE
+Civil Engineering (CE) Set 2
+Q.36 - Q.65 Carry TWO marks Each
+The solution of the differential equation
+d3y
+d²y
+-5.5
++ 9.5
+dy
+-5y=0
+Q.36
+dx3
+dx2
+dx
+is expressed as y = Ce2.5 x + C2eαx + C3eβx, where C1, C2, C3, α, and β are
+constants, with α and β being distinct and not equal to 2.5. Which of the following
+options is correct for the values of α and β?
+(A)
+1 and 2
+(B)
+-1 and -2
+(C)
+2 and 3
+(D)
+-2 and -3
+Q.37
+Two vectors [2 1 0 3]T and [1 0 1 2]T belong to the null space of a
+4 × 4 matrix of rank 2. Which one of the following vectors also belongs to the
+null space?
+(A)
+[1
+1-11JT
+(B)
+[2
+01 2]T
+(C)
+[o
+-21-1]T
+(D)
+[3
+11 2]T
+Page 24of 43
+Organizing Institute: IIT Kanpur
+=== PAGE 25 ===
+GATE
+Civil Engineering (CE) Set 2
+Cholesky decomposition is carried out on the following square matrix [A].
+[8
+-51
+[A] =
+-5
+a22
+Q.38
+Let lij and aij be the (ij)th elements of matrices [L] and [A], respectively. If the
+element l22 of the decomposed lower triangular matrix [L] is 1.968, what is the
+value (rounded off to the nearest integer) of the element a22?
+(A)
+5
+(B)
+7
+(C)
+6
+(D)
+11
+Page 25of 43
+Organizing Institute: IIT Kanpur
+=== PAGE 26 ===
+GATE?
+Civil Engineering (CE) Set 2
+Q.39
+In a two-dimensional stress analysis, the state of stress at a point is shown in the
+figure. The values of length of PQ, QR, and RP are 4, 3, and 5 units, respectively.
+The principal stresses are
+(roundofftoonedecimalplace)
+0 = 120 MPa
+t = 70 MPa
+(A)
+Ox = 26.7 MPa, Oy = 172.5 MPa
+(B)
+Ox = 54.0 MPa,Oy = 128.5 MPa
+(C)
+Ox = 67.5 MPa, Oy = 213.3 MPa
+(D)
+Ox = 16.0 MPa, Oy = 138.5 MPa
+Page 26of 43
+Organizing Institute: IIT Kanpur
+=== PAGE 27 ===
+GATE
+Civil Engineering (CE) Set 2
+Q.40
+Two plates are connected by fillet welds of size 10 mm and subjected to tension, as
+shown in the figure. The thickness of each plate is 12 mm. The yield stress and the
+ultimate stress of steel under tension are 250 MPa and 410 MPa, respectively. The
+welding is done in the workshop (partial safety factor, Ymw= 1.25). As per the Limit
+State Method of IS 800: 2007, what is the minimum length (in mm, rounded off to
+the nearest higher multipleof 5mm)required of eachweld to transmit a factored
+forcePequalto275kN?
+100 mm
+150 mm
+(A)
+100
+(B)
+105
+(C)
+110
+(D)
+115
+Page27of43
+OrganizingInstitute:IITKanpur
+=== PAGE 28 ===
+GATE?
+Civil Engineering (CE) Set 2
+Q.41
+In the given figure, Point O indicates the stress point of a soil element at initial
+non-hydrostatic stress condition. For the stress path (OP), which of the following
+loading conditions is correct?
+Ov-On
+2
+Oh→
+On
+v + On
+p=
+2
+(A)
+O, is increasing and oh is constant
+(B)
+O, is constant and oh is increasing
+(C)
+O, is increasing and on is decreasing
+(D)
+O is decreasing and on is increasing
+Page28of 43
+Organizing Institute: IIT Kanpur
+=== PAGE 29 ===
+GATE
+Civil Engineering (CE)Set 2
+The figure shows a vertical retaining wall with backfill consisting of
+cohesive-frictional soil and a failure plane developed due to passive earth
+pressure. The forces acting on the failure wedge are: P as the reaction force
+Q.42
+between the wall and the soil, R as the reaction force on the failure plane, C as the
+cohesive force along the failure plane and W as the weight of the failure wedge.
+Assuming that there is no adhesion between the wall and the wedge, identify the
+most appropriate force polygon for the wedge.
+inclined backfill
+wall
+failure plane
+(A)
+(B)
+R
+(C)
+(D)
+Page 29of 43
+Organizing Institute: IIT Kanpur
+=== PAGE 30 ===
+GATE
+Civil Engineering (CE) Set 2
+Q.43
+A compound symmetrical open channel section as shown in the figure has a
+maximum of
+critical depth(s).
+Bm- Bottom width of main channel
+Bf-Bottom width of flood channel
+nf
+nf
+Ym-Depth of main channel
+y-Total depth of the channel
+Bf
+Bf
+nm-Manning's roughness of the main channel
+nm
+nf-Manning'sroughness of theflood channel
+Bm
+(A)
+3
+(B)
+2
+(C)
+(D)
+4
+Page 30 of 43
+Organizing Institute: IIT Kanpur
+=== PAGE 31 ===
+GATE
+Civil Engineering (CE) Set 2
+Q.44
+The critical flow condition in a channel is given by
+[Note: α - kinetic energy correction factor; Q - discharge; Ac - cross-sectional area
+of flow at critical flow condition; Te - top width of flow at critical flow condition;
+g - acceleration due to gravity]
+(A)
+αQ2
+A3
+g
+Tc
+(B)
+αQ
+A3
+T
+g
+(C)
+αQ2
+A3
+g
+T2
+(D)
+αQ
+A3
+g
+Tc
+Page 31 of 43
+OrganizingInstitute:IITKanpur
+=== PAGE 32 ===
+GATE?
+Civil Engineering (CE) Set 2
+Q.45
+Match the following air pollutants with the most appropriate adverse health effects:
+Air pollutant
+Health effect to human and/or test animal
+(P) Aromatic hydrocarbons
+(I) Reduce the capability of the blood to carry
+oxygen
+(Q) Carbon monoxide
+(Il) Bronchitis and pulmonary emphysema
+(R) Sulfur oxides
+(IIl) Damage of chromosomes
+(S) Ozone
+(IV) Carcinogenic effect
+(A)
+(P) - (II), (Q) - (I), (R)- (IV), (S)- (II)
+(B)
+(P) - (IV), (Q)-(I), (R) - (III), (S) - (II)
+(C)
+(P)-(II), (Q) - (I), (R)- (II), (S)-(IV)
+(D)
+(P)-(IV), (Q)-(I), (R)-(II), (S)-(III)
+Page32of 43
+Organizing Institute: IIT Kanpur
+=== PAGE 33 ===
+       Civil Engineering (CE) Set 2 
+Page 33 of 43 
+Organizing Institute: IIT Kanpur 
+Q.46 
+A delivery agent is at a location R. To deliver the order, she is instructed to travel 
+to location P along straight-line paths of RC, CA, AB and BP of 5 km each. The 
+direction of each path is given in the table below as whole circle bearings. Assume 
+that the latitude (L) and departure (D) of R is (0, 0) km. What is the latitude and 
+departure of P (in km, rounded off to one decimal place)? 
+Paths 
+RC 
+CA 
+AB 
+BP 
+Directions 
+(in degrees) 
+120 
+0 
+90 
+240 
+ 
+(A) 
+L = 2.5; D = 5.0 
+(B) 
+L = 0.0; D = 5.0 
+(C) 
+L = 5.0; D = 2.5 
+(D) 
+L = 0.0; D = 0.0 
+ 
+ 
+Q.47 
+Which of the following statements is/are TRUE? 
+(A) 
+The thickness of a turbulent boundary layer on a flat plate kept parallel to the flow 
+direction is proportional to the square root of the distance from the leading edge 
+(B) 
+If the streamlines and equipotential lines of a source are interchanged with each 
+other, the resulting flow will be a sink 
+(C) 
+For a curved surface immersed in a stationary liquid, the vertical component of 
+the force on the curved surface is equal to the weight of the liquid above it 
+(D) 
+For flow through circular pipes, the momentum correction factor for laminar 
+flow is larger than that for turbulent flow 
+ 
+ 
+ 
+ 
+
+=== PAGE 34 ===
+       Civil Engineering (CE) Set 2 
+Page 34 of 43 
+Organizing Institute: IIT Kanpur 
+Q.48 
+In the context of water and wastewater treatments, the correct statements are: 
+(A) 
+particulate matter may shield microorganisms during disinfection 
+(B) 
+ammonia decreases chlorine demand 
+(C) 
+phosphorous stimulates algal and aquatic growth 
+(D) 
+calcium and magnesium increase hardness and total dissolved solids 
+ 
+ 
+Q.49 
+Which of the following statements is/are TRUE for the aerobic composting of 
+sewage sludge? 
+(A) 
+Bulking agent is added during the composting process to reduce the porosity of 
+the solid mixture 
+(B) 
+Leachate can be generated during composting 
+(C) 
+Actinomycetes are involved in the process 
+(D) 
+In-vessel composting systems cannot be operated in the plug-flow mode 
+ 
+ 
+ 
+ 
+
+=== PAGE 35 ===
+GATE
+Civil Engineering (CE) Set 2
+Q.50
+The figure presents the time-space diagram for when the traffic on a highway is
+suddenly stopped for a certain time and then released. Which of the following
+statements are true?
+R
+Distance
+Time
+(A)
+Speed is higher in Region R than in Region P
+(B)
+Volume is lower in Region Q than in Region P
+(C)
+Volume is higher in Region R than in Region P
+(D)
+Density is higher in Region Q than in Region R
+Page35of43
+Organizing Institute: IT Kanpur
+=== PAGE 36 ===
+       Civil Engineering (CE) Set 2 
+Page 36 of 43 
+Organizing Institute: IIT Kanpur 
+Q.51 
+Consider the Marshall method of mix design for bituminous mix. With the increase 
+in bitumen content, which of the following statements is/are TRUE?   
+(A) 
+the Stability decreases initially and then increases 
+(B) 
+the Flow increases monotonically 
+(C) 
+the air voids (VA) increases initially and then decreases 
+(D) 
+the voids filled with bitumen (VFB) increases monotonically 
+ 
+ 
+Q.52 
+A 5 cm long metal rod AB was initially at a uniform temperature of T0 °C. 
+Thereafter, temperature at both the ends are maintained at 0 °C. Neglecting the 
+heat transfer from the lateral surface of the rod, the heat transfer in the rod is 
+governed by the one-dimensional diffusion equation  
+𝜕𝑇
+𝜕𝑡= 𝐷
+𝜕2𝑇
+𝜕𝑥2 , where D is the 
+thermal diffusivity of the metal, given as 1.0 cm2/s.  
+The temperature distribution in the rod is obtained as 
+ 𝑇(𝑥, 𝑡) = ∑
+𝐶𝑛sin
+𝑛𝜋𝑥
+5 𝑒−𝛽𝑛2𝑡
+∞
+𝑛=1,3,5…
+,  
+where x is in cm measured from A to B with 𝑥= 0 at A, t is in s, 𝐶𝑛 are constants 
+in °C,  T is in °C, and β is in s−1.  
+The value of β (in 𝑠−1, rounded off to three decimal places) is _____________. 
+ 
+ 
+ 
+ 
+
+=== PAGE 37 ===
+GATE
+Civil Engineering (CE) Set 2
+Q.53
+A beam is subjected to a system of coplanar forces as shown in the figure. The
+magnitude of vertical reaction at Support P is
+N (round off to one
+decimal place).
+500 N
+100N
+0.5 m
+60°
+200 N
+2.0 m
+1.5 m
+1.0 m
+1.5 m
+For the frame shown in the figure (not to scale), all members (AB, BC, CD, GB, and
+CH) have the same length, L and flexural rigidity, E1. The joints at B and C are rigid
+joints, and the supports A and D are fixed supports. Beams GB and CH carry
+Q.54
+uniformly distributed loads of w per unit length. The magnitude of the moment
+reaction atAiswL²/k.What isthe value of k(in integer)?
+W
+W
+B
+H
+TTT
+L
+L
+L
+Page 37 of 43
+OrganizingInstitute:IITKanpur
+=== PAGE 38 ===
+       Civil Engineering (CE) Set 2 
+Page 38 of 43 
+Organizing Institute: IIT Kanpur 
+Q.55 Consider the singly reinforced section of a cantilever concrete beam under bending, as 
+shown in the figure (M25 grade concrete, Fe415 grade steel). The stress block parameters 
+for the section at ultimate limit state, as per IS 456: 2000 notations, are given. The 
+ultimate moment of resistance for the section by the Limit State Method is 
+______________ kN.m (round off to one decimal place). 
+[Note: Here, As is the total area of tension steel bars, b is the width of the section, d is the 
+effective depth of the bars, fck is the characteristic compressive cube strength of concrete, 
+fy is the yield stress of steel, and xu is the depth of neutral axis.] 
+ 
+ 
+ 
+ 
+Q.56 
+A 2D thin plate with modulus of elasticity, 𝐸= 1.0 N/m2, and Poisson’s ratio, 𝜇= 0.5, 
+is in plane stress condition. The displacement field in the plate is given by 𝑢= 𝐶𝑥2𝑦 and 
+𝑣= 0, where 𝑢 and 𝑣 are displacements (in m) along the 𝑋 and 𝑌 directions, respectively, 
+and 𝐶 is a constant (in m−2). The distances x and y along X and Y, respectively, are in m. 
+The stress in the 𝑋 direction is 𝜎𝑋𝑋= 40𝑥𝑦 N/m2, and the shear stress is 𝜏𝑋𝑌= 𝛼𝑥2 
+N/m2. What is the value of 𝛼 (in N/m4, in integer)? _________________________ 
+ 
+ 
+ 
+ 
+
+=== PAGE 39 ===
+       Civil Engineering (CE) Set 2 
+Page 39 of 43 
+Organizing Institute: IIT Kanpur 
+Q.57 An idealised frame supports a load as shown in the figure. The horizontal component 
+of the force transferred from the horizontal member PQ to the vertical member RS 
+at P is                                           N (round off to one decimal place). 
+ 
+ 
+ 
+ 
+Q.58 A square footing is to be designed to carry a column load of 500 kN which is resting 
+on a soil stratum having the following average properties:  bulk unit  
+weight = 19 kN/m3; angle of internal friction = 0 and cohesion = 25 kPa. 
+Considering the depth of the footing as 1 m and adopting Meyerhof’s bearing 
+capacity theory with a factor of safety of 3, the width of the footing (in m) is 
+___________________________ (round off to one decimal place) 
+[Assume the applicable shape and depth factor values as unity; ground water level 
+at greater depth.] 
+ 
+ 
+ 
+ 
+10 N 
+1.2 m 
+0.6 m 
+1.0 m 
+1.0 m 
+0.3 m 
+P 
+Q 
+R 
+S 
+T 
+U 
+
+=== PAGE 40 ===
+       Civil Engineering (CE) Set 2 
+Page 40 of 43 
+Organizing Institute: IIT Kanpur 
+Q.59 A circular pile of diameter 0.6 m and length 8 m was constructed in a cohesive soil 
+stratum having the following properties: bulk unit weight = 19 kN/m3; angle of 
+internal friction = 0 and cohesion = 25 kPa.  
+The allowable load the pile can carry with a factor of safety of 3 is 
+_________________ kN (round off to one decimal place). 
+[Adopt:  Adhesion factor,  = 1.0 and Bearing capacity factor, Nc = 9.0] 
+ 
+ 
+Q.60 
+For the flow setup shown in the figure (not to scale), the hydraulic conductivities of 
+the two soil samples, Soil 1 and Soil 2, are 10 mm/s and 1 mm/s, respectively. 
+Assume the unit weight of water as 10 kN/m3 and ignore the velocity head. At steady 
+state, what is the total head (in m, rounded off to two decimal places) at any point 
+located at the junction of the two samples? ___________________________ 
+ 
+ 
+ 
+ 
+Q.61 
+A consolidated drained (CD) triaxial test was carried out on a sand sample with the 
+known effective shear strength parameters, 𝑐′ = 0 and 𝜙′ = 30°. In the test, prior to 
+the failure, when the sample was undergoing axial compression under constant cell 
+pressure, the drainage valve was accidentally closed. At the failure, 360 kPa 
+deviatoric stress was recorded along with 70 kPa pore water pressure. If the test is 
+repeated without such error, and no back pressure is applied in either of the tests, 
+what is the deviatoric stress (in kPa, in integer) at the failure? _________________ 
+ 
+ 
+Soil 1
+Soil 2
+0 m
+1 m
+2 m
+3 m
+4 m
+10 kPa
+
+=== PAGE 41 ===
+GATE
+Civil Engineering (CE) Set 2
+A catchment may be idealized as a circle of radius 30 km. There are five rain gauges,
+one at the center of the catchment and four on the boundary (equi-spaced), as shown
+in the figure (not to scale).
+The annual rainfall recorded at these gauges in a particular year are given below.
+Q.62
+Gauge
+G1
+G2
+G3
+G4
+G5
+Rainfall (mm)
+910
+930
+925
+895
+905
+Using the Thiessen polygon method, what is the average rainfall (in mm, rounded
+off to two decimal places) over the catchment in that year?
+90
+Page 41of 43
+OrganizingInstitute:IITKanpur
+=== PAGE 42 ===
+       Civil Engineering (CE) Set 2 
+Page 42 of 43 
+Organizing Institute: IIT Kanpur 
+Q.63 The cross-section of a small river is sub-divided into seven segments of width 1.5 m 
+each. The average depth, and velocity at different depths were measured during a 
+field campaign at the middle of each segment width. The discharge computed by the 
+velocity area method for the given data is                                           m3/s (round off 
+to one decimal place). 
+ 
+ 
+Segment 
+Average 
+depth (D) 
+(m) 
+Velocity (m/s) at different depths 
+0.2D 
+0.6D 
+0.8D 
+1 
+0.40 
+-- 
+0.40 
+-- 
+2 
+0.70 
+0.76 
+-- 
+0.70 
+3 
+1.20 
+1.19 
+-- 
+1.13 
+4 
+1.40 
+1.25 
+-- 
+1.10 
+5 
+1.10 
+1.13 
+-- 
+1.09 
+6 
+0.80 
+0.69 
+-- 
+0.65 
+7 
+0.45 
+-- 
+0.42 
+-- 
+. 
+ 
+ 
+Q.64 The theoretical aerobic oxidation of biomass (C5H7O2N) is given below:  
+C5H7O2N + 5O2 → 5CO2 + NH3 + 2H2O  
+The biochemical oxidation of biomass is assumed as a first-order reaction with a rate 
+constant of 0.23/d at 20ºC (logarithm to base e). Neglecting the second-stage oxygen 
+demand from its biochemical oxidation, the ratio of BOD5 at 20ºC to total organic 
+carbon (TOC) of biomass is                                       (round off to two decimal places). 
+[Consider the atomic weights of C, H, O and N as 12 g/mol, 1 g/mol, 16 g/mol and 
+14 g/mol, respectively] 
+ 
+ 
+ 
+ 
+
+=== PAGE 43 ===
+GATE
+Civil Engineering (CE) Set 2
+A system of seven river segments is shown in the schematic diagram. The Ri's, Qi's,
+and Ci's (i = 1 to 7) are the river segments, their corresponding flow rates, and
+concentrations of a conservative pollutant, respectively. Assume complete mixing
+at the intersections, no additional water loss or gain in the system, and steady state
+Q.65
+condition. Given: Q1 = 5 m?/s ; Q2 = 15 m2/s ; Q4 = 3 m?/s ; Q6 = 8 m?/s ;
+C1 = 8 kg/m3 ; C2 = 12 kg/m3 ; C6 = 10 kg/m3. What is the steady state concentration
+(in kg/m3,rounded off to two decimal place） of the pollutant in the
+river segment 7 ?
+R1
+R
+R
+R
+R
+ENDOFQUESTIONPAPER
+Page43of 43
+Organizing Institute: IIT Kanpur

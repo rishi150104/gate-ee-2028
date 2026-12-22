@@ -1,0 +1,1109 @@
+=== PAGE 1 ===
+Graduate Aptitude Test in Engineering 2017
+QuestionPaperName:
+Civil Engineering 12th Feb 2017 Session 1
+Subject Name:
+Civil Engineering
+Duration:
+180
+Total Marks:
+100
+Organizing
+Institute:
+Indian Institute of Technology Roorkee
+=== PAGE 2 ===
+Question Number : 1
+Correct : 1 Wrong :-0.33
+ThematrixPis theinverseof amatrixQ.If I denotes theidentitymatrix,which oneof the
+following options is correct?
+(A)PQ=1
+but
+QP≠1
+(B) QP=I
+but
+PQ≠I
+(C) PQ =1
+and
+QP=I
+(D) PQ-QP =I
+Question Number : 2
+Correct : 1 Wrong : -0.33
+Thenumber ofparametersin theunivariate exponential andGaussiandistributions,respectively,
+are
+(A)2and2
+(B) 1 and 2
+(C) 2 and 1
+(D) 1 and 1
+Question Number : 3
+Correct : 1 Wrong :-0.33
+Theintegralg(x)=∫f(x)dxisequal to
+(A) e e-x
+(B)e-e-x
+(C) e-ex
+(D) e-x
+Question Number : 4
+Correct : 1 Wrong :-0.33
+AnelasticbaroflengthL,uniformcrosssectional areaA,coefficientof thermalexpansionQ,and
+Young’s modulusEis fixed at the two ends.The temperature of thebaris increased byT,resulting
+in an axial stress O.Keeping all otherparametersunchanged,if thelengthof thebar is doubled,
+the axialstresswouldbe
+(A) 
+(B)2 0
+(C) 0.5 0
+(D) 0.25 α C
+=== PAGE 3 ===
+Question Number : 5
+Correct : 1 Wrong : -0.33
+A simply supported beam is subjected to a uniformly distributed load. Which one of the following
+statements is true?
+(A)Maximum orminimum shearforce occurswherethecurvatureiszero.
+（B)Maximum orminimumbendingmoment occurswhere theshearforceiszero.
+（C)Maximum orminimumbendingmoment occurswhere thecurvatureiszero.
+（D)Maximumbendingmomentandmaximumshearforceoccuratthesamesection.
+Question Number : 6
+Correct : 1 Wrong : -0.33
+AccordingtoIS456-2000,whichoneofthefollowingstatementsabout thedepthofneutralaxis
+Xu,bal for a balanced reinforced concrete section is correct?
+(A) Xu,bal depends on the grade of concrete only.
+(B) Xu,bal depends on the grade of steel only.
+(C) Xu,bal depends on both the grade of concrete and grade of steel.
+(D) Xu,bal does not depend on the grade of concrete and grade of steel.
+Question Number : 7
+Correct : 1 Wrong : -0.33
+Thefigureshowsatwo-hingedparabolicarchofspanLsubjected toauniformlydistributed loadof
+intensityqper unit length.
+q per unit length
+Themaximum bendingmomentin the arch is equal to
+qL2
+qL2
+qL2
+(A)
+(B)
+(C) zero
+(D)
+8
+12
+10
+=== PAGE 4 ===
+Question Number : 8
+Correct : 1 Wrong : -0.33
+Group I lists the type of gain or loss of strength in soils.GroupII lists theproperty or process
+responsiblefor thelossorgainofstrengthinsoils.
+Group I
+Group II
+P.Regain of strength with time
+1. Boiling
+Q.Lossof strength due tocyclicloading
+2.Liquefaction
+R.Loss of strength due toupward seepage
+3. Thixotropy
+S.Loss of strength due to remolding
+4. Sensitivity
+ThecorrectmatchbetweenGroupIandGroupIIis
+(A) P-4,Q-1,R-2,S-3
+(B)P-3,Q-1,R-2,S-4
+(C) P-3,Q-2,R-1,S-4
+(D) P-4, Q-2, R-1, S-3
+Question Number : 9
+Correct : 1 Wrong : -0.33
+Asoil sampleissubjected toahydrostaticpressureo.TheMohrcircleforanypointin thesoil
+samplewould be
+(A) a circle of radius o and center at the origin
+(B) a circle ofradius O and center at a distance ofrom the origin
+（C)apointatadistanceofromtheorigin
+（D)a circleof diameter o andcenterattheorigin
+Question Number : 10
+Correct : 1 Wrong : -0.33
+Astripfooting isresting on theground surface of apureclaybedhaving anundrained cohesionCu
+The ultimate bearing capacity of the footing is equal to
+(A) 2π Cu
+(B) π Cu
+(C) (π+1) Cu
+(D) (π+2) Cu
+Question Number : 11
+Correct : 1 Wrong : -0.33
+Auniformlydistributedlineloadof5ookN/misactingonthegroundsurface.Basedon
+Boussinesqs theory,theratioofvertical stress atadepth2mto that at 4m,rightbelowtheline of
+loading, is
+(A) 0.25
+(B) 0.5
+(C) 2.0
+(D) 4.0
+=== PAGE 5 ===
+Question Number : 12
+Correct : 1 Wrong : -0.33
+Forasteadyincompressiblelaminarflowbetweentwoinfiniteparallelstationaryplates,theshear
+stressvariationis
+(A)linearwithzerovalueattheplates
+（B)linearwithzerovalueatthecenter
+(C)quadraticwithzerovalue at theplates
+(D)quadraticwithzerovalue at the center
+Question Number : 13
+Correct : 1 Wrong : -0.33
+The reaction rate involving reactants A and B is given by -k[A]α[B]β. which one of the
+followingstatementsisvalidforthereaction tobeafirst-orderreaction?
+0=gpueI=(g)0=gpue0=(v)
+(C) α=1 and β= 1
+(D) α=1 andβ=2
+Question Number : 14
+Correct : 1 Wrong : -0.33
+Thewastewaterfrom a city,containingahighconcentrationofbiodegradableorganics,isbeing
+steadilydischargedintoaflowingriveratalocationS.If therateofaerationoftheriverwater is
+lowerthan therateofdegradationof theorganics,thenthedissolvedoxygenoftheriverwater
+(A)islowest at thelocation S.
+(B)islowest at apointupstream of thelocationS.
+(C)remainsconstant all along thelength of theriver.
+(D)islowestatapoint downstreamof thelocationS.
+Question Number : 15
+Correct : 1 Wrong : -0.33
+Which one of the following isNOTpresent in the acid rain?
+(A) HNO3
+(B) H2SO4
+(C) H2CO3
+(D) CHCOOH
+Question Number : 16
+Correct : 1 Wrong : -0.33
+Asuper-elevationeisprovidedonacircularhorizontalcurvesuchthatavehiclecanbestopped on
+thecurvewithoutsliding.Assumingadesignspeedvandmaximumcoefficientofsidefriction
+fmax, which one of the following criteria should be satisfied?
+(A) e ≤ fmax
+(B)e>fmax
+(C) no limit on e can be set
+1-(fmax)2
+(D)e=
+fmax
+=== PAGE 6 ===
+Question Number : 17
+Correct : 1 Wrong : -0.33
+ArunwayisbeingconstructedinanewairportaspertheInternationalCivilAviationOrganization
+（ICAO)recommendations.Theelevationandtheairportreferencetemperatureofthisairportare
+535mabovethemeansealeveland22.65°C,respectively.Consider theeffectivegradientof
+runwayas1%.Thelengthofrunwayrequiredfor adesign-aircraftunder thestandardconditionsis
+2000m.Withinthe frameworkof applyingsequentialcorrectionsas per theICAO
+recommendations,thelengthofrunwaycorrectedforthetemperatureis
+(A)2223 m
+(B) 2250 m
+(C) 2500 m
+(D) 2750 m
+Question Number : 18
+Correct : 1 Wrong : -0.33
+TheaccuracyofanElectronicDistanceMeasuringInstrument (EDMI)isspecified as
+±（amm+bppm).Which oneof thefollowingstatementsiscorrect?
+（A)Bothaand bremainconstant,irrespectiveofthiedistancebeingmeasured
+（B) a remainsconstant and bvaries inproportion to the distancebeingmeasured.
+（C)avariesinproportion tothedistancebeingmeasured andbremainsconstant.
+(D) Both a and b vary in proportion to the distance being measured.
+Question Number : 19
+Correct : 1 Wrong : -0.33
+Thenumber ofspectralbandsintheEnhanced ThematicMapper sensoron theremotesensing
+satelliteLandsat-7is
+(A) 64
+(B) 10
+(C) 8
+(D) 15
+Question Number : 20
+Correct : 1 Wrong : 0
+Considerthefollowingpartial differentialequation:
+中ze
+02Φ
+02Φ
+3
++B
++3
++ 4Φ = 0
+0x2
+0x0y
+0y2
+For this equation to be classified as parabolic, the value of B² must be
+=== PAGE 7 ===
+QuestionNumber:21
+Correct : 1 Wrong : 0
+tanx
+lim
+is equal to
+x²-x
+x→0
+Question Number : 22
+Correct : 1 Wrong : 0
+A3mthickclaylayerissubjectedtoaninitialuniformporepressureof145kPaasshowninthe
+figure.
+Sand
+=145kPa
+Clay
+3m
+C、 = 3.0 mm2/min
+Tv(90 = 0.85
+ImpermeableStratiim
+Forthegivengroundconditions,thetime（indays,rounded tothenearestinteger)requiredfor90%
+consolidationwouldbe
+Question Number : 23
+Correct : 1 Wrong : 0
+A triangularpipenetworkisshownin thefigure.
+Q=70
+B
+r=1
+r=2
+Q=30
+Q=100
+A
+The head loss in each pipe is given by h, = rQ1.8, with the variables expressed in a consistent set
+ofunits.Thevalueof rforthepipeABis1 andfor thepipeBCis 2.If thedischargesupplied at the
+point A (i.e.,100) is equally divided between the pipes AB and AC, the value of r (up to two
+decimal places)for thepipeAC should be
+=== PAGE 8 ===
+Question Number : 24
+Correct : 1 Wrong : 0
+Theordinatesofa 2-hourunit hydrographfor a catchmentaregiven as
+Time (h)
+0
+1
+2
+3
+4
+Ordinate (m3/s)
+0
+5
+12
+25
+41
+The ordinate (in m²/s)of a 4-hour unit hydrograph for this catchment at the time of 3 h would
+be
+Question Number : 25
+Correct : 1 Wrong : 0
+Vehicles arriving at anintersectionfrom oneof the approachroadsfollow thePoisson distribution.
+The mean rate of arrival is 900vehicles per hour.If a gapis defined as the time difference between
+twosuccessivevehiclearrivals（withvehicles assumed tobepoints),theprobability（up tofour
+decimal places)that thegapisgreater than8secondsis
+Question Number : 26
+Correct : 2 Wrong : -0.66
+For thefunction f(x)=a+bx,O≤x≤1,to be a validprobability density function,which one of
+thefollowingstatementsiscorrect?
+(A)a=1,b=4
+(B)a=0.5,b=1
+(C)a =0, b = 1
+(D)a=1,b=-1
+=== PAGE 9 ===
+Question Number : 27
+Correct : 2 Wrong : -0.66
+dQ
++Q=1withQ=0at t=0is
+Thesolutionoftheequation
+dt
+(A) Q(t) = e-t - 1
+(B)Q(t)=1 +e-t
+(C) Q(t) = 1 -e
+(D) Q(t) = 1-e-t
+Question Number : 28
+Correct : 2 Wrong : -0.66
+Consider the matrix
+Whichoneof thefollowingstatementsisTRUEfortheeigenvalues
+4
+andeigenvectorsofthismatrix?
+(A)Eigenvalue3hasamultiplicityof2.and only oneindependenteigenvectorexists.
+（B)Eigenvalue3hasamultiplicityof2,andtwoindependenteigenvectorsexist.
+（C)Eigenvalue3has amultiplicityof 2,andnoindependenteigenvector exists.
+（D)Eigenvaluesare3and-3andtwoindependenteigenvectorsexist.
+=== PAGE 10 ===
+Question Number : 29
+Correct : 2 Wrong : -0.66
+Aplanartrusstowerstructureisshowninthefigure
+Considerthefollowingstatementsabouttheexternalandinternaldeterminaciesofthetruss.
+(P)ExternallyDeterminate
+(Q)External StaticIndeteiminacy=1
+(R)External StaticIndeterminacy=2
+(S)InternallyDeterminate
+（T)Internal StaticIndeterminacy=1
+(U)Internal StaticIndeterminacy=2
+Which one of thefollowing options is correct?
+(A)P-False:Q-True;R-False;S-False:T-False;U-True
+（B)P-False;Q-True:R-False:S-False:T-True:U-False
+(C)P-False:Q-False;R-True;S-False:T-False;U-True
+(D) P-True;Q-True;R-False;S-True;T-False;U-True
+=== PAGE 11 ===
+Question Number : 30
+Correct : 2 Wrong : -0.66
+GroupIcontainsthreebroadclassesofirrigationsupplycanaloutlets.GroupIIpresentshydraulic
+performance attributes.
+Group I
+GroupII
+P.Non-modular outlet
+1.
+Outlet discharge depends on thewater levels in both the supply
+canalaswellasthereceivingwatercourse
+Q
+Semi-modular
+2.
+Outletdischargeisfixedandisindependentofthewaterlevelsin
+outlet
+both the supply canal aswell asthereceivingwater course
+R.Modular outlet
+3.
+Outlet discharge depends only on thewaterlevel in the supply
+canal
+Thecorrectmatchof theitemsinGroupIwith theitemsinGroupIIis
+(A)P-1;Q-2;R-3
+(B）P-3;Q-1;R-2
+（C)P-2;Q-3;R-1
+(D)P-1;Q-3;R-2
+Question Number : 31
+Correct : 2 Wrong : -0.66
+A1mwiderectangularchannelhasabedslopeof 0.0016and theManning’sroughnesscoefficient
+is0.04.Uniformflowtakesplaceinthechannelataflowdepthof0.5m.Ataparticularsection,
+gradually varied flow(GVF)is observed and theflow depth ismeasured as O.6m.The GVFprofile
+at thatsectionisclassified as
+(A) S1
+(B) S2
+(C) M
+(D) M2
+Question Number : 32
+Correct : 2 Wrong : -0.66
+The followingobservations aremade while testingaggregatefor its suitabilityinpavement
+construction:
+Mass of oven-dry aggregate in air = 1000 g
+11.
+Mass of saturated surface-dry aggregatein air=1025g
+ili.Massof saturated surface-dry aggregateunderwater=625g
+Basedontheaboveobservations,thecorrectstatementis
+（A)bulkspecificgravityofaggregate=2.5andwaterabsorption=2.5%
+(B) bulk specific gravity of aggregate = 2.5 and water absorption = 2.4%
+（C) apparent specificgravity of aggregate=2.5andwater absorption=2.5%
+(D) apparent specific gravity of aggregate =2.5 and water absorption =2.4%
+=== PAGE 12 ===
+Question Number : 33
+Correct : 2 Wrong : -0.66
+The queue length (in number of vehicles) versus time (in seconds) plot for an approach to a
+signalized intersection with the cycle length of 96 seconds is shown in the figure (not drawn to
+scale).
+Queue
+length
+10
+60
+90
+96Time
+Eff.red time
+Eff.green time
+At time =0,thelighthasjust turned red.The effective green time is36seconds,duringwhich
+vehicles discharge at the saturation flowrate,s（in vph).Vehicles arrive atauniformrate,v（in
+vph), throughout the cycle.Which one of the following statements is TRUE?
+(A) v= 600 vph, and for this cycle, the average stopped delay per vehicle = 30 seconds
+(B) s = 1800 vph, and for this cycle, the average stopped delay per vehicle = 28.125 seconds
+（C)v= 600 vph,and for this cycle,the average stopped delay per vehicle = 45 seconds
+(D) s =1200 vph, and for this cycle, the average stopped delay per vehicle = 28.125 seconds
+Question Number : 34
+Correct : 2 Wrong : -0.66
+Theradiusofahorizontalcircular curveon a highwayis 120m.Thedesign speedis60km/hour,
+andthedesigncoefficientoflateralfrictionbetweenthetyreand theroadsurfaceisO.15.The
+estimatedvalueofsuperelevationrequired（iffulllateralfrictionisassumedtodevelop),and the
+valueofcoefficientoffrictionneeded(ifnosuperelevationisprovided)will,respectively，be
+(A)
+and 0.10
+(B)
+and 0.37
+11.6
+10.5
+C
+and 0.24
+(D)
+and 0.24
+11.6
+12.9
+=== PAGE 13 ===
+Question Number : 35
+Correct : 2 Wrong : -0.66
+Theobservedbearingsofatraversearegivenbelow:
+Line
+Bearing
+Line
+Bearing
+PQ
+46°15'
+QP
+226°15'
+QR
+108°15'
+RQ
+286°15'
+RS
+201°30'
+SR
+20°30'
+ST
+321°45'
+TS
+141°45'
+Thestation(s)mostlikelytobeaffectedbythelocal attraction is/are
+(A) Only R
+(B) Only S
+(C) R and S
+(D) P and Q
+Question Number : 36
+Correct : 2 Wrong : -0.66
+Thelaboratorytestson asoil sampleyieldsthefollowingresults:naturalmoisturecontent=18%,
+liquid limit=60%,plasticlimit=25%,percentageofclay sizedfraction=25%.
+The liquidity index and activity (as per the expression proposed by Skempton)of the soil,
+respectively,are
+(A)-0.2 and 1.4
+(B) 0.2 and 1.4
+(C) -1.2 and 0.714
+(D) 1.2 and 0.714
+Question Number : 37
+Correct : 2 Wrong : 0
+du
+Consider the equation
+3t²+ 1 with u = 0 at t =0.This isnumerically solved by
+dt
+using the forward Euler methodwith a step size,t=2.The absolute error in the solution at the
+endofthefirst timestepis
+Question Number : 38
+Correct : 2 Wrong : 0
+Apre-tensionedrectangularconcretebeam150mmwideand300mmdepthisprestressedwith
+three straight tendons,each having a cross-sectional area of 50mm²,to an initial stress of
+1200N/mm².The tendons arelocated at 100 mm from the soffit of the beam.If themodular ratio is
+6,thelossofprestressingforce（inkN,up to one decimalplace)due totheelasticdeformation of
+concrete only is
+=== PAGE 14 ===
+Question Number : 39
+Correct : 2 Wrong : 0
+Consider thesteppedbarmadewithalinearelasticmaterial andsubjectedtoanaxialloadof1kN,
+asshown in thefigure.
+A1=100mm²
+L1=400mm
+E1=2×105MPa
+A2=60mm²
+L2=900mm
+2
+E2=3×10MPa
+P=1kN
+Segments 1 and 2 have cross-sectional area of 100mm² and 60 mm²,Young’s modulus of
+2x10 MPa and 3x10MPa,and length of 400mm and 900 mm,respectively. The strain energy (in
+N-mm,uptoonedecimalplace)in thebar due to the axialload is
+Question Number : 40
+Correct : 2 Wrong : 0
+ThevalueofMinthebeamABCshowninthefigureissuch thatthejointBdoesnotrotate.
+30 kN/m
+4m
+6m
+B
+Thevalueofsupportreaction(inkN)atBshouldbeequal to
+=== PAGE 15 ===
+Question Number :41
+Correct : 2 Wrong : 0
+Consider thebeamABCDshown in thefigure.
+B
+A
+AB=BC=4m
+CD=10m
+internal hinge
+For a moving concentrated load of 50 kN on the beam,the magnitude of the maximum bending
+moment(inkN-m)obtained atthesupport Cwill beequal to
+Question Number : 42
+Correct : 2 Wrong : 0
+Consider twoaxiallyloaded columns,namely,1and 2,made of a linear elasticmaterial with
+Young’s modulus 2x10 MPa, square cross-section with side 10 mm, and length 1 m. For
+Column1,one endisfixed and the otherend is free.For Column2,oneendis fixed and the other
+endispinned.Based on theEuler's theory,theratio（up toonedecimalplace)ofthebucklingload
+of Column2tothebucklingloadofColumn1is
+=== PAGE 16 ===
+Question Number :43
+Correct : 2 Wrong : 0
+A column issubjected to a load through a bracket asshown in thefigure.
+15cm
+P=10kN
+10cm
+90°
+10cm
+The resultant force (in kN,up toone decimal place) in the bolt 1 is
+Question Number : 44
+Correct : 2 Wrong : 0
+A particle of mass 2 kg is travelling at a velocity of 1.5m/s.A force f(t) =3t²(in N) is applied to it
+in the direction of motionfor a duration of 2seconds,where t denotes time in seconds.Thevelocity
+(inm/s,uptoonedecimalplace)of theparticleimmediatelyafter theremovalof theforce
+iS
+=== PAGE 17 ===
+Question Number : 45
+Correct : 2 Wrong : 0
+The activity detailsofaproject aregivenbelow:
+Activity
+Depends on
+Duration (in days)
+P
+6
+Q
+P
+15
+R
+Q, T
+12
+S
+R
+16
+T
+P
+10
+U
+Q,T
+14
+V
+U
+16
+Theestimatedminimum time(in days)forthecompletionoftheprojectwill be
+Question Number : 46
+Correct : 2 Wrong : 0
+It isproposed todriveH-pilesup toa depth of 7m at aconstructionsite.Theaveragesurface area
+of theH-pileis3m²permeterlength.Thesoil at thesiteishomogeneoussand,havingan effective
+friction angle of 32°.The ground water table (GWT) is at a depth of 2 m below the ground surface.
+The unit weights of the soil above and below the GWT are 16 kN/mand 19 kN/m², respectively.
+Assume the earth pressurecoefficient,K=1.0,and the angle of wall friction,S=23°.The total
+axialfirictionalresistance(in kN,up to one decimal place)mobilized onthepile against the driving
+is
+=== PAGE 18 ===
+Question Number:47
+Correct : 2 Wrong : 0
+Theinfinitesandslopeshown inthefigure isonthevergeof slidingfailure.Thegroundwatertable
+coincides with the ground surface. Unit weight of water 7w = 9.81 kN/m?.
+=21kN/m²
+/sat
+20°
+The value of the effective angle of internal friction (in degrees, up to one decimal place) of the sand
+is
+Question Number : 48
+Correct : 2 Wrong : 0
+A sluicegate used tocontrol theflow in ahorizontal channel of unit width is shown in the figure.
+d=1.0m
+d=0.2m
+It isobserved that thedepthofflowis1.0mupstreamof thegate,while thedepth is0.2m
+downstream of the gate.Assuming a smooth flowtransition across the sluice gate,i.e.,without any
+energyloss,and the acceleration due togravity as10m/s²,the discharge（inm/s,up to twodecimal
+places)passingunder thesluicegateis
+=== PAGE 19 ===
+Question Number : 49
+Correct : 2 Wrong : 0
+Waterflowsthrougha90°bendin ahorizontal planeasdepictedin thefigure.
+F
+②
+06
+Atmosphere
+X
+P
+Apressure of 140kPa ismeasured at Section 1-1.The inletdiametermarked at Section 1-1is
+27
+14
+cm,whilethenozzlediametermarkedatSection2-2is
+cm.Assume the following:
+(i
+Accelerationduetogravity=10m/s²
+(ii)
+Weightsof both thebentpipesegment aswell aswater arenegligible
+(ili)
+Friction acrossthebend isnegligible
+Themagnitude of the force(inkN,up totwo decimalplaces) thatwould be required tohold the
+pipe section is
+Question Number : 50
+Correct : 2 Wrong : 0
+Aconsolidatedundrained（Cu)triaxialcompressiontestisconductedonanormallyconsolidated
+clay at a confiningpressure of100kPa.The deviator stress atfailureis80kPa,and thepore-water
+pressure measured at failure is 50 kPa. The effective angle of internal friction (in degrees, up to
+onedecimalplace)ofthesoilis
+=== PAGE 20 ===
+Question Number : 51
+Correct : 2 Wrong : 0
+An effective rainfall of 2-hour duration produced a flood hydrograph peak of 200 m²/s. The flood
+hydrograph has a base flow of 20 m?/s. If the spatial average rainfall in the watershed for the
+duration of stormis2cmandtheaveragelossrate isO.4cm/hour,thepeakof 2-hourunit
+hydrograph (in m²/s-cm, up to one decimal place) is
+Question Number : 52
+Correct : 2 Wrong : 0
+Theequivalentsoundpowerlevel(indB)ofthefoursourceswiththenoiselevelsof60dB,69dB
+70dBand79dBis
+Question Number : 53
+Correct : 2 Wrong : 0
+The sphericalgritparticles,havinga radiusof 0.o1mmand specificgravityof 3.0,need tobe
+separatedin a settlingchamber.Itisgiventhat
+g =9.81 m/s2
+the density of the liquid in the settling chamber = 1000 kg/m3
+the kinematic viscosity of the liquid in the settling chamber = 10- 6 m2/s
+Assuming laminarconditions,thesettlingvelocity(inmm/s,up to one decimal place)is
+Question Number : 54
+Correct : 2 Wrong : 0
+TwowastewaterstreamsAandB,havinganidenticalultimateBODaregettingmixed toformthe
+stream C.The temperatureof the stream A is20°C and the temperatureof the stream Cis10°C.It
+is given that
+the5-dayBODofthestreamAmeasuredat20°C=50mg/1
+BOD rate constant (base 10) at 20°c = 0.115 per day
+temperaturecoefficient=1.135
+The 5-day BOD (in mg/l, up to one decimal place) of the stream C, calculated at 10°C,
+is
+=== PAGE 21 ===
+QuestionNumber:55
+Correct : 2 Wrong : 0
+Thewastewaterhavinganorganicconcentrationof54mg/1isflowing atasteadyrateof
+0.8m²/day through a detention tank of dimensions 2 m×4 m×2 m.If the contents of the tank are
+wellmixed and the decay constant is 0.1per day,the outlet concentration （in mg/l,up to one
+decimal place)is
+Question Number : 56
+Correct : 1 Wrong : -0.33
+The bacteria inmilk are destroyedwhen it
+heatedto80degreeCelsius
+(A) would be
+(B) will be
+(C)is
+(D) was
+Question Number : 57
+Correct : 1 Wrong : -0.33
+with someone else's email account isnow a very serious offence.
+(A) Involving
+(B) Assisting
+(C) Tampering
+(D) Incubating
+=== PAGE 22 ===
+Question Number : 58
+Correct : 1 Wrong : -0.33
+Consider thefollowingsentences:
+All benches are beds. No bed is a bulb. Some bulbs are lamps.
+Whichofthefollowingcanbeinferred?
+Some beds are lamps.
+ii.
+Somelamps arebeds.
+(A) Only i
+(B) Only ii
+(C) Both i and ii
+(D) Neither i nor ii
+Question Number : 59
+Correct : 1 Wrong : -0.33
+If the radius of a right circular cone is increased by 50%. itsvolume increases by
+(A) 75%
+(B) 100%
+(C) 125%
+(D) 237.5%
+Question Number : 60
+Correct : 1 Wrong : -0.33
+The following sequence of numbers is arranged in increasing order: 1,x,x,x,y,y,9,16,18.Given
+that themean and medianareequal,and are alsoequal totwicethemode.thevalueofy is
+(A)5
+(B) 6
+(C) 7
+(D) 8
+=== PAGE 23 ===
+Question Number : 61
+Correct : 2 Wrong : -0.66
+Theold concerthallwasdemolishedbecauseoffearsthatthefoundationwouldbe affectedbythe
+construction of thenewmetrolinein the area.Moderntechnologyforundergroundmetro
+construction tried tomitigatetheimpact ofpressurized airpocketscreated bytheexcavation of
+largeamountsofsoil.Butevenwiththesesafeguards.itwasfeared thatthesoilbelowtheconcert
+hall would notbestable.
+Fromthis.onecaninferthat
+(A) the foundations of old buildings create pressurized air pockets underground. which are difficult
+tohandleduringmetro construction.
+（B)metroconstructionhas tobedonecarefully consideringitsimpact on thefoundations of
+existing buildings.
+(C) old buildings in an area form an impossible hurdle to metro construction in that area.
+(D) pressurized air can be used to excavate large amounts of soil from underground areas.
+Question Number : 62
+Correct : 2 Wrong : -0.66
+Studentsapplyingforhostelroomsareallottedroomsinorderofseniority.Studentsalready
+stayingin a roomwill move if theyget a roomin theirpreferred list.Preferences oflowerranked
+applicantsareignoredduring allocation.
+Giventhedatabelow,whichroomwill Ajitstayin?
+Names
+Studentseniority
+Currentroom
+Roompreferencelist
+Amar
+P
+R, S. Q
+Akbar
+2
+None
+R, S
+Anthony
+3
+Q
+P
+Ajit
+4
+S
+Q.P. R
+(A) P
+(B)Q
+(C) R
+(D) S
+Question Number : 63
+Correct : 2 Wrong : -0.66
+The last digit of(2171)7+(2172)9+(2173)11+(2174)13is
+(A)2
+(B) 4
+(C) 6
+(D) 8
+=== PAGE 24 ===
+Question Number : 64
+Correct : 2 Wrong : -0.66
+TwomachinesM1andM2are able toexecute anyoffourjobsP.Q.Rand S.Themachinescan
+perform onejob on one object at a time.Jobs P.Q.R and S take 30minutes,20minutes,60
+minutes and 15 minutes each respectively.There are 10 objects each requiring exactly 1 job. Job P
+is tobeperformedon 2objects.Job Qon3objects,JobRon 1 object and JobSon4objects.What
+istheminimum timeneeded tocomplete all thejobs?
+(A) 2 hours
+(B)2.5hours
+(C) 3 hours
+(D) 3.5 hours
+Question Number : 65
+Correct : 2 Wrong : -0.66
+Thebargraphbelowshows the outputoffive carpenters overonemonth,each ofwhommade
+differentitemsoffurniture:chairs,tables,and beds.
+20
+Bed
+18
+Table
+Numberoffurnitureitems
+Chair
+6420
+C1
+C2
+C3
+C4
+C5
+Carpenter(C)
+Consider thefollowingstatements.
+1.
+Thenumber of bedsmadeby carpenter C2is exactly the same as thenumber of tables
+made by carpenter C3.
+ii.
+Thetotalnumber ofchairsmadebyall carpentersislessthanthetotal numberoftables.
+Which one of the following is true?
+(A) Only i
+(B) Only ii
+(C) Bothi and ii
+(D) Neither i nor ii
+=== PAGE 25 ===
+Q. No.
+Type
+Section
+Key
+Marks
+1
+MCQ
+CE-1
+C
+1
+2
+MCQ
+CE-1
+B
+1
+3
+MCQ
+CE-1
+B
+1
+4
+MCQ
+CE-1
+A
+1
+5
+MCQ
+CE-1
+A or B
+1
+6
+MCQ
+CE-1
+B
+1
+7
+MCQ
+CE-1
+C
+1
+8
+MCQ
+CE-1
+C
+1
+9
+MCQ
+CE-1
+C
+1
+10
+MCQ
+CE-1
+D
+1
+11
+MCQ
+CE-1
+C
+1
+12
+MCQ
+CE-1
+B
+1
+13
+MCQ
+CE-1
+B
+1
+14
+MCQ
+CE-1
+D
+1
+15
+MCQ
+CE-1
+D
+1
+16
+MCQ
+CE-1
+A
+1
+17
+MCQ
+CE-1
+C
+1
+18
+MCQ
+CE-1
+B
+1
+19
+MCQ
+CE-1
+C
+1
+20
+NAT
+CE-1
+35.9 to 36.1
+1
+21
+NAT
+CE-1
+ -1.1 to -0.9
+1
+22
+NAT
+CE-1
+1765 to 1775
+1
+23
+NAT
+CE-1
+0.60 to 0.63 
+1
+24
+NAT
+CE-1
+15 to 15
+1
+25
+NAT
+CE-1
+0.1276 to 0.1372 
+1
+26
+MCQ
+CE-1
+B
+2
+27
+MCQ
+CE-1
+D
+2
+28
+MCQ
+CE-1
+A
+2
+29
+MCQ
+CE-1
+A
+2
+30
+MCQ
+CE-1
+D
+2
+31
+MCQ
+CE-1
+C
+2
+32
+MCQ
+CE-1
+A
+2
+33
+MCQ
+CE-1
+B
+2
+34
+MCQ
+CE-1
+C
+2
+35
+MCQ
+CE-1
+Mark to all
+2
+36
+MCQ
+CE-1
+A
+2
+
+=== PAGE 26 ===
+37
+NAT
+CE-1
+7.95 to 8.05 
+2
+38
+NAT
+CE-1
+4.5 to 5.0 
+2
+39
+NAT
+CE-1
+34.9 to 35.1 
+2
+40
+NAT
+CE-1
+59.0 to 61.0
+2
+41
+NAT
+CE-1
+199 to 201 
+2
+42
+NAT
+CE-1
+ 7.9 to 8.3
+2
+43
+NAT
+CE-1
+5.9 to 6.1
+2
+44
+NAT
+CE-1
+5.4 to 5.6
+2
+45
+NAT
+CE-1
+51 to 51
+2
+46
+NAT
+CE-1
+385 to 392
+2
+47
+NAT
+CE-1
+34.0 to 34.5 
+2
+48
+NAT
+CE-1
+0.80 to 0.83
+2
+49
+NAT
+CE-1
+ 2.50 to 3.75
+2
+50
+NAT
+CE-1
+25.5 to 27.0 
+2
+51
+NAT
+CE-1
+149.0 to 151.0 
+2
+52
+NAT
+CE-1
+79 to 81 
+2
+53
+NAT
+CE-1
+0.3 to 0.5 
+2
+54
+NAT
+CE-1
+20.0 to 22.0
+2
+55
+NAT
+CE-1
+17.9 to 18.1
+2
+56
+MCQ
+GA
+C
+1
+57
+MCQ
+GA
+C
+1
+58
+MCQ
+GA
+D
+1
+59
+MCQ
+GA
+C
+1
+60
+MCQ
+GA
+D
+1
+61
+MCQ
+GA
+B
+2
+62
+MCQ
+GA
+B
+2
+63
+MCQ
+GA
+B
+2
+64
+MCQ
+GA
+A
+2
+65
+MCQ
+GA
+C
+2

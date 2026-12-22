@@ -1,0 +1,1678 @@
+=== PAGE 1 ===
+GATE
+GraduateAptitude TestinEngineering2021
+2021
+OrganisingInstitute-lITBombay
+Civil Engineering (CE, Set-1)
+GeneralAptitude(GA)
+Q.1 - Q.5 Multiple Choice Question (MCQ), carry ONE mark each (for each wrong
+answer:-1/3).
+Q.1
+Getting to the top is
+than staying on top.
+(A)
+more easy
+(B)
+ much easy
+(C)
+easiest
+(D)
+easier
+CE,Set-1Copyright GATE2021
+Page 1 of 36
+=== PAGE 2 ===
+GATE
+GraduateAptitude TestinEngineering2021
+2021
+OrganisingInstitute-lITBombay
+Civil Engineering (CE, Set-1)
+Q.2
+TRIANGLE
+The mirror image of the above text about the X-axis is
+3JGNAIAT
+(A)
+IBIVVETE
+(B)
+LBIVNETE
+(C)
+(D)
+EJDNAIAT
+Q.3
+In a company, 35% of the employees drink coffee, 40% of the employees
+drink tea and 10% of the employees drink both tea and coffee. What % of
+employees drink neither tea nor coffee?
+(A)
+15
+(B)
+25
+(C)
+35
+(D)
+40
+CE, Set-1 Copyright  GATE 2021
+Page 2 of 36
+=== PAGE 3 ===
+GATE
+GraduateAptitude TestinEngineering2021
+2021
+Organising Institute-llIT Bombay
+Civil Engineering (CE, Set-1)
+Q.4
+and Oare two operators onnumbersp and q such that
+andp Oq=
+pq
+Ifxy=2 2,then x=
+(A)
+2
+(B)
+y
+(C)
+3y
+2
+(D)
+2y
+Q.5
+Four persons P, Q, R and S are to be seated in a row, all facing the same
+direction, but not necessarily in the same order. P and R cannot sit adjacent
+to each other. S should be seated to the right of Q. The number of distinct
+seating arrangements possible is:
+(A)
+2
+(B)
+4
+(C)
+6
+(D)
+8
+CE,Set-1CopyrightGATE2021
+Page 3 of 36
+=== PAGE 4 ===
+GATE
+GraduateAptitude TestinEngineering 2021
+2021
+Organising Institute-lIT Bombay
+Civil Engineering (CE, Set-1)
+Q. 6-Q. 10 Multiple Choice Question (MCQ), carry TWO marks each (for each wrong
+answer: - 2/3).
+Q.6
+Statement:EitherPmarriesQorXmarriesY
+Amongtheoptionsbelow,thelogicalNEGATIONoftheabovestatementis:
+(A)
+P does not marry Q and X marries Y.
+(B)
+Neither P marries Q nor X marries Y.
+(C)
+X does not marry Y and P marries Q
+(D)
+P marries Q and X marries Y.
+Q.7
+Consider two rectangular sheets, Sheet M and Sheet N of dimensions
+6 cm x 4 cm each.
+Folding operation 1: The sheet is folded into half by joining the short edges of
+the current shape.
+Folding operation 2: The sheet is folded into half by joining the long edges of
+the current shape.
+Folding operation 1 is carried out on Sheet M three times.
+Folding operation 2 is carried out on Sheet N three times.
+The ratio of perimeters of the final folded shape of Sheet N to the final folded
+shape of Sheet M is
+(A)
+13 :7
+(B)
+3:2
+(C)
+7:5
+(D)
+5:13
+CE,Set-1CopyrightGATE2021
+Page 4 of 36
+=== PAGE 5 ===
+GATE
+GraduateAptitude TestinEngineering 2021
+2021
+Organising Institute-lIT Bombay
+Civil Engineering (CE, Set-1)
+Q.8
+0
+R
+Five line segments of equal lengths, PR, PS, QS, QT and RT are used to
+form a star as shown in the figure above.
+The value of o, in degrees, is
+(A)
+36
+(B)
+45
+(C)
+72
+(D)
+108
+Q.9
+A function, , is defined by
+(p+q,
+if p<q.
+a(-(-3+2),(-2+3))
+The value of the expression
+(-(-2+1))
+(A)
+-1
+(B)
+0
+(C)
+16
+3
+(D)
+16
+CE, Set-1 Copyright  GATE 2021
+Page 5 of 36
+=== PAGE 6 ===
+GATE
+GraduateAptitude TestinEngineering2021
+2021
+Organising Institute-lITBombay
+Civil Engineering (CE, Set-1)
+Q.10
+Humanshavetheabilitytoconstructworldsentirelyintheirminds,which
+don'texist in the physicalworld. So far asweknow,no other species
+possessesthisability.Thisskillissoimportantthatwehavedifferentwords
+torefer to its different flavors,such as imagination,invention and
+innovation.
+Based on the above passage, which one of the following is TRUE?
+(A)
+No species possess the ability to construct worlds in their minds.
+(B)
+The terms imagination, invention and innovation refer to unrelated skills.
+C
+We do not know of any species other than humans who possess the ability to
+construct mental worlds.
+D
+Imagination, invention and innovation are unrelated to the ability to construct
+mental worlds.
+CE,Set-1CopyrightGATE2021
+Page 6 of 36
+=== PAGE 7 ===
+GATE
+GraduateAptitude TestinEngineering2021
+2021
+Organising Institute-llIT Bombay
+Civil Engineering (CE, Set-1)
+CivilEngineering(CE.Set-1)
+Q.1-Q.16MultipleChoiceQuestion(MCQ),carry ONEmark each(for eachwrong
+answer: -1/3).
+Q.1
+2
+2
+35７
+3
+4
+2
+The rank of matrix
+5
+2
+is
+6
+8
+2
+9.
+(A)
+1
+(B)
+2
+(C)
+3
+(D)
+4
+Q.2
+andQ=
+If P
+then QT PT is
+(A)
+13
+24
+(B)
+12
+34
+(C)
+24
+13
+(D)
+21
+43
+Q.3
+The shape of the cumulative distribution function of Gaussian distribution is
+(A)
+Horizontal line
+(B)
+Straight line at 45 degree angle
+Bell-shaped
+(D)
+S-shaped
+CE, Set-1 Copyright  GATE 2021
+Page 7 of 36
+=== PAGE 8 ===
+GATE
+GraduateAptitude TestinEngineering2021
+2021
+OrganisingInstitute-lITBombay
+Civil Engineering (CE,Set-1)
+Q.4
+Apropped cantileverbeamEFis subjected to a unitmovingloadas shown in
+the figure (not to scale).The signconvention for positive shearforce at the left
+andrightsidesofanysectionisalsoshown.
+Unit moving load
+Sign convention for
+positive shear force
+The CORRECT qualitative nature of the influence line diagram for shear
+force at Gis
+(A)
++
+E
+G
+(B)
+E
+C
+十
+(D)
+E
+CE, Set-1Copyright GATE 2021
+Page 8 of 36
+=== PAGE 9 ===
+GATE
+GraduateAptitude TestinEngineering 2021
+2021
+Organising Institute-lITBombay
+Civil Engineering (CE, Set-1)
+Q.5
+Gypsum istypically addedincement to
+(A)
+prevent quick setting
+(B)
+enhance hardening
+increaseworkability
+(D)
+decrease heat of hydration
+Q.6
+The direct and indirect costs estimated by a contractor for bidding a project is
+160000 and ?20000 respectively. If the mark up applied is 10% of the bid price,
+the quoted price (in ?) of the contractor is
+(A)
+200000
+(B)
+198000
+(C)
+196000
+(D)
+182000
+Q.7
+In an Oedometer apparatus, a specimen of fully saturated clay has been
+consolidatedunderaverticalpressureof50kN/m²andispresentlyat
+equilibrium.Theeffective stressandporewater pressureimmediatelyon
+increasingtheverticalstressto150kN/m²,respectivelyare
+(A)
+150 kN/m² and 0
+(B)
+100kN/m²and50kN/m²
+C
+50 kN/m²and 100kN/m²
+(D)
+0 and 150 kN/m2
+CE, Set-1 Copyright  GATE 2021
+Page 9 of 36
+=== PAGE 10 ===
+GATE
+GraduateAptitude TestinEngineering2021
+2021
+OrganisingInstitute-lITBombay
+Civil Engineering (CE, Set-1)
+Q.8
+Apartially-saturatedsoilsamplehasnaturalmoisturecontentof25%andbulk
+unitweightof18.5kN/m².Thespecificgravityof soil solidsis2.65andunit
+weightofwateris9.81kN/m².Theunitweightofthesoilsampleonfull
+saturation is
+(A)
+21.12 kN/m²
+(B)
+19.03 kN/m?
+20.12 kN/m?
+(D)
+18.50 kN/m?
+Q.9
+If water is flowing at the same depth in most hydraulically efficient triangular
+and rectangular channel sections then the ratio of hydraulic radius of triangular
+section to that of rectangular section is
+(A)
+1
+√2
+(B)
+√2
+(C)
+1
+(D)
+2
+Q.10
+*Kinematic viscosity' is dimensionally represented as
+(A)
+M
+LT
+(B)
+M
+LT
+(C)
+T2
+L
+(D)
+L2
+T
+CE,Set-1CopyrightGATE 2021
+Page 10 of 36
+=== PAGE 11 ===
+GATE
+GraduateAptitude TestinEngineering2021
+2021
+Organising Institute-lIT Bombay
+Civil Engineering (CE, Set-1)
+Q.11
+Whichoneofthefollowingstatementsiscorrect?
+(A)
+Pyrolysis is an endothermic process,which takes placein the absence of oxygen.
+(B)
+Pyrolysisisanexothermicprocess,whichtakesplaceintheabsenceofoxygen.
+Combustionisanendothermicprocess,which takesplaceintheabundanceof
+oxygen.
+(D)
+Combustion is an exothermic process, which takes place in the absence of oxygen.
+Q.12
+Which one of the following is correct?
+(A)
+The partially treated effluent from a food processing industry, containing high
+concentration of biodegradable organics, is being discharged into a flowing river at
+a point P. If the rate of degradation of the organics is higher than the rate of aeration,
+then dissolved oxygen of the river water will be lowest at point P.
+(B)
+The most important type of species involved in the degradation of organic matter in
+the case of activated sludge process
+Sbased wastewater  treatment   is
+chemoheterotrophs.
+  oa  d p s  g    
+ultimate BOD is more than 1.
+(D)
+A young lake characterized by low nutrient content and low plant productivity is
+called eutrophic lake.
+Q.13
+The liquid forms of particulate air pollutants are
+(A)
+dust and mist
+(B)
+mist and spray
+smoke and spray
+(D)
+fly ash and fumes
+CE, Set-1 Copyright  GATE 2021
+Page 11 of 36
+=== PAGE 12 ===
+GATE
+GraduateAptitude TestinEngineering 2021
+2021
+Organising Institute-lIT Bombay
+Civil Engineering (CE, Set-1)
+Q.14
+Theshapeofthemostcommonlydesignedhighwayverticalcurveis
+(A)
+circular (singleradius)
+(B)
+circular (multipleradii)
+parabolic
+(D)
+spiral
+Q.15
+A highway designed for 80 km/h speed has a horizontal curve section with
+radius 250 m. If the design lateral friction is assumed to develop fully, the
+required super elevation is
+(A)
+0.02
+(B)
+0.05
+(C)
+0.07
+(D)
+0.09
+Q.16
+WhichofthefollowingisNOTacorrectstatement?
+(A)
+The first reading from a level station is a‘ForeSight'.
+(B)
+Basicprincipleofsurveyingistoworkfromwholetoparts.
+(C)
+Contours of different elevations may intersect each other in case of an overhanging
+cliff.
+(D)
+Planimeterisusedformeasuring‘area'.
+CE,Set-1Copyright GATE2021
+Page 12 of 36
+=== PAGE 13 ===
+GATE
+GraduateAptitudeTestinEngineering2021
+2021
+Organising Institute-lIIT Bombay
+Civil Engineering (CE, Set-1)
+Q.17MultipleSelectQuestion(MSQ),carryONEmark(nonegativemarks).
+Q.17
+Which of the followingis/are correct statement(s)?
+(A)
+BackBearingofalineisequal toForeBearing±180°.
+(B)
+If the whole circle bearing of a line is 270°, its reduced bearing is 90°NW.
+The boundary of water of a calm water pond will represent contour line.
+(D)
+In the case of fixed hair stadia tachometry, the staff intercept will be larger, when
+the staff is held nearer to the observation point.
+CE,Set-1CopyrightGATE2021
+Page 13 of 36
+=== PAGE 14 ===
+GATE
+GraduateAptitude TestinEngineering2021
+2021
+Organising Institute-llIT Bombay
+Civil Engineering (CE, Set-1)
+Q.18 -Q.25 Numerical Answer Type (NAT),carry ONE mark each (no negative
+marks).
+Q.18
+Consider thelimit:
+lim
+x→1
+In x
+x-
+The limit (correct up to one decimal place) is
+Q.19
+The volume determined from
+ JJJy, 8 xyz dV for V= [2,3]x [1, 2] × [0,1]
+will be (in integer)
+Q.20
+The state of stress in a deformable body is shown in the figure. Consider
+transformation of the stress from the x-y coordinate system to the X-Y
+coordinate system. The angle 0, locating the X-axis, is assumed to be positive
+when measured from the x-axis in counter-clockwise direction.
+0xx= 120 MPa
+Oxx = 40 MPa
+OxY=50 MPa
+30°
+X
+Oy = 35.6 MPa
+The absolute magnitude of the shear stress component oxy (in MPa, round off to
+one decimal place) in x-y coordinate system is
+CE, Set-1 Copyright  GATE 2021
+Page 14 of 36
+=== PAGE 15 ===
+GATE
+GraduateAptitude TestinEngineering 2021
+2@21
+Organising Institute-llTBombay
+Civil Engineering (CE, Set-1)
+Q.21
+Theequation of deformationis derived tobey=x²-xLfor a beam shown in
+the figure.
+The curvature of the beam at the mid-span (in units, in integer) will
+be
+Q.22
+A truss EFGH is shown in the figure, in which all the members have the same
+axial rigidity R. In the figure, P is the magnitude of external horizontal forces
+acting at joints F and G.
+If R = 500x10² kN, P = 150 kN and L =3 m, the magnitude of the horizontal
+displacement of joint G (in mm, round off to one decimal place)
+is
+Q.23
+The cohesion (c), angle of internal friction (Φ) and unit weight (y) of a soil are 15
+kPa, 20° and 17.5 kN/m?, respectively. The maximum depth of unsupported
+excavation in the soil (in m, round off to two decimal places) is
+CE, Set-1 Copyright  GATE 2021
+Page 15 of 36
+=== PAGE 16 ===
+GATE
+GraduateAptitude TestinEngineering 2021
+2021
+Organising Institute-lITBombay
+Civil Engineering (CE, Set-1)
+Q.24
+Tworeservoirsareconnectedthroughahomogeneousandisotropicaquifer
+having hydraulicconductivity(K)of 25m/day and effectiveporosity(7)of 0.3
+asshowninthefigure(nottoscale).Groundwaterisflowinginthe aquifer at
+thesteadystate.
+Reservoir 1
+Aquiclude
+30 m
+Reservoir 2
+↓10%
+5 m
+Aquifer
+K = 25 m/day
+10 m
+Aquifuge
+7= 0.3
+2 km
+Datum
+If water in Reservoir 1 is contaminated then the time (in days, round off to one
+decimal place) taken by the contaminated water to reach to Reservoir 2 will be
+Q.25
+A signalized intersection operates in two phases. The lost time is 3 seconds per
+phase. The maximum ratios of approach flow to saturation flow for the two
+phases are 0.37 and 0.40. The optimum cycle length using the Webster's
+method (in seconds, round off to one decimal place) is
+CE,Set-1CopyrightGATE2021
+Page 16 of 36
+=== PAGE 17 ===
+GATE
+GraduateAptitude TestinEngineering 2021
+2021
+Organising Institute-lIIT Bombay
+Civil Engineering (CE, Set-1)
+Q.26 -Q.35 Multiple Choice Question (MCQ), carry TWO mark each (for each wrong
+answer: - 2/3).
+Q.26
+d?y
+dy
+Thesolutionof thesecond-orderdifferentialequation
++2
++y=0 with
+dx²
+dx
+boundary conditions y(0) =1 and y(1) =3 is
+(A)
+ex +(3e-1)xe-x
+(B)
+e-x -(3e -1) xe-x
+(C)
+3esin
+xe
+(D)
+π.x
+3e sin
+xe
+Q.27
+The value of ∫ e* dx using the trapezoidal rule with four equal subintervals
+is
+(A)
+1.718
+(B)
+1.727
+(C)
+2.192
+(D)
+2.718
+CE,Set-1CopyrightGATE2021
+Page 17 of 36
+=== PAGE 18 ===
+GATE
+GraduateAptitude TestinEngineering 2021
+2021
+OrganisingInstitute-lITBombay
+Civil Engineering (CE,Set-1)
+Q.28
+A50mLsampleofindustrialwastewateris takenintoasilicacrucible.The
+empty weight of the crucible is 54.352 g.The crucible with the sample is dried
+inahotairovenat104°Ctillaconstantweightof55.129g.Thereafter,the
+cruciblewiththedriedsampleisfiredat600°Cfor1hinamufflefurnace,
+andtheweightofthecruciblealongwithresidueisdeterminedas54.783g.The
+concentrationoftotalvolatilesolidsis
+(A)
+15540 mg/L
+(B)
+8620 mg/L
+(C)
+6920 mg/L
+(D)
+1700 mg/L
+CE,Set-1CopyrightGATE2021
+Page 18 of 36
+=== PAGE 19 ===
+GATE
+Graduate Aptitude TestinEngineering 2021
+2021
+Organising Institute-lITBombay
+Civil Engineering (CE, Set-1)
+Q.29
+AwedgeMandablockNaresubjectedtoforcesPandQasshowninthe
+figure.If force P is sufficiently large,then theblock N can be raised.The
+weightsof thewedge and theblock arenegligiblecompared totheforcesPand
+Q. The coefficient of friction (u) along the inclined surface between the wedge
+and the block is 0.2. All other surfaces are frictionless. The wedge angle is 30°.
+Surface 2
+Surface 3
+μ=0.2
+Block N
+Wedge M
+30°
+Surface 1
+The limiting force P, in terms of Q, required for impending motion of block N
+to just move it in the upward direction is given as P = aQ. The value of the
+coefficient ^a’ (round off to one decimal place) is
+(A)
+0.6
+(B)
+0.5
+(C)
+2.0
+(D)
+0.9
+CE,Set-1CopyrightGATE2021
+Page 19 of 36
+=== PAGE 20 ===
+GATE
+GraduateAptitude TestinEngineering 2021
+2021
+Organising Institute-lITBombay
+Civil Engineering (CE, Set-1)
+Q.30
+ContractorXis developinghisbidding strategy against ContractorY. The
+ratioofY'sbidpricetoX'scostforthe30previousbidsinwhichContractor
+XhascompetedagainstContractorYisgivenintheTable
+Ratio of Y's bid
+Number of
+price to X's cost
+bids
+1.02
+6
+1.04
+12
+1.06
+3
+1.10
+6
+1.12
+3
+Based on the bidding behaviour of the Contractor Y, the probability of winning
+against Contractor Y at a mark up of 8% for the next project is
+(A)
+0%
+(B)
+more than 0% but less than 50%
+(C)
+more than 50% but less than 100%
+(D)
+100%
+CE,Set-1CopyrightGATE2021
+Page 20 of 36
+=== PAGE 21 ===
+GATE
+GraduateAptitude TestinEngineering2021
+2021
+Organising Institute-llIT Bombay
+Civil Engineering (CE, Set-1)
+Q.31
+Basedon drainedtriaxialsheartests onsandsandclays,therepresentative
+variationsofvolumetricstrain(△V/V)withtheshearstrain(y)isshowninthe
+figure.
+Expansion
+Cuve P
+Volumetric strain (△v/V)
+Shear strain (y)
+Curve Q
+Compression
+Choose the CORRECT option regarding the representative behaviour
+exhibited by Curve P and Curve Q.
+(A)
+Curve P represents dense sand and overconsolidated clay, while Curve Q represents
+loose sand and normally consolidated clay
+(B)
+Curve P represents dense sand and normally consolidated clay, while Curve Q
+represents loose sand and overconsolidated clay
+(C)
+Curve P represents loose sand and overconsolidated clay, while Curve Q represents
+dense sand and normally consolidated clay
+(D)
+Curve P represents loose sand and normally consolidated clay, while Curve Q
+represents dense sand and overconsolidated clay
+CE,Set-1CopyrightGATE2021
+Page 21 of 36
+=== PAGE 22 ===
+GATE
+GraduateAptitude TestinEngineering2021
+2021
+Organising Institute-llIT Bombay
+Civil Engineering (CE, Set-1)
+Q.32
+AfluidflowingsteadilyinacircularpipeofradiusRhasavelocitythatis
+everywhereparalleltothe axis(centerline)ofthepipe.Thevelocitydistribution
+alongtheradial directionisV,=
+where ris theradial distance as
+measuredfrom the pipe axis and U is the maximumvelocity at r=O.The
+averagevelocityofthefluidinthepipeis
+(A)
+n
+2
+(B)
+n
+3
+(C)
+n
+4
+(D)
+CE,Set-1CopyrightGATE2021
+Page 22 of 36
+=== PAGE 23 ===
+GATE
+GraduateAptitude TestinEngineering 2021
+2021
+Organising Institute-llIT Bombay
+Civil Engineering (CE, Set-1)
+Q.33
+Awatersampleisanalyzedforcoliformorganismsbythemultiple-tube
+fermentationmethod.Theresults ofconfirmed testareasfollows:
+Sample size
+Numberofpositive
+Number ofnegative
+resultsoutof5tubes
+resultsoutof5tubes
+(mL)
+0.01
+5
+0
+0.001
+3
+2
+0.0001
+1
+4
+The most probable number (MPN) of coliform organisms for the above results
+is to be obtained using the following MPN Index.
+MPN Index for Various Combinations of
+Positive Results when Five Tubes used per
+Dilution of 10.0 mL, 1.0 mL and 0.1 mL
+Combination of positive
+MPN Index per
+tubes
+100 mL
+0-2-4
+11
+1-3-5
+19
+4-2-0
+22
+5-3-1
+110
+The MPN of coliform organisms per 100 mL is
+(A)
+1100000
+(B)
+110000
+(C)
+1100
+(D)
+110
+CE, Set-1 Copyright  GATE 2021
+Page 23 of 36
+=== PAGE 24 ===
+GATE
+GraduateAptitude TestinEngineering2021
+2021
+Organising Institute-lIIT Bombay
+Civil Engineering (CE, Set-1)
+Q.34
+Ammonianitrogenispresentinagivenwastewatersampleastheammonium
+ion(NH4+)andammonia(NH3).IfpHis theonlydecidingfactor for the
+proportion of these two constituents, which of the following is a correct
+statement?
+(A)
+At pH above9.25,onlyNH4+will be present
+(B)
+At pH below 9.25, NH3 will be predominant.
+(C)
+At pH 7.0, NH4+ and NH3 will be found in equal measures.
+(D)
+At pH 7.0, NH4+ will be predominant.
+Q.35
+On a road, the speed - density relationship of a traffic stream is given by
+u = 70 -0.7k (where speed, u, is in km/h and density, k, is in veh/km). At the
+capacity condition, the average time headway will be
+(A)
+0.5 s
+(B)
+1.0 s
+(C)
+1.6 s
+(D)
+2.1 s
+CE,Set-1CopyrightGATE2021
+Page 24 of 36
+=== PAGE 25 ===
+GATE
+GraduateAptitude TestinEngineering2021
+2021
+OrganisingInstitute-lITBombay
+Civil Engineering (CE,Set-1)
+Q.36-Q.55Numerical AnswerType (NAT),carry TWO mark each (no negative marks).
+Q.36
+The values of abscissa (x) and ordinate (y) of a curve are as follows:
+X
+2.0
+5.00
+2.5
+7.25
+3.0
+10.00
+3.5
+13.25
+4.0
+17.00
+By Simpson's 1/3rd rule, the area under the curve (round off to two decimal
+places) is
+Q.37
+Vehicular arrival at an isolated intersection follows the Poisson distribution.
+The mean vehicular arrival rate is 2 vehicle per minute. The probability
+(round off to two decimal places) that at least 2 vehicles will arrive in any given
+1-minute interval is
+CE,Set-1CopyrightGATE2021
+Page 25 of 36
+=== PAGE 26 ===
+GATE
+GraduateAptitude TestinEngineering 2021
+2021
+Organising Institute-llTBombay
+Civil Engineering (CE,Set-1)
+Q.38
+Referthetruss asshown inthefigure(nottoscale).
+R
+E,2A
+E,A
+E.A
+E,A
+E,A
+E,A
+If load, F = 10√3 kN, moment of inertia, I = 8.33 × 10° mm*, area of cross-
+section, A = 104 mm², and length, L = 2 m for all the members of the truss, the
+compressive stress (in kN/m², in integer) carried by the member Q-R
+is
+CE,Set-1CopyrightGATE2021
+Page 26 of 36
+=== PAGE 27 ===
+GATE
+GraduateAptitude TestinEngineering2021
+2021
+OrganisingInstitute-lITBombay
+Civil Engineering (CE, Set-1)
+Q.39
+Aprismaticcantileverprestressedconcretebeamofspanlength,L=1.5mhas
+onestraighttendonplacedinthecross-section asshownin thefollowingfigure
+(nottoscale).Thetotalprestressingforceof50kNinthetendonis applied at
+d=50mmfromthetopinthecross-sectionofwidth,b=200mmanddepth,
+d=300mm.
+PrestressingTendon
+P
+下→
+Section x-x'
+If the concentrated load, P= 5 kN, the resultant stress (in MPa, in integer)
+experienced at point ^Q' will be
+CE,Set-1Copyright GATE2021
+Page 27 of 36
+=== PAGE 28 ===
+GATE
+GraduateAptitudeTestinEngineering2021
+2021
+OrganisingInstitute-lITBombay
+Civil Engineering (CE, Set-1)
+Q.40
+Acolumnissubjectedtoa totalload(P)of60kNsupportedthroughabracket
+connection,asshowninthefigure(nottoscale).
+100mm
+40mm40mm
+P=60kN
+30 mm
+30 mm
+The resultant force in bolt R (in kN, round off to one decimal place)
+is
+CE,Set-1Copyright GATE2021
+Page 28 of 36
+=== PAGE 29 ===
+GATE
+GraduateAptitude TestinEngineering2021
+2021
+Organising Institute-llT Bombay
+Civil Engineering (CE, Set-1)
+Q.41
+Employstiffnessmatrixapproachforthesimplysupportedbeamasshownin
+thefiguretocalculateunknown displacements/rotations.Takelength,L=8m;
+modulusofelasticity,E=3x104N/mm²;momentofinertia,I=225x10°mm*.
+E, 21
+B
+E,1
+O101
+L
+L
+2
+2
+The mid-span deflection of the beam (in mm, round off to integer) under
+P =100 kN in downward direction will be
+Q.42
+A square plate O-P-Q-R of a linear elastic material with sides 1.0 m is loaded
+in a state of plane stress. Under a given stress condition, the plate deforms to a
+new configuration O-P'Q'-R' as shown in the figure (not to scale). Under the
+given deformation, the edges of the plate remain straight.
+10 mm
+R
+10 mm
+R
+10 mm
+P+
+20 mm
+The horizontal displacement of the point (0.5 m, 0.5 m) in the plate O-P-Q-R
+(in mm, round ofto one decimal place) is
+CE, Set-1 Copyright  GATE 2021
+Page 29 of 36
+=== PAGE 30 ===
+GATE
+Graduate Aptitude Testin Engineering 2021
+2021
+Organising Institute-lIIT Bombay
+Civil Engineering (CE, Set-1)
+Q.43
+Asmallrjethas12activitiesN,,Q,R,S,,U,,W,X,Y,an.h
+relationship among these activities and the duration of these activities are given
+in theTable.
+Activity
+Duration
+Depends
+upon
+(in weeks)
+N
+2
+P
+5
+N
+Q
+3
+N
+R
+4
+P
+S
+5
+Q
+T
+8
+R
+U
+7
+R, S
+2
+U
+W
+3
+U
+X
+5
+T, V
+1
+W
+Z
+3
+X, Y
+The total float of the activity *"v" (in weeks, in integer) is
+CE,Set-1CopyrightGATE2021
+Page 30 of 36
+=== PAGE 31 ===
+GATE
+GraduateAptitudeTestinEngineering2021
+2021
+Organising Institute-llIT Bombay
+Civil Engineering (CE, Set-1)
+Q.44
+Thesoilprofileataconstructionsiteisshownin thefigure(not toscale).
+Groundwatertable(GWT)isat5mbelowthegroundlevelatpresent.Anold
+welldatashowsthatthegroundwatertablewasaslowas10mbelowthe
+ground level in the past. Take unit weight of water, w = 9.81 kN/m3.
+Ground level
+Sand
+=17.5kN/m3
+Present GWT
+5m
+15 m
+sat =18.5kN/m3
+Clay
+8m
+sat = 17 kN/m3
+The overconsolidation ratio (OCR) (round off to two decimal places) at the
+mid-point of the clay layer is
+CE,Set-1CopyrightGATE2021
+Page 31 of 36
+=== PAGE 32 ===
+GATE
+GraduateAptitude TestinEngineering2021
+2021
+Organising Institute-lITBombay
+Civil Engineering (CE, Set-1)
+Q.45
+Aretainingwall ofheight10mwithclaybackfillisshowninthefigure(notto
+scale).Weightoftheretainingwallis5000kNpermactingat3.3mfromthe
+toeofthe retainingwall.Theinterfacefrictionanglebetweenbaseofthe
+retaining wall and thebase soil is 20°. The depth of clay in front of the retaining
+wallis2.0m.Thepropertiesoftheclaybackfill andtheclayplacedinfrontof
+theretainingwallarethesame.Assume thatthe tensioncrackisfilledwith
+water.UseRankine'searthpressure theory.Takeunitweight ofwater,yw=
+9.81 kN/m'.
+Clay
+=17.2kN/m3
+=0°
+10 m
+c=30kN/m2
+2.0 m Clay
+3.3 m
+Base soil
+5000kN
+The factor of safety (round off to two decimal places) against sliding failure of
+the retaining wall after ignoring the passive earth pressure will be
+CE,Set-1CopyrightGATE2021
+Page 32 of 36
+=== PAGE 33 ===
+GATE
+GraduateAptitude TestinEngineering2021
+2021
+Organising Institute-llT Bombay
+Civil Engineering (CE, Set-1)
+Q.46
+AcombinedtrapezoidalfootingoflengthLsupportstwoidenticalsquare
+columns（P1andP2)ofsize0.5mx0.5m,asshown inthefigure.Thecolumns
+P1 and P2 carry loads of 2000kN and 1500kN,respectively.
+L
+5m
+1.5 m
+5m
+If the stress beneath the footing is uniform, the length of the combined footing
+L (in m, round offto two decimal places) is
+CE,Set-1CopyrightGATE2021
+Page 33 of 36
+=== PAGE 34 ===
+GATE
+GraduateAptitude TestinEngineering2021
+2021
+Organising Institute-llT Bombay
+Civil Engineering (CE, Set-1)
+Q.47
+Anunsupportedslopeofheight15misshowninthefigure(nottoscale),in
+whichtheslopefacemakesanangle50°withthehorizontal.Theslopematerial
+comprisespurelycohesivesoilhavingundrainedcohesion75kPa.A trial slip
+circleKLM,witharadius25m,passesthroughthecrestandtoeoftheslope
+anditsubtendsanangle60°atitscenterO.Theweightoftheactivesoilmass
+(W,boundedbyKLMN)is2500kN/m,whichisactingatahorizontal distance
+of10mfromthetoeoftheslope.Considerthewatertabletobepresentata
+very large depth from the ground surface.
+25m
+.09
+15 m
+50°
+M
+X
+K
+10 m
+Considering the trial slip circle KLM, the factor of safety against the failure
+of slope under undrained condition (round offto two decimal places)
+is
+Q.48
+An unlined canal under regime conditions along with a silt factor of 1 has a
+width of flow 71.25 m. Assuming the unlined canal as a wide channel, the
+the canal will be
+CE, Set-1 Copyright  GATE 2021
+Page 34 of 36
+=== PAGE 35 ===
+GATE
+GraduateAptitude TestinEngineering2021
+2021
+Organising Institute-llTBombay
+Civil Engineering (CE, Set-1)
+Q.49
+Acylinder(2.0mdiameter,3.0mlongand25kNweight)is acteduponby
+water on one side andoil (specificgravity=0.8)on other sideasshown in the
+figure.
+1 m
+R
+Water
+2m
+1 m Oil of sp gr 0.8
+P
+The absolute ratio of the net magnitude of vertical forces to the net magnitude
+of horizontal forces (round off to two decimal places) is
+Q.50
+A tube-well of 20 cm diameter fully penetrates a horizontal, homogeneous and
+isotropic confined aquifer of infinite horizontal extent. The aquifer is of 30 m
+uniform thickness. A steady pumping at the rate of 40 litres/s from the well
+for a long time results in a steady drawdown of 4 m at the well face. The
+subsurface flow to the well due to pumping is steady, horizontal and Darcian
+and the radius of influence of the well is 245 m. The hydraulic conductivity of
+the aquifer (in m/day, round off to integer) is
+Q.51
+A baghouse filter has to treat 12 m?/s of waste gas continuously. The baghouse
+is to be divided into 5 sections of equal cloth area such that one section can be
+shut down for cleaning and/or repairing, while the other 4 sections continue
+to operate. An air-to-cloth ratio of 6.0 m2/min-m² cloth will provide sufficient
+treatment to the gas. The individual bags are of 32 cm in diameter and 5 m in
+length. The total number of bags (in integer) required in the baghouse is
+CE, Set-1 Copyright  GATE 2021
+Page 35 of 36
+=== PAGE 36 ===
+GATE
+GraduateAptitude TestinEngineering 2021
+2021
+Organising Institute-lITBombay
+Civil Engineering (CE, Set-1)
+Q.52
+Asecondaryclarifierhandlesatotalflowof9600m/dfromtheaerationtank
+ofa conventionalactivated-sludgetreatmentsystem.Theconcentration of
+solidsintheflowfromtheaerationtankis3000mg/L.Theclarifieris
+requiredtothickenthesolidsto12000mg/L,andhenceitistobedesignedfor
+asolidfluxof3.2
+m².h
+thickening (in m?, in integer) is
+Q.53
+Spot speeds of vehicles observed at a point on a highway are 40, 55, 60, 65 and
+80 km/h. The space-mean speed (in km/h, round off to two decimal places) of
+the observed vehicles is
+Q.54
+The longitudinal section of a runway provides the following data:
+End-to-end runway (m)
+Gradient (%)
+0 to 300
++1.2
+300 to 600
+-0.7
+600 to 1100
++0.6
+1100 to 1400
+- 0.8
+1400 to 1700
+-1.0
+The effective gradient of the runway (in %, round off to two decimal places)
+is
+Q.55
+Traversing is carried out for a closed traverse PQRS. The internal angles at
+vertices P, Q, R and S are measured as 92°, 68°, 123°, and 77°, respectively. If
+fore bearing of line PQ is 27°, fore bearing of line RS (in degrees, in integer)
+is
+END OF THE QUESTIONPAPER
+CE, Set-1 Copyright  GATE 2021
+Page 36 of 36
+=== PAGE 37 ===
+GATE2021AnswerKeyforCivil Engineering(CE-1)
+GraduateAptitudeTestin Engineering(GATE2021)
+Subject/Paper: Civil Engineering (CE - 1)
+QuestionType
+Section
+Answer
+Negative
+Q. No.
+Session
+Marks
+MCQ/MSQ/NAT
+Name
+Key/Range
+Marks
+1
+1
+MCQ
+GA
+D
+1
+1/3
+2
+MCQ
+GA
+B
+1
+1/3
+3
+L
+MCQ
+GA
+C
+1
+1/3
+4
+L
+MCQ
+GA
+B
+1
+1/3
+5
+1
+MCQ
+GA
+C
+1
+1/3
+6
+1
+MCQ
+GA
+B
+2
+2/3
+7
+1
+MCQ
+GA
+A
+2
+2/3
+8
+1
+MCQ
+GA
+A
+2
+2/3
+9
+1
+MCQ
+GA
+B
+2
+2/3
+10
+L
+MCQ
+GA
+c
+2
+2/3
+1
+1
+MCQ
+CE
+B
+1
+1/3
+2
+1
+MCQ
+CE
+D
+1
+1/3
+3
+1
+MCQ
+CE
+D
+1
+1/3
+4
+1
+MCQ
+CE
+B
+1/3
+5
+1
+MCQ
+CE
+A
+L
+1/3
+9
+1
+MCQ
+CE
+A
+1
+1/3
+7
+1
+MCQ
+CE
+c
+L
+1/3
+8
+1
+MCQ
+CE
+B
+L
+1/3
+6
+1
+MCQ
+CE
+A
+1
+1/3
+10
+1
+MCQ
+CE
+D
+L
+1/3
+11
+1
+MCQ
+CE
+A
+1/3
+=== PAGE 38 ===
+GATE2021AnswerKeyforCivil Engineering(CE-1)
+QuestionType
+Section
+Answer
+Negative
+Q. No.
+Session
+Marks
+MCQ/MSQ/NAT
+Name
+Key/Range
+Marks
+12
+1
+MCQ
+CE
+B
+1
+1/3
+13
+1
+MCQ
+CE
+B
+1/3
+14
+1
+MCQ
+CE
+c
+1
+1/3
+15
+1
+MCQ
+CE
+B
+1
+1/3
+16
+1
+MCQ
+CE
+A
+1
+1/3
+17
+1
+MSQ
+CE
+A; B; C
+1
+0
+18
+1
+NAT
+CE
+0.5 to 0.5
+1
+0
+19
+1
+NAT
+CE
+15 to 15
+1
+0
+20
+1
+NAT
+CE
+95 to 97
+1
+0
+21
+1
+NAT
+CE
+2 to 2
+1
+0
+22
+1
+NAT
+CE
+0.9 to 0.9
+1
+0
+23
+1
+NAT
+CE
+4.80 to5.00
+1
+0
+24
+1
+NAT
+CE
+2400 to2400
+1
+0
+25
+NAT
+CE
+60.7 to 61.1
+1
+0
+26
+1
+MCQ
+CE
+A
+2
+2/3
+27
+1
+MCQ
+CE
+B
+2
+2/3
+28
+L
+MCQ
+CE
+c
+2
+2/3
+29
+1
+MCQ
+CE
+D
+2
+2/3
+30
+1
+MCQ
+CE
+B
+2
+2/3
+31
+L
+MCQ
+CE
+A
+2
+2/3
+32
+1
+MCQ
+CE
+A
+2
+2/3
+33
+MCQ
+CE
+B
+2
+2/3
+34
+1
+MCQ
+CE
+D
+2
+2/3
+=== PAGE 39 ===
+GATE2021AnswerKeyforCivil Engineering(CE-1)
+Question Type
+Section
+Answer
+Negative
+Q. No.
+Session
+Marks
+MCQ/MSQ/NAT
+Name
+Key/Range
+Marks
+35
+1
+MCQ
+CE
+D
+2
+2/3
+36
+1
+NAT
+CE
+20.00 to21.00
+2
+0
+37
+1
+NAT
+CE
+0.58 to0.60
+2
+0
+38
+1
+NAT
+CE
+490to510
+2
+0
+39
+1
+NAT
+CE
+O to 0
+2
+0
+40
+T
+NAT
+CE
+27.0 to 29.0
+2
+0
+41
+1
+NAT
+CE
+100 to130
+2
+0
+42
+1
+NAT
+CE
+2.4 to 2.6
+2
+0
+43
+1
+NAT
+CE
+0 to 0
+2
+0
+44
+1
+NAT
+CE
+1.18 to 1.26
+2
+0
+45
+1
+NAT
+CE
+4.20 to 4.35
+2
+0
+46
+1
+NAT
+CE
+5.70 to 5.90
+2
+0
+47
+1
+NAT
+CE
+1.94 to 1.98
+2
+0
+48
+1
+NAT
+CE
+2.80 to 2.95
+2
+0
+49
+1
+NAT
+CE
+0.35 to 0.40
+2
+0
+50
+NAT
+CE
+34 to 38
+2
+0
+51
+NAT
+CE
+30 to 30
+2
+0
+52
+L
+NAT
+CE
+375 to375
+2
+0
+53
+1
+NAT
+CE
+55.50to58.50
+2
+0
+54
+1
+NAT
+CE
+0.30 to 0.34
+2
+0
+196to196OR
+55
+1
+NAT
+CE
+2
+0
+218 to 218
