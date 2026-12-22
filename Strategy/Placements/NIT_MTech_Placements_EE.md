@@ -1253,3 +1253,96 @@ Compiled 2026-12-11. No browser extension was used. Sources were fetched directl
 - **Mizoram**: Power & Energy Systems Engg (EE); Microelectronics & VLSI System Design (ECE)
 - **Nagaland**: Power Systems Engg (EEE); Communication Engg; VLSI Systems
 - **Sikkim**: Power Systems (EEE); VLSI/Embedded/SP (ECE)
+
+---
+
+# Ranking: every eligible NIT programme by % placed, with median package (2026-12-18)
+
+This covers all 106 NIT programmes open to T483 in CCMT 2026, sorted by **% placed, high to low**, with no Great/Good/Decent labels. For the labelled version, see [Placement_Tiers_Core_NonCore.md](Placement_Tiers_Core_NonCore.md) section 8.
+- **% placed** is pooled over the years shown. Packages are in LPA.
+- Built with `../scripts/nit/tiers.py` from the course and department data in this file.
+
+## Table 1: programme or department data (52 programmes)
+| # | NIT · Programme | % placed | Placed / batch (year) | Median |
+|---|---|---|---|---|
+| 1 | Jalandhar · SP & ML | 100% | 5/5 (23-25) ⚠️ small batch | 20 |
+| 2 | SVNIT · PE & Drives | 95% | 6/6 (24-25) + 15/16 (23-24) | 10 |
+| 3 | Trichy · VLSI System | 92% | 91.7% / 93.1% | 11 (institute median) |
+| 4 | Trichy · Process Control & Instrumentation | 90% | 100% / 80% | 11 (institute median) |
+| 5 | Trichy · Energy Engg | 85% | 77.8% / 92.9% | 11 (institute median) |
+| 6 | NITK · VLSI Design | 83% | 25/30 (24-25), unverified | – |
+| 7 | Jalandhar · VLSI Design | 83% | 33/42 (23-25) + 19/21 (22-24) | 20 |
+| 8 | Warangal · Power Systems | 82% | 24/32 (25-26) + 22/24 (24-25) | 9.3 |
+| 9 | MNIT · Renewable Energy | 75% | 4/6 (24-25) + 8/10 (23-24) | 8.75 |
+| 10 | NITK · Computational & Data Science | 73% | 20/27 (25-26) + 24/33 (24-25), dept | – |
+| 11 | MNIT · PE&D | 72% | 6/9 (24-25) + 15/20 (23-24) | 12 (EE dept) |
+| 12 | Calicut · Power Systems | 71% | 3/8 (24-25) + 17/20 (22-23), unverified | 7.5 |
+| 13 | NITK · Power & Energy Systems | 71% | 20/28 (24-25), unverified | – |
+| 14 | Goa · VLSI | 71% | 7/8 (25-26) + 5/9 (24-25) | 21 (average) |
+| 15 | Warangal · PE&D | 70% | 16/27 (25-26) + 22/27 (24-25) | 13 |
+| 16 | SVNIT · Power System | 70% | 0/1 (24-25) + 7/9 (23-24) | 7 |
+| 17 | Calicut · HV & Renewable | 69% | 1/1 (24-25) + 8/12 (22-23), unverified | 4.8 |
+| 18 | Warangal · Smart Electric Grid | 67% | 18/27 (25-26) + 12/18 (24-25) | 11 |
+| 19 | Kurukshetra · Renewable Energy Systems | 67% | 3/5 + 3/4 ⚠️ small batch | 10.5 |
+| 20 | Puducherry · VLSI Design | 67% | 3/5 + 3/4 ⚠️ small batch, dept | 10 |
+| 21 | MNIT · Power Systems Mgmt | 64% | 7/11 (23-24) | 12.1 (EE dept) |
+| 22 | Puducherry · CSE | 60% | 4/6 + 2/4, dept | 13.9 |
+| 23 | Goa · PE & Power Systems | 60% | 6/8 + 0/2 | 6 (average) |
+| 24 | Kurukshetra · Control System | 57% | 5/9 + 3/5 | 10.4 |
+| 25 | Trichy · Industrial Automation | 56% | 42.9% / 70.0% | 11 (institute median) |
+| 26 | Jalandhar · Artificial Intelligence | 52% | 13/25 (23-25) + 3/6 (22-24) | 8.5 |
+| 27 | Puducherry · Power Electronics | 50% | 0/1 + 1/1 ⚠️ small batch | 6 |
+| 28 | VNIT · Biomedical | 50% | 0/1 + 1/1 ⚠️ small batch | 3.54 |
+| 29–34 | Rourkela · VLSI & Embedded, ML & SP, Electronics & Instrumentation, Signal & Image Processing, Communication & Networks, RF & Microwave | 48% | 43/84 + 38/84 (ECE dept, unverified) | 17.75 |
+| 35 | MNIT · Power Systems | 48% | 3/8 + 7/13 | 12 (EE dept) |
+| 36–38 | Rourkela · PE&D, Control & Automation, Power System | 43% | 29/76 + 36/76 (EE dept) | 9 |
+| 39 | Kurukshetra · VLSI & Embedded | 41% | 11/46 (25-26) + 27/47 (24-25) | 24 |
+| 40 | Jalandhar · EV Design | 40% | 2/5 ⚠️ small batch | 20 |
+| 41 | SVNIT · Control & Automation | 40% | 1/3 + 3/7 | 10 |
+| 42 | Kurukshetra · Power System | 40% | 4/8 + 0/2 | 10 |
+| 43 | Raipur · Power System & PE | 35% | 3/13 + 6/13, dept | 9 |
+| 44 | Uttarakhand · PE & EV | 33% | 1/3 ⚠️ small batch | 6.25 |
+| 45 | Kurukshetra · Embedded System Design | 33% | 6/26 (25-26) + 10/23 (24-25) | 24 |
+| 46 | Jalandhar · Machine Intelligence & Automation | 30% | 3/5 + 0/5 | 6 |
+| 47 | Raipur · VLSI & Embedded | 15% | 5/22 + 0/12, dept | 8.63 |
+| 48 | Raipur · Energy & Environment | 14% | 0/3 + 1/4 | – |
+| 49 | Kurukshetra · PE&D | 11% | 1/8 + 0/1 | 10.5 |
+| 50 | Jalandhar · Renewable Energy | 7% | 0/11 + 1/4 | 6 |
+| 51 | Jalandhar · Industrial Engg & Data Analytics | 0% | 0/3 | – |
+| 52 | Uttarakhand · Microelectronics & VLSI | 0% | 0/5 + 0/1 | – |
+
+## Table 2: whole-institute NIRF figures only (54 programmes)
+These figures are NIRF all-PG, 2-year, for the latest graduating year. Every programme at an institute shares the same figure, so it says little about any single programme.
+
+| # | NIT (programmes) | % placed | Placed / graduating | Median |
+|---|---|---|---|---|
+| 1 | Calicut (Sustainable Energy) | 89% | 384/430 | 11.28 |
+| 2 | NITK (SP & ML) | 87% | 555/641 | 10 |
+| 3 | MNNIT (Signal Processing, Geoinformatics) | 81% | 216/267 | 8.8 |
+| 4 | Rourkela (Semiconductor Devices, Biomedical) | 79% | 329/416 | 13.5 |
+| 5 | MNIT (Semiconductor Materials & Devices, Industrial Engg, Materials Engg) | 75% | 157/210 | 10.5 |
+| 6 | Warangal (AI, EV) | 66% | 356/539 | 10 |
+| 7 | MANIT (all 5: Automation & Robotics, Semiconductor & Quantum, Smart Manufacturing, IE&M, Renewable) | 65% | 143/219 | 10.39 |
+| 8 | Jamshedpur (Data Science, PE&D, Power Systems) | 65% | 73/113 | 12.5 |
+| 9 | Durgapur (all 5: Operations Research, Robotics & AI, PE & Drives, I&C, Power System) | 63% | 91/145 | 13.98 |
+| 10 | Srinagar (Power & Energy System) | 61% | 93/152 | 8.75 |
+| 11 | Arunachal (Innovation & Entrepreneurship) | 57% | 4/7 | 8.5 |
+| 12 | Meghalaya (VLSI & Embedded) | 54% | 13/24 | 7.5 |
+| 13 | Andhra Pradesh (PE&D) | 53% | 8/15 | 7.85 |
+| 14 | Silchar (all 9 programmes) | 45% | 107/240 | 6.8 |
+| 15 | Jalandhar (IC & RF System, Energy & Environmental) | 41% | 121/292 | 16 |
+| 16 | Hamirpur (all 4 programmes) | 41% | 76/184 | 8.62 |
+| 17 | Raipur (Industrial Engg & Mgmt, Medical Devices) | 32% | 33/102 | 5.5 |
+| 18 | Uttarakhand (Power System & RE) | 25% | 3/12 | 6.5 |
+| 19 | Patna (Power System, Control System, Intelligent Transport) | 9% | 9/104 | 7.2 |
+| 20 | Sikkim (all 5 programmes) | 0% | 0/10 | – |
+
+## What the ranking shows
+- **Only two programmes have both high % placed and a high package on real data:**
+  - **Jalandhar VLSI:** 83% placed, median 20, 63 students over two years.
+  - **Goa VLSI:** 71% placed, average 21, 17 students.
+- **Kurukshetra VLSI and Embedded pay the most (median 24) but place only 33–41%.**
+- **Reliable core seats pay little.**
+  - SVNIT PE & Drives: 95% placed, median 10.
+  - Warangal Power Systems: 82% placed, median 9.3.
+  - The best-paying core seat, Warangal PE&D, pays 13 at 70% placed.
