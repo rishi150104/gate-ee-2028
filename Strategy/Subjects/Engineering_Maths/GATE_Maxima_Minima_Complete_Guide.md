@@ -774,7 +774,7 @@ The full text is in `Maxima_Minima_Questions.md`. ✓ means the answer matches t
 # 9. Practice: 25 questions with answers
 
 All new, easy to hard. Time: 50 minutes. The answers were checked by computer (theory statements by counter-examples).
-**Before each one, write the move you will use.** 21 or more correct means this topic is done.
+**Before each one, write the move you will use.** 21 or more correct means you are ready for the 100-question set, `GATE_Practice_Problems_for_Maxima_Minima.md`.
 
 
 ## Easy (1 mark each)

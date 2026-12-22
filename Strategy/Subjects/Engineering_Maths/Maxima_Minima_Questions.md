@@ -79,7 +79,7 @@ Minimum of the real valued function $f(x)=(x-1)^{2/3}$ occurs at $x$ equal to
 If the sum of the diagonal elements of a $2\times2$ matrix is $-6$, then the maximum possible value of determinant of the matrix is ______.
 
 ### EE 2015 Set 1, Q.36 (2 marks, MCQ)
-The maximum value of $a$ such that the matrix $\begin{bmatrix}-3&0&-2\cr1&-1&0\cr0&a&-2\end{bmatrix}$ has three linearly independent real eigenvectors is
+The maximum value of $a$ such that the matrix $\begin{bmatrix}-3&0&-2\cr1&-1&0\cr0&a&-2\end{bmatrix}$ has three linearly independent real eigenvectors is (Note: Strictly, at the answer itself two eigenvalues join, so the value is a limit that is not quite reached. Choose the limiting value.)
 - (A) $\frac2{3\sqrt3}$
 - (B) $\frac1{3\sqrt3}$
 - (C) $\frac{1+2\sqrt3}{3\sqrt3}$
@@ -457,7 +457,7 @@ Let $\max\lbrace a,b\rbrace$ denote the maximum of two real numbers $a$ and $b$.
 - (D) It is differentiable on its domain.
 
 ### CE 2022 Set 2, Q.36 (2 marks, MCQ)
-Consider the polynomial $f(x)=x^3-6x^2+11x-6$ on the domain $S$ given by $1\le x\le3$. The first and second derivatives are $f'(x)$ and $f''(x)$. Consider the following statements:<br>I. The given polynomial is zero at the boundary points $x=1$ and $x=3$.<br>II. There exists one local maxima of $f(x)$ within the domain $S$.<br>III. The second derivative $f''(x)>0$ throughout the domain $S$.<br>IV. There exists one local minima of $f(x)$ within the domain $S$.<br>The correct option is:
+Consider the polynomial $f(x)=x^3-6x^2+11x-6$ on the domain $S$ given by $1\le x\le3$. The first and second derivatives are $f'(x)$ and $f''(x)$. Consider the following statements:<br>I. The given polynomial is zero at the boundary points $x=1$ and $x=3$.<br>II. There exists one local maxima of $f(x)$ within the domain $S$.<br>III. The second derivative $f''(x)>0$ throughout the domain $S$.<br>IV. There exists one local minima of $f(x)$ within the domain $S$.<br>The correct option is: (Note: Count only the turning points inside the interval, not its ends.)
 - (A) Only statements I, II and III are correct.
 - (B) Only statements I, II and IV are correct.
 - (C) Only statements I and IV are correct.
