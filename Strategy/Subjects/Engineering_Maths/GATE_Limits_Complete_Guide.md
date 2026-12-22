@@ -144,7 +144,7 @@ Question sources: GATE past-paper lists for EE, ECE, IN, ME, CE and CS (Examside
 | f′/g′ has no limit | x sin x/(x² + 1), x → ∞ | (sin x + x cos x)/2x | Squeeze: ≤ x/(x²+1) | **0** |
 | **Not indeterminate** | sin x/(1 + cos x), x → 0 | Gives ∞ (**wrong**) | Plug in: 0/2 | **0** |
 | Applied once too often | x²/(x² + sin x), x → 0 | Second round gives 1 (**wrong**) | After the first round it is 0/1 | **0** |
-| **Hopeless by hand** (GATE ME 2017) | (x³ − sin³x)/x⁵ | Needs 5 rounds | sin³x = x³ − x⁵/2 | **1/2** |
+| **Hopeless by hand** | (x³ − sin³x)/x⁵ | Needs 5 rounds | sin³x = x³ − x⁵/2 | **1/2** |
 | Hopeless | (tan(tan x) − sin(sin x))/(tan x − sin x) | Needs 7 rounds | Series: x³ over x³/2 | **2** |
 | Hopeless | (eˣ sin x − x − x²)/x³ | Product rule 3 times | eˣ sin x = x + x² + x³/3 | **1/3** |
 | Hopeless | ((1+x)^{1/x} − e)/x | Derivative of a variable power, then another 0/0 | e^{ln(1+x)/x} = e(1 − x/2 + …) | **−e/2** |
@@ -296,14 +296,14 @@ Rules:
 | IN 1999 | (1/10)(1 − e^{−j5x})/(1 − e^{−jx}) | complex equivalents | 0.5 |
 | ME 2016 | ln(1+4x)/(e^{3x} − 1) | equivalents | 4/3 |
 | ME 2016 (reconstructed) | √(x²+x−1) − x | b/2 result | 1/2 |
-| ME 2015 (reconstructed) | sin x/(2 sin x + x cos x) | equivalents | 1/3 |
+| ME 2015 Set 3, Q.26 | −sin x/(2 sin x + x cos x) | equivalents | −1/3 |
 | ME 2015 | (1 − cos x²)/(2x⁴) | standard | 1/4 |
 | ME 2014 | (e^{2x} − 1)/sin 4x | equivalents | 1/2 |
-| ME 2014 | x sin x/(1 − cos x) | equivalents | 2 |
+| ME 2014 Set 1, Q.2 | (x − sin x)/(1 − cos x) | series | 0 |
 | ME 2012 | (1 − cos x)/x² | standard | 1/2 |
 | ME 2008 | (x^{1/3} − 2)/(x − 8) | (xⁿ − aⁿ)/(x − a) | 1/12 |
 | ME 2007 | (eˣ − 1 − x − x²/2)/x³ | series | 1/6 |
-| ME 2017 (reconstructed) | (x³ − sin³x)/x⁵ | series | 1/2 |
+| ME 2017 Set 1, Q.2 | (x³ − sin x)/x | split | −1 |
 | CE 2021 | x ln x/(1 + x²), x → ∞ | growth order | 0 |
 | CE 2021 | 1/ln x − 1/(x − 1), x → 1 | t = x − 1, series | 0.5 |
 | CE 2020 (reconstructed) | (x² − 5x + 4)/(4x² + 2x) | leading coefficients | 0.25 |

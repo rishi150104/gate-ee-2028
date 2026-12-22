@@ -123,7 +123,7 @@ Sources: `Lectures/Engineering Mathematics/Lecture 3/short_notes.md`, `Lecture 4
   - x² sin(1/x)/sin x → 0
 - **It isn't indeterminate:** sin x/(1+cos x) at 0 is 0/2 = 0. Applying L'Hospital here gives a wrong answer.
 - **Too many rounds by hand:** use series.
-  - (x³−sin³x)/x⁵ → 1/2 (ME 2017)
+  - (x³−sin³x)/x⁵ → 1/2
   - (eˣ sin x − x − x²)/x³ → 1/3
   - ((1+x)^{1/x} − e)/x → −e/2
   - (sin tan x − tan sin x)/x⁷ → −1/30
