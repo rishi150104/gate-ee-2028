@@ -162,6 +162,6 @@ The interval covers the fit uncertainty, the year's own misfit (I.1, last column
 
 ### I.6 Caveats
 - Only 7 or 8 points per year, and the two official sources disagree at some of them (up to 19% in 2025). That disagreement is added to the bands as noise, but it limits any model.
-- The threshold is 50 marks. With 40 (`py -3.13 tail.py 40`) every row of I.3 stays inside the band shown, except 2026 at 80 marks (17 instead of 13); 2026 fits worse there (worst error 28%).
+- The threshold is 50 marks. With 40 (`py -3.13 tail.py 40`) every row of I.3 stays inside the band shown. 2026 moves the most (17 instead of 13 at 80 marks) and fits worse at that threshold (worst error 28%).
 - The mixed column treats 2028 as equally likely to resemble 2024, 2025 or 2026. It assumes no growth in the number of strong candidates, unlike the extrapolation in section H.
 - Marks at or above 2023's level of 66 and 2024's of 77 are extrapolations beyond that year's topper.
