@@ -1,6 +1,6 @@
 # Limits: full revision (Lectures 3 and 4 plus the complete guide)
 
-Sources: `Lectures/Engineering Mathematics/Lecture 3/short_notes.md`, `Lecture 4/short_notes.md`, `Strategy/Subjects/Engineering_Maths/GATE_Limits_Complete_Guide.md`.
+Sources: `Lectures/Engineering Mathematics/Lecture 3/short_notes.md`, `Lecture 4/short_notes.md`, `Strategy/Subjects/Engineering_Maths/GATE_Limits_Complete_Guide.md`. For the same material taught slowly from zero, with practice and full solutions: `Limits_Full_Revision.md`.
 
 ## 1. What a limit is
 - **lim_{x→a} f(x) = l** means f(x) gets close to l as x gets close to a, from both sides. f(a) does not need to exist, but f must be defined in a small interval around a.
