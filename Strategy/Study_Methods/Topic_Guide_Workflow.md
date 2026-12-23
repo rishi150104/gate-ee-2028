@@ -26,8 +26,8 @@ So, for each topic:
 3. **Every answer is verified** with sympy or numerically. A wrong answer in the guide is worse than no guide.
 4. **Everything is committed and pushed**, so it survives this session.
 5. **It is a solving guide, not a manipulation guide.** (The student's correction, 2026-12-22 and 2026-12-23.) Every guide teaches five skills with equal care: the concept and when each rule is allowed; recognising the type; choosing the method; rewriting the question; carrying it through and checking. So every guide needs a "when is it allowed" table, a "which method" table, at least one full solution with all the steps, a list of usual slips, and a check for each answer type. Never call the moves "the heart" of a guide.
-
-"Very detailed" means completeness of question types and fallbacks. It does not mean long prose: keep the explanations tight, but no question type and no fallback may be missing.
+6. **Explain everything in detail.** (The student, 2026-12-23: "make everything detailed". This replaces the older "keep it tight" rule.) For every question type give: why the method works; worked examples from easy to GATE level with every step shown; a check; one common wrong solution and why it is wrong. A one-line method in a table is only a summary, never the explanation.
+7. **Every practice set has full solutions** in a last part called `# Full solutions`: type, method and why, numbered steps, answer, check, common mistake. Also check that the given data fit together (a "New" question once gave two values that could not both be true).
 
 ---
 
