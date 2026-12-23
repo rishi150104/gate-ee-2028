@@ -4,7 +4,7 @@
 
 ## Key concepts
 - **Exact vs practical value:** several standard limits equal 1 exactly, but approach it from one side ($1^+$ above, $1^-$ below). The side decides the greatest-integer value: $[1^+]=1$, $[1^-]=0$ [slides 2–5].
-- **Graph test:** compare the curve with $y=x$ near the origin. Above the line gives $1^+$, below gives $1^-$ ($\sin^{-1}x$, $\tan x$, $e^x-1$ above; $\sin x$, $\tan^{-1}x$, $\ln(1+x)$ below) [slides 6, 8, 10].
+- **Graph test:** compare the curve with $y=x$ near the origin. Above the line gives $1^+$, below gives $1^-$ ($\sin^{-1}x$, $\tan x$, $e^x-1$ above; $\sin x$, $\tan^{-1}x$, $\ln(1+x)$ below) [slides 6, 8, 10]. **Correction:** this reads the side for $x>0$. For $x<0$, dividing by a negative $x$ reverses it. $\sin$, $\tan$ and their inverses are odd, so both sides agree; for $e^x-1$ and $\ln(1+x)$ the two sides differ.
 - **Inverse or reciprocal flips the side:** $\frac{\sin x}{x}\to1^-$ but $\frac{\sin^{-1}x}{x},\frac{x}{\sin x}\to1^+$; $\frac{\tan x}{x}\to1^+$ but $\frac{\tan^{-1}x}{x},\frac{x}{\tan x}\to1^-$ [slide 7].
 
 ![Slide 7: tree diagram of 1⁺/1⁻ for sin, tan, their inverses and reciprocals](slides/p07.jpg)
@@ -24,8 +24,8 @@
 ## Formula sheet
 - $\lim_{x\to0}\frac{\sin^{-1}x}{x}=1^+$, $\left[\cdot\right]\to1$; series $\frac{\sin^{-1}x}{x}=1+\frac{x^2}{3!}+\dots$ [slides 2, 3]
 - $\lim_{x\to0}\frac{\tan^{-1}x}{x}=1^-$, $\left[\cdot\right]\to0$; series $1-\frac{x^2}{3}+\dots$ [slides 4, 5]
-- $\ln(1+x)=x-\frac{x^2}{2}+\frac{x^3}{3}-\dots$ ($-1<x\le1$); $\lim_{x\to0}\frac{\ln(1+x)}{x}=1^-$, $\left[\cdot\right]\to0$ [slide 8]
-- $e^x=1+x+\frac{x^2}{2!}+\dots$; $\lim_{x\to0}\frac{e^x-1}{x}=1^+$, $\left[\cdot\right]\to1$ [slide 10]
+- $\ln(1+x)=x-\frac{x^2}{2}+\frac{x^3}{3}-\dots$ ($-1<x\le1$); $\lim_{x\to0}\frac{\ln(1+x)}{x}=1$. $x\to0^+$: $1^-$, $\left[\cdot\right]\to0$; $x\to0^-$: $1^+$, $\left[\cdot\right]\to1$; so two-sided $\left[\cdot\right]$ DNE (slide gives only $1^-$ and 0) [slide 8]
+- $e^x=1+x+\frac{x^2}{2!}+\dots$; $\lim_{x\to0}\frac{e^x-1}{x}=1$. $x\to0^+$: $1^+$, $\left[\cdot\right]\to1$; $x\to0^-$: $1^-$, $\left[\cdot\right]\to0$; so two-sided $\left[\cdot\right]$ DNE (slide gives only $1^+$ and 1) [slide 10]
 - $\lim_{x\to0}\frac{a^x-1}{x}=\ln a$ ($a>0$) [slide 11]
 - $\lim_{x\to0}\frac{\log_a(1+x)}{x}=\log_a e$; e.g. $\lim\frac{\log_{10}(1+h)}{h}=\log_{10}e=0.4343$ [slides 9, 13]
 - $\lim_{x\to a}\frac{x^n-a^n}{x-a}=na^{n-1}$ [slide 12]
@@ -61,8 +61,8 @@
 - MCQ and numerical questions both appear (Q15, Q23, assignment Q2, Q11, Q12, Q19, Q20) [slides 25, 37, 44, 53, 54, 61, 62]. No GATE weightage is written on the slides.
 
 ## Quick self-test
-1. $\lim_{x\to0}\left[\frac{\tan^{-1}x}{x}\right]$ and $\lim_{x\to0}\left[\frac{e^x-1}{x}\right]$?
-   **Answer:** 0 (value is $1^-$) and 1 (value is $1^+$) [slides 5, 10].
+1. $\lim_{x\to0}\left[\frac{\tan^{-1}x}{x}\right]$ and $\lim_{x\to0^+}\left[\frac{e^x-1}{x}\right]$?
+   **Answer:** 0 (value is $1^-$) and 1 (value is $1^+$ from the right) [slides 5, 10]. From the left the second one is 0, so for two-sided $x\to0$ it DNE.
 2. $\lim_{x\to0}\left(\frac{\tan x}{x}\right)^{1/x^2}$?
    **Answer:** $1^\infty$; $L=\lim\frac{\tan x-x}{x^3}=\frac13$, so $e^{1/3}$ [slide 23].
 3. $\lim_{x\to0}x^x$?

@@ -58,8 +58,8 @@
 ### 2.4 Logarithmic limits
 - $y=\log(1+x)$ is $\log x$ **shifted left by 1 unit**. It passes through the origin and has the vertical asymptote $x=-1$ [slide 8].
   - On the graph the teacher marks the point $x=1$ where $\log x$ (yellow) cuts the x-axis, and draws an arrow from it to the origin: the shift moves that crossing from $x=1$ to $x=0$ [slide 8].
-- $\log(1+x)$ lies below $y=x$ (it touches the line at the origin), so $\log(1+x)<x$ and $\frac{\log(1+x)}{x}<1$ [slide 8].
-- From the series, $\frac{\ln(1+x)}{x}=1-\frac{x}{2}+\dots$, so $\lim_{x\to0}\frac{\ln(1+x)}{x}=1^-$ and $\lim\left[\frac{\ln(1+x)}{x}\right]=0$ [slide 8].
+- $\log(1+x)$ lies below $y=x$ (it touches the line at the origin), so $\log(1+x)<x$ and, for $x>0$, $\frac{\log(1+x)}{x}<1$ [slide 8]. For $x<0$ the division by a negative $x$ reverses this to $>1$ (correction, see Section 15).
+- From the series, $\frac{\ln(1+x)}{x}=1-\frac{x}{2}+\dots$, so $\lim_{x\to0^+}\frac{\ln(1+x)}{x}=1^-$ and $\lim_{x\to0^+}\left[\frac{\ln(1+x)}{x}\right]=0$ [slide 8]. From the left the value is $1^+$ and the bracket gives 1, so the two-sided bracket limit DNE (correction).
 - **Shifting trick:** when $x\to a$, put $x-a=h\to0$ to turn the limit into a standard one [slide 9].
 
 ![Slide 8: log x (yellow) shifted left by 1 to give log(1+x) (green), lying below y = x; Taylor series on the right](slides/p08.jpg)
@@ -67,8 +67,8 @@
 ### 2.5 Exponential limits
 - $e^x-1$ is $e^x$ **shifted down by 1**. It passes through the origin and has the horizontal asymptote $y=-1$ [slide 10].
   - On the graph the teacher marks the y-intercept 1 of $e^x$ (orange) and its horizontal asymptote $y=0$ (red, the negative x-axis). After the downward shift these become the origin and $y=-1$ for $e^x-1$ (green) [slide 10].
-- $e^x-1$ lies above $y=x$, so $e^x-1>x$ and $\frac{e^x-1}{x}>1$ [slide 10].
-- From the series, $\frac{e^x-1}{x}=1+\frac{x}{2!}+\frac{x^2}{3!}+\dots$, so the limit is $1^+$ and the greatest-integer limit is 1 [slide 10].
+- $e^x-1$ lies above $y=x$, so $e^x-1>x$ and, for $x>0$, $\frac{e^x-1}{x}>1$ [slide 10]. For $x<0$ this reverses to $<1$ (correction, see Section 15).
+- From the series, $\frac{e^x-1}{x}=1+\frac{x}{2!}+\frac{x^2}{3!}+\dots$, so for $x\to0^+$ the limit is $1^+$ and the greatest-integer limit is 1 [slide 10]. From the left the value is $1^-$ and the bracket gives 0, so the two-sided bracket limit DNE (correction).
 - **Generalisation** (boxed on the slide): $\lim_{x\to0}\frac{e^x-1}{x}=1$ and $\lim_{x\to0}\frac{a^x-1}{x}=\log_e a$ [slide 11].
 
 ![Slide 10: e^x (orange) shifted down by 1 to give e^x − 1 (green), lying above y = x; series and the 1⁺ result](slides/p10.jpg)
@@ -108,8 +108,8 @@
 - **$1^+$ (practical value):** the expression approaches 1 through values **greater** than 1 [slide 2, slide 3].
 - **$1^-$:** the expression approaches 1 through values **less** than 1 [slide 4, slide 5].
 - **$[\,\cdot\,]$ (greatest integer function):**
-  - $[1^+]=1$, used for $\left[\frac{\sin^{-1}x}{x}\right]$ and $\left[\frac{e^x-1}{x}\right]$.
-  - $[1^-]=0$, used for $\left[\frac{\tan^{-1}x}{x}\right]$ and $\left[\frac{\ln(1+x)}{x}\right]$.
+  - $[1^+]=1$, used for $\left[\frac{\sin^{-1}x}{x}\right]$ and (only for $x\to0^+$) $\left[\frac{e^x-1}{x}\right]$.
+  - $[1^-]=0$, used for $\left[\frac{\tan^{-1}x}{x}\right]$ and (only for $x\to0^+$) $\left[\frac{\ln(1+x)}{x}\right]$.
 
   [slides 3, 5, 8, 10]
 - **Case 02 ($1^\infty$ form):** $\lim_{x\to a}[f(x)]^{g(x)}$ with $\lim f(x)=1$ and $\lim g(x)=\infty$ [slide 19].
@@ -139,15 +139,15 @@
 | $\frac{\sin x}{x}<1$, $\frac{\sin^{-1}x}{x}>1$, $\frac{\tan x}{x}>1$, $\frac{\tan^{-1}x}{x}<1$ | comparison with $y=x$ | near $x=0$ | [slide 6] |
 | $\lim\frac{x}{\sin x}=1^+$, $\lim\frac{x}{\tan x}=1^-$ | reciprocals | $x\to0$ | [slide 7] |
 | $\log_e(1+x)=x-\frac{x^2}{2}+\frac{x^3}{3}-\frac{x^4}{4}+\dots$ | Taylor series | $-1<x\le1$ | [slide 8] |
-| $\frac{\log_e(1+x)}{x}=1-\frac{x}{2}+\frac{x^2}{3}-\frac{x^3}{4}+\dots$; limit $=1^-$; $\lim\left[\frac{\log_e(1+x)}{x}\right]=0$ | | $x\to0$ | [slide 8] |
+| $\frac{\log_e(1+x)}{x}=1-\frac{x}{2}+\frac{x^2}{3}-\frac{x^3}{4}+\dots$; limit $=1^-$; $\lim\left[\frac{\log_e(1+x)}{x}\right]=0$ | from the left: $1^+$ and 1, so two-sided $[\cdot]$ DNE | $x\to0^+$ | [slide 8] |
 | $\lim_{h\to0}\frac{\log_{10}(1+h)}{h}=\frac{1}{\log_e10}=\log_{10}e=0.4343$ | change of base | | [slide 9] |
 | $e^x=1+x+\frac{x^2}{2!}+\frac{x^3}{3!}+\dots$ | Taylor series | all $x$ | [slide 10, slide 27] |
-| $\frac{e^x-1}{x}=1+\frac{x}{2!}+\frac{x^2}{3!}+\dots$; $\lim=1^+$; $\lim\left[\frac{e^x-1}{x}\right]=1$ | | $x\to0$ | [slide 10] |
+| $\frac{e^x-1}{x}=1+\frac{x}{2!}+\frac{x^2}{3!}+\dots$; $\lim=1^+$; $\lim\left[\frac{e^x-1}{x}\right]=1$ | from the left: $1^-$ and 0, so two-sided $[\cdot]$ DNE | $x\to0^+$ | [slide 10] |
 | $\lim_{x\to0}\frac{a^x-1}{x}=\log_e a=\ln a$ | $a>0$ | | [slide 11, slide 12, slide 14] |
 | (1) $\lim_{x\to a}\frac{x^n-a^n}{x-a}=na^{n-1}$ | provable by L'Hospital | | [slide 12] |
 | (2) $\lim_{x\to0}\frac{\sin x}{x}=1^-$ | | | [slide 12] |
 | (3) $\lim_{x\to0}\frac{\tan x}{x}=1^+$ | | | [slide 12] |
-| (4) $\lim_{x\to0}\frac{e^x-1}{x}=1^+$ | | | [slide 12] |
+| (4) $\lim_{x\to0}\frac{e^x-1}{x}=1$ | slide writes $1^+$, true only for $x\to0^+$ | | [slide 12] |
 | (5) $\lim_{x\to0}\frac{a^x-1}{x}=\ln a$ | | | [slide 12] |
 | (6) $\lim\frac{1-\cos mx}{x^2}=\frac{m^2}{2}$ | $m$ constant | $x\to0$ (not written on slide) | [slide 12] |
 | (7) $\lim_{x\to0}\frac{1-\cos mx}{1-\cos nx}=\frac{m^2}{n^2}$ | | | [slide 13] |
@@ -155,7 +155,7 @@
 | (9) $\lim_{x\to\infty}(1+1/x)^{x}=e$ | note $x\to\infty$ (circled) | | [slide 13] |
 | (10) $\lim_{x\to\infty}(1+a/x)^{x/a}=e$ | | | [slide 13] |
 | (11) $\lim_{x\to\infty}\frac{\sin x}{x}=0$ | bounded ÷ ∞ | | [slide 13] |
-| (12) $\lim_{x\to0}\frac{\ln(1+x)}{x}=1^-$ | | | [slide 13] |
+| (12) $\lim_{x\to0}\frac{\ln(1+x)}{x}=1$ | slide writes $1^-$, true only for $x\to0^+$ | | [slide 13] |
 | (13) $\lim_{x\to0}\frac{\log_a(1+x)}{x}=\log_a e$ | | | [slide 13] |
 | (14) $\lim_{x\to0}\frac{\sin^{-1}x}{x}=1^+$ | | | [slide 13] |
 | (15) $\lim_{x\to0}\frac{\tan^{-1}x}{x}=1^-$ | | | [slide 13] |
@@ -179,8 +179,8 @@
 4. For $\tan^{-1}$: L'Hospital gives $\frac{1/(1+x^2)}{1}\to1$. The series $\frac{\tan^{-1}x}{x}=1-\frac{x^2}{3}+\dots$ gives "1 − some value" $=1^-$.
 
 ### 5.2 Log and exponential limits from series [slide 8, slide 10]
-- Divide $\ln(1+x)=x-\frac{x^2}{2}+\dots$ by $x$ to get $1-\frac{x}{2}+\dots$. This tends to $1^-$.
-- $e^x-1=x+\frac{x^2}{2!}+\dots$; divide by $x$ to get $1+\frac{x}{2!}+\dots$. This tends to $1^+$.
+- Divide $\ln(1+x)=x-\frac{x^2}{2}+\dots$ by $x$ to get $1-\frac{x}{2}+\dots$. This tends to $1^-$ for $x\to0^+$ and $1^+$ for $x\to0^-$.
+- $e^x-1=x+\frac{x^2}{2!}+\dots$; divide by $x$ to get $1+\frac{x}{2!}+\dots$. This tends to $1^+$ for $x\to0^+$ and $1^-$ for $x\to0^-$.
 
 ### 5.3 $\lim_{x\to0}\frac{a^x-1}{x}=\ln a$ (added)
 - L'Hospital: $\lim\frac{a^x\ln a}{1}=a^0\ln a=\ln a$. The slide uses this result directly [slide 11, slide 14].
@@ -403,7 +403,8 @@
 ## 7. Traps and common mistakes
 
 - **Exact value vs practical value:** do not stop at "limit = 1" when a greatest-integer bracket is present.
-  - $\left[\frac{\sin^{-1}x}{x}\right]\to1$, $\left[\frac{\tan^{-1}x}{x}\right]\to0$, $\left[\frac{\ln(1+x)}{x}\right]\to0$, $\left[\frac{e^x-1}{x}\right]\to1$.
+  - $\left[\frac{\sin^{-1}x}{x}\right]\to1$, $\left[\frac{\tan^{-1}x}{x}\right]\to0$ from both sides.
+  - $\left[\frac{\ln(1+x)}{x}\right]\to0$ and $\left[\frac{e^x-1}{x}\right]\to1$ only for $x\to0^+$. From the left they give 1 and 0, so for two-sided $x\to0$ both DNE (correction).
 
   [slides 3, 5, 8, 10]
 - **Inverse and reciprocal flip the side.** $\frac{\sin x}{x}\to1^-$ but $\frac{\sin^{-1}x}{x}\to1^+$ and $\frac{x}{\sin x}\to1^+$. $\frac{\tan x}{x}\to1^+$ but $\frac{\tan^{-1}x}{x}\to1^-$ and $\frac{x}{\tan x}\to1^-$ [slide 7].
@@ -513,6 +514,7 @@ None in this lecture.
 - **Slide 58, Assignment Q16:** printed as "a sin hx". Most likely $a\sinh x$ (hyperbolic sine).
 - **Slide 61, Assignment Q19:** printed "Of $\lim_{n\to\infty}$ …". Read it as "If".
 - **Slide 62, Assignment Q20:** the exponents are garbled ("$(1-x^{x})^{2/2}$", "$(1-x^2)^{2/2}$"). Probable intended question: $\beta=\lim_{x\to0}\frac{e^{x^3}-(1-x^3)^{1/3}+\left((1-x^2)^{1/2}-1\right)\sin x}{x\sin^2x}$.
+- **Slides 8 and 10, side of 1:** the slides give $\frac{\ln(1+x)}{x}\to1^-$ and $\frac{e^x-1}{x}\to1^+$ for $x\to0$. The next series terms, $-\frac x2$ and $+\frac x2$, change sign with $x$, so these hold only for $x\to0^+$. The two-sided limits without brackets are still 1, but $\left[\frac{\ln(1+x)}{x}\right]$ and $\left[\frac{e^x-1}{x}\right]$ DNE at 0.
 
 ## 16. Class admin and logistics
 

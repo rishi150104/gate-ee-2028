@@ -40,10 +40,10 @@ Sources: `Lectures/Engineering Mathematics/Lecture 3/short_notes.md`, `Lecture 4
 | tan x/x | 1⁺ | 1 |
 | sin⁻¹x/x | 1⁺ | 1 |
 | tan⁻¹x/x | 1⁻ | 0 |
-| (eˣ−1)/x | 1⁺ | 1 |
-| ln(1+x)/x | 1⁻ | 0 |
+| (eˣ−1)/x | 1⁺ from the right, 1⁻ from the left | x→0⁺: 1; x→0⁻: 0; two-sided: DNE |
+| ln(1+x)/x | 1⁻ from the right, 1⁺ from the left | x→0⁺: 0; x→0⁻: 1; two-sided: DNE |
 
-- **Graph rule:** a curve above y = x gives 1⁺; a curve below gives 1⁻.
+- **Graph rule:** a curve above y = x gives 1⁺; a curve below gives 1⁻. This is for x > 0. For x < 0 the division by a negative x reverses it, so check the left side separately. If the next series term is x², both sides agree; if it is x, they differ.
 - **Taking the inverse or the reciprocal flips the side:** x/sin x → 1⁺, x/tan x → 1⁻.
 
 **Other standard results:**
@@ -136,7 +136,7 @@ Sources: `Lectures/Engineering Mathematics/Lecture 3/short_notes.md`, `Lecture 4
 
 ## 11. Newton–Leibniz (never integrate first)
 - d/dx ∫_{h(x)}^{g(x)} f(t) dt = f(g)·g′ − f(h)·h′. A constant limit contributes 0.
-- (∫₀^{x²} sin√t dt)/x³ → 2/3
+- (∫₀^{x²} sin√t dt)/x³ → 2/3 as x → 0⁺. From the left √(x²) = −x gives −2/3, so the two-sided limit is DNE.
 - (∫₀ˣ sin t² dt)/x³ → 1/3
 - (1/x)∫₀ˣ cos t² dt → 1 (it's an average of the integrand)
 - **Trap:** ∫₋₁¹ dx/x² diverges. Plugging in the limits blindly gives −2, which is wrong.

@@ -11,6 +11,7 @@ One guide for solving every type of limit question, from reading it to checking 
 | 5. Finish and check | Any slip? Does the answer make sense? | 1.3, 12 |
 
 New to limits? Start with `Limits_Continuity_Differentiability_From_Zero.md`; this guide is faster and assumes the basics.
+The exception is **§15**, which teaches four topics from zero: complex z, the final value theorem, sequences, and long sums.
 This replaces `GATE_Limits_Guide.md` and `GATE_Limits_When_LHospital_Fails.md`.
 Every answer was checked with sympy or numerically: about 100 cases, all pass. One sympy result was itself wrong: (n!/nⁿ)^{1/n}. A numeric check confirmed 1/e.
 Question sources: GATE past-paper lists for EE, ECE, IN, ME, CE and CS (Examside). "(reconstructed)" means the question was only partly visible on the source page.
@@ -36,6 +37,7 @@ Question sources: GATE past-paper lists for EE, ECE, IN, ME, CE and CS (Examside
 | [x], {x}, \|x\|, e^{1/x}, tan⁻¹(1/x) | Left and right limits differ, or it isn't differentiable | **One-sided limits + squeeze** | 7 |
 | Σ, Π, n!, recurrence as n → ∞ | Can't differentiate in n | **Riemann sum / ln / Stolz / telescoping / fixed point** | 8 |
 | f(x) = lim_{n→∞} (…) | A different function in each region | **Case-split on \|x\| < 1, = 1, > 1** | 8.6 |
+| Complex z → a | Every direction counts, not only left and right | **Only z: factor or L'Hospital as usual. With z̄, \|z\| or Re z: test directions** | 15.1 |
 | Continuity or differentiability at a point | — | Check left limit = right limit = f(a); for the derivative, use the definition | 9 |
 | f(x, y) | No L'Hospital in two variables | **Matched-degree path / polar** | 10 |
 | sF(s), sinc, e^{jωx} (EE core subjects) | The theorems have conditions | **Check the conditions first** | 11 |
@@ -297,7 +299,7 @@ lim_{x→0} (1 − cos 2x)/(x ln(1 + 3x))
 ## 6. Integral inside the limit: Leibniz rule (never integrate)
 
 The Leibniz rule: d/dx ∫_{a}^{u(x)} f(t) dt = f(u)·u′.
-- lim_{x→0} (∫₀^{x²} sin√t dt)/x³: by L'Hospital this is 2x sin x/(3x²) = **2/3**
+- lim_{x→0⁺} (∫₀^{x²} sin√t dt)/x³: by L'Hospital this is 2x sin x/(3x²) = **2/3**
 - lim_{x→0} (∫₀ˣ sin t² dt)/x³ = sin x²/(3x²) = **1/3**
 - lim_{x→∞} (∫₀ˣ e^{t²}dt)²/∫₀ˣ e^{2t²}dt: first round gives 2∫₀ˣ e^{t²}dt/e^{x²}, then 1/x, so the limit is **0**
 - (1/x)∫₀ˣ cos t² dt → the integrand at 0 = **1** (it's an average)
@@ -344,6 +346,8 @@ Rules:
 ---
 
 ## 8. Sequences, sums and products (n → ∞)
+
+New to these? Read §15.3 (sequences) and §15.4 (long sums) first.
 
 ### 8.1 Riemann sums: pull out 1/n so that k/n appears
 | Limit | Rewrite | Answer |
@@ -448,6 +452,8 @@ Rules:
 
 ## 11. Limits inside EE core subjects
 
+New to Laplace, poles or steady state? Read §15.2 first.
+
 - **Final value theorem:** lim_{t→∞} f(t) = lim_{s→0} sF(s), but **only if every pole of sF(s) is in the open left half-plane.**
   - F = 1/(s(s+2)) gives **1/2**, which is correct: f = (1 − e^{−2t})/2.
   - F = 1/(s − 2) gives 0, but f = e^{2t} → ∞. The theorem is **invalid** here.
@@ -524,10 +530,13 @@ Rules:
 |---|---|---|---|
 | EE 1997 | sin(mθ)/θ | standard | m |
 | EE 2010 | sin t/t at 0 | removable | limit 1 |
+| EE 2017 Set 1, Q.2 | (z²+1)/(z³+2z−i(z²+2)), z → i | factor out (z − i), §15.1 | 2i |
 | EE 1995 (reconstructed) | x sin(1/x), x → ∞ | t = 1/x | 1 |
 | ECE 2007 | sin(θ/2)/θ | standard | 1/2 |
 | ECE 2014 (reconstructed) | (1 + 1/x)ˣ | 1^∞ | e |
 | IN 2016 | √(n²+n) − √(n²+1) | b/2 result | 1/2 |
+| IN 2021, Q.2 | xₙ = 0.5xₙ₋₁ + 1, x₀ = 0 | fixed point, multiplier 0.5, §15.3 | 2 |
+| IN 2007, Q.41 | thermometer error for a ramp kt | final value theorem on the error, §15.2 | −kτ |
 | IN 1999 | (1/10)(1 − e^{−j5x})/(1 − e^{−jx}) | complex equivalents | 0.5 |
 | ME 2016 | ln(1+4x)/(e^{3x} − 1) | equivalents | 4/3 |
 | ME 2016 (reconstructed) | √(x²+x−1) − x | b/2 result | 1/2 |
@@ -611,6 +620,299 @@ Rules:
 | 18 | **−1/30** | 5 | 0/0 with x⁷ below: series to x⁷. In the exam, use the options or leave it for last |
 | 19 | **1/2; for 1/(s − 2) the theorem is invalid because the pole is in the RHP** | 11 | Check the poles **before** using sF(s): −2 is fine, +2 isn't |
 | 20 | **1** | 2.1 | Take e^{sin x} out: (e^u − 1)/u with u = x − sin x → 0 |
+
+---
+
+## 15. From scratch: complex z, final value, sequences, long sums
+
+Sections 8 and 11 are the quick version of three of these. This section starts from zero, for when a line there isn't clear. Each part has the same order: **what you need first → the idea → why it works → examples → where it goes wrong.** Practice with full solutions is in 15.5.
+
+### 15.1 Limits with a complex number z
+
+**What you need first**
+- **i** is the number with **i² = −1**. (In circuits it is written j.) So 1/i = −i, i³ = −i, i⁴ = 1.
+- A **complex number** is z = x + iy. Draw it as the point (x, y) on a plane: x goes right, y goes up. So i is the point (0, 1).
+- **Two factoring rules.** z² − a² = (z − a)(z + a) as usual. And **z² + 1 = (z − i)(z + i)**, because z² + 1 = z² − i². In the same way z² + 4 = (z − 2i)(z + 2i).
+- **Conjugate:** z̄ = x − iy. **Size:** |z|² = x² + y² = z·z̄.
+- **Euler:** e^{iθ} = cos θ + i sin θ. So e^{iπ} = −1.
+
+**The idea.** z → i means that the point z moves towards the point (0, 1). On a line you can come only from the left or the right. On a plane you can come from **every direction**, and all of them must give the same answer.
+
+**Why GATE questions are still easy.** If the expression contains only z (no z̄, |z|, Re z or Im z), it behaves exactly like a real function of x. The direction makes no difference. So **factoring, L'Hospital, series and the standard limits all work without change.** The only new thing is the arithmetic with i.
+
+**Example 1 (easy): lim_{z→2i} (z² + 4)/(z² − 2iz)**
+1. Put z = 2i. Top: (2i)² + 4 = −4 + 4 = 0. Bottom: −4 − 2i·2i = −4 + 4 = 0. Form 0/0.
+2. Top = (z − 2i)(z + 2i). Bottom = z(z − 2i).
+3. Cancel (z − 2i): (z + 2i)/z.
+4. Put z = 2i: 4i/(2i) = **2**. The answer can be a real number.
+
+**Example 2 (GATE EE 2017, Set 1, Q.2): lim_{z→i} (z² + 1)/(z³ + 2z − i(z² + 2))**
+1. Top at i: −1 + 1 = 0. Bottom at i: i³ + 2i − i(−1 + 2) = −i + 2i − i = 0. Form 0/0.
+2. *Look for the bracket that repeats.* z³ + 2z = z(z² + 2). So the bottom is z(z² + 2) − i(z² + 2) = (z − i)(z² + 2).
+3. Top = (z − i)(z + i). Cancel (z − i): (z + i)/(z² + 2).
+4. Put z = i: 2i/(−1 + 2) = **2i**, option (D).
+5. *Check by L'Hospital:* 2z/(3z² + 2 − 2iz). At i the bottom is −3 + 2 + 2 = 1, so 2i ✓
+
+**Common wrong solution:** in step 5, writing −2i·i = −2 instead of **+2**. Then the bottom is −3 and the answer is −2i/3, which isn't an option. Work out i·i slowly.
+
+**Example 3 (the number isn't on an axis): lim_{z→1+i} (z² − 2i)/(z − 1 − i)**
+1. (1 + i)² = 1 + 2i + i² = 2i. So the top is z² − (1 + i)², and the form is 0/0.
+2. Factor: (z − (1 + i))(z + (1 + i)). Cancel.
+3. z + 1 + i at z = 1 + i is **2 + 2i**.
+
+**Example 4 (with e): lim_{z→iπ} (e^z + 1)/(z − iπ)**
+1. e^{iπ} = −1, so the form is 0/0.
+2. L'Hospital: e^z/1 at iπ = **−1**.
+
+**When z̄, |z| or Re z appears: test directions**
+
+*lim_{z→0} z̄/z*
+1. Come along the real axis: z = x, z̄ = x. The ratio is 1.
+2. Come along the imaginary axis: z = iy, z̄ = −iy. The ratio is −1.
+3. 1 ≠ −1, so the limit **does not exist**.
+
+*lim_{z→0} |z|²/z* looks similar, but |z|² = z·z̄, so it is z̄, and that goes to **0** from every direction. Simplify first, and test directions only if something is left.
+
+### 15.2 The final value theorem
+
+**What you need first**
+- **Steady state** = what a signal becomes after a long time: lim_{t→∞} f(t). For f = 5 − 3e^{−2t} it is 5, because e^{−2t} dies.
+- The **Laplace transform** turns f(t) into F(s) = ∫₀^∞ f(t)e^{−st} dt. You need only this table:
+
+| f(t), t > 0 | F(s) | Poles | After a long time |
+|---|---|---|---|
+| 1 (a step) | 1/s | 0 | stays at 1 |
+| t (a ramp) | 1/s² | 0, 0 | grows |
+| e^{−2t} | 1/(s + 2) | −2 | dies |
+| e^{2t} | 1/(s − 2) | +2 | explodes |
+| sin 3t | 3/(s² + 9) | ±3j | swings for ever |
+| e^{−t} sin 3t | 3/((s + 1)² + 9) | −1 ± 3j | dies while swinging |
+
+- A **pole** is a value of s that makes the bottom of F(s) zero. Look at the table: **the real part of the pole decides everything.** Negative dies, positive explodes, zero with a j part swings.
+
+**The theorem:** lim_{t→∞} f(t) = lim_{s→0} sF(s), **only if f really settles.**
+
+**Why it works**
+1. A standard Laplace fact: ∫₀^∞ f′(t)e^{−st} dt = sF(s) − f(0).
+2. Let s → 0. Then e^{−st} → 1, and the left side becomes ∫₀^∞ f′(t) dt = f(∞) − f(0).
+3. So f(∞) − f(0) = lim sF(s) − f(0). Cancel f(0): f(∞) = lim sF(s).
+4. Step 2 used the number f(∞). **If f never settles, that number doesn't exist and the proof is worthless**, although sF(s) at s = 0 may still give a nice-looking number.
+
+**How to test whether it settles.** Write sF(s) and cancel. Every pole that is **left** must have a negative real part. Quick tests without solving:
+
+| Bottom of sF(s) | All real parts negative when |
+|---|---|
+| s + a | a > 0 |
+| s² + as + b | a > 0 and b > 0 |
+| s³ + as² + bs + c | a, b, c > 0 and **ab > c** (ab = c means it swings) |
+
+**The routine**
+1. Write sF(s) and cancel.
+2. Test the poles that are left.
+3. Pass → put s = 0. Fail → write "no final value" and stop.
+
+**Example 1 (easy): F = 12/(s(s + 2)(s + 3))**
+1. sF = 12/((s + 2)(s + 3)).
+2. Poles −2 and −3: both negative ✓
+3. s = 0: 12/6 = **2**.
+
+**Example 2: three traps that all look harmless**
+
+| F(s) | sF(s) at 0 | Poles left | Truth |
+|---|---|---|---|
+| 1/(s − 2) | 0 | +2 | f = e^{2t} → ∞ |
+| 4/(s² + 4) | 0 | ±2j | f = 2 sin 2t, swings |
+| 1/s² | ∞ | 0 (one s is left) | f = t → ∞ |
+
+The first two are dangerous: the 0 looks like a normal answer.
+
+**Example 3: feedback systems.** Unity feedback means that the output Y is compared with the input R, and the error E = R − Y drives G. So Y = GE, which gives **E = R/(1 + G)** and **Y = GR/(1 + G)**.
+
+*G = 10/((s + 2)(s + 5)), unit step input. Find the final error.*
+1. sE = s·(1/s)/(1 + G) = (s + 2)(s + 5)/((s + 2)(s + 5) + 10).
+2. Bottom: s² + 7s + 20. Both coefficients positive ✓ It settles.
+3. s = 0: 10/20 = **0.5**. The output settles at 1 − 0.5 = 0.5.
+
+**Example 4 (GATE EC 2024, Q.13): the same question with G = 6/(s(s + 1)(s + 2))**
+1. sE = s(s + 1)(s + 2)/(s(s + 1)(s + 2) + 6). At s = 0 this is 0, which is option (A).
+2. Test: s³ + 3s² + 2s + 6, so ab = 3 × 2 = 6 and c = 6. **ab = c: it swings.**
+3. The error never settles: option **(D)**.
+
+**Example 5 (GATE IN 2007, Q.41): a ramp.** A thermometer 1/(τs + 1) measures a bath whose temperature is kt. Find the final value of (reading − true).
+1. The input is k/s². The error is (k/s²)(1/(τs + 1) − 1) = (k/s²)·(−τs)/(τs + 1) = −kτ/(s(τs + 1)).
+2. sE = −kτ/(τs + 1). Pole −1/τ: negative ✓
+3. s = 0: **−kτ**. The reading and the bath both go to ∞, but their **difference** settles. Test the quantity that is asked about, not its parts.
+
+**Example 6 (find K): F = (s + 6)/(s(s² + 2s + K)), final value 3.**
+1. sF at 0 is 6/K = 3, so K = 2.
+2. Test: s² + 2s + 2, both positive ✓ **K = 2**. If the test had failed, the right answer would be "no such K".
+
+**Common wrong solution:** testing the poles of F instead of sF. F = 12/(s(s+2)(s+3)) has a pole at 0, so a student says "not allowed". One pole at 0 is fine: it *is* the constant that remains. It cancels in sF.
+
+**Two relatives**
+- **Initial value theorem:** f(0⁺) = lim_{s→∞} sF(s), when the top of F has a lower power than the bottom. For F = (3s + 1)/(s² + 4s + 1): sF → 3s²/s² = **3**. No pole test is needed here.
+- **Discrete signals:** lim_{n→∞} x[n] = lim_{z→1} (1 − z⁻¹)X(z). The poles that are left must lie **inside the unit circle**, |z| < 1. For X = 0.5z/((z − 1)(z − 0.5)): (1 − z⁻¹)X = 0.5/(z − 0.5), pole 0.5 ✓, and z = 1 gives **1**. True signal: 1 − 0.5ⁿ → 1 ✓. For X = z/(z − 2) the formula gives 0, but x[n] = 2ⁿ explodes.
+
+### 15.3 Sequences
+
+**What you need first**
+- A **sequence** is a list of numbers x₁, x₂, x₃, … The small number is only the position in the list. n takes whole values, so you can't differentiate the list itself.
+- lim_{n→∞} xₙ = L means that the terms settle at L.
+- The basic list **rⁿ**: 0.5ⁿ is 0.5, 0.25, 0.125, … → 0, but 2ⁿ → ∞, and (−1)ⁿ jumps between 1 and −1. So **rⁿ → 0 exactly when −1 < r < 1.**
+
+**Kind 1: a formula in n.** Treat n like x → ∞ and use the usual methods.
+- (3n² + n)/(n² + 5): divide by n² → **3**
+- (2ⁿ + 3ⁿ)/3ⁿ⁺¹: divide by 3ⁿ: ((2/3)ⁿ + 1)/3 → **1/3**
+
+**Kind 2: each term is made from the one before (a recursion).**
+
+*The idea.* If the list settles at L, then far along **both** xₙ and xₙ₋₁ are L. Put L in both places and solve. L is called the **fixed point**: feed it in and it comes out unchanged.
+
+**Example 1 (GATE IN 2021, Q.2): xₙ = 0.5xₙ₋₁ + 1, x₀ = 0**
+1. L = 0.5L + 1, so 0.5L = 1 and L = 2.
+2. **Does it settle?** Terms: 0, 1, 1.5, 1.75, 1.875. Yes. The limit is **2**, option (C).
+
+*Why step 2 is needed, and a fast test.* Look at the distance from L. For xₙ = r·xₙ₋₁ + c we have L = rL + c. Subtract: xₙ − L = r(xₙ₋₁ − L). So **each step multiplies the distance by r**, and
+
+xₙ = L + rⁿ(x₀ − L).
+
+It settles exactly when −1 < r < 1 (or if you start exactly at L). In Example 1, r = 0.5: the distance is halved every time. The start x₀ doesn't matter.
+
+**Example 2 (the trap): xₙ = 2xₙ₋₁ + 1, x₀ = 0**
+1. L = 2L + 1 gives L = −1.
+2. r = 2, not between −1 and 1. Terms: 0, 1, 3, 7, 15 → **∞**. The −1 is only where it *would* stay if it started there.
+
+**Example 3 (not a straight line): xₙ₊₁ = √(6 + xₙ), x₀ = 0**
+1. L = √(6 + L), so L² − L − 6 = 0 and L = 3 or −2.
+2. A square root is never negative, so L = **3**.
+3. Terms: 0, 2.449, 2.907, 2.984 ✓ It settles.
+4. *Fast test for any rule xₙ₊₁ = g(xₙ):* near L the multiplier r is the slope g′(L). It settles, from a start near L, if |g′(L)| < 1. Here g′ = 1/(2√(6 + x)) = 1/6 at 3 ✓
+
+**Common wrong solution:** keeping both roots, or choosing −2 because it was found first. Always look at the sign of the terms.
+
+### 15.4 Long sums: from adding to an integral (Riemann sums)
+
+**What you need first**
+- **Σ_{k=1}^{n}** means "put k = 1, 2, …, n and add". Σ_{k=1}^{3} k² = 1 + 4 + 9.
+- **∫₀¹ f(x) dx** is the area under f between 0 and 1.
+
+**The idea.** Cut the piece from 0 to 1 into n strips. Each strip has width **1/n**. The right edges are at 1/n, 2/n, …, n/n, so strip k has height **f(k/n)**. The total area of the strips is
+
+(1/n) Σ_{k=1}^{n} f(k/n).
+
+With more and thinner strips, the steps fit the curve better, and in the limit you get the exact area:
+
+**lim (1/n) Σ f(k/n) = ∫₀¹ f(x) dx**
+
+See it with f = x²: n = 2 gives 0.625, n = 10 gives 0.385, n = 100 gives 0.338, and ∫₀¹ x² dx = 0.333.
+
+**The trap that makes this necessary.** In Σ 1/(n + k) every term goes to 0, so "the sum is 0" looks right. But there are n terms, each about 1/n in size. n × (1/n) isn't 0. The two effects balance, and the integral tells you how.
+
+**The routine**
+1. **Pull 1/n out** (often by dividing by n or n²).
+2. **Write the rest with k/n only.** If a single n or k is left over, it isn't this type yet.
+3. **Translate:** k/n → x, 1/n → dx.
+4. **Ends:** the first k/n and the last k/n, as n → ∞.
+5. Integrate.
+
+**Example 1 (easy): lim Σ_{k=1}^{n} 1/(n + k)**
+1. 1/(n + k) = (1/n)·1/(1 + k/n).
+2. f(x) = 1/(1 + x). Ends: 1/n → 0 and n/n = 1.
+3. ∫₀¹ dx/(1 + x) = **ln 2** = 0.693. Check: n = 10 gives 0.669 ✓
+
+**Example 2 (a root): lim Σ_{k=1}^{n} 1/√(n² + nk)**
+1. √(n² + nk) = n√(1 + k/n), so each term is (1/n)·1/√(1 + k/n).
+2. ∫₀¹ (1 + x)^{−1/2} dx = [2√(1 + x)]₀¹ = 2√2 − 2 = **0.828**.
+
+**Example 3 (other ends): lim Σ_{k=1}^{2n} n/(n² + k²)**
+1. Each term is (1/n)·1/(1 + (k/n)²).
+2. The last k is 2n, so the last k/n is **2**. The strips still have width 1/n.
+3. ∫₀² dx/(1 + x²) = tan⁻¹2 = **1.107**.
+
+**Example 4 (a product): lim ((1 + 1/n)(1 + 2/n)…(1 + n/n))^{1/n}**
+1. ln turns a product into a sum: ln y = (1/n) Σ ln(1 + k/n).
+2. ∫₀¹ ln(1 + x) dx = [(1 + x) ln(1 + x) − x]₀¹ = 2 ln 2 − 1 = 0.386.
+3. Undo the ln: e^{2 ln 2 − 1} = **4/e** = 1.472.
+
+**Example 5 (looks the same, but isn't): lim Σ_{k=1}^{n} 1/√(n² + k)**
+1. Divide: (1/n)·1/√(1 + k/n²). The letter group is k/n², **not** k/n. So this isn't a Riemann sum.
+2. k is at most n, so every term lies between 1/√(n² + n) and 1/√(n² + 1).
+3. There are n terms, so the sum lies between n/√(n² + n) and n/√(n² + 1). Both → 1.
+4. By squeezing, the limit is **1**.
+
+**Common wrong solution:** in Example 3, using the ends 0 to 1 by habit. That gives π/4 = 0.785.
+
+### 15.5 Practice: try first, full solutions below
+
+1. lim_{z→3i} (z² + 9)/(z − 3i)
+2. lim_{z→i} (z⁴ − 1)/(z² + 1)
+3. Does lim_{z→0} Re(z)/z exist?
+4. Final value of f for F = 12/(s(s + 3)(s + 4))
+5. Final value of f for F = (s + 2)/(s(s² + 9))
+6. Unity feedback, G = K/(s(s + 2)(s + 4)), K > 0, unit step. For which K does the output settle, and where?
+7. xₙ₊₁ = 0.2xₙ + 4, x₀ = 100. Find the limit.
+8. xₙ₊₁ = −1.5xₙ + 5, x₀ = 0. Find the limit.
+9. xₙ₊₁ = √(12 + xₙ), x₀ = 0. Find the limit.
+10. lim_{n→∞} Σ_{k=1}^{n} n²/(n + k)³
+11. lim_{n→∞} Σ_{k=1}^{3n} 1/(n + k)
+
+**Full solutions**
+
+**1.** *Type:* 0/0, only z. *Method:* factor.
+1. z² + 9 = (z − 3i)(z + 3i). Cancel.
+2. z + 3i at 3i: **6i**.
+3. *Check:* L'Hospital gives 2z = 6i ✓ *Common mistake:* writing z² + 9 = (z + 3)(z − 3), which is z² − 9.
+
+**2.** *Type:* 0/0, because i⁴ = 1 and i² = −1. *Method:* factor.
+1. z⁴ − 1 = (z² + 1)(z² − 1). Cancel z² + 1.
+2. z² − 1 at i: −1 − 1 = **−2**.
+3. *Check:* L'Hospital: 4z³/(2z) = 2z² = −2 ✓ *Common mistake:* taking i² = 1, which gives 0.
+
+**3.** *Type:* Re(z) appears, so test directions.
+1. Real axis, z = x: x/x = 1.
+2. Imaginary axis, z = iy: Re(z) = 0, so 0.
+3. They differ: **the limit does not exist**. *Common mistake:* testing only the real axis and answering 1.
+
+**4.** *Type:* final value. *Method:* the routine.
+1. sF = 12/((s + 3)(s + 4)). Poles −3, −4 ✓
+2. s = 0: 12/12 = **1**.
+3. *Check:* f = 1 − 4e^{−3t} + 3e^{−4t} → 1, and f(0) = 0 ✓ *Common mistake:* saying it isn't allowed because F has a pole at 0. That one cancels.
+
+**5.** *Type:* final value, with a trap.
+1. sF = (s + 2)/(s² + 9). At s = 0 it is 2/9.
+2. Poles ±3j: the real part is 0, so f swings for ever. **No final value.**
+3. *Common mistake:* answering 2/9. That is only the middle level that f swings around.
+
+**6.** *Type:* final value with a letter. *Method:* poles first.
+1. sY = K/(s(s + 2)(s + 4) + K). Bottom: s³ + 6s² + 8s + K.
+2. It settles when ab > c: 6 × 8 = 48 > K. So **0 < K < 48**.
+3. For those K, s = 0 gives K/K = **1**. The output reaches the input and the error is 0.
+4. At K = 48 it swings, and above 48 it grows. *Common mistake:* answering "1 for every K".
+
+**7.** *Type:* straight-line recursion.
+1. L = 0.2L + 4, so 0.8L = 4 and L = 5.
+2. r = 0.2, between −1 and 1 ✓ The limit is **5**.
+3. *Check:* 100, 24, 8.8, 5.76, 5.15 ✓ *Common mistake:* thinking that the start 100 changes the limit.
+
+**8.** *Type:* the same, with a trap.
+1. L = −1.5L + 5 gives L = 2.
+2. r = −1.5 is outside −1 to 1. Terms: 0, 5, −2.5, 8.75, −8.125. The swings grow, so there is **no limit**.
+3. *Common mistake:* answering 2 without looking at r.
+
+**9.** *Type:* recursion with a root.
+1. L² = 12 + L, so (L − 4)(L + 3) = 0 and L = 4 or −3.
+2. The terms are never negative: **4**.
+3. *Check:* 0, 3.464, 3.932, 3.991 ✓
+
+**10.** *Type:* long sum.
+1. n²/(n + k)³ = n²/(n³(1 + k/n)³) = (1/n)·1/(1 + k/n)³.
+2. ∫₀¹ (1 + x)^{−3} dx = [−1/(2(1 + x)²)]₀¹ = −1/8 + 1/2 = **3/8**.
+3. *Check:* n = 100 gives 0.3706 ✓ *Common mistake:* saying 0 because each term → 0.
+
+**11.** *Type:* long sum with other ends.
+1. Each term is (1/n)·1/(1 + k/n). The last k/n is 3n/n = 3.
+2. ∫₀³ dx/(1 + x) = ln 4 = **1.386**.
+3. *Common mistake:* using 0 to 1, which gives ln 2.
 
 ---
 
