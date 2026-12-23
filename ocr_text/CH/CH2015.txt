@@ -1,0 +1,1045 @@
+=== PAGE 1 ===
+Graduate Aptitude Test in Engineering
+Notations :
+1.Options shown in green color and with
+icon are correct.
+2.Options shown in red color and with  icon are incorrect.
+QuestionPaperName:
+CH:CHEMICALENGINEERING31stJanShift1
+Number ofQuestions:
+65
+Total Marks:
+100.0
+General Aptitude
+Number of Questions:
+10
+Section Marks:
+15.0
+Q.1 toQ.5carry1 mark each&Q.6 toQ.10 carry 2 marks each.
+QuestionNumber:1QuestionType:MCQ
+Choose the most appropriate word from the options given below to complete the following
+sentence.
+Theprincipalpresented thechiefguestwith a
+astokenofappreciation.
+(A)momento
+(B)memento
+(C)momentum
+(D) moment
+Options :
+1. ∞A
+2.
+3. × C
+口
+4.
+QuestionNumber:2 QuestionType :MCQ
+Choose the appropriate word/phrase,out of thefour options givenbelow,to complete thefollowing
+sentence:
+Frogs
+(A) croak
+(B) roar
+(C) hiss
+(D) patter
+Options :
+1.VA
+2. ∞ B
+3. ∞C
+4.D
+Question Number : 3 Question Type : MCQ
+=== PAGE 2 ===
+Choose thewordmostsimilarinmeaning to thegivenword:
+Educe
+(A) Exert
+(B) Educate
+(C) Extract
+(D)Extend
+Options :
+1. ∞ A
+2. ∞B
+3.Vc
+4.¥D
+Question Number : 4 Question Type : MCQ
+a-b
+a+b
+Operators,and→are defined by. ab=
+ab
+a+b
+Find the value of (66 6)→(66 6).
+(A)-2
+(B)-1
+(C) 1
+(D)2
+Options :
+1. ∞ A
+2. B
+3.Vc
+4.∞D
+Question Number : 5 Question Type : MCQ
+Iflogx(5/7)=-1/3, then the value of x is
+(A)343/125
+(B)125/343
+(C)-25/49
+(D) -49/25
+Options :
+1.VA
+2. B
+3. × c
+4.¥D
+Question Number : 6 Question Type : MCQ
+The following question presents a sentence, part of which is underlined. Beneath the sentence you
+findfourways ofphrasing theunderlinedpart.Following therequirements of thestandardwritten
+English,select the answer thatproduces themosteffective sentence.
+Tuberculosis,togetherwith its effects,ranksone of theleading causesof death inIndia.
+(A)1
+ranksasone oftheleadingcausesofdeath
+(B)
+rank as one of the leading causes of death
+(C)hastherankof one of theleadingcausesof death
+(D)are one of theleading causes of death
+=== PAGE 3 ===
+Options :
+1.VA
+2. ∞B
+3. xC
+4.D
+Question Number : 7 Question Type : MCQ
+Read thefollowingparagraph and choose the correct statement.
+Climatechangehasreduced humansecurity and threatenedhumanwell being.Anignoredreality
+of human progress is thathuman securitylargely dependsuponenvironmental security.Buton the
+contrary,human progress seems contradictory to environmental security.Tokeep upboth at the
+requiredlevelis achallenge tobe addressed byone andall.Oneofthewaystocurb theclimate
+changemaybesuitablescientificinnovations,while the othermaybe theGandhianperspectiveon
+small scaleprogresswithfocus on sustainability.
+(A)
+Human progressand security arepositively associatedwith environmental security.
+(B)
+Humanprogressiscontradictorytoenvironmentalsecurity.
+C
+Humansecurityiscontradictorytoenvironmentalsecurity.
+D
+Humanprogress dependsupon environmental security.
+Options :
+1.A
+2.VB
+3. ∞ C
+4.D
+Question Number :8 Question Type : NAT
+Fill in the missingvalue
+6
+5
+4
+4
+7
+7
+乙
+8
+1
+2
+4
+1
+5
+2
+3
+3
+CorrectAnswer:
+3
+Question Number :9QuestionType :MCQ
+=== PAGE 4 ===
+A cube of side3unitsisformed usingasetof smaller cubes of side1unit.Find theproportion of
+thenumberoffacesofthesmallercubesvisibletothosewhich areNOTvisible.
+(A)1:4
+(B)1:3
+(C)1: 2
+(D)2:3
+Options :
+1. ∞ A
+2. ∞B
+3.
+√c
+4.D
+QuestionNumber:10QuestionType:MCQ
+HumptyDumptysits on awall every daywhilehavinglunch.Thewall sometimesbreaks.A person
+sittingon thewallfallsifthewallbreaks.
+Whichoneofthestatementsbelowislogicallyvalid and canbeinferredfromthe abovesentences?
+(A)HumptyDumpty alwaysfallswhilehavinglunch
+(B)HumptyDumptydoesnotfall sometimeswhilehavinglunch
+(C)HumptyDumptyneverfallsduringdinner
+(D)WhenHumptyDumpty doesnot sit on thewall, thewall doesnot break
+Options :
+1.∞ A
+2.VB
+3. x C
+4.∞D
+Chemical Engineering
+Number ofQuestions:
+55
+SectionMarks:
+85.0
+Q.11 toQ.35carry 1 mark each &Q.36 to Q.65 carry 2 marks each.
+QuestionNumber:11QuestionType:MCQ
+Thefollowingsetofthreevectors
+3
+and
+4
+2
+is linearly dependent when x is equal to
+(A)
+(B)1
+(C) 2
+(D) 3
+Options :
+1. ∞A
+2.∞B
+3. ∞ C
+Question Number :12Question Type :NAT
+=== PAGE 5 ===
+( 4), if (1)
+For the matrix
+is an eigenvector, the corresponding eigenvalue is
+Correct Answer:
+Question Number : 13 Question Type : MCQ
+dy
+Consider alinearordinarydifferential equation:
++ p(x)y = r(x). Functions p(x) and r(x) are
+dx
+defined and have a continuousfirst derivative.Theintegratingfactorof thisequationisnon-zero.
+Multiplyingthisequationbyitsintegratingfactorconverts thisintoa:
+(A)Homogeneousdifferentialequation
+(B) Non-linear differential equation
+(C) Second order differential equation
+(D)Exact differential equation
+Options :
+1.A
+2. ∞B
+3. x C
+4.
+QuestionNumber:14QuestionType:MCQ
+A complex-valuedfunction,f(z),givenbelowis analyticin domainD:
+f(2)=u(x,y)+iv(x,y)
+z=x+iy
+Whichof thefollowing isNOT correct?
+alaal
+ou
+Ou
+6lb ala
+(A)
+(B)
+oy
+a @l
+(C)
+(D)
+dz
++
+dz
+oy
+oy
+oy
+Options :
+1.VA
+2.B
+3. ∞C
+4.∞D
+QuestionNumber:15QuestionType:MCQ
+A scalar function in the xy-plane is given by Φ(x, y) = x² + y2. If i and j are unit vectors in the
+x and y directions, the direction of maximum increase in the value of Φ at (1,1) is along:
+(A)-2i + 2}
+(B)2i + 2
+(C)-2i - 2j
+(D)2i - 2)
+Options :
+=== PAGE 6 ===
+1.∞A
+2.VB
+3. × C
+4.¥D
+Question Number : 16 Question Type : NAT
+For a pure liquid, the rate of change of vapour pressure with temperature is 0.1 bar/K in the
+temperature range of 300 to 350 K. If the boiling point of the liquid at 2 bar is 320 K, the
+temperature（inK)atwhich it will boil at1 bar（uptoonedecimalplace)is
+CorrectAnswer:
+309 to 311
+QuestionNumber:17QuestionType:MCQ
+Three identical closed systems of a pure gas are takenfrom an initial temperature and pressure (T1,
+P1)to a final state (T2,P2), each by a different path.Which of the following is ALWAYS TRUE for
+the three systems? ( represents the change between the initial and final states; U, S, G, Q and W
+are internal energy, entropy, Gibbs free energy, heat added and work done, respectively.)
+(A)△U,△S,Qare same
+(B) W, △U, △G are same
+(C)△s,W,Qare same
+(D)G,△U,△S are same
+Options :
+1.∞A
+2.  B
+3. ×C
+Question Number :18Question Type :MCQ
+For a gas phase cracking reaction A →B + C at 300°C, the Gibbs free energy of the reaction
+at this temperature is △G°=-2750 J/mol.The pressure is 1 bar and the gas phase can be assumed
+to be ideal.The universal gas constant R=8.314 J/mol.K.The fractional molar conversion of A at
+equilibrium is:
+(A) 0.44
+(B) 0.50
+(C) 0.64
+(D) 0.80
+Options :
+1. ∞ A
+2.∞B
+3. ∞ C
+Question Number :19 Question Type :MCQ
+=== PAGE 7 ===
+If v, u, s and g represent respectively the molar volume, molar internal energy, molar entropy
+and molar Gibbs free energy, then match the entries in the left and right columns below and choose
+the correct option.
+P. -(ou/av)s
+I.
+Temperature
+Q.
+(@g/0P)T
+I1.
+Pressure
+R.
+-(@g/T)p
+III.
+S.
+(ou/0s)v
+IV.
+S
+(A) P-II, Q-III, R-IV, S-I
+(B)P-II Q-IV,R-III, S-I
+(C)P-I, Q-IV, R-II, S-III
+(D)P-III,Q-II,R-IV,S-I
+Options :
+1.
+A
+2.∞B
+3. ×C
+4.D
+QuestionNumber:20QuestionType:NAT
+Two different liquids are flowing through different pipes of the same diameter. In the first pipe,
+the flow is laminar with centerline velocity, Vmax,1, whereas in the second pipe, the flow is
+turbulent. For turbulent flow, the average velocity is 0.82 times the centerline velocity, Vmax,2.
+For equal volumetric flow rates in both the pipes,the ratio Vmax,1/Vmax,2 (up to two decimal
+places) is
+Correct Answer:
+1.6 to 1.7
+QuestionNumber:21QuestionType:MCQ
+For uniform laminarflow over a flat plate, the thickness of the boundary layer,8, at a distance x
+fromtheleadingedgeof theplatefollowstherelation:
+(A) 8(x) αx-1
+(B)(x)αx
+(C) 8(x) α x1/2
+(D) 8(x) αx-1/2
+Options :
+1.∞ A
+2. B
+3. Vc
+4.¥D
+=== PAGE 8 ===
+QuestionNumber:22QuestionType:NAT
+A cylindrical packedbed of height 1 m is filledwith equal sizedspherical particles.The particles
+are nonporous and have a density of 1500 kg/m². The void fraction of the bed is 0.45. The bed is
+fluidized using air (density 1 kg/m²).If the acceleration due to gravity is 9.8 m/s², the pressure
+drop (inPa) across the bed at incipient fluidization (up to one decimal place) is
+CorrectAnswer:
+8080 to8100
+QuestionNumber:23QuestionType:MCQ
+respectively,andplacedatadistance2dapartinvacuum.Aninfinitelylargeflatradiationshield
+(Il) is placed in parallel in between I and I. The emissivities of all the plates are equal. The ratio
+ofthesteadystateradiativeheatfluxeswithandwithouttheshieldis:
+I
+III
+II
+T
+T
+(A) 0.5
+(B) 0.75
+(C) 0.25
+(D) 。
+Options :
+2. B
+3. ∞C
+4.D
+Question Number: 24 Question Type:MCQ
+ForabinarymixtureofcomponentsAandB,NAand Ndenotethetotalmolarfluxesof
+componentsA andB,respectively.JA andJare the correspondingmolardiffusivefluxes.
+Which of thefollowing is truefor equimolar counter-diffusion in the binary mixture?
+(A) NA+NB=Oand JA+JB≠0
+(B)NA+N≠ 0 and JA+JB=0
+(C)NA+NB ≠ 0 and JA+JB ≠ 0
+(D)NA+NB=Oand JA+JB=0
+Options :
+1. ∞A
+2. ∞B
+3. ∞C
+4.√D
+=== PAGE 9 ===
+QuestionNumber:25QuestionType:NAT
+Benzeneisremovedfrom airby absorbingit in a non-volatilewash-oil at1o0kPain a counter-
+currentgas absorber.Gasflowrate is 100mol/min,whichincludes2mol/min ofbenzene.The
+flow rate of wash-oil is 50 mol/min. Vapor pressure of benzene at the column conditions is
+50kPa.Benzeneformsanidealsolutionwiththewash-oil and thecolumnisoperatingatsteady
+state.Gasphase canbe assumed tofollowidealgas law.Neglect the change in molar flow rates of
+liquid and gas phases inside the column.
+For this process, the value of the absorption factor (up to two decimal places) is
+CorrectAnswer:
+0.95 to 1.05
+QuestionNumber:26QuestionType:NAT
+A spherical naphthalene ball of 2 mm diameter is sublimingvery slowly in stagnant air at 25°C.
+Thechangeinthesizeoftheballduringthesublimationcanbeneglected.Thediffusivity of
+naphthalene in air at 25°C is 1.1x10m²/s.
+The value of mass transfer coefficient is B x 10-3 m/s, where B (up to one decimal place) is
+Correct Answer:
+1.0 to 1.2
+Question Number : 27 Question Type : MCQ
+Whichofthefollowingcanchangeifonlythecatalystischangedfor areactionsystem?
+(A)
+Enthalpy of reaction
+(B)
+Activation energy
+(C
+Free energy of the reaction
+(D)Equilibrium constant.
+Options :
+1. ∞A
+2.VB
+3. ∞C
+4.D
+QuestionNumber:28QuestionType:MCQ
+=== PAGE 10 ===
+Forwhichreactionorder,thehalf-lifeofthereactantishalfof thefulllifetime(timefor1oo%
+conversion)ofthereactant?
+(A)
+Zeroorder
+(B)
+Half order
+C
+First order
+D)
+Secondorder
+Options :
+2. B
+3. ×C
+4.D
+Question Number : 29 Question Type : MCQ
+An irreversible,homogeneousreactionAproducts,has therate expression:
+Rate =
+1+50CA
+Ca varies in the range 0.5 - 50 mol/m?.
+ForveryhighconcentrationsofA,thereactionordertendsto:
+(A) 0
+(B) 1
+(C) 1.5
+(D) 2
+Options :
+1. ∞A
+2.VB
+3. × C
+4.
+QuestionNumber:30QuestionType:MCQ
+Match the output signals as obtained from four measuring devices in response to a unit step
+change in the input signal.
+P: Gas chromatograph, with a long capillary
+tube
+Output
+I
+Q:Venturi tube
+Signal
+R: Thermocouplewith first order dynamics
+S:Pressuretransducerwithsecondorder
+dynamics
+time
+A
+P-IV,Q-III, R-II, S-I
+(B)
+P-II,Q-I, R-II, S-IV
+(C)P-IV,Q-I, R-II, S-III
+(D)P-II, Q-IV, R-III, S-I
+Options :
+=== PAGE 11 ===
+1. x A
+2. ∞B
+3.Vc
+4.D
+Question Number : 31 Question Type : MCQ
+The transfer function for the disturbance response in an open-loop process is given by Gopen (s).
+The corresponding transferfunctionfor the disturbance responsein a closed-loopfeedback
+control system with proportional controller is given by Gdlosed (s). Select the option that is
+ALWAYS correct {O[G(s)]represents order of transfer function G(s)}:
+o[Ge(s)]=o[Gded(s)]
+(A)
+O[Gren (s)]= O[Gdsed(s)]
+(B)
+O[Gm (s)]≥O[Gded(s)
+(C)
+O[G(s)]≤o[Gded(s)
+(D
+Options :
+1. ∞A
+2. B
+3. x C
+Question Number : 32 Question Type : MCQ
+Identify the WRONG statement amongst the following:
+(A)Steam distillationis used for mixtures that are immiscible with water.
+(B)
+Vacuumdistillationisusedformixturesthataremisciblewithwater.
+(C)
+Steamdistillationisusedformixturesthataremisciblewithwater.
+(D)
+Vacuumdistillationcolumnshavelargerdiametersascompared toatmosphericcolumnsfor
+the same throughput.
+Options :
+1.∞A
+2. ∞ B
+3. Vc
+4.
+QuestionNumber:33QuestionType:MCQ
+=== PAGE 12 ===
+Match the polymer mentioned on theleftwith the catalyst used for its manufacture given on the
+right.
+Low densityPolyethylene
+(P) Ziegler-Natta catalyst
+(I)High density Polyethylene
+(Q) Traces of Oxygen
+(I1)PolyethyleneTerephthalate
+(R) Butyl Lithium
+(IV) Polyvinyl Chloride
+(S) Antimony
+(A)I-Q,II-R,III-S,IV-P
+(B)I-S, II-P, II-Q, IV-R
+(C)I-Q, II-P, III-S, IV-R
+(D）I-S, II-R, II-P, IV-Q
+Options :
+1. ∞A
+2. B
+3.Vc
+4.D
+Question Number : 34 Question Type :MCQ
+Match the technologiesin Group 1 with the entries in Group 2:
+Group 1
+Group 2
+P.Urea manufacture
+1.Microencapsulation
+Q. Coal gasification
+I1. Ultra-low sulphur diesel
+R.Controlledreleaseofchemicals
+III. Shale oil
+S. Deep hydrodesulphurization
+IV. Prilling tower
+V. Gas hydrates
+VI.Gas-solidnon-catalytic reaction
+(A)P-I, Q-V, R-IL, S-VI
+(B)P-IV,Q-VI, R-I S-II
+(C
+）P-IV,Q-IR-II,S-II
+(D) P-V, Q-VI, R-IV, S-II
+Options :
+1.$A
+2.VB
+3. x C
+4.D
+QuestionNumber:35QuestionType:MCQ
+=== PAGE 13 ===
+Matchthechemicalswrittenontheleftwiththerawmaterialsrequiredtoproducethem
+mentioned on the right.
+(1)Single Superphosphate (SSP)
+(P) Rock phosphate + Sulfuric Acid
++Ammonia
+(II
+Triple Superphosphate (TSP)
+(Q) Brine
+(目
+DiammoniumPhosphate(DAP)
+(R)Rock phosphate + Sulfuric Acid
+(IV) Caustic soda
+(S) Rock phosphate + Phosphoric Acid
+(A)I-Q,II-R,II-S,IV-P
+(B)I-S, II-P, ⅢI-Q, IV-R
+(C) I-R, I-S, II-P, IV-Q
+(D) I-S, II-R, III-P, IV-Q
+Options :
+1. ∞A
+2. ∞B
+3. Vc
+4.D
+Question Number:36 Question Type : NAT
+The diameters of sand particles in a sample range from 50 to 150 microns. The number of
+-.. . The average diameter, in microns,
+particlesofdiameterxinthesampleisproportional to
+50+x
+(up to one decimal place) is
+Correct Answer:
+93.3 to 95.3
+Question Number : 37 Question Type : NAT
+A vector u =-2 yi + 2 x j,where i and j are unit vectors in x and y directions,respectively.
+Evaluate thelineintegral
+p.nd
+C
+where Cis a closed 1oop formed by connecting points(1,1),(3,1),(3,2) and (1,2) in thatorder.
+Thevalue ofI is
+Correct Answer :
+8
+Question Number : 38 Question Type : MCQ
+=== PAGE 14 ===
+Thesolutionof thenon-linearequation
+x3-x=0
+is to be obtained using Newton-Raphson method.If the initial guess is x = 0.5, the method
+convergestowhichoneofthefollowingvalues:
+(A) -1
+(B) 0
+(C) 1
+(D) 2
+Options :
+2.B
+3. ∞C
+4.D
+QuestionNumber:39QuestionType:NAT
+For complexvariable z,thevalue of the contour integral
+dzalongtheclockwise
+2π
+-3
+contour C : 2|= 2(up to two decimal places) is
+Correct Answer :
+0.31 to 0.35
+Question Number:40QuestionType:NAT
+Theschematic diagram of a steady stateprocess isshown below.Thefreshfeed (F) to the reactor
+consistsof96mol%reactantAand 4mol%inert I.Thestoichiometryofthereaction is A→C.
+Apartofthereactoreffluentisrecycled.Themolarflowrateof therecyclestreamisO.3F.The
+product stream P contains 50 mol% C. The percentage conversion of A in the reactorbased on A
+entering the reactor at point 1 in the figure(up to one decimal place) is
+0.3F
+A-C
+F
+Correct Answer :
+44 to 47
+Question Number : 41 Question Type : NAT
+=== PAGE 15 ===
+An ideal gas is initially at a pressure of 0.1 MPa and a total volume of 2 m?. It is first
+compressed to 1 MPa by a reversible adiabatic process and then cooled at constant pressure to a
+final volume of 0.2 m².The total work done (in kJ) on the gas for the entire process (up to one
+decimalplace)is
+Data:R=8.314J/mol.K;
+heat capacity at constant pressure(Cp)=2.5R
+CorrectAnswer:
+740 to 770
+QuestionNumber:42QuestionType:MCQ
+Given that molar residual Gibbs free energy, g , and molar residual volume, V , are related as
+RT
+dP, find g at T = 27°C and P = 0.2 MPa. The gas may be assumed to follow the virial
+equation of state, z= 1 + BP/RT, where B = -10~4 m/mol at the given conditions
+(R = 8.314 J/mol.K). The value of g in J/mol is:
+(A)
+0.008
+(B)-2.4
+(C) 20
+(D) -20
+Options :
+1. ∞A
+2.∞B
+3. ×C
+Question Number : 43 Question Type : NAT
+A binary mixture of components (1) and (2) forms an azeotrope at 130°C and x =0.3 . The liquid
+phase non-ideality is described by ln 1=Axand ln2=Ax1,where1,Y2 are the activity
+coefficients, and x1,x are the liquid phase mole fractions.For both components, the fugacity
+70 bar and P2sat = 30 bar.
+The total pressure inbarsfor the above azeotropic system (upto two decimal places)is
+CorrectAnswer:
+26.5 to 28.5
+Question Number : 44 Question Type : MCQ
+=== PAGE 16 ===
+For Fanning friction factor f (for flow in pipes) and drag coefficient Cp (for flow over
+immersedbodies),whichofthefollowingstatements aretrue?
+P:faccounts onlyfor theskinfriction
+Q:Cpaccounts onlyfor theformfiiction
+R:Cp accountsfor both skinfriction and formfriction
+S:BothfandCDdependontheReynoldsnumber
+T: For laminar flow through a pipe, f doubles on doubling the volumetric flow rate.
+(A) R, S, T
+(B) P,Q, S
+(C) P, R, S
+(D) P, Q, S, T
+Options :
+1. ∞A
+2. ∞ B
+3.c
+4.
+Question Number : 45 Question Type : NAT
+A centrifugal pump delivers water at the rate of 0.22 m’/s from a reservoir at ground level to
+another reservoir at a heightH, through a vertical pipe of 0.2 m diameter.Both the reservoirs are
+opentoatmosphere.Thepowerinput tothepumpis90kWandit operateswith anefficiency of
+75%.
+Data:
+Fanning friction factor for pipe flow is f= 0.o04.Neglect other head losses.
+Take gravitational acceleration, g = 9.8 m/s² and density of water is 1000 kg/m².
+The height H, in meters, to which the water can be delivered (up to one decimal place) is
+Correct Answer :
+25 to 27
+Question Number :46 Question Type : NAT
+A typicalbatch filtration cycle consists of filtrationfollowed by washing.One such filtration unit
+operating at constant pressure difference first filters a slurry during which 5 liters of filtrate is
+collected in 100 s.This is followed by washing,which is done for tw seconds and uses 1 liter of
+washwater.Assumethefollowingrelationtobeapplicablebetweentheappliedpressuredrop△P,
+cakethicknessLattime t,andvolumeofliquidVcollectedin time t:
+△P
+dv
+k1
+L = k2 V,if L is changing.
+dt
+L
+k1and k2can be taken tobe constant duringfiltration andwashing.The wash time tw,in seconds
+(uptoonedecimalplace),is
+=== PAGE 17 ===
+CorrectAnswer:
+39.5 to 40.5
+QuestionNumber:47QuestionType:NAT
+Asphericalsolidparticleof1mmdiameterisfallingwithadownwardvelocityof1.7mm/s
+through a liquid (viscosity 0.04 Pa.s) at a low Reynolds number (Stokes regime). The liquid is
+flowing upward at a velocity of 1 mm/s.All velocities are with respect to a stationary reference
+frame. Neglecting the wall effects, the drag force per unit projected area of the particle, in Pa,
+(uptotwodecimalplaces)is
+1.7mm/s
+AAA
+1mm/s
+Correct Answer :
+1.25 to 1.35
+QuestionNumber:48QuestionType:MCQ
+=== PAGE 18 ===
+In the figure below, the temperature profiles of cold and hot fluids in counter current double
+pipe heat exchangers (in different modes of operation) are shown on the left. For each case,
+match theheatexchangeprocessforthefluidrepresentedby thebold curvewiththeoptions
+given on the right.
+(P)Heatingofsub-cooledfeedtosuper
+heated vapour.
+Temperature
+Distance
+(Q)Condensationofsuperheatedvapour
+Temperature
+Distance
+(R)Boilingofsub-cooled liquid
+Temperature
+Distance
+()
+(S)Condensationofsaturatedvapour
+Temperature
+followed by sub-cooling
+Distance
+(EV)
+(A)I-P,II-Q,III-R,IV-S
+(B)I-P, II-Q, III-S, IV-R
+(C)I-Q, II-P, III-S, IV-R
+(D) I-Q, II-S, III-P, IV-R
+Options :
+1. ∞ A
+2.B
+3. c
+4.D
+QuestionNumber:49QuestionType:MCQ
+=== PAGE 19 ===
+A heated solid copper sphere (of surface area A and volume V) is immersed in a large body of cold
+fluid.Assume theresistance toheat transferinsidethespheretobenegligible and heat transfer
+coefficient(h),density (p),heat capacity(C),and thermal conductivity(k)tobeconstant.
+Then,attime t,thetemperaturedifferencebetween thesphereand thefluidisproportional to:
+(B) exp[-pct
+pvct]
+t
+hA
+(C) exp[ -4k 
+(D) exp[-At]
+t]
+PCA
+4πk
+Options :
+1.VA
+2. ∞ B
+3. ∞C
+4.D
+QuestionNumber:50QuestionType:NAT
+Air is flowing at a velocity of 3m/s perpendicular to a long pipe as shown in thefigure below.
+Theouterdiameter of thepipe is d=6 cm and temperature at theoutsidesurface of thepipe is
+maintained at 100°C.The temperatureof the airfarfrom thetubeis 30°C.
+Data for air: Kinematic viscosity, v = 18x10-6 m2/s; Thermal conductivity, k = 0.03 W/(m.K)
+hd
+= 0.024x Re°8 , the rate of heat loss per unit
+Using the Nusselt number correlation:Nu =
+k
+length(W/m)from thepipe to air(up to one decimal place) is
+6cm
+Surfacetemperature100°C
+Airvelocity3m/s,Temperature30°C
+CorrectAnswer:
+245 to 255
+Question Number : 51 Question Type : MCQ
+=== PAGE 20 ===
+Consider a solid block of unit thickness for which the thermal conductivity
+decreaseswithanincreaseintemperature.Theoppositefacesof theblock are
+transferisbysteadystate conductioninx-direction only.There isnosource or
+sinkofheat insidetheblock.In thefigurebelow,identify thecorrect temperature
+profile in the block.
+T(x = 0)
+I
+II
+T (x = 1)
+IV
+x
+0
+1
+(A) 1
+(B) IⅡ
+(C) ⅢI
+(D)IV
+Options :
+1. ∞ A
+2. B
+3.Vc
+4.¥D
+QuestionNumber:52QuestionType:MCQ
+=== PAGE 21 ===
+A multi-stage,counter-current liquid-liquid extractor is used to separate solute C from a binary
+mixture (F) of A and C using solvent B.Pure solvent B is recovered from the raffinate R by
+distillation,asshownintheschematicdiagrambelow.
+F
+R
+P
+extractor
+distillation
+E
+B
+B
+Locationsofdifferentmixturesforthisprocessareindicatedonthetriangulardiagrambelow.
+Pis the solvent-freeraffinate,Eis theextract,Fisthefeed andisthedifferencepointfrom
+whichthemassbalancelinesoriginate.ThelinePBintersectsthebinodal curveat Uand T.
+ThelinesP△ andFBintersect thebinodal atVandWrespectively.
+F
+E
+P
+V
+A
+B
+The raffinate coming out of the extractor is represented in the diagram by the point:
+(A) T
+(B) U
+(C) V
+(D) W
+Options :
+1.A
+VB
+3. C
+4.D
+QuestionNumber:53QuestionType:NAT
+Abinaryfeedconsistingof25mol%liquidand75mol%vapourisseparatedinastaged
+distillation column.The mole fraction of the more volatile component in the distillate productis
+0.95.Themolarflowrateofdistillateis50%ofthefeedflowrate and theMcCabe-Thielemethod
+can be used to analyze the column. The q-line intersects the operating line of the enriching section
+at (0.35, 0.5) on the x-y diagram. The slope of the stripping section operating line (up to one
+decimalplace)is
+CorrectAnswer:
+1.3 to 1.5
+=== PAGE 22 ===
+Question Number:54QuestionType:NAT
+Consider a steady state mass transfer process between well-mixed liquid and vapour phases of a
+binary mixture comprising of components A and B. The mole fractions of component A in the bulk
+coefficients for component A in liquid and vapour phases are 0.1 mol/(m2.s) and 0.05 mol/(m².s),
+respectively. The vapour-liquid equilibrium can be approximated as ya* = 2xa, for x less than 0.4.
+The mole fraction of A in the liquid at the interface (up to two decimal places) is
+CorrectAnswer:
+0.20 to 0.24
+Question Number:55 Question Type :NAT
+Adsorptiononactivated carbon istobeusedforreducingphenol concentrationinwastewater
+from 0.04 mol/1 to 0.008 mol/1.The adsorption isotherm at the operating temperature can be
+phenol concentration in water (mol/l).The minimum amount of solid (in grams) required per liter
+ofwastewater(uptoonedecimalplace)is
+CorrectAnswer:
+6.3 to 6.5
+QuestionNumber:56QuestionType:MCQ
+=== PAGE 23 ===
+ConsidertwosteadyisothermalflowconfigurationsshownschematicallyasCaseIandCaseI
+below.In Case I,aCSTRofvolumeVisfollowedby aPFRofvolumeV2,whileinCaseIIa
+PFRofvolumeVisfollowedbyaCSTRofvolumeV.Ineachcase,avolumetricflowrateQof
+liquid reactant isflowing through the two units in series.An inreversible reaction A →products
+(order n) takes place in both cases, with a reactant concentration Cao being fed into the first unit.
+Case I:
+V2
+V
+Case II:
+V2
+AO
+V
+Choosethecorrectoption:
+>1forn=1
+=1forn=1
+<1forn=1
+(D
+=1forn>0
+Options :
+1. ∞ A
+2.VB
+3. ∞C
+D
+Question Number:57QuestionType :NAT
+Acatalystslabofhalf-thicknessL(thewidth andlengthoftheslab>>L)isused toconductthe
+first order reaction A → B.At 450 K, the Thiele modulus for this system is 0.5. The activation
+energyfor thefirst order rate constantis100kJ/mol. The effective diffusivity of the reactant in
+theslabcanbe assumed tobeindependent oftemperature,andexternalmass transferresistance
+canbe neglected.If the temperature ofthe reaction is increased to470K,then the effectiveness
+factor at470K(uptotwodecimalplaces)willbe
+Value of universal gas constant = 8.314 J/mol. K.
+=== PAGE 24 ===
+CorrectAnswer:
+0.7 to 0.9
+QuestionNumber:58QuestionType:MCQ
+Theimpulseresponseto a tracerpulse experimentfora flowreactorisgivenbelow:
+6.0
+(mol/l)
+4.0
+2.0
+0.0
+0.0
+2.0
+4.0
+6.0
+-t（min）—>
+In the above figure, Cis the exit tracer concentration.The corresponding E or E(normalized E)
+curveiscorrectlyrepresented bywhich of thefollowingchoices？Here,θis dimensionlesstime.
+(A)
+(B)
+0.30
+.00
+0.20
+1.00
+0.10
+E
+0.00
+0.00
+0.0
+2.0
+4.0
+6.0
+0.0
+1.0
+2.0
+3.0
+t(min)—→
+θ(-）-→
+5.00
+0.40
+(min)
+4.00
+uruu)
+0.20
+2.00
+E
+E
+0.00
+0.00
+0.0
+2.0
+4.0
+6.0
+0.0
+2.0
+4.0
+6.0
+t（min）-→
+t（min)—
+Options :
+1.xA
+2. ∞ B
+3.√c
+4.D
+QuestionNumber :59Question Type :MCQ
+=== PAGE 25 ===
+An isothermal steady state mixed flow reactor (CSTR) of 1 m² volume is used to carry out the
+firstorderliquid-phasereactionAproducts.Freshfeed at avolumetricflowrateof Q
+containing reactant A at a concentration CAomixes with the recycle stream at a volumetric flow
+rateRQasshowninthefigurebelow.
+Q= 0.5 m²/min
+CAo = 1 mol/m3
+Q = 0.5 m²/min
+=
+XA=XAf
+RQ
+It is observed thatwhen the recycle ratioR=0.5,the exit conversionXf=50%.When the
+recycleratioisincreased toR=2,thenewexit conversion(inpercent)will be:
+(A) 50.0
+(B) 54.3
+(C) 58.7
+(D) 63.2
+Options :
+2. B
+3. ×C
+4.D
+Question Number : 60 Question Type :MCQ
+Which one of the following transferfunctions,upon a unit step change in disturbance at t = 0,
+will show a stable time domain response with a negative initial slope (i.e., slope at t = 0):
+1
+2
+2
+(A) G(s)=
+(B) G(s)=
+s+1s+4
+s+1s+4
+2
+2
+(C) G(s)=
+(D) G(s)=
+s+1s-4
+s-1s-4
+Options :
+1.VA
+2. ∞B
+3. ∞C
+4.¥D
+QuestionNumber:61QuestionType:NAT
+=== PAGE 26 ===
+Theblockdiagramfor aprocesswithfeedbackcontrolforoutputdeviationvariablehisshownin
+the figure below.All transfer functions are given with pre-factor of s in minutes. A unit step change
+ismadein theset-point at t=0.Thetimerequired forh toreach50%ofitsultimatevalue,in
+minutes(uptotwodecimalplaces),is:
+Ga(s)
+0.5s
+0.2
+G,(s)=0.5s
+1.5s+1
+0.5s
+G(s)=1
+Correct Answer :
+0.85 to 0.9
+Question Number : 62 Question Type :NAT
+Consider a control system with the open loop transfer function given by:
+Ke-03s
+Gor(s)=
+1.5s+1
+In the above function, pre-factor of s is in minutes and K, is the gain of proportional controller.
+The frequency for phase margin of 30° is 4.04 rad/min. The value of K for a gain margin of 1.7
+(up toone decimalplace)is
+Correct Answer:
+3.5 to 3.7
+QuestionNumber:63QuestionType:NAT
+ThecostoftwoindependentprocessvariablesfiandfaffectsthetotalcostC(inlakhs
+of rupees) of the process as per the following function:
+1000
+C=100f +
++20f²+50
+ff
+The lowest total cost C,in lakhs of rupees(up to one decimal place),is
+=== PAGE 27 ===
+CorrectAnswer:
+567 to 577
+QuestionNumber:64QuestionType:NAT
+A proposed chemical plant is estimated to have a fixed capital (FC) of Rs. 24 crores. Assuming
+other costs to be small, the total investment may be taken to be same as FC. After commissioning
+（att=0years),the annual profit before taxis Rs.10 crores/year(at the end ofeachyear)and the
+expected life of the plant is 10 years. The tax rate is 40% per year and a linear depreciation is
+allowed at10%peryear.The salvagevalue iszero.If the annual interestrate is 12%,theNPV(net
+present value or worth) of theproject in crores of rupees (up to one decimal place) is
+CorrectAnswer:
+15.0 to 15.5
+Question Number:65 Question Type : MCQ
+SelecttheWRONGstatementregardingwatergasshiftconvertersfromthelistbelow.
+(A) Inter-stage cooling is provided between the two stages of shift converters.
+(B) Usually high temperature shift (HTS) reactor has a iron-based catalyst and low
+temperatureshift(LTS)reactorhasacopper-basedcatalyst.
+(C)HTSreactorisfollowed byLTSreactor.
+(D)LTS reactoris followed byHTSreactor.
+Options :
+1.∞A
+2. B
+3. ∞C
+4.√D

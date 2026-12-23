@@ -1,0 +1,793 @@
+=== PAGE 1 ===
+2010
+CH
+CH:CHEMICALENGINEERING
+Durafion: Three Hours
+MaxinnamMarkr:100
+Read the following instructions carefully.
+and report discrepancy. if any.
+2.
+Write your registation number, your name and name of the cxamination centre at the specified
+locations on the right half of the Optical Response Sheet (ORS).
+letters corresponding to your paper code.
+4.  All questions in this paper are of cbjective lype.
+5.
+Questions must be answered on the ORS by darkening the appropriate bubble (marked A, B, C, D)
+usingHB pencilagainst the question numbcr on the lefthand side oftheORs.For eachquestion
+darken the bubble of the correct answer. In case you wish to change an answer, erase the old
+answer completely. More than one answer bubbled agains1 a queslion will be treated as an incorrect
+response.
+6.  There are a total of 6s questions carrying I00 marks.
+7.
+Questions Q.1 - Q.25 will carry I -mark cach. and qpestions Q.26 - Q.55 will carry 2-marks each.
+8.
+(Q.54. Q-55) are linked answet queslions. Thc answer to the second question of thxe linked answer
+is wrongly answered or is un-aitempled, then the answer to the second question in the pair wil not be
+evaluated.
+9.
+Questions Q.56 -Q.65 belong to General Aptitude (GA). Questions Q.56 - Q.60 will carry 1-mark
+each, and questions Q.61 - Q.65 will carry 2-marks cach. The GA questions will begin on a fresh
+page starting from page 13.
+I0. Un-attempted questions will carry zero marks.
+11. Wrong answers will carry NEGATIVE marks. For Q.1 -- Q.25 and Q.56 - Q.60, % mark will be
+deducted for each wrong answer. For Q.26 - Q.51 and Q.61 - Q.65, % mark will be deducted for cach
+wrong answer.The question pairs (Q.52.Q.53),and (Q.54,Q.55) are questions with linked answers.
+pair i.e. for Q.52 and Q.54, % mark will be deducted for each wiong answer. There is no negative
+marking for Q.53 and Q.55.
+I2. Calculator (withoul data connectivity) is allowcd in the cxamination hall.
+13. Charts. graph sheeis or lables are NOT allowed in the examinalion hall.
+I4. Rough work can be done on the question paper itself. Additionally, blank pages arc provided at the
+(:H
+1/16
+=== PAGE 2 ===
+2010
+C:H
+Q.1 - Q.25 carry one mark each.
+Q.1  The critical speed (revolutions per unil time) of a ball mill of radius R, which uses balls of radius r,
+is
+1
+名
+&
+(A)
+(B)
+(C）
+(D)
+2πR
+2πVr
+2πVR-r
+Q.2The ratio of Nusselt number to Biot number is
+(A) conductiveresistance offluid /conductiveresislanceof solid
+(B) conductive resistance of fluid /convective resistance of fluid
+(C) conductive resistance of solid / conductive resislance of fluid
+(D) unity
+Q.3
+proportional to
+(A) Nu
+(B) Le
+(C) Sh
+(D) Pr
+Q.4 For a first order isolhermal catalytic reaction, A →→ P . occurring in an infinitely long cylindrical
+pore, the relationship between effectiveness factor. E . and Thiele modulus, Φ, is
+1
+1
+3 ()
+(B) E=
+(C)ε =l
+(D)E=
+Q.5 Match the location of the poles/zeros in the s-plane, listed in GROUP I, with the system respouse
+characteristics in GROUP 11.
+GROUP1
+GROUP ！
+P.Pole in the right half plane
+I. Stable response
+Q. Pole at origin
+Ⅱ. lntegrating response
+R. Zero in the right half plane
+H. Unstable response
+IV. Inverse response
+(A)P-I,Q-I; R-111
+(B) P - 1II,Q-IV,R -1
+(C）P-MI,Q-I,R-IV
+(D)F-I.Q-IV.R-Ⅲ
+Which ONE of the following stalemenls about bafles in a shell and tube heat exchanger is
+FALSE?Baffles
+(A) act as a support to the tube bundle
+(B) reduce the pressure drop on the shell-side
+(C) alter the shell-side flow paitem
+(D) help in increasing the shell-side heal transfer coefficient
+Q.7 The term, knuckle radius, is associated with
+(A) flat heads
+(B) torispherical heads
+(C) hemispherical heads
+(D) conical heads
+CH
+216
+=== PAGE 3 ===
+2010
+CH
+Q.8 In the manufacture of caustic soda from brine, which ONE of the following statements is TRUE?
+(A) The membrane cel] CANNOT produce concentrated NaOH solution. and CANNOT tolerate
+calcium and magnesium ions in the feed brine.
+(B) Tlc meinbrane cell CANNOT produce conccntraled NaOH solution, but CAN tolerale calcium
+and magnesium ions in the feed brinc.
+(C) Thc membrane cell CAN produce concentraled NaOH solution, but CANNOT tolerate calcium
+and magnesiuni ions in the feed brine.
+(D) The membrane cell CAN produce concentrated NaOH solution, and CAN 1olerate calcium and
+magnesium ions in the feed brine.
+Q.9
+9For making supcrphosphate by acidulation of phosphate rock. use of nitric acid is desirable.
+because
+(A) nitric acid is less expensive than sulphuric acid
+(B) the availability of nitrogen enhances the value of the superphosphate as a fertilizer
+(D) the process produces superphosphate having higher phosphorus conlent lhan the sulphuric acid
+process
+Q.10
+ Maich the processes in Group I with thke products in Group II.
+GROUP1
+GROUP HE
+P. Claus process
+I. Syngas
+Q. Linde process
+11. Oxygen
+R. Lurgi process
+III. Sulphur
+(A) P-I, Q-II, R-III
+(B)P-II.Q-I,R-II1
+(C) P-III,QI,R-
+(D)P-III,Q-II,R-I
+27
+Q.11
+The inverse of the matrix
+is
+4
+-2
+-1
+2
+(A)
+%-%
+(B)
+(C)
+%Y
+(a)
+Q.12The Laplacc transform of the function shown in the figure below is
+Veda b'
+(A)
+S
+Q.13  The Maxwell-Boitzmann velocity disuribution for the x-component of the velocity, al temperalure
+mv2
+T.is f(v.)
+cxp
+.T'hc standard deviation of the distribution is
+2xkT
+2kT
+(A) √2kT/m
+(B) kT/m
+(C) √kT/m
+(D) kF/2m
+L:H
+3/16
+=== PAGE 4 ===
+2010
+CH
+Given that i s V-1. i is equal to
+Q.14
+π
+(A}
+(B)-1
+(C) ilni
+(D) e-n/2
+12
+A root of the equation xd - 3.x + I =0 nccds to be found using the Newton-Raphson method. If the
+Q.15
+initial guess, xo , is taken as O. then the new estimale, r1. after the first iteration is
+1
+1
+(A)
+3
+(B)
+(C) 3
+f-(a)
+3
+Q.16
+An equimolar liquid mixture of species 1 and 2 is in equilibrium with its vapour at 40o K. At this
+temperamure, the vapour pressures of the species are P =180 kPa and Ps =120 kPa.
+Assuming that Raoult's law is valid, the value of y, is
+(A)0.30
+(B) 0.41
+(C) 0.50
+(D) 0.60
+Q.17
+A new linear temperature scale. denolcd by *S, has been developed, where the freezing point of
+water is 200°S and the boiling point is 400°S. On this scale. 500°S coTesponds. in degrees Celsius,
+to
+(A)100°℃
+(B)125"C
+(C) 150°℃
+(D) 300°℃
+Q.18
+A saturated liquid at 1500 kPa and 500 K, with an enthalpy of 750 kI/kg, is throttled to a liquid-
+vapour mixaure at 150 xPa and 300 K. At the exit conditions, the enthalpy of the saturated liquid is
+500 kJ/kg and the enthalpy of the saturated vapour is 2500 kJ/kg. The percenlage of the original
+liquid, which vaporizes, is
+(A) 87.5%
+(B)67%
+(C) 12.5%
+(D) 10%
+Q.19
+The stream function in a .xv-plane is given below:
+2
+The velocity vector for this stream function is
+x²y²}
+(B）
+2
+2
+3
+(D) xy′ + 2
+3
+2
+2
+Q.20 The height of a fluidized bed at incipient fuidization is 0.075 m, and the corresponding voidage is
+0.38. If the voidage of the bed increases to 0.5, then the height of the bed would bc
+(A)0.058m
+(B) 0.061 m
+(C) 0.075 m
+(D) 0.093 m
+CH
+=== PAGE 5 ===
+2010
+17'0
+P=10.3m
+5.0 m
+++1
+2.0 m
+A storage vessel cxposed lo atinosphere (absolute pressure = 10.3 m of water) has a diameler of
+3 m and is initially filled with water 1o a height of 2 m The pump draws waler from the vessel and
+is localed at an clevation of 5 m above the bollom of the vessel. The frictional head Joss in 1hc
+suction pipe is 2 m of water. lf the vapour pressure of the liquid at the temperalure of operation is
+3 m of water. thcn the available NPSH is
+(A) 2.3 m
+(B}5.3 m
+(C)6.3 m
+(D) 8.3 m
+Q.22
+In Hagen-Poiseville flaw through a cylinarical tube, the radial profile of shear stress is
+(A)constanl
+(B) cubic
+(C) parabolic
+(D)linear
+Q.23
+Flow measuring inslruments with differenl specificaticns (zero and span) are available for an
+applicalion that requires flow rale measurements in the range of 300 litres/h to 400 litres/h. The
+appropriate instrument for this application is tbe ONE whose specifications are
+(A) zero = [75 litrcs/h. span = I50 litres/h
+(B) zero = 375 litres/h. span = 100 litres/h
+(C) zero = 275 litres/h, span = 150 litres/h
+(D) zero = 475 litres/h, span = 100 litres/h
+Q.24
+ The transfer function, C(s), whose asymptotic Bode diagram is shown below. is
+Magnitude|G(s)l
+10°
+10
+10²
+Fraquency.radreec
+(A) 10s+]
+(B)5-10
+(C)+10
+(D) 10s -I
+Q.25
+T'he flooding velocity in a plate column. operating al I atm pressure. is 3 m/s. lf the column is
+operated at 2 aim pressure, under otherwise identical conditions. thc flooding velocity will be
+(A) 3/5
+(B) 3/2
+(（)1
+(D) 3/4
+H.)
+516
+=== PAGE 6 ===
+2010
+CH
+Q.26 - Q.55 carry two marks each.
+Q.26The salution of the differential cquation
+2v=0
+P
+dy
+with the initial conditions y(O) = 0,
+= -1, is
+dfl-o
+(A)-{sin1
+(B) -e'(1-cost)
+(C)-{t+sinr)/2
+(D) -e"'sinf
+Q.27 If u = y i + xy } and v= x² i + xy² j. then curl(axv) is
+(A)(2xy²)-{x+y²}
+(B) (xy -r²)f -(y-3xy) }
+(C){2x²y²-3x²]f-{y²-3xy²]k
+(D){3xy²-x²）-(y²-3x²y}}
+Q.28 X and Y are independent random variables. X follows a binomial disiribution, winh N = 5 and
+p = 1/2. Y takes integer values I and 2, with cqual probability. Then the probability thal X = Y is
+15
+15
+1
+15
+(A)
+(B}
+(C)
+(D)
+64
+32
+2
+16
+Q.29
+A box contains threc red and two black balls. Four balls are removed from the box one by one,
+without replacemen1. The probabitity of the ball remaining in the box being red, is
+609
+3
+2
+81
+(A)
+(B)
+(C.) 
+(D)
+625
+5
+5
+625
+Q.30 For a function g(x), if g(0) = 0 and g'(0) = 2. shen
+lirm
+→0
+is cqual 10
+(A) oa
+(B) 2
+(C) 0
+(18
+Q.31
+At constant T and P, the molar density of a binary mixture is given by 0 = 1 + .x,. where x, is thc
+mole fraction of component 2. The partial molar volume a! infinite dilution for componcnt I, V*
+is
+(A)0.75
+(B) 1.0
+(C) 2.0)
+(D)4.0
+Q.32
+A saturated solution a1 30*( contains 5 moles of solute ( M.W,=50kg/kmol) per kg of solven1
+( M.W.=20kg/kmol ). The solubility at 100C is 10 moles of the solule pcr kg of 1hc solvent. 1f
+10 kg of the original solution is hcated to l0o*. then the weighi of the additional soluse that can be
+dissolved in it, is
+(A)0.25 kg
+(B) I kg
+(() 2 kg
+(D) 3.34 kg
+('H
+G16
+=== PAGE 7 ===
+CH
+201)
+Q.33
+The producis of combustion of methane in atmospheric air (21% O, and 79% N) have the
+following composition on a dry basis:
+Products
+Mole %
+CO
+10.00
+O
+2.37
+CO
+0.53
+N,
+87.10
+The ratio of thc moles of CH, to the moles of O, in the feed stream is
+(A) 1.05
+(B) 0.60
+(C) 0.51
+(D)0.45
+Q.34
+ A hydrometer. wilth stem cross-sectional area of 2.82 x 10 ^ m* . is imumersed in a very large vessel
+containing water as shown in the figure. The immersed vajume is I5 × I0'* m? and the length of
+the stem above water surface is Lw. If the entire volume of water is replaced by a liquid with
+specific gravity 1.5 and if the length of the slem above the liquid surface is Ly , then the difference,
+I+-Lw, is
+Laguld
+(A)-177mm
+(B) 177 mm
+(C.) -266 mm
+(D)266mm
+Q.35
+6 The diaineler of a drop of liquid fuel changes with timc, due lo combuslion, according to lhe
+reiationship.D
+While buming. the drop falls at its termminal velocity under Stokes'
+flow regime. The distance it will travel before complcle combustion, is given by
+D△01,8
+D△0!s8
+D'apibg
+(A)
+(B)
+(C)
+(D) 
+18μ
+36,μ
+54,
+108,μ
+C.H
+716
+=== PAGE 8 ===
+2010
+C.H
+Q.36
+The figure below shows stcady state temperature profiles for one dimensional heat tansfer within a
+solid slab for the following cases:
+P: uniform heat generation with left surface perfecily insulatcd
+Q: uniform heat generation with right surface perfectly insulaled
+R: uniform heat consunption with left surface perfectly insulated
+S: uniform heat consumption with right surface perfectly insulated
+11
+II
+IV
+Match the profiles with appropriate cases.
+{AP-LQ-II,R-I.S-V
+(B)P-I,Q-1.R-1,S-IV
+(C)P-IQ-IV,R-,S-II1
+(D)P-II.Q-JV.R-I.S-ⅢI
+Q.37 The view facior matrix for lwo infinitely long co-axial cylinders, shown in the figure below, is
+Surfacc2
+Surface 1
+2R
+0
+0
+1
+0
+[0.50.5
+(A)
+(B)
+(C)
+(D)
+0.50.5
+0
+0
+Q.38
+8At 25°C and 90% relalive hurmidity. water evaporates fron the surface of a lake at the 1ate of
+1.0 kg/m'/h. The relative humidity that will lead to an evaporation rale of 3.0 kg/m'/h, with othe1
+conditions remaining the same,is
+(A)30%
+(B) 50%
+(C)60%
+(D) 70%
+H.)
+/16
+=== PAGE 9 ===
+201
+C'H
+Q.39 A liquid flows over a flat naphthalene plate of length L, at a Reynolds number ( Re, = Lpu_ / μ )
+of 15o0. as shown in the figure. The surface concentralion of naphthalene is CA, > Ca . and the
+surface temperature is T, > T.. Assume Pr = Sc = 1.
+D
+aC
+If,at x=L,
+=10 whcre C :
+dy
+-
+L
+ly²=0
+friction coefficient at x =L, are
+1
+(A) 10,
+(B) 10,10
+(C) 20, 10
+75
+Q.40  Two reaciors (1eactor 1 and reacto1 2) with average residence tirmes, T, and t, . respeclively. arc
+placed in series. Reactor 1 has zero dispersion and reactor 2 has infinite dispersion. The residence-
+time distribution.E(t) of this system.is given by
+0
+0
+t≤T2
+(A)
+(B)
+<1
+>T
+0
+t≤
+0
+≤T
+(C)
+(D)
+↑>T
+T
+Q.41
+An autocatalytic liquid phase reaclion. A + R →→ 2R is conducted in an isothermal batch reactor
+with a small initial concentration of R. Assume that the order of reaction with respect to both
+reactants is positive. The rate of reaction (-r,) versus concentration, CA. as the reaction procccds.
+is depicted by
+(A)
+(B)
+(C)
+(D)
+C
+91
+=== PAGE 10 ===
+2010
+CH
+Q.42Ablock diagam for a control syslen is shown below:
+R(s),
+E(s)2(1 + 0.2.)
+(/(s)
+2
+Y(s)
+0.2
+1+0.02s
+5²+1ls+1
+0.2
+The steady state gain of the closed loop systerm, between output Y(s) and set point R(s), is
+(A) 5/9
+(B)4/9
+(C) 1/3
+(D) 2/9
+Q.43
+Consider the cascade control configuration shown in the figure below:
+R(s)
+s+2
+=0.5
+5-4
+The system is stable when Kc.s is
+(A) 3/4
+(B)1
+(℃) 5/4
+(D) 3/2
+Q.44
+Considertheprocessasshownbelow:
+P, = 20 psi
+P = 100 psi
+Tank
+Fcal
+Reacior
+Pump
+cxchunger
+valve
+A constant head pump transfers a jiquid from a tank maintained at 20 psi to a reactor operating at
+100 psi, through a heat exchangcr and a coutrol valve. At the design conditions, the liquid flow rate
+is 1000 litres/min, while the pressure drop across thc hcat cxchanger is 40 psi, and that across the
+control valve is 20 psi. Assume that the pressure drop across the heat exchanger varies as the square
+of the flow rate. If the flow is reduced to 5o0 litres/imin, then the pressure drop across the control
+valve is
+(A) 30 psi
+(B) 50 psi
+(C) 80 psi
+(D) 150 psi
+Q.45
+A reactor needs to be lined with a corrosion resistant lining. One lype of lining cosis Rs. 5 lakhs,
+and is expected to last for 2 years. Another type of lining lasts for 3 years. ff both choices have to
+be equaliy economical, with the effective intercs1 rate being I8%, compounded annually, the price
+oneshouldpayforthesecondtypeof liningis
+(A) Rs. 6.1 lakhs
+(B) Rs. 6.5 lakhs
+(C:)Rs.6.9lakhs
+(D) Rs. 7.6 lakhs
+C'H
+10/16
+=== PAGE 11 ===
+241
+CH
+Q.46
+Match each of the following tcchniques of polymerization in Group l, with the corresponding
+process characteristics in Giroup Il.
+GROUPI
+GROUPII
+P. Bulk
+L. Polymcr with very high molccular weight can be obtained
+Q. Solution
+JI. Heat removal is crucial hut very ditfficult
+R. Suspension
+Ill. Small amount of undesired low molecular weight polymer is forined
+S. Emulsion
+IV. Polymcr concentralion in the product stream is low
+(A) P-1.Q- I.R - III, S -IV
+(B)P-II,Q-IV,R-1II,S-1
+(C) P - 11, Q -111, R -IV.S - 1
+(D) P -[1,Q - 11I,R-I,S -IV
+Q.47
+Match each of the polymers in Group I, with the raw material in Group l, from which they are
+made.
+GROUPI
+GROUPII
+P. Polyester
+1. Ethylene Glycol
+Q.Polyanide
+11. Adipic acid
+R. Viscose rayon
+Ill. Cellulose
+S. Epoxy resin
+IV. Bisphenol
+(A}P-IQ-I.R-I11.S-IV
+(B)P-II,Q-1.R-II,S-V
+(C)P-LQ-IL,R-IV.S - II
+(D)P-I11,Q-[I,R-1V,S-I
+Common Data Questions
+Common Data for Questions 48 and 49:
+Hot oil at 150°C is used to preheal a cold fluid at 3pc: in a 1 : 1 shell and tube heat exchanger. The exit
+temperature of the hot oil is 1 10°C. Hea1 capacities (product of mass fow rate and specific heat capacity)
+of both the streans are equal. The heal duly is 2 kW.
+Q.48
+8Under co-current flow conditions. thc overall heal transfer resistance (l/UA) is
+(A)0.4°C/W
+(B)0.04 °C/W
+(C)0.36°C/W
+(D) 0.036 °C/W
+Q.49
+L'nder counter-curTent low conditions. the ovcrall hcat transfer resistance (l/UA) is
+(A) 0.4°C/W
+(B) 0.04°C/W
+(C)0.36°C/W
+(D) 0.036 °C/W
+Common Data for Questions 50 and 51:
+A plant produces phenol. The variable cust in rupces per tonne of phenol is related to the plant capacity P
+(in tonnes/day) as 45,00) + 5P. The fixcd chiarges are Rs. H0,00 per day. The selling price of phenol is
+Rs. 50,000 per tonne.
+Q.50 The optimal plant capacity (in tonnes per day) for minimum cosl per tonne of phenol, is
+(A)101
+(B) 141
+(C)283
+(D) 422
+Q.51
+The break-even capacity in tonnes per day. is
+(A) 50
+(B) 4()
+()30
+(D) 20
+H
+11/16
+=== PAGE 12 ===
+2010
+CH
+Linked Answer Questions
+Statement for Linked Answer Questlons 52 and 53:
+Water is used to absorb ammonia from a gas mixture in a singlc scparation stage contactor. The process is
+scheraticaly represented in the figure below.
+y= 0.1
+V=2mol/s
+y
+x=0
+=1mols
+x
+The molar gas and liquid flow rates, and the inlet mole fractions are given in the figure. Both the liquid and
+the gas phases arc well mixed, and the equilibrium rclation between y and x is given by y* = x.
+Q.52 If the stage is ideal, then the value of y is
+(A) 1/15
+(B) I/10
+(C)2/15
+(D) 1/6
+Q.53
+1f the stage efficiency is 50%, then the value of y is
+(A) 1/12
+(B) 1/6
+(C) 1/4
+(D) 1/3
+Statement for Linked Answer Questions 54 and 55:
+A liquid phase reaction, A > B , is conducted isothermally in a CSTR having a residence time of 2 s. The
+inlet conceniration of species A is 2 moles/litre, and the outlet concentration is l mole/litre. The rate law
+for the reaction is -r, =-
+K+CA
+Q.54
+The value of K,in moles/litre,is
+(A) 11
+(B)9
+(C) 5
+(D) 2
+Q.55
+1f the saime reaction is conducted in a series of two CSTRs with residence times I s and 0.2 s, then
+thc inlet concentration of A. in moles/litre. rcquired to attain an outlel concentration of A of
+I mole/litre,is
+(A) 2.64
+(B) 2.00
+(C) 1.64
+(D) 0.54
+H.
+15/16
+=== PAGE 13 ===
+2010
+C'H
+General Aptitude (GA) Questions
+Q.56 - Q.60 carry one mark each.
+Q.56
+Choose the niost appropriate word from ihc oprious given below io complele the following
+senence:
+His rather casual remarks on politics
+hls lack of seriousness about the
+subject.
+(A) masked
+(B)belied
+(C) betrayed
+(D) suppressed
+Q.57
+Which of the following options is the closest in meuning to the word below:
+Circuitous
+(A) cyclic
+(B)indirect
+(C) confusing
+(D) crooked
+Q.58
+Choose the most appropriate word from the oplions given below to complete the following
+sentence:
+1f we manage to
+our natural resources, we would leave a better planet for
+our children.
+(A) uphold
+(B)restrain
+(C) cherish
+(D) conserve
+Q.59
+25 persons are in a room. 15 of them play hockey. 17 of them play football and 10 of them play
+both hockey and football. Then the number of persons playing neither hockey nor football is:
+(A)2
+(B) 17
+(C)13
+(D) 3
+Q.60
+The question betow consisis of a pair of refated words followed by four pairs of words. Select the
+pairthat bes! expresses therelation in rhe originalpair.
+Unemployed:Worker
+(A) fallow : land
+(B) unaware: slecper
+(C) wit : jester
+(D) renovated:house
+Q.61 - Q.65 carry two marks each.
+Q.6lIf 137 + 276 = 435 how much is 731 + 672?
+(A) 534
+(B)1403
+(C) 1623
+(D) 1513
+(°H
+13/16
+=== PAGE 14 ===
+0102
+CH
+Q.62
+Hari (H). (Gita (G). Irfan (J) and Saira (S) are siblings (i.e. brothers and sisters). Ail were borm Cn
+I* January. The age difference belween any two successive siblings (that is bom one after anoiher)
+is less than 3 years. Given the following facts:
+Hari's age + Gita's age > Irlan's age + Saira's age.
+ii.
+The age difference betwcen Gita and Saira is I year. However, Gita is not the
+oldest and Saira is not the youngest.
+ii.There are no twins.
+In what order were they bom (oldest first)?
+(A)HSIG
+(B) SGHI
+(C) JGSH
+(D) IHSG
+Q.63
+populations. Chemical agents that do their work silently appear to be suited to such warfare;
+and regreufully, there exist people in military establishments who think that chemical ageuts
+are useful tools for their cause.
+Which of the following siaiements best sums iup the meaing ofthe above passage:
+(A) Modern warfare has resulted in civil strife.
+(B) Chemical agents are useful in modern warfare.
+(C) Use of chemical agents in warfare would be undesirable.
+(D) People in imilitary establishments like to use chemical agents in war.
+Q.64
+5 skilled workers can build a wall in 20 days: 8 scmi-skilled workers can build a wall in 25 days;
+10 wnskilled workers can build a wall in 30 days. If a tcam has 2 skilled. 6 seini-skilled and
+5 unskilled workers. how long will it take to builo the wall?
+(A) 20 days
+(8) 18 days
+(C) 16 days
+(D)I5 days
+Q.65
+Given digits 2. 2. 3. 3, 3.4, 4. 4, 4 how many distinct 4 digit numbers gTeater than 3000 can be
+formed?
+(A) 50
+(B) 51
+(C) 52
+(D) 54
+END OF THE QUESTION PAPER
+CH
+1416
+=== PAGE 15 ===
+2010
+Space for Rough Work
+('H
+15/16
+=== PAGE 16 ===
+24010h
+H
+Space for Rough Work
+SEAL
+CH
+hGf16

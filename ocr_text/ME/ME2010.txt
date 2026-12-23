@@ -1,0 +1,750 @@
+=== PAGE 1 ===
+201
+MB
+ME : MECHANICAL ENGINEERING
+Duration: Three Hours
+Maximum Marks: 100
+Read the following instructions carefully.
+1. This queslion paper contains 16 pages including blank pages for rough work. Please check all pages
+and report discrepancy, if any.
+2. Write your registration number, your name and name of the examinalion centre at the specified
+Jocalions on the right half of the Optical Response Sheet (ORS).
+3. Using HB pencil., darken the appropriate bubble under each digit of your registration number and the
+letlers corresponding to your paper code.
+4. All questions in this paper are of objective type
+5.
+Questions must be answered on the ORS by darkening the appropriate bubble (marked A, B, C, D)
+using HB pencil against the question number on the left hand side of the ORS. For each question
+darken the bubble of the correct answer. in case you wish to change ah answer, erase ihe old
+answer completely. More than one answer bubbled against a question will be treated as an incorrect
+response.
+6. There arc a total of 65 questions carrying 100 marks.
+7. Qucstions Q.1 - Q.25 will carry 1-mark each. and queslions Q.26 - Q.55 will carry 2-marks each.
+8.
+Questions Q.48 - Q.51 (2 pairs) are common data questions and question pairs (Q.52, Q.53) and
+S
+(Q.54, Q.55) are linked answer questions. The answer to the seeond question of the linked answer
+questions depends on the answer to the firs1 question of the pair. If the first question in the linked pair
+is wrongly answered or is aun-attempted, then ihe answer to the second question in the pair will not be
+cvalualed.
+Queslions Q.56 - Q.65 belong to General Aplitude (GA). Questions Q.56 -- Q.60 will carry 1-mark
+y e o   s   o s    -  s  
+page starting from page 11.
+10. Un-altempted questions will carry zero marks.
+I1. Wrong answers will carry NEGATIVE marks. For Q.1 - Q.25 and Q.56 - Q.60, % mark will be
+deducted for each wrong answer. For Q.26 - Q.51 and Q.61 - Q.65, % mark wili be deducted for each
+wrong answer. The question pairs (Q.52, Q.53). and (Q.54. Q.55) are questions with linked answers.
+There will be negative marks only for wrong answer to the first question of the linked answer question
+pair i.e. for Q.52 and Q.54, % mark will be deducted for each wrong answer. There is no negative
+marking forQ.53 and Q.55.
+[2. Calculalor ( without data connectivity) is allowed in the examinaticn hall.
+13. Charls, graph sheets or tables are NOT allowed in the examination hall.
+14. Rough work can be done on the question paper itself, Additionally. blank pages ate provided al the
+cnd of the question paper for rough work.
+ME
+tf16
+=== PAGE 2 ===
+2010
+ME
+Q.1 -- Q.2s carry one mark each.
+Q.1
+The parabolic arc y= √. 1≤x≤2 is revolved around the x-axis. The volume of the solid of
+revolution is
+(A)π/4
+(B)π/2
+(C) 3π/4
+(D)3π/2
+Q.2
+The Blasius equation,
+=0.isa
+dp'
+2 dn²
+(A} second order nonlitear ordinary differential equation
+(B) third order nonlinear ordinary differential equation
+(C) third order lincar ordinary differential equalion
+(D) mixed order nonlinear ordinary differential equation
+dx
+Q.3
+The value of the inlegral
+1+x
+(A)-π
+.(B)-π/2
+(C) n/2
+(D) π
+3+4i
+Q.4
+The modulus of the complex number
+1-2i
+is
+(A)5
+(B) v5
+(C) 1/v5
+(D) 1/5
+Q.5
+The funczion y =|2 - 3.d
+(A) is continuous  xe R and differentiable  xe R
+(B) is continuous V x∈ R and differentiable V xe R cxcept at x =3/2
+(C) is continuous  xe R and differentiable  xe Rexcepl at x = 2/3
+(D) is continuous V xe R except at x = 3 and differentiable  xE R
+Q.6
+Mobility of a statically indeterminate structure is
+(A)≤-1
+(B)0
+(C) 1
+(D)≥2
+Q.7
+There are two points P and Q on a planar rigid body. The relative velocity ber ween the two points
+(A) should always be along PQ
+(B) can be oriented along any direction
+(C) should always be perpendicular to PQ
+(D) should be along QP when the body undergoes pure translation
+Q.8
+The state of plane-sttess at a point is given by 0, = -200 MPa, 0, = 100 MPa and t. = 100 MPa.
+The maximum shear stress (in MPa) is
+(A}111.8
+(B) 150.1
+(C) 180.3
+(D) 223.6
+Q.9
+Which of the following statements is INCORRECT
+(A) Grashof's rule states that for a planar crank-rocker four bar mechanism, the sum of the shortest
+and longest litik lcngths cannot be less than the sum of the remaining two link lengths.
+(B) Inversions of a mechanism are created by fixing different links one at a time.
+(C) Geneva mechanism is an intcrmittent motion device.
+(D) Gruebler's criterion assurmes mobitity of a planar mechanism to be one.
+ME
+2/16
+=== PAGE 3 ===
+2010
+ME
+Q.10
+The natural frequency of a spring-mass system on earth is &o, . The natural frequency of this system
+on the moon ( gmm =yann /6) is
+(A) (0,
+(B) 0.408 @
+(C) 0.204 @),
+(D) 0.167 ,
+Q.11
+Tooth inlerference in an exiermal involute spur gcar pair can be reduced by
+(A) decreasing center distance between gear pair
+(B) decreasing module
+(C) decreusing prcssure angle
+(D) increusing number of gear teeth
+Q.12
+For the stability of a floating body, under thc influence of gravity alone, which of the following is
+TRUE?
+(A) Metacenire should be below centre of gravily.
+(B) Metacenlre should be above centre of gravily.
+(C) Metacentre and centre of gravity must lie on the same horizontal line.
+(D) Metacenlre and centre of gravity must lie on the same vertical line.
+Q.13
+The maximum velocity of a one-dimensional incompressible fully developed viscous flow, between
+(A)2
+(B)3
+(C)4
+(D) 5
+Q.14 A phenomenon is modeled using n dirmensional variables with k primary dirmensions. The number
+ofnon-dimensionalvariablesis
+(A) k
+(B) n
+(C)-k
+(D) n+k
+Q.15
+A turbo-charged four-stuoke direcl injection diesel engine has a displacement volume of
+0.0259m'(25.9litres) . The engine has an ouiput of 950kW at 2200 rpm. The mean effective
+pressure (in MPa ) is closest to
+(A)2
+(B) 1
+(C) 0.2
+(D) 0.1
+Q.16
+One kilogram of water at room temperature is brought into contact with a high temperature thermal
+reservoir. The entropy change of the universe is
+(A) equal to cntropy change of the reservoir
+(B) equal to entropy change of water
+(C) equal to zcro
+(D) always posinive
+Q.17
+A hydraulic turbine develops 1000kW power for a head of 40m. If the head is reduced to 20 m,
+the power developed (in kW )is
+(A) 177
+(B) 354
+(C) 500
+(D) 707
+Q.18
+ The material property which depends only on the basic crystal structure is
+(A) fatigue slrength
+(B)work hardening
+(C) fracture strengih(D) elastic constant
+Q.19
+9In a gating system, the ratio 1: 2 : 4 represcnts
+(A) spne base area:runner area:ingate area
+(B) pouring basin area : ingate area : runner area
+(C) sprue base arca : ingate area : casting arca
+(D) runner arcu : ingate area : casting area
+ME
+3/16
+=== PAGE 4 ===
+201)
+ME
+0 A shaft has a dimensiou, 3s-o?s. The respcctive values of fundamemal deviation and tolerance
+-0.009
+Q.20
+ire
+(A)0.025,±0.008
+(B)-0.025.0.016
+(C)-0.009,±0.008
+(D) -0.009, 0.016
+Q.21
+[n a CNC prograin block, N002 G02 G91 X40 Z40.., G02 and G91 refcr to
+(A) circular interpolation in counterclockwise direction and incremenlal dimension
+(B) circular interpolalion in counterclockwise direclion and absolute dimension
+(C) circular interpolation in clockwise direction and incremental dimension
+(D} circular interpolationin clockwisedirection and absolute dimension
+Q.22
+The demand and forecas1 for February are 12000 and 10275, respectively. Using single exponential
+smoothening method (smoothening coefficient = 0.25), forecast for the month of March is
+(A)431
+(B)9587
+(C)10706
+(D) 11000
+Q.23
+Little's law is a relalionship between
+(A) stock level and lead time in an inventory systcm
+(B) waiting time and length of the queve in a queuing system
+(C) number of machines and job due dates in a scheduling problem
+(D) uncertainty in the activity time and projecl completion tirme
+Q.24
+Velhicle manufacturing asscmbly line is an example of
+(A) product layout
+(B) process layout
+(C) manual layout
+(D) fixed layoul
+Q.25
+Simplex method of solving linear programming problem pses
+(A) all the points in the fcasible region
+(B) only the comer points of the feasible region
+(C) intermediate points within the infeasible region
+(D) only the interior points in the feasible region
+Q.26 - Q.55 carry two marks each.
+Note: All length dimensions shown in the figures are in mm (unless otherwise specified).
+Figures are not drawn to scale.
+Q.26Torque exerted on a flywheel over a cycle is listed in the table. Flywhecl energy (in
+J per unit cycle ) using Simpson's rule is
+Angle(degree)
+0
+60
+120
+180
+240
+300
+360
+Torque (N m)
+0
+1066
+-323
+0
+323
+-355
+0
+(A) 542
+(B) 993
+(C)1444
+9861 (④)
+2
+Q.27
+One of the eigen vectors of the matrix A =
+is
+3
+{2]
+[2]
+(A)
+(B)
+[-]
+(D
+1
+Q.28
+Velociy vector of a flow field is given as V = 2 x yi - x* = / . The vorticity vector at (l, 1, 1) is 
+(A) 4-}
+(B) 4i-k
+(C) 1 -4}
+(D) -4k
+ME
+416
+=== PAGE 5 ===
+2010
+ME:
+1
+Q.29
+The Laplace transforim of a function f(r) is
+. The function f(t) is
+s²(s+1)
+(A)t-I+e-"
+(B)t+1+e""
+(C) -1+e-"
+(D) 2t+e^
+Q.30
+A box contains 2 washers, 3 nuts and 4 bolts. Items are drawn from the box at random one at a
+time without replacemen1. The probability of drawing 2 washers first followed by 3 nuts and
+subsequently the 4 bolls is
+(A)2/315
+(B) 1/630
+(C) 1/1260
+(D) 1/2520
+Q.31
+A band brake having band-width of 80 mm, drum diameter of 250 mm, coefficient of friction of
+0.25 and angle of wrap of 270 degrees is required to exert a friction torque of 1000 N m. The
+maximum tension (in kN) developed in the band is
+(A) 1.88
+(B) 3.56
+(C) 6.12
+(D) 11.56
+Q.32
+A bracket (shown in figure) is rigidly mounted on wall using four rivets. Each rivet is 6 mm in
+diameter and has an effective length of 12 mum.
+32
+32
+1000 N
+100
+75
+1a1 12 +1a
+40
+12 →
+(A)4.4
+(B) 8.8
+(C) 17.6
+(D) 35.2
+Q.33
+A mass m attached to a spring is subjected to a harmonic force as shown in figure. The amplitude
+of the forced molion is observed to be 50 mn. 'The value of m (in kg) is
+k = 3000 N m"
++F(t) =100 cos(100 t) N
+Pm
+(A) 0.1
+(B) 1.0
+(C') 0.3
+(D) 0.5
+ME
+5/16
+=== PAGE 6 ===
+2010
+ME
+Q.34
+For the cpicyclic gear arangement shown in the figure, ou, =I00 rad/s clockwise (CW) and
+(m = 80 rad/s counter clockwise (CCW). The angular velocity (, (in rad/s) is
+N, = Number of teeth
+for gear i
+N = 20
+N; = 24
+3
+4
+5
+N = 32
+Ns = 80
+2
+anm
+Shaft axis.
+(A)0
+(B) 70 CW
+(C) 140 CCW
+(D) 140 CW
+Q.35
+A lighuly loaded full journal bearing has journal diameter of 50 min, bush borc of 50.05 mm and
+bush length of 20 mm. If rotational speed of joumal is 1200 rpm and average viscosity of liquid
+Jubricant is 0.03 Pa s. the power loss (in W) will be
+(A) 37
+(B)74
+(C) 118
+(D) 237
+Q.36
+For the configuration shown, the angular vclocity of link AB is 10 rad/s countcrclockwise. The
+magnitudc of the relative sliding velocity (in im s-' ) of slider B with respect to rigid link CD is
+B
+AB=250
+BC = 250/3
+AC = 500
+(A)0
+(B)0.86
+(C) 1.25
+(D) 2.50
+Q.37
+A smooth pipe of diameter 200 mm carries water. The pressure in the pipe at section S1 (elevation:
+  si     si d  (    s     ( 
+Density of waler is 1000 kgmand acceleration due 1o gravity is 9.8 ms. Which of the
+following is TRUE
+(A) flow is from S1 to S2 and head loss is 0.53 m
+(B) flow is from S2 to S1 and hcad loss is 0.53 m
+(C) flow is from S1 to S2 and head loss is 1.06 m
+(D) flow is from S2 to Sl and head loss is I.06 m
+ME
+16
+=== PAGE 7 ===
+2010
+ME
+Q.38 Match the following
+P:Compressible flow
+[:Reynoids number
+Q:Free surface low
+V: Nusseit number
+R:Boundary layer flow
+W:Weber number
+S: Pipe flow
+X:Froude number
+T:Heal convection
+Y: Mach number
+Z:Skinfriction coefficient
+(A) P-1J; Q-X; R-V:S-Z;T-W
+(B) P-W;Q-X; R-Z: S-U;T-V
+(C) P-Y:Q-W; R-Z: S-U: T-X
+(D) P-Y;Q-W: R-Z:S-{U; T-V
+Q.39
+A mono-atomic ideal gas (y=1.67, molecular weight = 40) is compressed adiabatically from
+0.1 MPa, 300K to 0.2 MPa. The universal gas conslant is 8.314 kJ kmol-' K-'. The work of
+compression of the gas (in kl kg-' ) is
+(A) 29.7
+(B) 19.9
+(C) 13.3
+(D) 0
+Q.40
+Consider the follawing two processes:
+a.A heat source at 1200K loscs 2500kI of heat to a sink al 800K
+b.A hea1 source at 800 K loses 2000kJ of heat to a sink at 500 K
+Which of the following statements is true?
+(A) ProcessIismoreirreversiblethanProcess lI
+(B) Process II is more irreversible than Process [
+(C') Irreversibility associated in both the proccsses are equal
+(D) Both the processes are reversible
+Q.41
+A fin has 5 mm diameter and 1oO mmlength. The thermal conductivity of fin material is
+400 wm - K-'. One end of the fin is maintained at 130*C. and its rcmaining surface is exposed to
+ambient air at 30*C. If the convective heat transfer coefficient is 40 Wm-2 K-'. the heal loss
+(in W) from the fin is
+(A) 0.08
+(B)5.0
+(C) 7.0
+(D) 7.8
+Q.42
+A inoist air sample has dry bulb temperature of 30 *C and specific humidity of 11.5 g water vapour
+pcr kg dry air. Assume molecular weight of air as 28.93. If the saturation vapour pressurc of water
+al 30°C is 4.24 kPa and the total pressure is 90 kPa, then the rclative humidity (in %) of air
+sample is
+(A) 50.5
+(B) 38.5
+(C) 56.5
+(D) 68.5
+Q.43
+Two pipes of inner diamcter l00 mm and ouler diameter 1l0 mm cach are joined by lash-butt
+welding using 30 V power supply. A1 the interface, I mm of malerial melts from each pipe which
+has a resistance of 42.4 $2. If the unit melt encigy is 64.4 MI m-'. then time required for welding
+(in s) is
+(A)I
+(13) 5
+(C) 10
+(D)20
+Q.44
+For tool A, Taylor's tool life exponent (n) is 0.45 and constant (K) is 90. Similarly for tool B.
+n = 0.3 and K= 60. The cutling speed (in m/min) above which tool A will have a higher tool life
+than tool B is
+(A) 26.7
+(B)42.5
+(C) 80.7
+(D) 142.9
+ME
+716
+=== PAGE 8 ===
+2010
+ME
+Q.45
+A taper hole is inspected using a CMM, with a probe of 2 mum diameter. At a height, Z = 10 mm
+from the bottom, 5 points are touched and a diameter of circle (not compensated for probe size) is
+obtained as 20 mm. Similarly, a 40 mm diameter is obtained at a height Z = 40 mm. The smailer
+diameter (in mm) of hole al Z = O is
+Z=40
+Z=20
+Z=Q
+(A) 13.334
+(B)15.334
+(C) 15.442
+(D) 15.542
+Q.46
+Annual demand for window frames is 10000. Each frame costs Rs. 200 and ordering cost is Rs. 300
+per order. Inventory holding cost is Rs. 40 per frame per year. The supplier is willing to offe1 2%
+discount if the order quantity is 1000 or more, and 4% if order quantity is 2000 cr more. If the total
+costistobeminimized.theretailershould
+(A) order 200 frames every time
+(B) accept 2% discount
+(C) accep 4% discount
+(D) orderEconomicOrderQuantity
+Q.47
+The project activities, precedence relationships and durations are described in the table. The critical
+path of the project is
+Activity
+Precedence
+Duration
+(in days ).
+P
+3
+Q
+4
+R
+P
+5
+S
+Q
+5
+T
+R,S
+7
+U
+R,S
+5
+V
+T
+2
+W
+10
+(A)P-R-T-V
+(B) Q-S-T-V
+(C} P-R-U-W
+(D) Q-S-U-W
+ME
+8/16
+=== PAGE 9 ===
+2010
+ME
+Common Data Questions
+Common Data for Questions 48 and 49:
+In a stcam power plant operating on the Rankine cycle, steam enters the turbine at 4MPa, 350 *C and
+exits at a pressure of 15 kPa. Then it enters the condenser and exits as salurated water. Next, a pump feeds
+back the water 1o the boiler. The adiabalic efficiency of the turbine is 90%. The thermodynamic states of
+water and steam are given in the tablc.
+State
+h (kJ kg")
+s (kI kg K')
+y(m'kg")
+Steam:4 MPa, 350 *C
+3092.5
+6.5821
+0.06645
+hs
+b:
+5
+5
+V,
+v.
+Water. 15 kPa
+225.94
+2599.1
+0.7549
+8.0085
+0.001014
+10.02
+h is specifie enthalpy, s is specific entropy and v thc specific volume; subscripts f and g denote saturated
+liquid state and saturated vapour state.
+Q.48
+8The net work cutpul ( kJ kg -} of the cycle ts
+(A)498
+(B)775
+(C) 860
+(D)957
+Q.49
+Heat supplied (kJ kg -') to the cycle is
+(A)2372
+(B) 2576
+(C)2863
+(D) 3092
+Common Data for Questions 50 and 51:
+Four jobs are to be processed on a machine as per data listed in the table.
+Job
+Processing lime (in days)
+Due date
+1
+4
+6
+2
+7
+9
+3
+2
+19
+4
+8
+17
+Q.50
+If the Earliest Due Date (EDD) 1ule is used to sequence the jobs, the number of jobs delayed is
+(A)1
+(B)2
+(C) 3
+(D) 4
+Q.51
+Using the Shortest Processing Time (SPT) rule, total tardiness is
+(A)0
+(B) 2
+(C)6
+(D)&
+ME
+9116
+=== PAGE 10 ===
+2010
+ME
+Linked Answer Questions
+Statement for Linked Answer Qucstions 52 and 53:
+A massless beam has a loading paltern as shown in the fgure. The beam is of rectangular cross-section
+with a width of 30 mm and height of100 mum
+3000 N m"l
+B
+2000
+2000
+Q.52 The maximum bcnding moment occurs at
+(A) Location B
+(B)2675 mm lo the right of A
+(C) 2500 mm to the right of A
+(D)3225mm to the right of A
+Q.53
+The maximum magnitude of bending stress (in MPa) is given by
+(A) 60.0
+(B) 67.5
+(C) 200.0
+(D) 225.0
+Statement for Linked Answer Questions 54 and 55:
+In shear cutting operation, a sheet of 5 mm thickness is cut along a length of 200 mn. The curting blade is
+40) mm long (see figure) and zero-shcar (S = O) is provided on the edge. The ultiinate shear strength of the
+sheet is I00 MPa and penetration to thickness ratio is (0.2. Neglect friction.
+400
+Q.54 Assuming force vs displacemcnt curve to be rectangular, the work done (in J) is
+(A)100
+(B) 200
+(C}250
+(D)300
+Q.55
+          (  =      m
+curve to be trapezoidal, the maxitnum force (in kN) exerled is
+(A)5
+(B) 10)
+(C) 20
+(D) 4)
+ME
+=== PAGE 11 ===
+2010
+ME:
+General Aptitude(GA) Questiores
+Q.56 - Q.60 carry one mark each.
+Q.562
+ 25 persons are in a rooim. 15 of them play hockcy, 17 of them play football and l0 of them play
+both hockey and football. Then the nurmber of persons playing neither hockey nor football is:
+(A) 2
+(B) 17
+(C) 13
+(D) 3
+Q.57
+Choose ihe most appropriate word from the options given beiow lo compiete rhe following
+senfence:
+If we manage to
+our natural resources,we would leave a betler planetfor
+our children.
+(A) uphold
+(B) restrain
+(C) cherish
+(D) conserve
+Q.58
+The question beiow consisis of a pair of related words followed by four pairs of words. Selecr the
+pair shat best expresses the relation in the originalpair.
+Unemployed :Worker
+(A) fallow : land
+(B) unaware : sleeper
+(C) wit : jester
+(D) renovated : house
+Q.59
+Which of the following options is the closest ia meaning io the word below:
+Circuitous
+(A) cyclic
+(B) indirect
+(C) confusing
+(D) crooked
+Q.60
+Chaose the most uppropriaie word fron she oplions given helow lo contpleie the following
+sentence:
+His rather casual remarks on politics
+his lack of seriousness about the subjecl.
+(A) masked
+(B) belied
+(C) betrayed
+(D) suppressed
+Q.61 -- Q.65 carry two marks each.
+Q.61
+Hari (H), Gita (G), Irfan (l) and Saira (S) are siblings (i.e. brothers and sisters). All were bom on
+1* January. The age difference bet ween any two successive siblings (that is born one after ancther)
+is less than 3 years. Given the following facls:
+i.Hari's age + Gita's agc > lrfan's age + Saira's age.
+ii.
+The age difference between Gita and Saira is 1 year. However, Gita is not the
+oldest and Saira is not the youngest.
+ili. There are no twins.
+In what order were they born (oldest first)?
+(A)HSIG
+(B) SGHI
+(C) IGSH
+(D) IHSG
+ME
+11/16
+=== PAGE 12 ===
+2010
+ME
+Q.62 5 skilled workers can build a wal in 20 days: 8 semi-skilled workers can build a wall in 25 days;
+10 unskilled workers can build a wall in 30 days. lf a team has 2 skilled, 6 semi-skilled and
+5 unskilled workers. how long will it take to build the wall?
+(A) 20 days
+(B) 18 days
+(C) 16 days
+(D) 15 days
+Q.63
+      s a     re s
+populations. Chemical agents that do their work silently appear to be suited to such warfare;
+and regretfully, there exist people in military establishments who think that chemical agents
+are useful tools for their cause.
+Which of the following siatements best sums up the meaning of the above passage:
+(A) Modem warfare has resulted in civil strife.
+(B) Chemical agents are useful in modern warfare.
+(C) Use of chemical agents in warfare would be undesirable.
+(D) People in military establishments like to use chemical agents in war.
+Q.64
+Given digits 2, 2. 3, 3, 3, 4, 4, 4, 4 how many distinct 4 digit numbers greater than 3000 can be
+formed?
+(A) 50
+(B) 51
+(C) 52
+(D) 54
+Q.65
+If 137+276=435 how much is 731+ 672?
+(A) 534
+(B)1403
+(C) 1623
+(D) 1513
+END OF THE QUESTION PAPER
+ME
+12/16
+=== PAGE 13 ===
+2010
+ME
+Space for Rough Work
+ME
+13/16
+=== PAGE 14 ===
+2010
+ME
+Space for Rough Work
+M
+14/16
+=== PAGE 15 ===
+2010
+ME
+Space for Rough Work
+15/16
+ME
+=== PAGE 16 ===
+2010
+ME
+Space for Rough Work
+SEAL
+MF.
+1(v16
