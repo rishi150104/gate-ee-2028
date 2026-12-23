@@ -1,16 +1,27 @@
-# GATE Limits: complete guide (focused on the manipulations)
+# GATE Limits: complete solving guide
 
-One guide for every type of limit question: when the obvious method (plugging in, a standard limit, L'Hospital, the conjugate, ln)
-stalls, and what rewrite cracks it.
+One guide for solving every type of limit question, from reading it to checking the answer. It trains five skills:
+
+| Skill | Ask yourself | Where |
+|---|---|---|
+| 1. Concept | What does this limit mean, and is this rule allowed here? | 1.1, 1.2 |
+| 2. Recognise | Which type is it? | 0 |
+| 3. Choose | Which method is shortest for this one? | 0, 12.2 |
+| 4. Rewrite | Does it need changing first? (Often it doesn't.) | 2 to 8 |
+| 5. Finish and check | Any slip? Does the answer make sense? | 1.3, 12 |
+
+New to limits? Start with `Limits_Continuity_Differentiability_From_Zero.md`; this guide is faster and assumes the basics.
 This replaces `GATE_Limits_Guide.md` and `GATE_Limits_When_LHospital_Fails.md`.
 Every answer was checked with sympy or numerically: about 100 cases, all pass. One sympy result was itself wrong: (n!/nⁿ)^{1/n}. A numeric check confirmed 1/e.
 Question sources: GATE past-paper lists for EE, ECE, IN, ME, CE and CS (Examside). "(reconstructed)" means the question was only partly visible on the source page.
 
 ---
 
-## 0. Diagnose first: what you see → which manipulation
+## 0. Diagnose first: what you see → what to do
 
-| You see | The obvious method fails because | Manipulation | § |
+**Plug in first.** If you get a number, that is the answer and you don't need this table.
+
+| You see | The obvious method fails because | What to do | § |
 |---|---|---|---|
 | Difference of two "standard" pieces: e^{x²} − cos x, eˣ − e^{sin x}, aˣ − bˣ | Doesn't match any single standard form | **Add and subtract 1**, or **factor out the common exponential** | 2.1 |
 | Product or difference of trig terms: 1 − cos x cos 2x, cos ax − cos bx, sin(π cos²x) | Standard form is hidden | **Trig identity**, or the **add-subtract cos x** trick | 2.2 |
@@ -33,7 +44,35 @@ Question sources: GATE past-paper lists for EE, ECE, IN, ME, CE and CS (Examside
 
 ---
 
-## 1. Core toolkit (reference only)
+## 1. Concept and core toolkit
+
+### 1.1 What a limit is
+- lim_{x→a} f(x) = L means f(x) gets as close to L as you like when x is close enough to a. **The value at a itself doesn't matter.**
+- It exists only if the left and right limits are equal and finite. At x → ∞ there is only one side.
+- 0/0, ∞/∞, 0·∞, ∞ − ∞, 1^∞, 0⁰ and ∞⁰ are unclear because the answer depends on **which part wins**. Everything else can be read off: 5/∞ = 0; 5/0 is ±∞ or doesn't exist (check the sign on each side); bounded × 0 = 0.
+
+### 1.2 When each rule is allowed
+
+| Rule | Allowed only if | If you ignore it |
+|---|---|---|
+| lim(f + g), lim(f·g) = separate limits | both separate limits exist and are finite | ∞ − ∞ or 0·∞ by accident |
+| L'Hospital | the form is 0/0 or ∞/∞, **and** the new limit exists | sin x/(1 + cos x) at 0: you get ∞, but the answer is 0 |
+| Replace sin x by x, and so on | the part is multiplied or divided, and it goes to 0 | (tan x − sin x)/x³: you get 0, but the answer is 1/2 |
+| e^{lim g(f − 1)} | f → 1 and g → ∞ | wrong for (3ˣ + 2ˣ)^{1/x} |
+| Squeeze | both outer limits are equal | you know only a range |
+| Solving L = g(L) for a sequence | the sequence really settles | xₙ₊₁ = 2xₙ + 1 from x₀ = 0 gives L = −1, but it goes to ∞ |
+| Final value theorem | all poles of sF(s) are in the open left half-plane | EC 2024, the option (A) trap |
+| Two paths agree, so the limit exists | **never** enough; you need every path | x²y/(x⁴ + y²) |
+
+### 1.3 One solution with all five steps
+lim_{x→0} (1 − cos 2x)/(x ln(1 + 3x))
+1. **Understand:** a value, x → 0. No |x| or [x], so one calculation covers both sides.
+2. **Type:** 0/0 with cos and ln.
+3. **Choose:** L'Hospital is allowed, but the bottom is a product and grows. Every part is multiplied or divided, so equivalents are allowed too, and shorter.
+4. **Carry through:** (2x)²/2 = 2x² on top, x·3x = 3x² below: **2/3**. *Usual slip:* (2x)² written as 2x².
+5. **Check:** x = 0.01 gives 0.677 and x = 0.001 gives 0.668. Heading to 0.667 ✓
+
+### 1.4 Standard results
 
 **Standard limits (□ → 0):** sin □/□, tan □/□, (e^□ − 1)/□, ln(1 + □)/□ all → 1. (1 − cos □)/□² → 1/2. (a^□ − 1)/□ → ln a.
 ((1 + □)ⁿ − 1)/□ → n. (1 + □)^{1/□} → e. (xⁿ − aⁿ)/(x − a) → naⁿ⁻¹.
@@ -233,6 +272,8 @@ Rules:
 - **"Find λ so that f is continuous"** (CE 2011, CS 2026): find the limit with any of the methods above and set it equal to f(a).
 - **Composite functions g(h(x))** (EE 2017): find where h(x) lands on a breakpoint of g, and check those x values.
 
+**Which method, full solutions and checks** for these topics are in `Limits_Continuity_Differentiability_From_Zero.md`: 7.10 and 7.11 (continuity), 8.8 and 8.9 (differentiability), 9.6 to 9.8 (mean value theorems).
+
 ---
 
 ## 10. Two variables
@@ -271,7 +312,31 @@ Rules:
 
 ---
 
-## 12. Exam tactics and trap checklist
+## 12. Stuck, exam tactics and trap checklist
+
+### 12.1 The ladder: what to do when you aren't getting the answer
+1. **Read again.** Which letter moves? To 0, to a, or to ∞? One-sided? Is [ ] a bracket or the greatest integer?
+2. **Plug in.** Is it really indeterminate?
+3. **Name the type** with the table in §0.
+4. **Switch method** (12.2) if two lines haven't made it shorter.
+5. **Use the options:** sign, size, easy numbers for letters.
+6. **Calculator** (12.3, item 1). Then choose, mark for review and move on.
+
+### 12.2 This stalls → switch to
+
+| This stalls | Try next | Then |
+|---|---|---|
+| Factoring | L'Hospital | (xⁿ − aⁿ)/(x − a) formula |
+| Conjugate | take x out and use (1 + u)ⁿ − 1 ~ nu | t = 1/x and series |
+| Equivalents give 0 from a cancellation | series, with more terms | factor first (§2.5) |
+| L'Hospital loops | divide by the biggest term | t = 1/x |
+| L'Hospital grows every round | series | take out factors with a normal limit |
+| L'Hospital's result oscillates | divide by x, squeeze | — |
+| ln of a power stalls | take the dominant term out | power × (base − 1) |
+| Left and right disagree | nothing to fix: the limit does not exist | — |
+| Lines y = mx all agree | a curve that matches the degrees | polar form |
+
+### 12.3 Tactics and traps
 
 1. **Calculator check:** put x = 0.001 and x = −0.001 (or 10⁴) into the GATE virtual calculator, in **radian** mode.
    It's unreliable for 1^∞ forms and slowly converging limits. Use 10⁶ for those.
@@ -352,11 +417,30 @@ Rules:
 19. Final value of f(t) for F(s) = 1/(s(s+2)), and for F(s) = 1/(s − 2)
 20. lim_{x→0} (eˣ − e^{sin x})/(x − sin x)
 
-**Answers:**
-1) 3/2  2) 5/2  3) π  4) 3/4  5) e⁴  6) 1  7) −1/3  8) 1  9) 0  10) 2
-11) 1/3  12) 0 and 1  13) (ln 2)/2  14) 1/2  15) No: the right limit is 1 and the left is −1
-16) No: along y = x³ it's 1/2, along y = 0 it's 0  17) 9  18) −1/30
-19) 1/2; for 1/(s − 2) the theorem is invalid because the pole is in the RHP  20) 1
+**Answers and methods** (say the type and the method before you look):
+
+| Q | Answer | § | Type and method |
+|---|---|---|---|
+| 1 | **3/2** | 2.1 | 0/0, two different functions: add and subtract 1. (e^{x²} − 1)/x² + (1 − cos x)/x² = 1 + 1/2 |
+| 2 | **5/2** | 2.2 | 0/0, a product of cosines: 1 − cos x cos 2x = (1 − cos x) + cos x(1 − cos 2x), so 1/2 + 4/2 |
+| 3 | **π** | 2.2 | The inside goes to π, not 0: sin(π cos²x) = sin(π sin²x) ~ πx². **Trap:** writing sin u ~ u with u → π |
+| 4 | **3/4** | 2.4 | 0/0, roots above and below: conjugate of both. 6/(4·2). L'Hospital also takes one round: (−1/4)/(−1/3) |
+| 5 | **e⁴** | 3 | Base → 1, power → ∞: x·((x+3)/(x−1) − 1) = 4x/(x−1) → 4. **Trap:** answering 1 |
+| 6 | **1** | 3 | 1^∞: tan x(sin x − 1), with x = π/2 − h, is (cos h − 1)/tan h → 0, so e⁰ |
+| 7 | **−1/3** | 4 | ∞ − ∞: one fraction, then sin²x = x² − x⁴/3. **Trap:** sin x ~ x gives 0 |
+| 8 | **1** | 5 | ∞/∞, L'Hospital loops: divide by 5ˣ. (4/5)ˣ → 0 |
+| 9 | **0** | 5 | t = 1/x gives t³/eᵗ, and eᵗ wins |
+| 10 | **2** | 5 | sin 3x and cos x are bounded: divide by x, (2 + 0)/(1 − 0). L'Hospital oscillates |
+| 11 | **1/3** | 6 | 0/0 with an integral: Leibniz, sin x²/(3x²) |
+| 12 | **0 and 1** | 7 | sin x/x is just below 1, tan x/x just above 1. No calculation, only the direction |
+| 13 | **(ln 2)/2** | 8.1 | Pull out 1/n: ∫₀¹ x/(1+x²) dx |
+| 14 | **1/2** | 8.4 | Telescoping: the product is (n+1)/(2n) |
+| 15 | **No: the right limit is 1 and the left is −1** | 7 | e^{1/x} → ∞ on the right and → 0 on the left, so do both sides |
+| 16 | **No: along y = x³ it's 1/2, along y = 0 it's 0** | 10 | Match the degrees: y = x³ makes both bottom terms x⁶ |
+| 17 | **9** | 3 | Take 9ˣ out: 9(1 + (4/9)ˣ)^{1/x}. **Trap:** this is ∞⁰, not 1^∞ |
+| 18 | **−1/30** | 5 | 0/0 with x⁷ below: series to x⁷. In the exam, use the options or leave it for last |
+| 19 | **1/2; for 1/(s − 2) the theorem is invalid because the pole is in the RHP** | 11 | Check the poles **before** using sF(s): −2 is fine, +2 isn't |
+| 20 | **1** | 2.1 | Take e^{sin x} out: (e^u − 1)/u with u = x − sin x → 0 |
 
 ---
 

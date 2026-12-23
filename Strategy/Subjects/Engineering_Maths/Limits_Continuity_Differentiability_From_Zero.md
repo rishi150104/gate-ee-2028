@@ -2,7 +2,17 @@
 
 This guide starts from school algebra and ends at the hardest questions GATE has asked on these topics. You need nothing else before it.
 
-**The most important chapter is Chapter 3.** L'Hospital's rule is easy: differentiate the top and the bottom. The hard part is *changing the question into a form where some rule works*. Chapter 3 teaches those changes one by one.
+**The marks need five skills, not one:**
+
+| Skill | The question to ask yourself | Where it is taught |
+|---|---|---|
+| 1. Concept | What does the word mean, and is this rule **allowed** here? | Chapter 2, 7.1, 8.1, 9.1, 9.7 |
+| 2. Recognise | Which type is it? | signals in Chapter 3; tables in 7.10, 8.8, 9.6 |
+| 3. Choose | Which method is shortest for *this* question? | 2.5, 7.10, 8.8, 9.6, 10.6, Chapter 11 |
+| 4. Change | Does the question need rewriting first? (Often it doesn't.) | Chapter 3, 13.2 |
+| 5. Finish and check | Is every line right, and does the answer make sense? | 7.11, 8.9, 9.8, 10.1, 10.4, 13.12 |
+
+Changing the question (Chapter 3) is **one** skill out of the five. It gets a long chapter because there are many small tricks, not because it earns all the marks. Many continuity, differentiability and mean value questions need no trick at all: they need the right condition and careful working.
 
 ## How to use this guide
 
@@ -17,7 +27,7 @@ This guide starts from school algebra and ends at the hardest questions GATE has
 | 17-19 | Chapter 13 | `GATE_Practice_Extra_Tools_and_Mixed_Tests.md`, Part A |
 | 20 and 27 | Chapter 11 (revision sheet) | Mixed test 1, then Mixed test 2 a week later |
 
-**Rule for every example:** cover the solution, try for 2 minutes, then read. Reading solutions without trying feels like learning but isn't.
+**Rule for every example:** cover the solution. Say the **type**, the **method**, and **why that method is allowed**. Try for 2 minutes, then read. Reading solutions without trying feels like learning but isn't.
 
 Some worked examples here come back in the practice sets. Solve them again there without looking.
 
@@ -26,15 +36,15 @@ The practice sets are `GATE_Practice_Problems_for_Limits.md`, `..._for_Continuit
 ## Contents
 
 1. Basics you need first
-2. What a limit is
-3. **The 14 moves: how to change the question**
+2. What a limit is, **and the five steps for every question (2.5)**
+3. The 14 moves: what to do when the direct way doesn't work
 4. Shortcuts: small-x replacements and series
 5. Special types of limits
 6. Limits inside EE subjects
-7. Continuity
-8. Differentiability
-9. Mean value theorems
-10. Exam tricks
+7. Continuity (**which method: 7.10, full solution and checks: 7.11**)
+8. Differentiability (**which method: 8.8, full solution and checks: 8.9**)
+9. Mean value theorems (**which theorem: 9.6, when they fail: 9.7**)
+10. Exam tricks, and choosing between two methods
 11. One-page revision sheet
 12. Every GATE question, and which section solves it
 13. **Extra tools for new question types:** hard derivatives, Taylor series about any point, partial derivatives, two variables
@@ -211,9 +221,32 @@ Why is $\frac00$ unclear? Near 0: $\frac{2x}{x}$ is 2, $\frac{x^2}{x}$ is 0, and
 
 *Example.* $\displaystyle\lim_{x\to2}(x^2+3x-1) = 4+6-1 = 9$. Finished.
 
+## 2.5 The five steps for every question
+
+1. **Understand.** What is asked: a value, a constant, a count, or a true statement? Which letter moves, and to where? One side or both?
+2. **Name the type.** Substitute, then name the form.
+3. **Choose the method, and say why it is allowed.** If two would work, take the shorter one (10.6).
+4. **Carry it through.** One change per line. Write "lim" until you substitute.
+5. **Check.** Sign, size, and one number near the point (10.1).
+
+**A full solution.** (Come back to this after Chapter 4 if the words are new.) $\displaystyle\lim_{x\to0}\frac{1-\cos2x}{x\ln(1+3x)}$
+1. *Understand:* a value, $x\to0$. No modulus or bracket, so one calculation covers both sides.
+2. *Type:* $\frac00$ with $\cos$ and $\ln$.
+3. *Choose:* L'Hospital is allowed, but the bottom is a product, so it grows. Replacement (4.1) is allowed too, because every part is **multiplied or divided**; nothing cancels. It is shorter.
+4. *Carry through:* $1-\cos2x\approx\frac{(2x)^2}2=2x^2$. $\ln(1+3x)\approx3x$. So $\frac{2x^2}{x\cdot3x}=\frac23$.
+   **Where slips happen here:** $(2x)^2$ is $4x^2$, not $2x^2$; and the extra $x$ in the bottom is easy to lose.
+5. *Check:* at $x=0.01$ the calculator gives about 0.677, at $x=0.001$ about 0.668. It is heading to 0.667 ✓.
+
+**Not every question needs a change.** Before looking for a trick, ask:
+- Does substitution already give a number? (2.4)
+- Does the question give an inequality with equal ends? Then the answer is that end. (CE 2019, Move 12)
+- Is it a "which statement is true" question? Then you need a definition or a counter-example, not a calculation.
+
 ---
 
-# Chapter 3. The 14 moves: how to change the question
+# Chapter 3. The 14 moves: what to do when the direct way doesn't work
+
+This chapter trains skill 4 of the five. Do steps 1 to 3 of section 2.5 first: a move is useful only after you know the type.
 
 Each move has a **signal** (what you see), the **action**, and examples from easy to GATE level.
 
@@ -779,6 +812,60 @@ Rule: $\int_0^1\frac{dx}{x^p}$ is finite only when $p<1$.
 
 **Capacitor voltage and inductor current can't jump** (without impulses). That's continuity: use it to find values just after switching.
 
+## 7.10 Which method? Decide before you write
+
+| The question says | What it really tests | Method | Section |
+|---|---|---|---|
+| "find $k$ so that $f$ is continuous" | limit = value | find each side, set them equal; one equation for each joint | 7.3 |
+| "what value should $f(a)$ have?" | is the break removable? | find the limit; if it exists, that is the value | 7.2 |
+| "how many points of discontinuity?" | do you know the suspects? | list the suspects, then test **each one** | 7.4 |
+| $[\ ]$ of something | where the inside is a whole number | solve inside $=n$, then test both sides | 7.4 |
+| $f(g(x))$ | which rule of $f$ is used | find the values of $g$ first | 7.5 |
+| one rule for rational, one for irrational $x$ | where the rules agree | set the two rules equal | 7.6 |
+| "has a root", "how many roots" | intermediate value theorem | signs at the ends, then the sign of $f'$ | 7.7 |
+| $\int f$ with only bounds on $f$ | area between two rectangles | width × smallest and width × largest | 7.8 |
+| $f(x,y)$ at $(0,0)$ | every path gives the same value | polar form, or two paths | 5.5, 13.9 |
+| "which statement is true" | the definition | test with $\lvert x\rvert$, $\frac{\lvert x\rvert}x$, $\frac1x$, $\sin\frac1x$ | 7.1, 7.2 |
+
+**One side or both?** If the same formula works on both sides of $a$ and nothing in it changes there, one limit is enough. If the rule changes at $a$, or you see $|\ |$, $[\ ]$, $e^{1/x}$ or $\tan^{-1}\frac1x$, do both.
+
+**When is each theorem allowed?**
+- **IVT needs continuity on the whole closed interval.** $\frac1x$ on $[-1,1]$: the ends are $-1$ and 1, opposite signs, but there is **no root**. The break at 0 spoils it.
+- **"Continuous, so it has a largest and a smallest value"** needs a **closed** interval. $\frac1x$ on $(0,1]$ is continuous but has no largest value.
+- **"Sum of continuous functions is continuous"** is true. The reverse isn't: two broken functions can add up to a continuous one ($[x]+(x-[x])=x$).
+
+## 7.11 A full solution, the usual slips, and the check
+
+$$f(x)=\begin{cases}\dfrac{1-\cos4x}{x^2},&x<0\cr a,&x=0\cr\dfrac{\sqrt x}{\sqrt{16+\sqrt x}-4},&x>0\end{cases}\qquad\text{Find }a\text{ so that }f\text{ is continuous at }0.$$
+
+1. *Understand:* we need three equal things: left limit, right limit, and $f(0)=a$.
+2. *Type:* find the constant. The rule changes at 0, so do both sides.
+3. *Left:* $\frac00$. $1-\cos4x\approx\frac{(4x)^2}2=8x^2$, all divided by $x^2$: **8**.
+4. *Right:* $\frac00$ with a root and a minus: conjugate. $\dfrac{\sqrt x\thinspace(\sqrt{16+\sqrt x}+4)}{(16+\sqrt x)-16}=\sqrt{16+\sqrt x}+4\to$ **8**.
+5. *Conclude:* both sides are 8, so $a=8$. (If they were different, the answer would be "no value of $a$ works".)
+6. *Check:* at $x=-0.01$, $f\approx7.999$. At $x=0.0001$, $f\approx8.001$ ✓.
+
+**Usual slips**
+
+| Slip | How to avoid it |
+|---|---|
+| finding one side and stopping | write three lines before you start: left =, right =, value = |
+| using the wrong rule at the joint | look where the "=" sign is ($\le$ or $<$); only that rule gives $f(a)$ |
+| counting a suspect without testing it | $x[x]$ at 0 and $[\sin x]$ at $\frac{3\pi}2$ aren't breaks |
+| counting the ends of an open interval | $(0,2)$ doesn't include 2 |
+| cancelling a factor and forgetting the hole | $\frac{x^2-1}{x-1}$ is still not defined at 1 |
+
+**Check your answer**
+
+| Answer type | Quick check |
+|---|---|
+| a constant | put it back; compute $f$ at $a-0.01$, $a$ and $a+0.01$: nearly equal |
+| two constants | put them back at **both** joints |
+| a number of breaks | for each one, say which kind it is (7.2); if you can't, it may not be a break |
+| a number of roots | the signs along the interval must agree with it |
+
+**Stuck?** Draw the graph near the point, even roughly. Then test the options in the definition, one by one.
+
 ---
 
 # Chapter 8. Differentiability
@@ -866,6 +953,60 @@ A minimum can be where $f'=0$ **or where $f'$ doesn't exist**.
 - **GATE, ME 2015:** $|x|$ has a minimum at 0.
 - **GATE, EE 2014:** $(x-1)^{2/3}=\left(\sqrt[3]{x-1}\right)^2\ge0$, and it is 0 at $x=1$. Minimum at 1, though $f'$ doesn't exist there.
 
+## 8.8 Which method? Decide before you write
+
+**First ask: is it continuous there?** If not, it isn't differentiable, and you are finished.
+
+| The question shows | Method | Section |
+|---|---|---|
+| one smooth formula (no joint, no modulus) | the derivative rules; no left and right needed | 1.7, 13.1 |
+| $\lvert g(x)\rvert$, or something times it | corners only where $g=0$; use Rules 1 and 2 | 8.2 |
+| "how many times differentiable?" | differentiate each side, compare at the joint, repeat until they differ | 8.2 |
+| $\max$ or $\min$ of two functions | find the crossings, compare slopes there | 8.2 |
+| two rules with unknown constants | values equal, **then** slopes equal | 8.3 |
+| $f(0)$ given separately; $x^p\sin\frac1x$ | the definition $\frac{f(h)-f(0)}h$ | 8.4 |
+| a limit with $f(a+h)$ in it | it is a derivative in disguise | 8.5, 13.7 |
+| $f(x+y)=\dots$ | the definition, or guess the function | 8.6 |
+| $x$ in the base and the power, hidden $y$, a letter $t$ | $\ln$, implicit, parametric | 13.3, 13.4 |
+| "how many points is $f$ not differentiable at?" | list the suspects: breaks, zeros inside a modulus, joints, vertical tangents. Test each | 8.1, 8.2 |
+| "which statement is true" | test $\lvert x\rvert$, $x\lvert x\rvert$, $x^{1/3}$, $x^2\sin\frac1x$ | 8.1, 8.4 |
+
+**Slopes of the pieces, or the definition?**
+- **Comparing the slopes of the two pieces is allowed** when $f$ is continuous at the joint and both slopes have a limit there.
+- If a slope has **no** limit there, that proves nothing. $x^2\sin\frac1x$ has $f'=2x\sin\frac1x-\cos\frac1x$, which swings for ever near 0. But the definition gives $h\sin\frac1h\to0$, so $f'(0)=0$ exists. **Use the definition.**
+
+## 8.9 A full solution, the usual slips, and the check
+
+$f(x)=ax^2+b$ for $x\le2$ and $x^3$ for $x>2$. Find $a$ and $b$ so that $f$ is differentiable at 2.
+
+1. *Understand:* two unknowns, so we need two equations.
+2. *Type:* piecewise with constants. Both pieces are smooth, so comparing slopes is allowed once the values agree.
+3. *Values at 2:* $4a+b=8$.
+4. *Slopes at 2:* $2ax=4a$ on the left, $3x^2=12$ on the right. So $a=3$.
+5. *Back to step 3:* $12+b=8$, so $b=-4$.
+6. *Check:* $3\cdot4-4=8$ and $2^3=8$ ✓. Slopes $2\cdot3\cdot2=12$ and $3\cdot4=12$ ✓. With the calculator: $\frac{f(2.001)-f(2)}{0.001}\approx12.006$ and $\frac{f(2)-f(1.999)}{0.001}\approx11.997$ ✓.
+
+**Usual slips**
+
+| Slip | How to avoid it |
+|---|---|
+| using only the slopes (or only the values) | two unknowns need two equations |
+| leaving $x$ in the slope equation | put in the number of the joint: $2ax$ becomes $4a$ |
+| losing the chain factor | $(\sin3x)'$ is $3\cos3x$ |
+| "the inside is 0, so there is a corner" | check for a double root, or a factor outside that is 0 there |
+| "$f'$ doesn't exist, so no minimum" | $\lvert x\rvert$ has one (8.7) |
+
+**Check your answer**
+
+| Answer type | Quick check |
+|---|---|
+| constants | put them back into **both** the values and the slopes |
+| $f'(a)$ is a number | $\dfrac{f(a+0.001)-f(a-0.001)}{0.002}$ |
+| "differentiable" or "not" | compute the slope from each side separately. **Don't use the formula in the row above here:** for $\lvert x\rvert$ at 0 it gives 0, although there is a corner |
+| a number of corners | sketch the graph and count the sharp points |
+
+**Stuck?** Go back to the definition. It is slower, but it works for every function.
+
 ---
 
 # Chapter 9. Mean value theorems
@@ -908,6 +1049,55 @@ $\int_a^bf\thinspace dx=f(\xi)(b-a)$ for some $\xi$ (**GATE, ME 2018**). Area = 
 ## 9.5 Cauchy's form
 
 $\dfrac{f'(c)}{g'(c)}=\dfrac{f(b)-f(a)}{g(b)-g(a)}$. For $x^2,x^3$ on $[1,2]$: $\frac{2c}{3c^2}=\frac37$, so $c=\frac{14}9$.
+
+## 9.6 Which theorem?
+
+| The question says | Use | Section |
+|---|---|---|
+| same height at both ends, "$f'(c)=0$" | Rolle | 9.1 |
+| "find $c$", "average rate", "at some point the slope is" | Lagrange (LMVT) | 9.2 |
+| a limit on $\lvert f'\rvert$; "largest possible $f(b)$" | LMVT as a speed limit | 9.3 |
+| $\int_a^bf$ equals $f$ at some point × width | integral form | 9.4 |
+| two functions, a ratio of slopes | Cauchy | 9.5 |
+| "$f$ has a root" | IVT, not a mean value theorem | 7.7 |
+| "at most how many roots?" | Rolle: if $f'$ has $n$ real roots, $f$ has at most $n+1$ | 9.1 |
+
+## 9.7 When the theorems fail
+
+Check **both** conditions before you solve for $c$: continuous on $[a,b]$, and differentiable inside.
+
+| $f$ on the interval | Broken condition | Average slope | Is there a $c$? |
+|---|---|---|---|
+| $\lvert x\rvert$ on $[-1,1]$ | corner at 0 | 0 | **no**: the slope is only $-1$ or 1 |
+| $\frac1x$ on $[-1,1]$ | break at 0 | 1 | **no**: $-\frac1{x^2}$ is always negative |
+| $x$ on $[0,1)$, with $f(1)=0$ | break at the **end** 1 | 0 | **no**: the slope is always 1 |
+| $x^{1/3}$ on $[-1,1]$ | vertical tangent at 0 | 1 | **yes**: $c=\pm\frac1{3\sqrt3}\approx\pm0.192$ |
+
+> **If the conditions hold, a $c$ is guaranteed. If they fail, there is no guarantee, but a $c$ may still exist** (last row).
+
+So "the theorem can't be applied" and "no such $c$ exists" are different statements. An MSQ can offer both.
+
+**The reverse is false too.** $f'(c)=0$ doesn't mean that two points have the same height: $x^3$ has $f'(0)=0$ but never repeats a value.
+
+## 9.8 A full solution, the usual slips, and the check
+
+How many values of $c$ satisfy Rolle's theorem for $f=x^3-6x^2+11x-6$ on $[1,3]$?
+
+1. *Allowed?* A polynomial is continuous and differentiable everywhere ✓. $f(1)=0$ and $f(3)=0$: equal ✓.
+2. *Solve:* $3c^2-12c+11=0$, so $c=2\pm\frac1{\sqrt3}$, that is 1.423 and 2.577.
+3. *Inside?* Both are strictly between 1 and 3 ✓. Answer **2**.
+4. *Check:* $f=(x-1)(x-2)(x-3)$ has two gaps between its roots, so $f'$ has a root in each ✓.
+
+**Usual slips**
+
+| Slip | How to avoid it |
+|---|---|
+| dividing by the wrong width | $b-a$ on $[-1,1]$ is 2, not 0 or 1 |
+| keeping a $c$ at an end or outside | write "$a<c<b$" next to every root |
+| setting $f(c)$, not $f'(c)$, equal to the slope | the theorem is about **slope** |
+| solving without testing the conditions | look for $\lvert\ \rvert$, a bottom that is 0, a fractional power |
+
+**Check your $c$:** put it into $f'$. You must get the average slope back. For a quadratic it must be the midpoint.
 
 ---
 
@@ -969,6 +1159,21 @@ $\dfrac{\ln(1+4x)}{e^{3x}-1}$ at $x=0.01$: $\frac{0.039221}{0.030455}=1.288$. Th
 - Still stuck? Calculator trick, choose, mark for review.
 - For numerical answers there is no negative marking: always fill in something. For MCQs, guess only if you can remove at least one or two options.
 
+## 10.6 Two methods both work: which is quicker?
+
+| Question | Usually quicker | Change over when |
+|---|---|---|
+| $\frac00$ polynomials, small powers | factor | powers are high ($x^7-2x^5+1$ over $x^3-3x^2+2$ at 1): one round of L'Hospital gives $\frac{-3}{-3}=1$ |
+| $\frac00$, everything multiplied | replacements (4.1) | parts are subtracted and cancel: use series |
+| $\frac00$ with $x^3$ or higher below | series | you don't remember the series: L'Hospital, simplifying each round |
+| $\sqrt{x^2+bx}-x$ at $\infty$ | the $\frac b2$ shortcut | the coefficient of $x^2$ isn't 1: conjugate |
+| $1^\infty$ | power × (base − 1) | the base doesn't go to 1: take out the biggest term |
+| $\frac\infty\infty$ | compare the biggest terms | there is an integral on top: L'Hospital with Leibniz |
+| "for all functions", "always true" | counter-examples | you can't break an option: prove it with a theorem |
+| letters in the options | put in easy numbers | two options give the same value: try another number |
+
+**Rule:** if a method hasn't made the question shorter after two lines, stop and take the next one.
+
 ---
 
 # Chapter 11. One-page revision sheet
@@ -995,7 +1200,12 @@ $\dfrac{\ln(1+4x)}{e^{3x}-1}$ at $x=0.01$: $\frac{0.039221}{0.030455}=1.288$. Th
 | integral on top | Leibniz + L'Hospital | |
 | long sum | integral from 0 to 1 | |
 
+**Five steps for every question:** understand, name the type, choose (is it allowed?), carry through, check.
 **Continuity:** left = right = value. **Differentiability:** values equal, then slopes equal.
+**Which method:** continuity 7.10, differentiability 8.8, mean value theorems 9.6.
+**Breaks:** bottom 0, joints, $[\ ]$. **Corners:** zeros inside a modulus, joints, crossings of max/min. Test each suspect.
+**Check:** constants go back into values **and** slopes; $c$ goes back into $f'$ and must be strictly inside.
+**Theorems need their conditions:** IVT continuous on $[a,b]$; Rolle and LMVT also differentiable inside. $|x|$ on $[-1,1]$ breaks them.
 **$|x-a|\thinspace k(x)$:** differentiable at $a$ only if $k(a)=0$.
 **IVT:** opposite signs → a root. **Rolle:** equal ends → $f'=0$. **LMVT:** $f'(c)$ = average slope.
 **$x^x$:** take $\ln$ first. **Taylor about $a$:** $x=a+h$. **$f^{(n)}(0)$** = $n!$ × coefficient. **Partial derivative:** put the frozen numbers in first.
@@ -1122,7 +1332,7 @@ These are all the questions on these topics in the EE, EC, IN, ME, CE and CH pap
 
 GATE likes to take an old idea and ask it in a new shape. This chapter covers the shapes that Chapters 1 to 11 don't. EE itself asked two of them: a partial derivative in 2017 and a directional rate of change in 2025.
 
-The rules here are short. **What earns the marks is the step before the rule: changing the question.** So each section begins with that step.
+The rules here are short. In each section, do three things: **recognise** the shape from the table below, see whether a small change makes it shorter, then apply the rule and **check** (13.12).
 
 | You see | Obvious method, and why it hurts | Change it first | Section |
 |---|---|---|---|
@@ -1160,7 +1370,7 @@ $\sin^{-1}x$ means "the angle whose sine is $x$". It is **not** $\frac1{\sin x}$
 
 ## 13.2 Simplify before you differentiate
 
-**This is the most important habit in the chapter.** A derivative of an ugly expression is ugly. A derivative of a tidy one is one line.
+**A habit that saves time.** If the function is already tidy, skip this and differentiate. A derivative of an ugly expression is ugly. A derivative of a tidy one is one line.
 
 | Ugly | Change | Tidy |
 |---|---|---|
@@ -1391,5 +1601,16 @@ None of these arrows can be reversed. The most common wrong option is "both part
 6. Expanding in powers of $x$ when the question says "about $x=a$".
 7. Directional rate without the **unit** vector.
 8. "Partials exist, so it is continuous."
+
+## 13.12 Check your answer
+
+| You found | Quick check with the calculator |
+|---|---|
+| a derivative at a point | $\dfrac{f(a+0.001)-f(a-0.001)}{0.002}$. For 13.2's example at $x=\frac12$ this gives 1.600 ✓ |
+| a Taylor series about $a$ | put $h=0.1$ in both. $\ln1.1=0.0953$, and $h-\frac{h^2}2=0.095$ ✓ |
+| $y'$ from a hidden $y$ | the point must satisfy the original equation; then test the sign on a sketch |
+| $\frac{\partial f}{\partial x}$ | the first row, with $y$ and $z$ fixed at their numbers |
+| a directional rate | its size can't be more than $\lvert\nabla f\rvert$ |
+| "differentiable at $(0,0)$" | it must also be continuous, with both partials |
 
 **Now practise:** Part A of `GATE_Practice_Extra_Tools_and_Mixed_Tests.md` (25 questions). Then take the two mixed tests, one week apart.

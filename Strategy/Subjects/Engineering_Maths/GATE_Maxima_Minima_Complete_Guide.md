@@ -2,7 +2,17 @@
 
 **The idea is easy.** At the top of a hill or the bottom of a valley, the ground is flat. So: differentiate, set it to 0, compare. You can learn that in ten minutes.
 
-**The marks are in the step before.** Most hard questions become one line once you *change* them: complete a square, rename a piece, take $\ln$, remove a letter. That is why **Part 2 is the heart of this guide.** Learn Part 1 quickly, then spend your time on Part 2.
+**But the marks need five skills, not one:**
+
+| Skill | The question to ask yourself | Where it is taught |
+|---|---|---|
+| 1. Concept | Local or global? Is this test **allowed** here? | Part 1, 1.5, 3.4 |
+| 2. Recognise | Which type is it? | Part 0, Part 3 |
+| 3. Choose | Which method is shortest for *this* question? | 1.6 |
+| 4. Change | Would rewriting make it shorter? (Often it wouldn't.) | Part 2 |
+| 5. Finish and check | Did I test the ends? Value or place? Any slip? | 1.7, 6.1, 6.2 |
+
+The most common GATE type, a cubic on an interval (3.1), needs **no trick at all**: only careful working and both ends. The moves in Part 2 are for the questions where the direct way is long. Learn both.
 
 Every GATE question on this topic from EE, EC, IN, ME, CE and CH (2007-2026) is solved here. The list is in Part 8. EE has asked at least one in most years since 2008.
 
@@ -10,20 +20,20 @@ Every GATE question on this topic from EE, EC, IN, ME, CE and CH (2007-2026) is 
 
 | Day | Do |
 |---|---|
-| 1 | Part 1, then Moves 1 to 4 |
+| 1 | Part 1 (all of it, including 1.5 to 1.7), then Moves 1 to 4 |
 | 2 | Moves 5 to 8 |
 | 3 | Moves 9 to 12, then Part 3 |
 | 4 | Parts 4, 5 and 6 |
 | 5 | Part 9: the 25 practice questions, timed |
 | Before the exam | Part 7 (one page) and Part 8 (cover the answers and solve) |
 
-**Cover each solution and try for 2 minutes first.** Before you write anything, say in one sentence what you will *change*.
+**Cover each solution and try for 2 minutes first.** Before you write anything, say **the type, the method, and roughly how big the answer should be.** Only then ask whether a change would make it shorter.
 
 ## Contents
 
 - **0.** Find your question in 10 seconds
-- **1.** The basics
-- **2. The 12 moves: how to change the question**
+- **1.** The basics, when each test is allowed, which method to choose, and a full solution
+- **2.** The 12 moves: when the direct way is long
 - **3.** The question types
 - **4.** Maxima and minima inside EE subjects
 - **5.** Stuck? What to do next
@@ -119,11 +129,67 @@ Answer 41. Three different papers offered 25 as an option. It is the *local* max
 
 **A fast way to compute $f$ (nesting).** $x^3-9x^2+24x+5=((x-9)x+24)x+5$. For $x=6$: $-3\to-18+24=6\to36+5=41$.
 
+## 1.5 When is each tool allowed?
+
+| Tool | Allowed only if | What goes wrong otherwise |
+|---|---|---|
+| $f'=0$ finds the extremum | $f'$ exists there and the point is **inside** | misses corners ($\lvert x\rvert$) and ends |
+| $f''>0$ means minimum | $f'=0$ at that point **first** | $x^2$ at $x=1$: $f''=2>0$, but no minimum there |
+| "A maximum and a minimum must exist" | $f$ continuous on a **closed** interval | $x$ on $(0,1)$ has neither |
+| $x=-\frac b{2a}$ gives the answer | that $x$ is in the allowed range | take the end instead (Move 1) |
+| Equal parts (Move 5) | parts positive, product (or sum) fixed, **and** equality possible | $x+\frac4x$ on $[3,5]$: not 4 but $\frac{13}3$ |
+| Take $\ln$ (Move 3) | $f>0$ | loses negative values (IN 2022) |
+| $rt-s^2$ | $f_x=0$ **and** $f_y=0$ at the point | it says nothing at other points |
+| Lagrange | the condition is an **equation**, and its gradient isn't 0 | for $\le$, also look inside the region |
+
+## 1.6 Which method? Decide before you write
+
+| The question gives | First choice | Why | Change over when |
+|---|---|---|---|
+| a polynomial on $[a,b]$ | table of values (1.4) | only numbers to compare; no $f''$ | $f'$ has no easy roots: look at its sign |
+| a quadratic | $-\frac b{2a}$ | one line | |
+| "local maximum at $x=$" | $f'=0$, then the sign of $f'$ or $f''$ | the ends don't matter for *local* | $f''=0$: use the sign of $f'$ |
+| "how many extrema" | factor $f'$, read the signs (Move 12) | the powers of the factors give the count | $f'$ doesn't factor: sketch it |
+| no formula, only $f''>0$ | a picture and killer examples (3.4) | nothing to calculate | |
+| a word problem | the 5 steps of 3.5 | the hard part is writing the function | |
+| two letters **with** a condition | remove one letter | back to one variable | the condition is ugly: Lagrange (3.6) |
+| two letters, no condition | $f_x=f_y=0$, then $rt-s^2$ | | you see squares: complete them |
+| a product, power, root or fraction | a move from Part 2 | the direct derivative is long | |
+| "maximum **rate of change**" | length of the gradient | it isn't a maximum of $f$ | |
+
+**Direct way or a move?** If $f'$ is one line and factors easily, go direct. Look for a move only when the derivative is long or $f'=0$ is hard to solve.
+
+## 1.7 A full solution, the usual slips
+
+Maximum and minimum **values** of $f=x^3-6x^2+9x+2$ on $[0,5]$.
+
+1. *Understand:* values, not places; global, on a closed interval, so both exist.
+2. *Type and method:* polynomial on an interval: table of values. No trick needed.
+3. *Derivative:* $f'=3x^2-12x+9=3(x-1)(x-3)$. Roots 1 and 3, both inside.
+4. *Table, ends included:*
+
+| $x$ | 0 | 1 | 3 | 5 |
+|---|---|---|---|---|
+| $f$ | 2 | 6 | 2 | **22** |
+
+5. *Answer:* maximum **22** (at the end $x=5$), minimum **2** (at **two** places, $x=0$ and $x=3$).
+6. *Check:* $a>0$, so the smaller root is the local maximum and the larger the local minimum: $6>2$ ✓. After 3 the curve rises, so the end 5 must be large ✓. **Trap:** 6 is only the local maximum.
+
+| Usual slip | How to avoid it |
+|---|---|
+| sign error when factoring $f'$ | multiply the factors back once |
+| a wrong power, e.g. $5^3$ | use nesting: $((5-6)\cdot5+9)\cdot5+2=22$ |
+| forgetting an end | write the ends in the table **first** |
+| putting $x$ into $f'$, not into $f$ | the last table always uses $f$ |
+| giving the place when the value is asked | underline "value" or "at $x=$" in the question |
+
 ---
 
-# 2. The 12 moves: how to change the question
+# 2. The 12 moves: when the direct way is long
 
-**Before you differentiate anything, ask these four questions:**
+This part trains one skill of the five. Decide the type and the method first (1.6). If the direct way is short, use it.
+
+**If the direct way looks long, ask these four questions:**
 
 1. Can I see the answer from a square, a sine, or "equal parts"? (Moves 1, 5, 7, 11)
 2. Is something repeated? Rename it. (Move 2)
@@ -613,6 +679,17 @@ Go down this ladder. Move on after 30 seconds at any step.
 - Units and sign: an area can't be negative.
 - Extreme case: does the formula make sense when one letter is 0 or huge?
 
+**Check by type**
+
+| Type | Check |
+|---|---|
+| value on an interval | no other row of your table beats it, and both ends are in the table |
+| place of a local extremum | put it into $f'$: you must get 0; then look at the sign on both sides |
+| word problem | the condition still holds with your numbers, and the lengths are positive |
+| two letters with a condition | try one other allowed point: it must be worse |
+| two letters, no condition | put the point into **both** partials |
+| theory statement | try to break it with $x^2-5$, $e^x$, $x^3$, $x^4$, $\lvert x\rvert$ |
+
 ## 6.3 Time
 
 - 1 mark: 60 to 90 seconds. Interval question with a cubic: 2 minutes.
@@ -647,7 +724,9 @@ Go down this ladder. Move on after 30 seconds at any step.
 | normal curve | top at $\mu$, inflection at $\mu\pm\sigma$ |
 | $f(x,y)$ | $rt-s^2>0$: $r>0$ min, $r<0$ max; $<0$ saddle |
 
-**Before differentiating:** square? rename? $\ln$? divide? equal parts? remove a letter?
+**Order of work:** understand (value or place? local or global?), name the type, choose the method (1.6), carry through, check (6.2).
+**Tests need conditions:** $f''$ test only where $f'=0$; equal parts only if positive and reachable; $\ln$ only if $f>0$ (1.5).
+**If the derivative is long:** square? rename? $\ln$? divide? equal parts? remove a letter?
 
 ---
 
@@ -774,7 +853,7 @@ The full text is in `Maxima_Minima_Questions.md`. ✓ means the answer matches t
 # 9. Practice: 25 questions with answers
 
 All new, easy to hard. Time: 50 minutes. The answers were checked by computer (theory statements by counter-examples).
-**Before each one, write the move you will use.** 21 or more correct means you are ready for the 100-question set, `GATE_Practice_Problems_for_Maxima_Minima.md`.
+**Before each one, write the type and the method you will use** (direct, or a move)**.** 21 or more correct means you are ready for the 100-question set, `GATE_Practice_Problems_for_Maxima_Minima.md`.
 
 
 ## Easy (1 mark each)

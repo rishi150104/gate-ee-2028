@@ -9,10 +9,12 @@ Easy to hard. 50 real GATE questions and 50 new ones written for this set. Answe
 | Level 3: GATE level | 41-80 | 22 | 18 |
 | Level 4: Mixed test | 81-100 | 10 | 10 |
 
+**The most important habit:** before you write anything, say **which type it is, which method you will use, why it is allowed, and roughly how big the answer should be.** Rewriting the question is only one of the steps. After solving, check your answer before you look at the key.
+
 **How to use it**
 1. Do about 10 a day, in order. Write the working; don't solve in your head.
 2. Wrong or stuck for 5 minutes? Mark it, read the method, and redo it the next day without looking.
-3. Stuck on a type? Go to that section of `GATE_Limits_Complete_Guide.md`.
+3. Stuck on a type? Go to that section of `GATE_Limits_Complete_Guide.md` (to choose a method: §0 and §12.2).
 4. Take Level 4 in one sitting. **17 out of 20 or more** means the topic is done. Repeat your wrong ones after 3 weeks.
 
 MCQ = one correct option. MSQ = one or more correct. NAT = type a number. "New" = not from a GATE paper.

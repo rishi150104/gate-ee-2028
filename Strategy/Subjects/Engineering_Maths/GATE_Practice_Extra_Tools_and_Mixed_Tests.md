@@ -8,7 +8,7 @@ This file goes with **Chapter 13** of `Limits_Continuity_Differentiability_From_
 | B. Mixed test 1 | 26-45 (new) | **Spotting the type yourself.** Limits, continuity and differentiability are mixed. |
 | C. Mixed test 2 | 46-65 (new) | The same, one week later |
 
-**Why mixed tests?** In the 100-question sets you already know the topic from the file name. In the exam nobody tells you. So before solving each question, write one word next to it: what will you *do* to it? (factor, shift, split, take $\ln$, use the definition...)
+**Why mixed tests?** In the 100-question sets you already know the topic from the file name. In the exam nobody tells you. So before solving each question, write two things next to it: the **type** (limit form, find the constant, count the breaks, mean value theorem...) and the **method** (substitute, factor, compare both sides, use the definition, test a counter-example...).
 
 **Rules for Parts B and C:** 45 minutes each, no notes, only the GATE on-screen calculator. Q.1-8 of each test carry 1 mark and the other 12 carry 2 marks: 32 marks in total. A wrong MCQ loses $\frac13$ (1 mark) or $\frac23$ (2 marks). MSQ and NAT have no negative marks, and an MSQ gets marks only if **all** the correct options and no wrong one are chosen.
 

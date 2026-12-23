@@ -14,7 +14,7 @@ This set covers: turning points, largest and smallest values on an interval, inc
 
 **About the past questions:** the 50 here were chosen from the 83 in `Maxima_Minima_Questions.md`; the rest are there for extra practice. None of the 50 new questions repeats the 25 in the guide.
 
-**The most important habit:** before you differentiate, write down **what you will change** in the question (complete the square, rename, take $\ln$, make the parts equal...). Each method starts with the move or section of `GATE_Maxima_Minima_Complete_Guide.md` that it uses, so you can go straight there when stuck.
+**The most important habit:** before you write anything, say **which type it is, which method you will use, and roughly how big the answer should be.** Changing the question (complete the square, rename, take $\ln$...) is only one of the steps, and many questions don't need it. Each method starts with the move or section of `GATE_Maxima_Minima_Complete_Guide.md` that it uses, so you can go straight there when stuck.
 
 **How to use it**
 1. Do about 10 a day, in order, with written working.

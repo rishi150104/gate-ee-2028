@@ -14,6 +14,8 @@ Differentiability covers: corners and modulus, piecewise functions with unknown 
 
 **Why only 17 PYQs:** that is every usable question on this topic in the EE, EC, IN, ME, CE and CH papers (2007-2026). "Adapted" means a real GATE question with the function or numbers changed; it is **not** itself a GATE question.
 
+**The most important habit:** before you write anything, say **which type it is, which method you will use, why it is allowed, and roughly how big the answer should be.** Rewriting the question is only one of the steps. To choose a method, use 8.8 and 9.6 of `Limits_Continuity_Differentiability_From_Zero.md`; for checks, 8.9 and 9.8. After solving, check your answer before you look at the key.
+
 **How to use it**
 1. Do about 10 a day, in order, with written working.
 2. Wrong or stuck for 5 minutes? Mark it, read the method, and redo it the next day without looking.

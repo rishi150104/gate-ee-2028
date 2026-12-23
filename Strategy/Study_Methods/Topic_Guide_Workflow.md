@@ -25,6 +25,7 @@ So, for each topic:
    - a way to check the answer in the exam
 3. **Every answer is verified** with sympy or numerically. A wrong answer in the guide is worse than no guide.
 4. **Everything is committed and pushed**, so it survives this session.
+5. **It is a solving guide, not a manipulation guide.** (The student's correction, 2026-12-22 and 2026-12-23.) Every guide teaches five skills with equal care: the concept and when each rule is allowed; recognising the type; choosing the method; rewriting the question; carrying it through and checking. So every guide needs a "when is it allowed" table, a "which method" table, at least one full solution with all the steps, a list of usual slips, and a check for each answer type. Never call the moves "the heart" of a guide.
 
 "Very detailed" means completeness of question types and fallbacks. It does not mean long prose: keep the explanations tight, but no question type and no fallback may be missing.
 
@@ -36,7 +37,7 @@ So, for each topic:
 |---|---|---|---|---|---|
 | 1 | Limits | `../Subjects/Engineering_Maths/Limits_Questions.md` (all 6 branches, 53 questions; the older `EC_Limits_Questions.md` is included in it) | `../Subjects/Engineering_Maths/GATE_Limits_Complete_Guide.md`; from-scratch guide `../Subjects/Engineering_Maths/Limits_Continuity_Differentiability_From_Zero.md`; 100 questions `../Subjects/Engineering_Maths/GATE_Practice_Problems_for_Limits.md` | Done 2026-12-09; questions, practice and from-scratch guide added 2026-12-22 | Three wrong ME rows (2014, 2015, 2017) in the older guide's index corrected 2026-12-22. |
 | 2 | Continuity, differentiability, mean value theorems | `../Subjects/Engineering_Maths/Continuity_Questions.md` (all 6 branches) | Chapters 7-9 of `../Subjects/Engineering_Maths/Limits_Continuity_Differentiability_From_Zero.md`; practice `../Subjects/Engineering_Maths/GATE_Practice_Problems_for_Continuity.md` and `../Subjects/Engineering_Maths/GATE_Practice_Problems_for_Differentiability.md` (100 each); Chapter 13 of the from-scratch guide (Taylor series, partial derivatives, two variables) with 25 questions and two mixed tests in `../Subjects/Engineering_Maths/GATE_Practice_Extra_Tools_and_Mixed_Tests.md` | Done 2026-12-22, except CS | EE 2010 Q.26 (sin t/t) accepted answer is "maximum". CS papers aren't in the repo |
-| 3 | Maxima and minima (with increasing/decreasing, inflection, two variables) | `../Subjects/Engineering_Maths/Maxima_Minima_Questions.md` (all 6 branches, answer key at the end) | `../Subjects/Engineering_Maths/GATE_Maxima_Minima_Complete_Guide.md` (12 moves first; 25 practice questions inside) | Done 2026-12-22, except CS | 100 questions: `../Subjects/Engineering_Maths/GATE_Practice_Problems_for_Maxima_Minima.md` |
+| 3 | Maxima and minima (with increasing/decreasing, inflection, two variables) | `../Subjects/Engineering_Maths/Maxima_Minima_Questions.md` (all 6 branches, answer key at the end) | `../Subjects/Engineering_Maths/GATE_Maxima_Minima_Complete_Guide.md` (solving guide; 25 practice questions inside) | Done 2026-12-22, except CS | 100 questions: `../Subjects/Engineering_Maths/GATE_Practice_Problems_for_Maxima_Minima.md` |
 | 4 | Integration, single variable (techniques, definite and improper integrals, area, length, volume, mean/RMS, integrals inside EE subjects) | `../Subjects/Engineering_Maths/Integration_Questions.md` (EE, EC, IN, CE, CH: 195 questions, answers in Part 11 of the guide; out-of-scope list at the end) | `../Subjects/Engineering_Maths/GATE_Integration_Complete_Guide.md` (25 practice questions inside) | Done 2026-12-23, except ME and CS | 100 questions: `../Subjects/Engineering_Maths/GATE_Practice_Problems_for_Integration.md`. **ME papers not searched yet.** Only EC and IN had a completed second pass for missed questions. Not included: double and triple integrals, line/surface integrals and vector theorems (do them as the next topic) |
 
 Planned order (from `../Plans/GATE_EE_2028_Plan.md`, Nov 8–14 block): limits → continuity → differentiation → integration → partial fractions. Then follow the plan's later weeks: differential equations, matrices, Laplace, and so on.
@@ -226,7 +227,8 @@ This section is the core of what the student asked for. Write it specifically fo
 - [ ] Every type section has all 7 parts of the pattern card.
 - [ ] The fallback ladder is written for this topic, with a method-switch table.
 - [ ] The core-subjects section exists. If the topic really doesn't appear in core subjects, the section says so.
-- [ ] The mixed practice has an answer key.
+- [ ] All five skills are taught, not only rewriting (see "What the student wants", item 5).
+- [ ] The mixed practice has an answer key **with methods**.
 - [ ] The header has the verification count.
 - [ ] No overlap is left in older guides (Step 6).
 - [ ] The topic log table at the top of this file is updated.
