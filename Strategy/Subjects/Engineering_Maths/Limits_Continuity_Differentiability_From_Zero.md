@@ -1178,11 +1178,11 @@ $f'(5)=\lim\frac{f(5)f(h)-f(5)}h=f(5)\cdot\lim\frac{f(h)-1}h=f(5)f'(0)$.
 
 **Inverse function:** if $g=f^{-1}$, then $g'(b)=\dfrac1{f'(a)}$ where $f(a)=b$. For $f=x^3+x$, $g'(2)$: first solve $f(a)=2$, so $a=1$; then $\frac1{3+1}=\frac14$.
 
-**Worked, easy.** $f(x+y)=f(x)f(y)$ for all $x,y$, $f(5)=2$, $f'(0)=3$. Find $f'(5)$.
+**Worked, easy.** $f(x+y)=f(x)f(y)$ for all $x,y$, $f(5)=32$, $f'(0)=\ln2$. Find $f'(5)$.
 1. We know a *rule*, not a formula, so use the definition: $f'(5)=\lim\frac{f(5+h)-f(5)}h$.
 2. The rule with $x=5,y=h$: $f(5+h)=f(5)f(h)$. So the top is $f(5)[f(h)-1]$.
 3. *Why is $\frac{f(h)-1}h\to f'(0)$?* Put $y=0$ in the rule: $f(5)=f(5)f(0)$, so $f(0)=1$. Then $\frac{f(h)-f(0)}h$ is exactly the definition of $f'(0)$.
-4. $f'(5)=2\cdot3=6$.
+4. $f'(5)=32\ln2=22.18$. *Check:* $f=2^x$ fits everything given, and its slope at 5 is $2^5\ln2$ ✓.
 
 **Worked, medium.** $f(x+y)=f(x)+f(y)+2xy$ and $f'(0)=3$. Find $f(2)$.
 1. Put $x=y=0$: $f(0)=2f(0)$, so $f(0)=0$.
