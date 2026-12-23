@@ -689,6 +689,15 @@ Many systems follow $\tau\dfrac{dy}{dt}+y=\text{input}$. Two facts are enough:
 
 **GATE, IN 2007.** A thermometer with lag $\tau$ following a ramp $kt$ always reads the temperature of $\tau$ seconds ago. Error: $-k\tau$.
 
+**Worked example: a charging capacitor, start to finish.** A 10 V source charges $C=100\ \mu$F through $R=2$ kΩ. The capacitor starts at 4 V. Find the final voltage, and the voltage at $t=0.2$ s.
+1. *Time constant:* $\tau=RC=2000\times100\times10^{-6}=0.2$ s.
+2. *Final value:* after a long time nothing changes, so the derivative is 0. No current flows, so no voltage is lost in $R$. $v(\infty)=10$ V.
+3. *Shape:* the distance from the final value shrinks like $e^{-t/\tau}$: $v=v(\infty)+[v(0)-v(\infty)]e^{-t/\tau}=10-6e^{-t/0.2}$.
+4. *At 0.2 s:* $10-6e^{-1}=10-2.21=7.79$ V.
+5. *Check:* at $t=0$ the formula gives $10-6=4$ ✓. For $t\to\infty$ it gives 10 ✓. And 7.79 is between them ✓.
+
+**Why the starting value didn't matter for step 2:** the starting part is multiplied by $e^{-t/\tau}$, which dies. That is what "limit at infinity" means in a circuit.
+
 ## 6.2 Final value theorem
 
 The **Laplace transform** changes $f(t)$ into $F(s)$. You don't need to go back to $t$ to find the final value:
@@ -712,6 +721,22 @@ The **Laplace transform** changes $f(t)$ into $F(s)$. You don't need to go back 
 **GATE, IN 2024.** Forward $\frac1{s(s+1)}$, feedback $K$, unit step. $\frac YR=\frac{G}{1+GH}=\frac1{s^2+s+K}$. At $s=0$: $y=\frac1K$. The error asked is $r-y=1-\frac1K=\frac{K-1}K$. Read the definition: it isn't $r-Ky$.
 
 **GATE, IN 2021.** $G=\frac2{s+1}$, step input. The final output is $G(0)=2$, so $e=y-\mu=2-1=1$. *Shortcut: step input to a stable system → final output = $G(0)$.*
+
+**Three more, from easy to hard**
+
+*Easy.* $F(s)=\dfrac{10}{s(s+2)(s+5)}$.
+1. Remove one $s$: $sF(s)=\frac{10}{(s+2)(s+5)}$.
+2. Poles left: $-2$ and $-5$. Both negative, so the signal settles and the theorem is allowed.
+3. Put $s=0$: $\frac{10}{10}=1$.
+
+*Medium.* $F(s)=\dfrac{4}{s^2+4}$. Putting $s\to0$ in $sF(s)$ gives 0.
+1. The poles are $\pm2j$: real part 0, not negative. The theorem is **not allowed**.
+2. Really $f(t)=2\sin2t$, which swings for ever. **No final value.** The 0 was meaningless.
+
+*GATE level.* $F(s)=\dfrac{s+6}{s(s^2+s+K)}$ and the final value is 2. Find $K$ and test it.
+1. $sF(s)=\frac{s+6}{s^2+s+K}$, so $\frac6K=2$ and $K=3$.
+2. Test: $s^2+s+3=0$ has roots $-\frac12\pm j1.66$. Real part $-\frac12<0$ ✓. The answer stands.
+3. If the test had failed, "no such $K$" would be the right answer, not 3.
 
 ## 6.3 Integrator and convolution
 
@@ -744,6 +769,19 @@ Only a **removable** break can be repaired by choosing $f(a)$.
 
 **GATE, EE 2010.** "At $t=0$, $\frac{\sin t}t$ has…" options: minimum, discontinuity, inflection, **maximum**. The hole is removable (value 1), and $\frac{\sin t}t<1$ on both sides. The accepted answer is maximum.
 
+**How to name the kind of break.** Find the left limit and the right limit, then ask in this order:
+1. Is one of them infinite? → **infinite** break.
+2. Does one of them not settle at all? → **oscillating**.
+3. Both finite but different? → **jump**.
+4. Both finite and equal, but $f(a)$ is missing or different? → **removable**.
+
+**Example (all in one).** $f(x)=\dfrac{x^2-1}{x^2-3x+2}$.
+1. The bottom is $(x-1)(x-2)$, so the suspects are 1 and 2.
+2. *At 1:* the top is 0 too. Cancel: $\frac{x+1}{x-2}\to\frac2{-1}=-2$ from both sides. The limit exists, but $f(1)$ doesn't. **Removable**; repair it with $f(1)=-2$.
+3. *At 2:* the top is $4-1=3$, not 0. So $\frac30$: **infinite**. No value can repair it.
+
+**Common wrong solution:** "I cancelled $(x-1)$, so 1 isn't a problem any more." Cancelling helps you find the *limit*. The original function still has no value at 1.
+
 ## 7.3 Type 1: find the constant
 
 **Recipe:** find the limit using Chapters 3-4, then set it equal to the value.
@@ -751,6 +789,28 @@ Only a **removable** break can be repaired by choosing $f(a)$.
 **GATE, CE 2011.** $f(x)=\dfrac{\lambda\cos x}{\frac\pi2-x}$ for $x\ne\frac\pi2$, and $f(\frac\pi2)=1$. Put $h=\frac\pi2-x$: $\cos x=\sin h$, so the limit is $\lambda$. So $\lambda=1$.
 
 **Two joints, two unknowns.** $f=x+1$ for $x\le1$; $ax+b$ for $1<x<3$; $x+5$ for $x\ge3$. At 1: $a+b=2$. At 3: $3a+b=8$. Subtract: $a=3$, $b=-1$.
+
+**Why the recipe works.** Continuity asks for three equal things: left limit, right limit, value. The question gives you a letter in one of them. So write all three, and make them equal.
+
+**Worked, easy.** $f=kx+1$ for $x\le2$, and $x^2+3$ for $x>2$.
+1. Left limit and value (the "$\le$" is on this rule): $2k+1$.
+2. Right limit: $4+3=7$.
+3. $2k+1=7$, so $k=3$. *Check:* $3\cdot2+1=7$ ✓.
+
+**Worked, medium.** $f=\dfrac{\sqrt{1+kx}-\sqrt{1-kx}}x$ for $-1\le x<0$, and $\dfrac{2x+1}{x-1}$ for $0\le x\le1$ (away from 1). Continuous at 0.
+1. *Right limit and value:* $\frac{0+1}{0-1}=-1$.
+2. *Left limit:* $\frac00$ with two roots and a minus: conjugate. The top becomes $(1+kx)-(1-kx)=2kx$.
+3. So it is $\dfrac{2kx}{x\left(\sqrt{1+kx}+\sqrt{1-kx}\right)}=\dfrac{2k}{\sqrt{1+kx}+\sqrt{1-kx}}\to\dfrac{2k}2=k$.
+4. Equal: $k=-1$.
+5. *Check* at $x=-0.01$ with $k=-1$: $\frac{\sqrt{1.01}-\sqrt{0.99}}{-0.01}\approx-1.000$ ✓.
+
+**Worked, GATE (CE 2011 in full).** $f=\dfrac{\lambda\cos x}{\frac\pi2-x}$ for $x\ne\frac\pi2$, $f(\frac\pi2)=1$.
+1. Put $x=\frac\pi2$: the top is $\lambda\cdot0$, the bottom is 0. Form $\frac00$.
+2. The point isn't 0 and there is a cosine, so shift: $h=\frac\pi2-x$. Then $x=\frac\pi2-h$ and $\cos(\frac\pi2-h)=\sin h$.
+3. The function is $\frac{\lambda\sin h}h\to\lambda\cdot1$. The same formula works on both sides, so one limit is enough.
+4. Limit = value: $\lambda=1$.
+
+**Common wrong solution.** "$f(x)=\frac{e^{2x}-1}x$, $f(0)=k$. At 0 the top is 0, so $k=0$." The top *and* the bottom are 0. The limit is 2, so $k=2$. A $\frac00$ is a question, not an answer.
 
 ## 7.4 Type 2: where is it discontinuous?
 
@@ -767,6 +827,29 @@ Only a **removable** break can be repaired by choosing $f(a)$.
 - $x[x]$: at $x=0$ the factor $x$ is 0 and kills the jump. So it is continuous at 0 but breaks at the other integers.
 - **Always test each point.** $[\sin x]$ at $\frac{3\pi}2$: $\sin$ touches $-1$ there, but the integer part is $-1$ on both sides too, so there is no break.
 
+**Why these are the only suspects.** Continuous pieces stay continuous when you add, multiply or put one inside another. Something can go wrong only where you divide by 0, where the rule changes, or where a function that jumps (like $[\ ]$) is at its jump.
+
+**Worked, easy.** $[2x]$ on $(0,2)$.
+1. The inside $2x$ runs from 0 to 4 (ends not included).
+2. Whole numbers strictly between: 1, 2, 3.
+3. $2x=1,2,3$ gives $x=\frac12,1,\frac32$. **Three** suspects.
+4. *Test one:* just left of $\frac12$, $[2x]=0$; just right, 1. A jump. The other two are the same. Answer 3.
+
+**Worked, GATE (ME 2016 in full).** $\dfrac{x^2-3x-4}{x^2+3x-4}$.
+1. A fraction of polynomials: only the zeros of the **bottom** matter.
+2. $x^2+3x-4=(x+4)(x-1)=0$ at $-4$ and 1.
+3. *Top there:* at $-4$: $16+12-4=24$. At 1: $1-3-4=-6$. Neither is 0, so both are infinite breaks.
+4. Answer: $-4$ and 1.
+
+**Common wrong solution:** factoring the top, $(x-4)(x+1)$, and answering 4 and $-1$. There the function is 0, which is perfectly continuous. The options contained this trap.
+
+**Worked, GATE level.** $f(x)=[x]+[-x]$. Where is it continuous?
+1. Suspects: whole numbers.
+2. *At a whole number* $n$: $[n]+[-n]=n-n=0$.
+3. *Just beside it,* for example $x=2.3$: $2+(-3)=-1$. For every non-whole $x$ the sum is $-1$.
+4. So at each whole number the limit is $-1$ but the value is 0: a removable break. It is continuous at all other points.
+5. *Lesson:* both sides agree here, and it still breaks. **Always compare with the value too.**
+
 ## 7.5 Type 3: function inside a function
 
 **GATE, EE 2017.** $g(x)=-x$ for $x\le1$, $x+1$ for $x\ge1$. $f(x)=1-x$ for $x\le0$, $x^2$ for $x>0$. How many breaks does $f(g(x))$ have in $(-\infty,0)$?
@@ -776,9 +859,40 @@ Only a **removable** break can be repaired by choosing $f(a)$.
 
 **Method:** fix the interval, find the sign or size of the inner function, then choose the rule of the outer one.
 
+**Why there are two sources of trouble.** In $f(g(x))$, a break can come from $g$ itself, or from $g(x)$ landing on a break of $f$. Check both.
+
+**Worked, medium.** $f(u)=\dfrac1{u^2+u-2}$ and $u=g(x)=\dfrac1{x-1}$. How many breaks has $f(g(x))$?
+1. *Breaks of $g$:* $x=1$. That is one.
+2. *Breaks of $f$:* $u^2+u-2=(u+2)(u-1)=0$, so $u=-2$ or $u=1$.
+3. *When does $g$ land there?* $\frac1{x-1}=1$ gives $x=2$. $\frac1{x-1}=-2$ gives $x-1=-\frac12$, so $x=\frac12$.
+4. Total: $1,\ 2,\ \frac12$. **Three.**
+
+**EE 2017, continued: what about all real $x$?** ($g=-x$ for $x\le1$, $x+1$ beyond; $f(u)=1-u$ for $u\le0$, $u^2$ for $u>0$.)
+1. $x<0$: $g=-x>0$, so $f=(-x)^2=x^2$.
+2. $0\le x\le1$: $g=-x\le0$, so $f=1-(-x)=1+x$.
+3. $x>1$: $g=x+1>0$, so $f=(x+1)^2$.
+4. *At 0:* left 0, right 1: a jump. *At 1:* left 2, right 4: a jump.
+5. So there are two breaks, but **neither is inside $(-\infty,0)$**. That is why the GATE answer is 0.
+
+**Common wrong solution:** seeing the joint of $f$ at 0 and answering 1. The question's interval was open at 0. Underline the interval first.
+
 ## 7.6 Type 4: rational/irrational functions
 
 $f=x$ for rational $x$ and $1-x$ for irrational $x$. Rational and irrational numbers are mixed everywhere, so the only chance is where both rules agree: $x=1-x$, $x=\frac12$. **Set the two rules equal and solve.**
+
+**Why "set them equal" works.** Close to any point there are rational and irrational numbers. So as $x\to a$ the function keeps jumping between the two rules. It settles only if both rules go to the **same** number at $a$.
+
+**Worked, easy.** $f=x$ (rational), $1-x$ (irrational).
+1. $a=1-a$, so $a=\frac12$.
+2. Near $\frac12$, for example 0.501: the rules give 0.501 and 0.499. Both are close to $\frac12$ ✓. Value $f(\frac12)=\frac12$ ✓. Continuous there.
+3. At any other point, say 0.2: one rule heads to 0.2 and the other to 0.8. No limit.
+4. Answer: continuous at exactly **one** point.
+
+**Worked, medium.** $f=x^2$ (rational), $4$ (irrational): $a^2=4$, so $a=\pm2$. **Two** points.
+
+**Worked, no answer.** $f=1$ (rational), $0$ (irrational): $1=0$ never. Continuous **nowhere**.
+
+**Common wrong solution:** "$\frac12$ is rational, so only the first rule counts." The *value* uses one rule. The *limit* sees both.
 
 ## 7.7 Type 5: intermediate value theorem (IVT)
 
@@ -796,6 +910,23 @@ If you walk from below sea level to above it, you must cross sea level.
 
 **Facts about polynomials (EE 2009, EE 2020):** degree $n$ has at most $n$ real roots and at most $n-1$ turning points. **An odd degree always has at least one real root.**
 
+**How to count roots: the full method**
+1. Find where $f'=0$. These points cut the line into pieces.
+2. On each piece $f$ only rises or only falls, so it can cross 0 **at most once**.
+3. Look at the signs of $f$ at the cutting points and at the ends. Each change of sign is exactly one root.
+
+**Worked, easy.** $x^3+x-1$. $f'=3x^2+1>0$ always, so it only rises: at most one root. $f(0)=-1$, $f(1)=1$: at least one. **Exactly one**, in $(0,1)$.
+
+**Worked, medium.** $x^3-3x+1$. $f'=3(x-1)(x+1)$, zero at $\pm1$.
+
+| $x$ | $-2$ | $-1$ | 1 | 2 |
+|---|---|---|---|---|
+| $f$ | $-1$ | 3 | $-1$ | 3 |
+
+The sign changes three times. **Three real roots.**
+
+**Common wrong solution.** Testing only the two ends: $f(-2)=-1$, $f(2)=3$, "opposite signs, so one root". Opposite signs mean **at least** one. You need the slope to say "exactly".
+
 ## 7.8 Type 6: integrals of continuous functions
 
 **Bounds (GATE, EC 2025).** If $m\le f\le M$ on $[2,8]$, the area is between $6m$ and $6M$ (6 is the width). An option is guaranteed if its lower bound is $\le6m$ **and** its upper bound is $\ge6M$. Only $(5m,7M)$ works, because $f\ge0$.
@@ -808,9 +939,36 @@ If you walk from below sea level to above it, you must cross sea level.
 **Infinite break inside the interval (GATE, CE 2023).** $\int_{-1}^1\frac{dx}{x^2}$: don't put limits into $-\frac1x$ (it gives $-2$, impossible for a positive function). The function is infinite at 0. Split there: $\int_0^1\frac{dx}{x^2}=\infty$. It **doesn't converge**.
 Rule: $\int_0^1\frac{dx}{x^p}$ is finite only when $p<1$.
 
+**Why the bounds work.** If the curve always lies between height $m$ and height $M$, its area lies between two rectangles with the same width.
+
+**Worked, easy.** $1\le f\le3$ on $[0,4]$. Width 4. So $4\le\int_0^4f\thinspace dx\le12$. An option of 13 is impossible; 5 is possible but not certain.
+
+**Worked, medium.** Between which numbers is $\int_0^1e^{x^2}dx$? There is no antiderivative, but none is needed.
+1. $x^2$ rises on $[0,1]$, so $e^{x^2}$ rises from $e^0=1$ to $e^1=2.718$.
+2. Width 1. So the integral is between **1 and 2.718**. (The true value is 1.463.)
+
+**EC 2025, slowly.** $0\le m\le f\le M$, width $8-2=6$. We know $6m\le I\le6M$, and nothing better.
+1. "$\beta\le I\le\alpha$ for **every** such $f$" needs $\beta\le6m$ and $\alpha\ge6M$.
+2. $\beta=5m$: since $m\ge0$, $5m\le6m$ ✓. $\alpha=7M\ge6M$ ✓.
+3. An option such as $7m$ fails: take $f=m$ everywhere, so $I=6m<7m$ (when $m>0$).
+
 ## 7.9 In circuits
 
 **Capacitor voltage and inductor current can't jump** (without impulses). That's continuity: use it to find values just after switching.
+
+**Why they can't jump.** $i=C\frac{dv}{dt}$. A jump in $v$ would need an infinite current. In the same way $v=L\frac{di}{dt}$: a jump in $i_L$ would need an infinite voltage.
+**What *can* jump:** the capacitor's current, the inductor's voltage, and everything in a resistor.
+
+**Worked, easy.** A capacitor at 4 V is connected at $t=0$ to 10 V through 2 kΩ. Find the current just after.
+1. Before the switch: $v_C=4$ V, current 0.
+2. Voltage can't jump: $v_C(0^+)=4$ V.
+3. The resistor has $10-4=6$ V: $i(0^+)=\frac{6}{2000}=3$ mA. The **current** jumped from 0 to 3 mA, and that is allowed.
+
+**Worked, medium.** An inductor carries 2 A. At $t=0$ the source is removed and the current must flow through a 10 Ω resistor. What voltage appears?
+1. Current can't jump: $i_L(0^+)=2$ A.
+2. $|v|=2\times10=20$ V, whatever the source voltage was. With 1000 Ω it would be 2000 V: this is why opening an inductive circuit makes a spark.
+
+**Common wrong solution:** using the *final* value (capacitor open, inductor short) for the moment just after switching. Those are for $t\to\infty$. At $0^+$ use the old $v_C$ and $i_L$.
 
 ## 7.10 Which method? Decide before you write
 
@@ -887,6 +1045,13 @@ $$f'(a)=\lim_{h\to0}\frac{f(a+h)-f(a)}h$$
 
 > **Differentiable ⟹ continuous. Continuous does NOT ⟹ differentiable** ($|x|$). (GATE EC 2016.)
 
+**Using the definition, slowly.** $f=|x-1|$ at $a=1$.
+1. $f(1)=0$, so the fraction is $\dfrac{f(1+h)-f(1)}h=\dfrac{|h|}h$.
+2. *Right* ($h>0$): $\frac hh=1$. *Left* ($h<0$): $\frac{-h}h=-1$.
+3. The two slopes differ, so $f'(1)$ doesn't exist. On the graph this is the tip of a V.
+
+**Why differentiable forces continuous.** $f(a+h)-f(a)=\frac{f(a+h)-f(a)}h\cdot h\to f'(a)\cdot0=0$. So $f(a+h)\to f(a)$, and that is continuity.
+
 ## 8.2 Type 1: modulus
 
 **Rule 1.** $|g(x)|$ has a corner where $g=0$, if $g'\ne0$ there.
@@ -905,6 +1070,30 @@ $$f'(a)=\lim_{h\to0}\frac{f(a+h)-f(a)}h$$
 
 **max and min:** draw both curves. Corners are where they **cross with different slopes**. **GATE, CE 2022:** $\max(3-x,x-1)$: the lines cross at $x=2$ and form a V. So it is continuous, has a minimum at 2, and isn't differentiable there.
 
+**Why Rule 1 works.** Near a simple zero, $g$ is almost a straight line crossing the axis. The modulus folds the negative half upwards, so the slope changes from $-g'$ to $+g'$. If $g'=0$ there, both are 0 and there is no corner.
+**Why Rule 2 works.** The slope of $|x-a|k(x)$ at $a$ is $k(a)$ from the right and $-k(a)$ from the left. They agree only when $k(a)=0$.
+
+**Worked, medium.** Where is $(x^2-1)|x^2-3x+2|$ not differentiable?
+1. Inside the modulus: $(x-1)(x-2)$. Suspects 1 and 2.
+2. *At 1:* write it as $|x-1|\cdot k$, with $k=(x^2-1)|x-2|$. $k(1)=0$. No corner.
+3. *At 2:* $|x-2|\cdot k$, with $k=(x^2-1)|x-1|$. $k(2)=3\cdot1=3\ne0$. Corner.
+4. Answer: only at **2**.
+
+**Worked, GATE (EE 2018 in full).** $f=x^2$ for $x\ge0$, $-x^2$ for $x<0$. How many times differentiable at 0?
+1. *First derivative:* $2x$ on the right, $-2x$ on the left. Both are 0 at 0, and the values agree, so $f'(0)=0$ exists. In one formula: $f'=2|x|$.
+2. *Second derivative:* the slope of $2|x|$ is 2 on the right and $-2$ on the left. Different.
+3. So it is differentiable **once**.
+
+**A modulus on the inside.** Compare at 0:
+
+| $f$ | Right slope | Left slope | Result |
+|---|---|---|---|
+| $\sin\lvert x\rvert$ | 1 | $-1$ | corner |
+| $\cos\lvert x\rvert$ | 0 | 0 | smooth, because $\cos\lvert x\rvert=\cos x$ |
+| $e^{\lvert x\rvert}$ | 1 | $-1$ | corner |
+
+**Common wrong solution:** "there is a modulus, so it isn't differentiable." $x|x|$, $\cos|x|$ and $|x|^3$ all have a modulus and are differentiable at 0. **Test it.**
+
 ## 8.3 Type 2: piecewise with unknown constants
 
 > **Step 1: values equal** (continuity). **Step 2: slopes equal.** Two equations, two unknowns.
@@ -918,6 +1107,22 @@ $$f'(a)=\lim_{h\to0}\frac{f(a+h)-f(a)}h$$
 
 **GATE, CH 2021.** $f=-x$ for $x<0$, $x^2$ for $x\ge0$. At 0: values 0, 0 ✓; slopes $-1$, 0 ✗. Continuous, not differentiable. At 1 it's simply $x^2$: both.
 
+**Why two steps.** Slopes can match while the curves are at different heights: two parallel pieces with a gap. So the heights must be fixed first.
+
+**Worked, easy.** $f=a\sin x+b$ for $x<0$, $e^{2x}$ for $x\ge0$.
+1. *Values at 0:* $0+b=1$, so $b=1$.
+2. *Slopes at 0:* $a\cos0=a$ and $2e^0=2$. So $a=2$.
+3. *Check:* just left, $2\sin(-0.01)+1=0.980$; just right, $e^{0.02}=1.020$. Both are 0.02 away from 1 ✓.
+
+**Worked, GATE (EE 2017 in full).** $f=e^x$ for $x<1$; $\ln x+ax^2+bx$ for $x\ge1$.
+1. *Values:* left $e$; right $\ln1+a+b=a+b$. So $a+b=e$.
+2. *Slopes:* left $e$; right $\frac1x+2ax+b$ at 1, which is $1+2a+b$. So $1+2a+b=e$.
+3. *Subtract the first from the second:* $1+a=0$, so $a=-1$. Then $b=e+1$.
+4. *Check:* values $-1+e+1=e$ ✓. Slopes $1-2+e+1=e$ ✓.
+5. One pair only, so "unique values of $a$ and $b$" is right.
+
+**Common wrong solution:** stopping after step 1 and choosing "for all $a,b$ with $a+b=e$". That gives only a *continuous* function. For $a=0,b=e$ the slopes are $e$ and $1+e$: a corner.
+
 ## 8.4 Type 3: use the definition at a strange point
 
 When $f(0)$ is given separately, use $f'(0)=\lim\frac{f(h)-f(0)}h$.
@@ -930,6 +1135,20 @@ When $f(0)$ is given separately, use $f'(0)=\lim\frac{f(h)-f(0)}h$.
 
 So for $x^p\sin\frac1x$: $p>0$ continuous, $p>1$ differentiable, $p>2$ derivative continuous.
 
+**Why the usual rule isn't enough here.** The derivative rules need a formula that holds *around* the point. At 0 the formula contains $\frac10$, and $f(0)$ is given separately. The definition uses only the values, so it always works.
+
+**Worked, easy.** $f=\dfrac{1-\cos x}x$ for $x\ne0$, $f(0)=0$. Find $f'(0)$.
+1. $\dfrac{f(h)-f(0)}h=\dfrac{1-\cos h}{h^2}$.
+2. This is the standard limit: $\frac12$. So $f'(0)=\frac12$.
+
+**Worked, medium.** $f=x^2\sin\frac1x$, $f(0)=0$.
+1. *Continuous?* $|f|\le x^2\to0=f(0)$ ✓.
+2. *Differentiable at 0?* $\frac{h^2\sin(1/h)}h=h\sin\frac1h\to0$ (squeeze). So $f'(0)=0$ ✓.
+3. *Is $f'$ continuous at 0?* For $x\ne0$: $f'=2x\sin\frac1x-\cos\frac1x$. The first part goes to 0. The second swings between $-1$ and 1. So $f'$ has no limit at 0: **not continuous**.
+4. An MSQ may offer all three statements. Two are true.
+
+**Common wrong solution:** taking the formula of step 3, finding no limit, and answering "not differentiable at 0". The limit of $f'$ and the value $f'(0)$ are different things.
+
 ## 8.5 Type 4: limits that are secretly derivatives
 
 > $\displaystyle\lim_{h\to0}\frac{f(a+mh)-f(a+nh)}h=(m-n)f'(a)$
@@ -939,6 +1158,18 @@ So for $x^p\sin\frac1x$: $p>0$ continuous, $p>1$ differentiable, $p>2$ derivativ
 
 This also solves ordinary limits: $\frac{x^{1/3}-2}{x-8}$ is the derivative of $x^{1/3}$ at 8.
 
+**Why the formula works.** Add and subtract $f(a)$ on top: $\dfrac{f(a+mh)-f(a)}h-\dfrac{f(a+nh)-f(a)}h$. The first is $m\cdot\dfrac{f(a+mh)-f(a)}{mh}\to m f'(a)$. The second gives $nf'(a)$.
+
+**Worked, easy.** $f'(3)=4$. Find $\displaystyle\lim_{h\to0}\frac{f(3+2h)-f(3-h)}h$. Here $m=2$, $n=-1$: $(2+1)\cdot4=12$. Watch the sign of $n$.
+
+**Worked, GATE level.** $f(2)=4$, $f'(2)=1$. Find $\displaystyle\lim_{x\to2}\frac{xf(2)-2f(x)}{x-2}$.
+1. Form $\frac{8-8}0=\frac00$.
+2. We want $f(x)-f(2)$ to appear, so subtract and add $2f(2)$ on top: $xf(2)-2f(2)-2f(x)+2f(2)=(x-2)f(2)-2[f(x)-f(2)]$.
+3. Divide by $x-2$: $f(2)-2\cdot\frac{f(x)-f(2)}{x-2}\to f(2)-2f'(2)=4-2=2$.
+4. *Check* with an easy function: $f=x+2$ has $f(2)=4$, $f'(2)=1$. The top is $4x-2x-4=2(x-2)$, so the limit is 2 ✓.
+
+*Another way:* L'Hospital gives $f(2)-2f'(x)\to2$. It needs $f'$ to exist near 2 and to be continuous there. The first way needs only $f'(2)$.
+
 ## 8.6 Type 5: rules like $f(x+y)=f(x)f(y)$
 
 Use the definition and break $f(x+h)$ with the rule:
@@ -947,11 +1178,38 @@ $f'(5)=\lim\frac{f(5)f(h)-f(5)}h=f(5)\cdot\lim\frac{f(h)-1}h=f(5)f'(0)$.
 
 **Inverse function:** if $g=f^{-1}$, then $g'(b)=\dfrac1{f'(a)}$ where $f(a)=b$. For $f=x^3+x$, $g'(2)$: first solve $f(a)=2$, so $a=1$; then $\frac1{3+1}=\frac14$.
 
+**Worked, easy.** $f(x+y)=f(x)f(y)$ for all $x,y$, $f(5)=2$, $f'(0)=3$. Find $f'(5)$.
+1. We know a *rule*, not a formula, so use the definition: $f'(5)=\lim\frac{f(5+h)-f(5)}h$.
+2. The rule with $x=5,y=h$: $f(5+h)=f(5)f(h)$. So the top is $f(5)[f(h)-1]$.
+3. *Why is $\frac{f(h)-1}h\to f'(0)$?* Put $y=0$ in the rule: $f(5)=f(5)f(0)$, so $f(0)=1$. Then $\frac{f(h)-f(0)}h$ is exactly the definition of $f'(0)$.
+4. $f'(5)=2\cdot3=6$.
+
+**Worked, medium.** $f(x+y)=f(x)+f(y)+2xy$ and $f'(0)=3$. Find $f(2)$.
+1. Put $x=y=0$: $f(0)=2f(0)$, so $f(0)=0$.
+2. $f'(x)=\lim\frac{f(x)+f(h)+2xh-f(x)}h=\lim\left(\frac{f(h)}h+2x\right)=3+2x$.
+3. Integrate: $f=3x+x^2$ (the constant is 0 because $f(0)=0$). $f(2)=6+4=10$.
+4. *Check the rule:* $(x+y)^2+3(x+y)=x^2+y^2+2xy+3x+3y$ ✓.
+
+**Inverse function, worked.** $f=x+e^x$, $g=f^{-1}$. Find $g'(1)$.
+1. Which $x$ gives $f=1$? $0+e^0=1$, so $x=0$.
+2. $f'=1+e^x$, $f'(0)=2$.
+3. $g'(1)=\frac12$. *Why:* swapping $x$ and $y$ turns "rise over run" upside down.
+**Common wrong solution:** using $f'(1)$. The 1 is a value of $f$, not an $x$.
+
 ## 8.7 Minimum at a corner
 
 A minimum can be where $f'=0$ **or where $f'$ doesn't exist**.
 - **GATE, ME 2015:** $|x|$ has a minimum at 0.
 - **GATE, EE 2014:** $(x-1)^{2/3}=\left(\sqrt[3]{x-1}\right)^2\ge0$, and it is 0 at $x=1$. Minimum at 1, though $f'$ doesn't exist there.
+
+**Worked, GATE level.** $f=x^{2/3}(5-x)$. Find the local maximum and minimum.
+1. Write it as powers: $5x^{2/3}-x^{5/3}$.
+2. $f'=\frac{10}3x^{-1/3}-\frac53x^{2/3}=\dfrac{10-5x}{3x^{1/3}}$.
+3. *Candidates:* the top is 0 at $x=2$; the bottom is 0 at $x=0$ ($f'$ doesn't exist, but $f(0)=0$ does).
+4. *Signs of $f'$:* for $x<0$: $\frac+-=-$. For $0<x<2$: $\frac++=+$. For $x>2$: $\frac-+=-$.
+5. Down, up, down: **minimum at 0** (value 0), **maximum at 2** (value $3\cdot2^{2/3}=4.76$).
+
+**Common wrong solution:** solving only $f'=0$ and reporting one extremum. The sharp point at 0 is lost.
 
 ## 8.8 Which method? Decide before you write
 
@@ -1020,6 +1278,24 @@ If $f$ is (1) continuous on $[a,b]$, (2) differentiable inside, (3) $f(a)=f(b)$,
 
 **Use:** counting roots. Between two roots of $f$ there's a root of $f'$. $(x-1)(x-2)(x-3)(x-4)$ has 3 gaps, so $f'$ has 3 real roots.
 
+**Why it is true.** If $f$ is flat all the way, every point has slope 0. If not, it goes up or down and must come back to the same height. So it has a highest or lowest point **inside**, and there a smooth curve is level.
+
+**Worked, easy.** $\sin x$ on $[0,\pi]$. Smooth everywhere ✓. $\sin0=\sin\pi=0$ ✓. $\cos c=0$ gives $c=\frac\pi2$, inside ✓.
+
+**Worked, medium: how many real roots has $x^4-4x+1$?**
+1. $f'=4x^3-4=4(x^3-1)$ has **one** real root, $x=1$.
+2. Between any two roots of $f$ there is a root of $f'$. Three roots of $f$ would need two roots of $f'$. So $f$ has **at most 2**.
+3. *Signs:* $f(0)=1$, $f(1)=-2$, $f(2)=9$. Two changes, so **at least 2**.
+4. **Exactly 2.**
+
+**Worked, GATE level.** $f=x^3+bx^2+ax$ satisfies Rolle's theorem on $[1,3]$ with $c=2+\frac1{\sqrt3}$. Find $a,b$.
+1. *Equal ends:* $1+b+a=27+9b+3a$, so $a+4b=-13$.
+2. *Slope 0:* $3c^2+2bc+a=0$. Here $c^2=4+\frac4{\sqrt3}+\frac13$, so $3c^2=13+\frac{12}{\sqrt3}$.
+3. Put it in: $13+\frac{12}{\sqrt3}+4b+\frac{2b}{\sqrt3}+a=0$. From step 1, $a+4b=-13$, so $\frac{12+2b}{\sqrt3}=0$ and $b=-6$.
+4. $a=-13+24=11$. *Check:* $f(1)=1-6+11=6$ and $f(3)=27-54+33=6$ ✓.
+
+**Common wrong solution:** "$f(a)=f(b)$, so $c$ is the midpoint." True only for quadratics.
+
 ## 9.2 Lagrange's mean value theorem (LMVT)
 
 If (1) and (2) hold, then for some $c$ inside:
@@ -1035,6 +1311,22 @@ $$f'(c)=\frac{f(b)-f(a)}{b-a}$$
 - **Shortcut: for any quadratic, $c$ is the midpoint.** **GATE, ME 2021:** $x^2-2x+2$ on $[1,3]$: $c=2$. Two seconds.
 - **GATE, EE 2013.** $5x^2+10x$ on $(1,2)$: average slope $40-15=25$. *Check:* $y'$ runs from 20 to 30, and the end values 20 and 30 aren't reached in an **open** interval.
 
+**Why it is true.** Tilt the page until the line joining the two ends is level. Now it is Rolle's theorem.
+
+**Worked, easy.** $f=\sqrt x$ on $[0,4]$. Average slope $\frac{2-0}4=\frac12$. $\frac1{2\sqrt c}=\frac12$ gives $c=1$, inside ✓. ($f'$ doesn't exist at 0, but the theorem needs it only **inside**.)
+
+**Worked, medium.** $\ln x$ on $[1,e]$. Average slope $\frac{1-0}{e-1}$. $\frac1c=\frac1{e-1}$, so $c=e-1=1.718$ ✓.
+
+**Worked, GATE (EC 2015 in full).** $f=1-x^2+x^3$ on $[-1,1]$.
+1. A polynomial: conditions hold ✓.
+2. $f(1)=1-1+1=1$. $f(-1)=1-1-1=-1$. **Careful:** $(-1)^3=-1$.
+3. Average slope $\frac{1-(-1)}{1-(-1)}=\frac22=1$.
+4. $f'=3x^2-2x$. So $3c^2-2c-1=0$, $(3c+1)(c-1)=0$: $c=-\frac13$ or $c=1$.
+5. The interval inside is $(-1,1)$. 1 is an end: **reject it**. $c=-\frac13$.
+6. *Check:* $f'(-\frac13)=\frac39+\frac23=1$ ✓.
+
+**Common wrong solution:** reporting $c=1$, or "two values". Step 5 is where the mark is.
+
 ## 9.3 Using a bound on the slope
 
 If $|f'|\le M$, then $|f(b)-f(a)|\le M|b-a|$: with a speed limit, the distance is limited.
@@ -1042,13 +1334,48 @@ If $|f'|\le M$, then $|f(b)-f(a)|\le M|b-a|$: with a speed limit, the distance i
 **GATE, EC 2019.** $f(-1)=0$ and $|f'|\le2$. So $|f(x)-0|\le2|x-(-1)|$, which gives $f(x)\le2|x+1|$.
 *Fast way:* test the extreme function $f=2(x+1)$ in each option. Only B survives.
 
+**Worked, easy.** $f(0)=2$ and $f'(x)\le3$. How large can $f(4)$ be? In 4 steps to the right it climbs at most $3\cdot4=12$. So $f(4)\le14$, reached by the line $2+3x$.
+
+**Worked, medium: show $|\sin a-\sin b|\le|a-b|$.** $\sin a-\sin b=\cos c\cdot(a-b)$ for some $c$, and $|\cos c|\le1$. Done.
+
+**Worked, estimate $\sqrt{26}$.** On $[25,26]$: $\sqrt{26}-5=\frac1{2\sqrt c}\cdot1$ with $25<c<26$. Since $\sqrt c>5$, it is less than $\frac1{10}$. So $5<\sqrt{26}<5.1$. (True value 5.099.)
+
+**GATE (EC 2019 in full).** $f(-1)=0$ and $|f'|\le2$ everywhere. Which bound on $f(x)$ is right?
+1. We know one value, at $-1$. Apply LMVT between $-1$ and $x$: $f(x)-f(-1)=f'(c)\thinspace(x-(-1))$.
+2. So $|f(x)|=|f'(c)|\cdot|x+1|\le2|x+1|$.
+3. That includes $f(x)\le2|x+1|$: option B.
+4. *Killing the others:* $f=2(x+1)$ obeys both conditions. Put it in the other options at a large $x$ or at $x=0$, where $f(0)=2$. They fail.
+**Common wrong solution:** writing $2|x|$. The distance is measured from $-1$, not from 0.
+
 ## 9.4 Integral form
 
 $\int_a^bf\thinspace dx=f(\xi)(b-a)$ for some $\xi$ (**GATE, ME 2018**). Area = average height × width.
 
+**Why it is true.** The average height lies between the lowest and the highest value. A continuous function takes every value between them (IVT). So somewhere it equals its average.
+
+**Worked, easy.** $f=x^2$ on $[0,3]$.
+1. Area $\int_0^3x^2dx=9$. Width 3. Average height 3.
+2. $\xi^2=3$, $\xi=\sqrt3=1.732$, inside ✓. ($-\sqrt3$ is outside.)
+
+**Condition:** $f$ must be **continuous**. If $f=0$ on $[0,1]$ and 2 on $(1,2]$, the average is 1, and $f$ is never 1.
+
+**Don't mix them up:** LMVT is about the average **slope**. This one is about the average **height**.
+
 ## 9.5 Cauchy's form
 
 $\dfrac{f'(c)}{g'(c)}=\dfrac{f(b)-f(a)}{g(b)-g(a)}$. For $x^2,x^3$ on $[1,2]$: $\frac{2c}{3c^2}=\frac37$, so $c=\frac{14}9$.
+
+**Conditions:** both functions continuous on $[a,b]$ and differentiable inside, and $g'\ne0$ inside. With $g=x$ it becomes LMVT.
+
+**Worked in full.** $f=x^2$, $g=x^3$ on $[1,2]$.
+1. Right side: $\frac{4-1}{8-1}=\frac37$.
+2. Left side: $\frac{2c}{3c^2}=\frac2{3c}$. (We may cancel $c$, because $c\ne0$ on this interval.)
+3. $\frac2{3c}=\frac37$, so $9c=14$ and $c=\frac{14}9=1.556$, inside ✓.
+
+**Worked, trig.** $f=\sin x$, $g=\cos x$ on $[0,\frac\pi2]$.
+1. Right side: $\frac{1-0}{0-1}=-1$. 2. Left side: $\frac{\cos c}{-\sin c}$. 3. So $\cos c=\sin c$ and $c=\frac\pi4$ ✓.
+
+**Common wrong solution:** using LMVT on each function and dividing. That gives two *different* $c$'s: here $\frac32$ for $x^2$ and $\sqrt{7/3}=1.528$ for $x^3$. Cauchy's $c$ is the same in both.
 
 ## 9.6 Which theorem?
 
@@ -1496,6 +1823,16 @@ You can build most series from the ones you know:
 
 $\dfrac1{x^2-1}$ fits none of these. Split it: $\frac12\left(\frac1{x-1}-\frac1{x+1}\right)$. Now each piece fits. $\sin^2x$ doesn't fit either: write $\frac{1-\cos2x}2$.
 
+**Worked in full.** The 6th derivative of $e^{x^2}$ at 0.
+1. Differentiating 6 times would take pages. We need only one number, at 0, so use the series.
+2. $e^u=1+u+\frac{u^2}2+\frac{u^3}6+\dots$ with $u=x^2$: the $x^6$ term is $\frac{x^6}6$.
+3. $f^{(6)}(0)=6!\times\frac16=120$.
+4. The 5th derivative at 0 is 0, because only even powers appear.
+
+**Worked in full.** The 10th derivative of $\sin2x$ at $x=0$: $2^{10}\sin\left(0+\frac{10\pi}2\right)=1024\sin5\pi=0$. *Check:* sine has only odd powers ✓.
+
+**Common wrong solution:** giving the coefficient ($\frac16$) and forgetting $6!$.
+
 ## 13.7 A limit that is secretly $f''$
 
 In 8.5 you saw limits that are secretly $f'$. The next one:
@@ -1585,11 +1922,30 @@ None of these arrows can be reversed. The most common wrong option is "both part
 
 **Example.** $\sqrt{|xy|}=r\sqrt{|\cos\theta\sin\theta|}$. Power 1: continuous, both partials 0, not differentiable.
 
+**The four tests, worked in full** for $f=\dfrac{x^3}{x^2+y^2}$, $f(0,0)=0$.
+1. *Continuous?* $f=\frac{r^3\cos^3\theta}{r^2}=r\cos^3\theta$. Its size is at most $r\to0$ ✓.
+2. *$f_x(0,0)$:* $\frac{f(h,0)-0}h=\frac{h^3/h^2}h=1$. It exists, and it is 1.
+3. *$f_y(0,0)$:* $f(0,k)=0$, so it is 0.
+4. *Differentiable?* The flat plane would be $1\cdot x+0\cdot y=r\cos\theta$. The gap divided by $r$ is $\frac{r\cos^3\theta-r\cos\theta}r=\cos^3\theta-\cos\theta=-\cos\theta\sin^2\theta$. This depends on $\theta$ and doesn't go to 0. **Not differentiable.**
+5. *Lesson:* continuous ✓, both partials exist ✓, and still not differentiable. Here $f_x\ne0$, so you must subtract it in test 4.
+
 ## 13.10 Tangents and asymptotes
 
 - **Tangent** at $x=a$: $y-f(a)=f'(a)(x-a)$. **Normal:** slope $-\frac1{f'(a)}$. **GATE, CE 2014:** $y=5x^2+3$ at $(0,3)$ has slope $10x=0$, so the tangent is parallel to the $x$-axis.
 - **Vertical asymptote:** where the bottom is 0 and the top isn't. **Horizontal:** $y=\lim_{x\to\pm\infty}f$.
 - **Slant:** when the top is one degree higher, **divide**. $\frac{2x^2+3x+1}{x-1}=2x+5+\frac6{x-1}$, so $y=2x+5$. The leftover tells you which side the curve is on.
+
+**Worked: tangent and normal.** $y=x^3-2x$ at $x=2$.
+1. The point: $y=8-4=4$, so $(2,4)$.
+2. The slope: $3x^2-2=10$.
+3. Tangent: $y-4=10(x-2)$, so $y=10x-16$. *Check:* at $x=2$ it gives 4 ✓.
+4. Normal: slope $-\frac1{10}$, $y-4=-\frac1{10}(x-2)$.
+
+**Worked: all asymptotes** of $\dfrac{x^2+1}{x-1}$.
+1. *Vertical:* the bottom is 0 at 1 and the top is $2\ne0$, so $x=1$.
+2. *Horizontal:* the top has the higher degree, so none.
+3. *Slant:* divide: $x+1+\frac2{x-1}$. The last part dies at infinity, so $y=x+1$.
+**Common wrong solution:** calling every zero of the bottom an asymptote. $\frac{x^2-1}{x-1}$ has only a hole at 1.
 
 ## 13.11 Mistakes in this chapter
 

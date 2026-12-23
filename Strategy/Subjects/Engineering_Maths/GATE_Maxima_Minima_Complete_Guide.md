@@ -439,6 +439,26 @@ If something is never negative and it *can* be 0, then 0 is the minimum. No deri
 > 1. One turning point inside, and it's the *wrong kind*? The answer is an end. Only compare the ends.
 > 2. $f'$ never changes sign inside? The answers are the two ends.
 
+**Why the table method is complete.** A continuous function on a closed interval must have a highest and a lowest point. That point is either inside (then it is flat or a corner) or at an end. So if you compute $f$ at every flat point, corner and end, the winner **must** be in your table.
+
+**Worked in full, GATE EE 2014.** Minimum of $x^3-3x^2-24x+100$ on $[-3,3]$.
+1. $f'=3x^2-6x-24=3(x^2-2x-8)=3(x-4)(x+2)$. Roots 4 and $-2$.
+2. 4 is outside $[-3,3]$: cross it out. $-2$ stays.
+3. Nest: $f=((x-3)x-24)x+100$.
+   - $x=-3$: $-6\to18-24=-6\to18+100=118$.
+   - $x=-2$: $-5\to10-24=-14\to28+100=128$.
+   - $x=3$: $0\to-24\to-72+100=28$.
+4. Smallest: **28**, at the end $x=3$.
+5. *Check:* between $-2$ and 4 the function only falls, so 3 must be lower than $-2$ ✓.
+
+**Common wrong solution:** using $x=4$: $64-48-96+100=20$. It is smaller, but not allowed. If 20 is an option, it is there for this mistake.
+
+**Worked in full, GATE EC 2022.** Minimum of $8\ln x-x^2+3$ on $[1,e]$: at which $x$?
+1. $f'=\frac8x-2x=0$ gives $x^2=4$, so $x=2$ ($-2$ is outside; $\ln$ needs $x>0$ anyway).
+2. $f(1)=0-1+3=2$. $f(2)=5.545-4+3=4.545$. $f(e)=8-7.389+3=3.611$.
+3. Smallest is 2, at $x=1$. The flat point is the *maximum*.
+4. *Lesson:* never answer with the flat point before you have seen the table.
+
 ## 3.2 Type B: is it a maximum, a minimum, or neither?
 
 Factor $f'$ (Move 12), or use the sign of $f''$.
@@ -449,6 +469,16 @@ Factor $f'$ (Move 12), or use the sign of $f''$.
 - **GATE, CE 2024:** $x^3-27x+4$ on $[1,6]$. $f'=3(x^2-9)=0$ at 3. $f''(3)=18>0$: **minimum**. (The inflection at 0 is outside.)
 
 **The series trick.** Near a point, write $f\approx f(a)+c(x-a)^n$. Even $n$: extremum ($c>0$ min, $c<0$ max). Odd $n$: neither. For $\cos x-1+\frac{x^2}2\approx\frac{x^4}{24}$: minimum at 0, although $f''(0)=0$.
+
+**Worked, easy.** Classify the flat points of $f=x^4-4x^3$.
+1. $f'=4x^3-12x^2=4x^2(x-3)$. Flat at 0 and 3.
+2. *Signs:* $x=-1$: $4(1)(-4)<0$. $x=1$: $4(1)(-2)<0$. $x=4$: $4(16)(1)>0$.
+3. At 0: $-\to-$: **neither**. At 3: $-\to+$: **minimum**, value $81-108=-27$.
+4. *With $f''=12x^2-24x$:* $f''(3)=36>0$, minimum ✓. $f''(0)=0$: no information. That is why the sign test is safer.
+
+**Worked, medium.** Is $x=0$ an extremum of $x-\sin x$? $f'=1-\cos x$ is 0 at 0 and positive on both sides: $+\to+$, **neither**. The series agrees: $x-\sin x\approx\frac{x^3}6$, an odd power.
+
+**Common wrong solution:** "$f'(0)=0$, so it is an extremum" or "$f''(0)=0$, so it is an inflection". Each needs a **change of sign**: of $f'$ for an extremum, of $f''$ for an inflection.
 
 ## 3.3 Type C: shape, rising and falling, inflection
 
@@ -474,6 +504,16 @@ Factor $f'$ (Move 12), or use the sign of $f''$.
 2. **Change it.** The middle factor is $\lambda+2$, so rename $u=\lambda+2$: $(u-1)u(u+1)=-2a$. **Send the unknown constant to one side:** $2a=u-u^3$.
 3. Now read it as a picture: a horizontal line at height $2a$ cuts the curve $u-u^3$ three times only while it is lower than the local maximum.
 4. Local maximum: $1-3u^2=0$, $u=\frac1{\sqrt3}$, value $\frac2{3\sqrt3}$. So $a=\frac1{3\sqrt3}$. *(Exactly at this height two roots join, so strictly $a$ must stay just below it. The official answer is this value.)*
+
+**Worked, easy.** Describe $f=x^3-6x^2+9x$ completely.
+1. $f'=3(x-1)(x-3)$: $+$ up to 1, $-$ from 1 to 3, $+$ after 3. So up, down, up.
+2. Maximum at 1 (value 4), minimum at 3 (value 0).
+3. $f''=6x-12$: negative before 2, positive after. **Inflection at 2**, value 2.
+4. *Check for any cubic:* the inflection is midway between the two turning points: $\frac{1+3}2=2$ ✓.
+
+**Worked, medium.** Inflection points of $x^4-6x^2$. $f''=12x^2-12=12(x-1)(x+1)$. The signs are $+,-,+$: it changes at both. **Two** inflection points, $x=\pm1$.
+
+**Common wrong solution.** For $f=x^4$: $f''=12x^2=0$ at 0, "so inflection at 0". But $f''$ is positive on both sides. No change, no inflection.
 
 ## 3.4 Type D: theory statements
 
@@ -508,6 +548,16 @@ Factor $f'$ (Move 12), or use the sign of $f''$.
 | the same on open $(a,b)$ | no | $x$ on $(0,1)$ |
 | $f''>0$ everywhere ⟹ at most one minimum | **yes** | |
 
+**How to attack a "which is true" question**
+1. Underline what is **given** and what is **claimed**.
+2. Try to *break* each claim with a simple function that obeys the given part.
+3. If two or three honest tries fail, look for the reason it must be true.
+
+**Worked.** $f$ is differentiable on $(a,b)$ and has a local maximum at $c$ inside. Which must be true? (P) $f'(c)=0$. (Q) $f''(c)<0$. (R) $f(c)$ is the largest value on $(a,b)$.
+1. *P:* if the slope at $c$ were positive, points just to the right would be higher. If negative, points just to the left would be. So it is 0. **True.**
+2. *Q:* try $-x^4$ at 0. It is a maximum, but $f''(0)=0$. **False.**
+3. *R:* "local" compares only close neighbours. $x^3-3x$ on $(-3,3)$ has a local maximum 2 at $-1$, but $f(2.9)=15.7$. **False.**
+
 ## 3.5 Type E: word problems
 
 **Steps:** (1) sketch and name the lengths. (2) Write the quantity to optimize. (3) Write the condition. (4) Remove a letter (Move 8), or use "equal parts" (Move 5). (5) Answer **what was asked**.
@@ -535,6 +585,23 @@ Factor $f'$ (Move 12), or use the sign of $f''$.
 **Least time across a boundary. GATE, CH 2018.** A lifeguard runs at $V_L$ on the beach, then swims at $V_S$. Where should they enter the water? Let the entry point be at $x$, and add the two times: $T=\frac{\sqrt{x^2+b^2}}{V_L}+\frac{\sqrt{(d-x)^2+f^2}}{V_S}$. The derivative looks ugly until you **name the pieces**: $\frac x{\sqrt{x^2+b^2}}$ is $\sin\theta_L$, and the other one is $\sin\theta_S$. So $T'=0$ says $\frac{\sin\theta_L}{V_L}=\frac{\sin\theta_S}{V_S}$, or $\frac{\sin\theta_L}{\sin\theta_S}=\frac{V_L}{V_S}$. *Meaning:* the bigger angle is on the faster side. (Light does the same. This is Snell's law.)
 
 **Profit. GATE, CH 2013.** $N$ units a day, each sold at 1000 and costing $500+0.2N^{1.3}$, with 20000 fixed. **Write the profit per day, not per unit:** $N(1000-500-0.2N^{1.3})-20000=500N-0.2N^{2.3}-20000$. Derivative: $500=0.46N^{1.3}$, so $N=1087^{1/1.3}\approx217$. *(Forgetting to multiply by $N$ is the trap.)*
+
+**Worked in full: a fence against a wall.** 100 m of fence, three sides. Largest area?
+1. *Sketch and name:* two sides $x$ go away from the wall; one side $y$ is parallel to it.
+2. *Condition:* $2x+y=100$. *Quantity:* $A=xy$.
+3. *Remove a letter:* $y=100-2x$, so $A=100x-2x^2$. Range $0<x<50$.
+4. $A'=100-4x=0$: $x=25$, $y=50$. $A=1250$ m².
+5. *Check:* $A''=-4<0$ ✓. At both ends of the range $A=0$ ✓. A square ($x=y=\frac{100}3$) gives only 1111 ✓.
+**Common wrong solution:** assuming a square. That is right only when all **four** sides are paid for.
+
+**Worked in full: the cheapest closed can.** Fixed volume $V$, least surface.
+1. Radius $r$, height $h$. *Condition:* $\pi r^2h=V$. *Quantity:* $S=2\pi r^2+2\pi rh$ (two discs and the side).
+2. $h=\frac V{\pi r^2}$, so $S=2\pi r^2+\frac{2V}r$, $r>0$.
+3. $S'=4\pi r-\frac{2V}{r^2}=0$, so $V=2\pi r^3$.
+4. Then $h=\frac{2\pi r^3}{\pi r^2}=2r$: **height = diameter**.
+5. *Check:* $S\to\infty$ when $r\to0$ and when $r\to\infty$, so the only flat point is the minimum ✓.
+
+**Worked: rectangle in a semicircle of radius $R$.** The corner on the curve is $(x,y)$ with $x^2+y^2=R^2$. Area $2xy$. With $x=R\cos\theta$, $y=R\sin\theta$: $2R^2\cos\theta\sin\theta=R^2\sin2\theta$. The largest is $R^2$, at $\theta=45^\circ$.
 
 ## 3.6 Type F: two or more variables
 
@@ -567,6 +634,30 @@ At $(0,0)$: $0-9<0$, saddle. At $(1,1)$: $36-9>0$, $r>0$, minimum, value $-1$.
 
 **"Maximum rate of change" is a different question.** It isn't a maximum of $f$. It is the length of the gradient. **GATE, EE 2023:** $(6,8)$ at $(1,1)$, so 10. (See 13.8 in `Limits_Continuity_Differentiability_From_Zero.md`.)
 
+**Why $rt-s^2$ works.** Near a flat point, $f$ changes by about $\frac12(rh^2+2shk+tk^2)$ when you step by $(h,k)$. This is a quadratic in $\frac hk$. If its discriminant $4s^2-4rt$ is negative, it never changes sign: every direction goes up ($r>0$) or every direction goes down ($r<0$). If it is positive, some directions go up and others down: a saddle.
+
+**Worked, easy.** $f=x^2+y^2-4x-6y+20$.
+1. $f_x=2x-4=0$, $f_y=2y-6=0$: the point $(2,3)$.
+2. $r=2$, $s=0$, $t=2$: $rt-s^2=4>0$ and $r>0$: minimum.
+3. Value $4+9-8-18+20=7$. *Check by squares:* $(x-2)^2+(y-3)^2+7$ ✓.
+
+**Worked, medium (several points).** $f=x^3+y^3-3x-12y+20$.
+1. $f_x=3x^2-3=0$: $x=\pm1$. $f_y=3y^2-12=0$: $y=\pm2$. **Four** points.
+2. $r=6x$, $s=0$, $t=6y$, so $rt-s^2=36xy$.
+
+| Point | $36xy$ | $r$ | Kind | $f$ |
+|---|---|---|---|---|
+| $(1,2)$ | $72$ | $6$ | minimum | 2 |
+| $(-1,-2)$ | $72$ | $-6$ | maximum | 38 |
+| $(1,-2)$, $(-1,2)$ | $-72$ | | saddles | |
+
+**Worked, Lagrange.** Largest $xy$ on $x+2y=8$ ($x,y>0$).
+1. $f_x=y$, $f_y=x$; $g_x=1$, $g_y=2$. $\frac y1=\frac x2$, so $x=2y$.
+2. Condition: $4y=8$, $y=2$, $x=4$. $xy=8$.
+3. *Check another allowed point:* $x=2,y=3$ gives 6. Smaller ✓.
+
+**Common wrong solution:** using $rt-s^2$ in a question **with** a condition. For $xy$ it gives $-1$, "saddle", which is true for the free function but doesn't answer this question.
+
 ## 3.7 Type G: least squares and best weights
 
 "Minimize the error" gives a quadratic in one unknown. Move 1 finishes it.
@@ -580,11 +671,23 @@ At $(0,0)$: $0-9<0$, saddle. At $(1,1)$: $36-9>0$, $r>0$, minimum, value $-1$.
 
 **GATE, IN 2007.** Weights $\alpha$ and $1-\alpha$ on two sensors. Minimize $\alpha^2\sigma_1^2+(1-\alpha)^2\sigma_2^2$. $\alpha\sigma_1^2=(1-\alpha)\sigma_2^2$, so $\alpha=\dfrac{\sigma_2^2}{\sigma_1^2+\sigma_2^2}$. *Check:* if sensor 1 is very bad ($\sigma_1$ huge), $\alpha\to0$ ✓. This check alone removes the wrong options.
 
+**Why squares?** An error can be positive or negative. If you just add errors they cancel. Squares are never negative, so the total is 0 only for a perfect fit.
+
+**Worked: best line through the origin.** Data $(1,2),(2,3),(3,5)$; fit $y=mx$.
+1. Errors: $m-2,\ 2m-3,\ 3m-5$. $S=(m-2)^2+(2m-3)^2+(3m-5)^2$.
+2. $S'=2(m-2)+4(2m-3)+6(3m-5)=28m-46=0$, so $m=\frac{23}{14}=1.643$.
+3. *Formula:* $\frac{\sum xy}{\sum x^2}=\frac{2+6+15}{1+4+9}=\frac{23}{14}$ ✓.
+4. *Size check:* the separate slopes are 2, 1.5 and 1.67. The answer is between them ✓.
+
+**Common wrong solution:** averaging the three slopes (1.722). Far points must count more, and squares do that.
+
 ## 3.8 Type H: numerical flavour
 
 **GATE, IN 2011.** Find the extremum of $x^3-6x$ with Newton-Raphson from $x_0=1$, two steps. **The equation to solve is $f'=0$, not $f=0$.** $g=3x^2-6$: $x_1=1+\frac36=1.5$, $x_2=1.5-\frac{0.75}9=1.4167$. The exact answer 1.4142 is an option, but they ask for $x_2$.
 
 **GATE, ME 2014.** Minimum of $e^{-x}\sin(100x)$. The exact equation is $\tan100x=100$. **Think instead:** $\sin$ swings 100 times faster than $e^{-x}$ falls. So the lowest point is at the *first* bottom of the sine: $100x=\frac{3\pi}2$, $x=0.047$. Value $-e^{-0.047}=-0.954$. (Official range: $-1.00$ to $-0.94$.)
+
+**What to notice in this type.** The method is given (Newton, two steps), so the *exact* answer is a trap. Write the function you are finding a zero of on the first line. For an extremum it is $f'$. Then use $x_{new}=x-\frac{g(x)}{g'(x)}$, and keep 4 decimals until the end.
 
 ---
 
@@ -598,6 +701,13 @@ The same moves, with different letters. If you know these, you don't need to mem
 - **AC, load $R+jX$, both adjustable:** cancel the reactance, then the same as DC. $Z_L=Z_{th}^*$.
 - **AC, only $R$ adjustable**, source $r+jX$: $P=\dfrac{V^2R}{(R+r)^2+X^2}=\dfrac{V^2}{R+2r+\frac{r^2+X^2}R}$. Equal parts: $R=\sqrt{r^2+X^2}=|Z_{th}|$.
 
+**Worked, DC.** $V_{th}=12$ V, $R_{th}=3$ Ω. $R_L=3$ Ω: current $\frac{12}6=2$ A, power $2^2\cdot3=12$ W. *Formula:* $\frac{144}{12}=12$ ✓. *Neighbours:* $R_L=2$ gives $2.4^2\cdot2=11.52$ W and $R_L=4$ gives $1.714^2\cdot4=11.76$ W, both smaller ✓. The efficiency at this point is only 50 %.
+
+**Worked, AC, only $R$ adjustable.** $Z_{th}=3+j4$ Ω, $V=10$ V (RMS). $R=|Z_{th}|=5$ Ω. Total impedance $8+j4$, size $\sqrt{80}$. $P=\frac{100}{80}\cdot5=6.25$ W.
+**If $X$ is adjustable too:** $Z_L=3-j4$. $P=\frac{100}{4\cdot3}=8.33$ W. More freedom gives more power ✓.
+
+**Common wrong solution:** when the *source* resistance is the adjustable one. Then $R=r$ is wrong: the load gets the most power when the source resistance is as **small** as possible. Ask "which letter can I change?" first.
+
 ## 4.2 Maximum efficiency of a transformer (Machines)
 
 Load fraction $x$, iron loss $P_i$, full-load copper loss $P_c$:
@@ -607,28 +717,62 @@ $$\eta=\frac{xS\cos\phi}{xS\cos\phi+P_i+x^2P_c}=\frac{S\cos\phi}{S\cos\phi+\frac
 Divide by $x$ (Move 6), then equal parts (Move 5): $\frac{P_i}x=xP_c$. So **copper loss = iron loss**, and $x=\sqrt{\dfrac{P_i}{P_c}}$.
 With $P_i=1$ kW and $P_c=4$ kW: half load.
 
+**Worked.** 50 kVA, iron loss 400 W, full-load copper loss 900 W, power factor 0.8.
+1. $x=\sqrt{\frac{400}{900}}=\frac23$ of full load, so 33.33 kVA.
+2. Copper loss there: $\left(\frac23\right)^2\cdot900=400$ W = iron loss ✓.
+3. Output: $33.33\times0.8=26.67$ kW. Losses: 0.8 kW.
+4. $\eta=\frac{26.67}{27.47}=97.1\%$.
+5. *Compare full load:* $\frac{40}{40+1.3}=96.9\%$. Slightly smaller ✓.
+
+**Common wrong solution:** $x=\frac{P_i}{P_c}$ without the square root. Copper loss goes with the **square** of the load.
+
 ## 4.3 Maximum torque of an induction motor (Machines)
 
 $T\propto\dfrac{sR_2}{R_2^2+s^2X_2^2}=\dfrac1{\frac{R_2}s+\frac{sX_2^2}{R_2}}$. Equal parts: $s=\dfrac{R_2}{X_2}$, and the maximum is $\propto\dfrac1{2X_2}$. **It doesn't depend on $R_2$.** That famous fact is just Move 5.
 
+**Worked.** $R_2=0.2$ Ω, $X_2=1$ Ω per phase at standstill. Maximum torque at $s=\frac{0.2}1=0.2$. With a synchronous speed of 1500 rpm, that is $1500(1-0.2)=1200$ rpm.
+**For maximum torque at starting** we need $s=1$: $R_2=X_2=1$ Ω. So add $0.8$ Ω outside (slip-ring motor). The *size* of the maximum torque stays the same; only its place moves.
+
 ## 4.4 Power angle (Power Systems)
 
 $P=\frac{EV}X\sin\delta$: maximum $\frac{EV}X$ at $\delta=90^\circ$ (steady-state stability limit).
+
+**Worked.** $E=1.2$, $V=1.0$, $X=0.6$ (per unit). $P_{max}=\frac{1.2}{0.6}=2$. At $P=1$: $\sin\delta=\frac12$, $\delta=30^\circ$. (150° has the same sine, but it is on the falling side: unstable.)
+**Why 90°:** $\frac{dP}{d\delta}=\frac{EV}X\cos\delta=0$. Before 90° more angle gives more power; after it, less.
 
 ## 4.5 Economic dispatch (Power Systems)
 
 Minimize $F_1(P_1)+F_2(P_2)$ with $P_1+P_2=P_D$. Lagrange: $\dfrac{dF_1}{dP_1}=\dfrac{dF_2}{dP_2}$. **Equal incremental costs.**
 Example: $F_1=0.1P_1^2+10P_1$, $F_2=0.05P_2^2+12P_2$, $P_D=100$. $0.2P_1+10=0.1P_2+12$ gives $P_1=40$, $P_2=60$.
 
+**The example, step by step.**
+1. Incremental costs: $F_1'=0.2P_1+10$ and $F_2'=0.1P_2+12$.
+2. Equal, with $P_2=100-P_1$: $0.2P_1+10=10-0.1P_1+12$.
+3. $0.3P_1=12$: $P_1=40$, $P_2=60$. Both incremental costs are 18 ✓.
+4. Total cost: $(160+400)+(180+720)=1460$. *Check* a neighbour, 50/50: $(250+500)+(125+600)=1475$. More expensive ✓.
+
+**Why equal?** If unit 1 made its next MW more cheaply than unit 2, you would shift power to it and save money. You stop only when neither is cheaper.
+**With limits:** if unit 1 could give at most 30 MW, then $P_1=30$, $P_2=70$. This is "the turning point is outside, so take the end".
+
 ## 4.6 Resonant peak (Control Systems)
 
 $|M|=\dfrac1{\sqrt{(1-u^2)^2+4\zeta^2u^2}}$ with $u=\frac\omega{\omega_n}$. A direct derivative is horrible. **Change it:** drop the root and flip (Move 4), then rename $w=u^2$ (Move 2): minimize $(1-w)^2+4\zeta^2w$. It's a quadratic: $w=1-2\zeta^2$. So $\omega_r=\omega_n\sqrt{1-2\zeta^2}$ and $M_r=\dfrac1{2\zeta\sqrt{1-\zeta^2}}$. It exists only if $w>0$: $\zeta<\frac1{\sqrt2}$. (There's step 2 of Move 2 again: check the range.)
+
+**Worked.** $\zeta=0.5$, $\omega_n=10$ rad/s. $\omega_r=10\sqrt{1-0.5}=7.07$ rad/s. $M_r=\frac1{2(0.5)\sqrt{0.75}}=1.155$.
+**No peak:** $\zeta=0.8$ gives $1-2(0.64)=-0.28<0$. So $w$ can't be there; take the end $w=0$. The largest gain is 1, at zero frequency.
 
 ## 4.7 Breakaway points of a root locus (Control Systems)
 
 On the real axis, $K$ is a maximum at a breakaway point: $\dfrac{dK}{ds}=0$.
 **GATE, IN 2020 (Q.36):** $K=-s(s+2)(s+6)=-(s^3+8s^2+12s)$. $3s^2+16s+12=0$: $s=-0.90$ or $-4.43$. Only $-0.90$ is on the locus. $K=0.90\times1.10\times5.10=5.0$.
 **GATE, IN 2011 (Q.32):** $s(s+3)+K(s+5)=0$. $K=-\frac{s^2+3s}{s+5}$; numerator of $K'$: $s^2+10s+15=0$, $s=-5\pm\sqrt{10}$.
+
+**IN 2020, step by step.** Open loop $\frac K{s(s+2)(s+6)}$.
+1. *Which part of the real axis is on the locus?* Points with an odd number of poles to their right: between $-2$ and 0, and left of $-6$.
+2. $1+\frac K{s(s+2)(s+6)}=0$ gives $K=-(s^3+8s^2+12s)$.
+3. $\frac{dK}{ds}=0$: $3s^2+16s+12=0$, $s=\frac{-16\pm\sqrt{256-144}}6=\frac{-16\pm10.58}6$, so $-0.90$ or $-4.43$.
+4. $-4.43$ is between $-6$ and $-2$: not on the locus. Reject it. The breakaway point is $-0.90$.
+5. *Check:* $K(-0.90)=5.05>0$ ✓. At $-4.43$, $K=-16.9<0$, which also shows it isn't allowed.
 
 ---
 

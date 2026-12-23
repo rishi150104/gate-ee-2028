@@ -102,6 +102,16 @@ lim_{x→0} (1 − cos 2x)/(x ln(1 + 3x))
 - lim_{x→0} (eˣ − e^{sin x})/(x − sin x) = e^{sin x}·(e^{x − sin x} − 1)/(x − sin x)
 - With □ = x − sin x → 0, this is 1·1 = **1**. No series needed.
 
+**Step by step: lim_{x→0} (e^{x²} − cos x)/x²**
+1. Put x = 0: (1 − 1)/0 = 0/0.
+2. Two different functions. Each has a standard limit, but each needs its own 1: e^u − 1 and 1 − cos x.
+3. Subtract 1 and add 1 on top: (e^{x²} − 1) + (1 − cos x). The value hasn't changed.
+4. Divide each part by x²: the first → 1 (u = x²), the second → 1/2.
+5. Both limits exist, so adding them is allowed: **3/2**.
+6. Check at x = 0.1: (1.010050 − 0.995004)/0.01 = 1.505 ✓
+
+**Common wrong solution:** e^{x²} ~ 1 and cos x ~ 1, so the top is 0 and the answer is 0. The 1's cancel, and the answer is in what is left.
+
 ### 2.2 Trig manipulations
 **(a) Add and subtract inside a product.**
 - 1 − cos x cos 2x = (1 − cos x) + cos x(1 − cos 2x)
@@ -118,10 +128,34 @@ lim_{x→0} (1 − cos 2x)/(x ln(1 + 3x))
 **(d) Combine into a single sine.**
 - sin x − cos x = √2 sin(x − π/4), so lim_{x→π/4} (sin x − cos x)/(x − π/4) = **√2**
 
+**Which trig tool?**
+
+| You see | Tool | Why |
+|---|---|---|
+| 1 − cos u with u → 0 | u²/2 | standard limit |
+| cos A − cos B | product formula, or 1 − cos on each | both cosines → 1 and cancel |
+| 1 − (a product of cosines) | add and subtract one of them | turns the product into a sum |
+| sin of something → π | sin(π − u) = sin u | moves the inside to 0 |
+| sin x − cos x near π/4 | one single sine | shows the zero |
+
+**Step by step: lim_{x→0} (cos x − cos 3x)/x²**
+1. 0/0. Write it as (1 − cos 3x) − (1 − cos x).
+2. Divide by x²: 9/2 − 1/2 = **4**.
+3. Check with the formula (b² − a²)/2 = (9 − 1)/2 = 4 ✓
+
 ### 2.3 Shift x → a to h → 0
 - lim_{x→π/2} (1 − sin x)/(π/2 − x)²: put x = π/2 − h. Then (1 − cos h)/h² = **1/2**
 - lim_{x→1} (1 − x)tan(πx/2): put x = 1 − t. Then t·cot(πt/2) = t/tan(πt/2) → **2/π**
 - lim_{x→π} sin x/(π − x) = sin(π − x)/(π − x) = **1**
+
+**Step by step: lim_{x→1} (1 − x) tan(πx/2)**
+1. Put x = 1: 0 · tan(π/2) = 0·∞. Not clear yet.
+2. The point is 1, not 0, so put x = 1 − t, t → 0. Replace **every** x: (1 − x) = t, and πx/2 = π/2 − πt/2.
+3. tan(π/2 − θ) = cot θ, so we have t·cot(πt/2) = t/tan(πt/2). Now it is 0/0.
+4. tan(πt/2) ~ πt/2, so the limit is t/(πt/2) = **2/π** ≈ 0.637.
+5. Check at x = 0.99: 0.01 × tan(89.1°) = 0.01 × 63.66 = 0.637 ✓
+
+**Common wrong solution:** changing x in one place only. After a shift, no x may be left.
 
 ### 2.4 Roots
 **(a) Double rationalization** (when both the numerator and the denominator have roots):
@@ -131,10 +165,26 @@ lim_{x→0} (1 − cos 2x)/(x ln(1 + 3x))
 **(b) Binomial equivalent** (roots of different orders, where no conjugate exists):
 - lim_{x→0} (∛(1+x) − ∜(1+x))/x = 1/3 − 1/4 = **1/12**
 
+**Step by step: lim_{x→4} (2 − √x)/(3 − √(2x+1))**
+1. 0/0, with a root and a minus above **and** below. So two conjugates.
+2. Multiply top and bottom by (2 + √x) and by (3 + √(2x+1)).
+3. Top: (4 − x)(3 + √(2x+1)). Bottom: (9 − 2x − 1)(2 + √x) = 2(4 − x)(2 + √x).
+4. Cancel (4 − x). That was the zero.
+5. Put x = 4: (3 + 3)/(2·(2 + 2)) = 6/8 = **3/4**.
+6. Another way: L'Hospital, one round: (−1/(2√x))/(−1/√(2x+1)) = (1/4)/(1/3) = 3/4 ✓. Here it is shorter.
+
 ### 2.5 Factoring turns a difference into a product, so equivalents become legal
 - lim_{x→0} (tan x − sin x)/x³. Applying equivalents directly gives (x − x)/x³ = 0. **Wrong.**
 - tan x − sin x = tan x(1 − cos x), so the limit is x·(x²/2)/x³ = **1/2**
 - Same idea: (tan x − sin x)/sin³x = **1/2**
+
+**Step by step: lim_{x→0} (tan x − sin x)/x³**
+1. 0/0. It is a **difference**, and tan x ~ x, sin x ~ x would cancel. So equivalents aren't allowed yet.
+2. Factor: sin x = tan x·cos x, so the top is tan x·(1 − cos x).
+3. Now everything is multiplied, so equivalents are allowed: x·(x²/2)/x³ = **1/2**.
+4. Check at x = 0.1: (0.1003347 − 0.0998334)/0.001 = 0.501 ✓
+
+**Test before you replace:** after replacing, do the main parts cancel to 0? If yes, go back.
 
 ---
 
@@ -153,6 +203,21 @@ lim_{x→0} (1 − cos 2x)/(x ln(1 + 3x))
 - lim_{x→∞} (3ˣ + 2ˣ)^{1/x} = 3(1 + (2/3)ˣ)^{1/x} → **3**
 - In general (aˣ + bˣ)^{1/x} → **max(a, b)**. With ln and L'Hospital you'd get (3ˣ ln 3 + 2ˣ ln 2)/(3ˣ + 2ˣ), which is still ∞/∞.
 
+**Why e^{lim g(f − 1)} works:** f^g = e^{g ln f}. When f is close to 1, ln f ≈ f − 1.
+
+**Step by step: lim_{x→∞} ((x+3)/(x−1))ˣ**
+1. The base → 1 and the power → ∞: the form is 1^∞, so the answer is **not** simply 1.
+2. base − 1 = (x + 3 − x + 1)/(x − 1) = 4/(x − 1).
+3. power × (base − 1) = 4x/(x − 1) → 4.
+4. Answer **e⁴** = 54.6. Check at x = 1000: (1003/999)^1000 = 54.4 ✓
+
+**Step by step: lim_{x→0} (sin x/x)^{1/x²}**
+1. sin x/x → 1 and 1/x² → ∞: 1^∞ again.
+2. sin x/x − 1 ≈ −x²/6 (from the series).
+3. Times 1/x²: −1/6. Answer **e^{−1/6}** = 0.846.
+
+**Same shape, different form:** (3ˣ + 2ˣ)^{1/x} as x → ∞ has base → ∞ and power → 0, so it is ∞⁰. The formula isn't allowed. Take 3ˣ out: 3·(1 + (2/3)ˣ)^{1/x} → 3·1⁰ = **3**.
+
 ---
 
 ## 4. ∞ − ∞ beyond the conjugate
@@ -165,6 +230,21 @@ lim_{x→0} (1 − cos 2x)/(x ln(1 + 3x))
   sin²x = x² − x⁴/3 + …, so the limit is (−x⁴/3)/x⁴ = **−1/3**.
 - **Inverse trig identity:** π/2 − tan⁻¹x = tan⁻¹(1/x), so x(π/2 − tan⁻¹x) = x·tan⁻¹(1/x) → **1**
 - **t = 1/x:** x²(1 − cos(1/x)) = (1 − cos t)/t² = **1/2**. Also EE 1995 (reconstructed): x sin(1/x) → **1** as x → ∞, but → **0** as x → 0.
+
+**Why ∞ − ∞ is unclear:** both parts are huge, and the answer is the small difference. So first make it **one** fraction or a product.
+
+**Step by step: lim_{x→0} (1/x² − 1/sin²x)**
+1. One fraction: (sin²x − x²)/(x² sin²x). Now 0/0.
+2. The bottom is a product: sin²x ~ x² is allowed there, so it is x⁴.
+3. The top is a difference that cancels: use the series, up to x⁴ because the bottom is x⁴. sin x = x − x³/6, so sin²x = x² − 2·x·x³/6 = x² − x⁴/3.
+4. Top: −x⁴/3. Limit: **−1/3**.
+5. Check at x = 0.1: 100 − 100.33400 = −0.3340 ✓
+
+**Step by step: lim_{x→∞} (√(x² + 6x) − x)**
+1. ∞ − ∞ with a root: multiply and divide by √(x² + 6x) + x.
+2. Top: 6x. Bottom: about 2x. Limit **3** = b/2 ✓
+
+**Common wrong solution:** "√(x² + 6x) ≈ x, so the answer is 0." The part you threw away was the answer.
 
 ---
 
@@ -194,6 +274,24 @@ lim_{x→0} (1 − cos 2x)/(x ln(1 + 3x))
 - The x coefficient must be 0 and the x³ coefficient must be 1.
 - This gives **a = −5/2, b = −3/2**.
 
+**How to notice each failure while working**
+- *Loops:* after two rounds you see the first expression again. Stop and divide by the biggest term.
+- *Gets worse:* the new bottom has a higher power of 1/x. Put t = 1/x.
+- *Oscillates:* a lone sin or cos is left at ∞. That proves nothing about the original.
+- *Not indeterminate:* you forgot to substitute first.
+
+**Step by step: lim_{x→∞} (x − sin x)/(x + cos x)**
+1. ∞/∞, so L'Hospital may be **tried**: (1 − cos x)/(1 − sin x). It swings and even becomes undefined. The rule needs this limit to exist, so it tells us nothing.
+2. Divide by x: (1 − sin x/x)/(1 + cos x/x).
+3. sin x and cos x stay between −1 and 1, so both small fractions → 0. Limit **1**.
+
+**Step by step: find a and b in lim_{x→0} (x(1 + a cos x) − b sin x)/x³ = 1**
+1. Series up to x³: x(1 + a − ax²/2) − b(x − x³/6).
+2. Collect: (1 + a − b)x + (b/6 − a/2)x³.
+3. Over x³ the first part would blow up, so 1 + a − b = 0.
+4. The rest must be 1: b/6 − a/2 = 1, so b − 3a = 6.
+5. With b = 1 + a: 1 − 2a = 6, so **a = −5/2, b = −3/2**. Check: b/6 − a/2 = −1/4 + 5/4 = 1 ✓
+
 ---
 
 ## 6. Integral inside the limit: Leibniz rule (never integrate)
@@ -204,6 +302,16 @@ The Leibniz rule: d/dx ∫_{a}^{u(x)} f(t) dt = f(u)·u′.
 - lim_{x→∞} (∫₀ˣ e^{t²}dt)²/∫₀ˣ e^{2t²}dt: first round gives 2∫₀ˣ e^{t²}dt/e^{x²}, then 1/x, so the limit is **0**
 - (1/x)∫₀ˣ cos t² dt → the integrand at 0 = **1** (it's an average)
 - **Improper integral trap (IN 2005):** ∫_{−1}^{1} dx/x² **diverges** because of the singularity at 0. Blindly plugging in the limits gives −2, which is wrong.
+
+**Step by step: lim_{x→0⁺} (∫₀^{x²} sin√t dt)/x³**
+1. At x = 0 the range of the integral is empty, so the top is 0. Form 0/0.
+2. Don't integrate. Differentiate the top: put the upper limit into the function and multiply by its derivative: sin(√(x²))·2x = 2x sin x (x > 0).
+3. Differentiate the bottom: 3x².
+4. 2x sin x/(3x²) = (2/3)(sin x/x) → **2/3**.
+
+**Common wrong solution:** forgetting the 2x. Then you get sin x/(3x²) → ∞.
+**If both limits move:** d/dx ∫_{u}^{v} f = f(v)v′ − f(u)u′.
+**If x is inside the integrand** as a constant factor, take it out first (CH 2010).
 
 ---
 
@@ -223,6 +331,16 @@ Rules:
 - For the greatest-integer function [f(x)], first decide whether f approaches its limit **from above or below**.
 - e^{1/x}, tan⁻¹(1/x), |x|/x and [x] at integers are the usual "DNE" answers, so always check both sides at those points.
 
+**Step by step: lim_{x→0} (e^{1/x} − 1)/(e^{1/x} + 1)**
+1. 1/x goes to +∞ on the right and −∞ on the left. So do two limits.
+2. *Left:* e^{1/x} → 0. (0 − 1)/(0 + 1) = −1.
+3. *Right:* e^{1/x} → ∞, so divide by it: (1 − e^{−1/x})/(1 + e^{−1/x}) → 1.
+4. −1 ≠ 1: the limit **does not exist**.
+
+**Step by step: lim_{x→2} [x] and lim_{x→2.5} [x]**
+1. At 2: just below, [1.99] = 1; just above, [2.01] = 2. **Does not exist.**
+2. At 2.5: [2.49] = [2.51] = 2. The limit is **2**. The bracket is a problem only where its inside is a whole number.
+
 ---
 
 ## 8. Sequences, sums and products (n → ∞)
@@ -235,10 +353,25 @@ Rules:
 | Σ k/(n² + k²) | (1/n)Σ (k/n)/(1 + (k/n)²) → ∫₀¹ x/(1+x²) | **(ln 2)/2** |
 | Σ 1/(n + k) | ∫₀¹ dx/(1+x) | **ln 2** |
 
+**Step by step: lim Σ_{k=1}^{n} n/(n² + k²)**
+1. Every term → 0, but there are n of them. So the sum isn't automatically 0.
+2. Take n² out of the bottom: n/(n²(1 + (k/n)²)) = (1/n)·1/(1 + (k/n)²).
+3. Now read: 1/n → dx, k/n → x, and k from 1 to n → x from 0 to 1.
+4. ∫₀¹ dx/(1 + x²) = tan⁻¹1 = **π/4** = 0.785.
+5. Check with n = 2: 2/5 + 2/8 = 0.65; n = 10 gives 0.760. It climbs towards 0.785 ✓
+
+**If the sum runs to 2n,** x runs to 2. Look at the last k/n.
+
 ### 8.2 Products or n-th roots: take ln, then use a Riemann sum
 - (n!/nⁿ)^{1/n}: ln = (1/n)Σ ln(k/n) → ∫₀¹ ln x = −1, so the limit is **1/e**
 - (1/n)((n+1)(n+2)…(2n))^{1/n}: ln → ∫₀¹ ln(1+x) = 2 ln 2 − 1, so the limit is **4/e**
 - (nⁿ/n!)^{1/n} → **e**. Cauchy's ratio–root rule gives this fast: lim aₙ^{1/n} = lim aₙ₊₁/aₙ when the latter exists.
+
+**Step by step: lim (n!/nⁿ)^{1/n}**
+1. n!/nⁿ = (1/n)(2/n)…(n/n): a product of k/n.
+2. Take ln: (1/n) Σ ln(k/n). It is now a Riemann sum.
+3. ∫₀¹ ln x dx = [x ln x − x]₀¹ = −1 (because x ln x → 0 at 0).
+4. Undo the ln: e^{−1} = **1/e** ≈ 0.368. **Don't stop at −1.**
 
 ### 8.3 Stolz–Cesàro (the discrete version of L'Hospital)
 - lim aₙ/bₙ = lim (aₙ₊₁ − aₙ)/(bₙ₊₁ − bₙ), when bₙ increases to ∞
@@ -253,10 +386,24 @@ Rules:
 - x₁ = 0, xₙ₊₁ = √(2 + xₙ). The limit L satisfies L = √(2 + L), so L² − L − 2 = 0 and **L = 2**. Reject −1 because every term is ≥ 0.
 - xₙ₊₁ = (xₙ + 2/xₙ)/2 (Newton's method) → **√2**
 
+**Step by step: x₁ = 0, xₙ₊₁ = √(2 + xₙ)**
+1. First terms: 0, 1.414, 1.848, 1.962, 1.990. Rising, and below 2.
+2. *Why it settles:* if xₙ < 2 then √(2 + xₙ) < √4 = 2, so it never passes 2. A rising sequence with a ceiling settles.
+3. In the limit both xₙ and xₙ₊₁ are L: L² = 2 + L, so L = 2 or −1. Terms are positive: **2**.
+
+**Common wrong solution:** solving for L without step 2. For xₙ₊₁ = 2xₙ + 1 the equation gives L = −1, but from x₀ = 0 the terms are 1, 3, 7, 15, …
+
 ### 8.6 Functions defined by a limit (CE 2004 type)
 - f(x) = lim_{n→∞} x^{2n}/(1 + x^{2n}) is **0 for |x| < 1, 1/2 at |x| = 1, and 1 for |x| > 1**. So f is discontinuous at x = ±1.
 - lim_{n→∞} (1 + x/n)ⁿ = **eˣ**
 - lim_{n→∞} xⁿ is **0 for |x| < 1, 1 at x = 1, and DNE at x = −1 and for |x| > 1**
+
+**Step by step: f(x) = lim x^{2n}/(1 + x^{2n})**
+1. The moving letter is n. x is fixed, so choose its size first.
+2. |x| < 1: x^{2n} → 0, so f = 0/(1 + 0) = 0.
+3. |x| = 1: x^{2n} = 1, so f = 1/2.
+4. |x| > 1: x^{2n} → ∞; divide by it: 1/(x^{−2n} + 1) → 1.
+5. So f jumps at x = 1 and at x = −1: **two** discontinuities, although every step used smooth functions.
 
 ---
 
@@ -286,6 +433,17 @@ Rules:
   - x²y²/(x² + y²) = r²cos²θ sin²θ ≤ r² → **0**.
   - For xy/(x² + y²) the value along y = kx is k/(1 + k²), which depends on k, so it is **DNE**.
 
+**Step by step: does lim_{(x,y)→(0,0)} x²y/(x⁴ + y²) exist?**
+1. Along y = mx: mx³/(x⁴ + m²x²) = mx/(x² + m²) → 0 for every m.
+2. This does **not** prove the limit is 0. Lines are only some of the paths.
+3. The bottom has x⁴ and y². They have the same size when y = x². Try it: x⁴/(2x⁴) = 1/2.
+4. 0 ≠ 1/2: **does not exist**.
+
+**Step by step: does lim x²y/(x² + y²) exist?**
+1. Top has degree 3, bottom degree 2: expect 0.
+2. Prove it: x = r cos θ, y = r sin θ gives r cos²θ sin θ, and its size is at most r → 0 **for every θ**.
+3. The limit is **0**. (An upper bound without θ is what makes this a proof.)
+
 ---
 
 ## 11. Limits inside EE core subjects
@@ -309,6 +467,18 @@ Rules:
 - **Complex exponentials (IN 1999):** 1 − e^{−jax} ~ jax.
   So lim_{x→0} (1/10)(1 − e^{−j5x})/(1 − e^{−jx}) = (1/10)·5 = **0.5**.
   The equivalents work for complex arguments too.
+
+**EC 2024, step by step: the trap**
+1. Unity feedback: E(s) = R/(1 + G) = (1/s)·s(s+1)(s+2)/(s(s+1)(s+2) + 6).
+2. sE(s) at s = 0 is 0/6 = 0. This is option (A).
+3. **Before trusting it, find the poles:** s³ + 3s² + 2s + 6 = s²(s + 3) + 2(s + 3) = (s² + 2)(s + 3).
+4. s = ±j√2 has real part 0. The error swings for ever: **no limit**, option (D).
+
+**EC 2010, step by step**
+1. sF(s) = (3s + 1)/(s² + 4s + K − 3). At s = 0: 1/(K − 3) = 1, so K = 4.
+2. Poles: s² + 4s + 1 = 0, s = −2 ± √3 = −0.27, −3.73. Both negative ✓ So the answer is valid: **K = 4**.
+
+**A routine for every final value question:** (1) write sF(s) and cancel. (2) Find the poles that are left. (3) All in the left half-plane? Put s = 0. If not, say "no final value".
 
 ---
 
