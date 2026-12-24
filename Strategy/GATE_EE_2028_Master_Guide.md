@@ -468,6 +468,8 @@ Delete the other 5 schedules in the repo.
 <a id="6"></a>
 ## 6. The master schedule (21 Dec 2026 → exam, about 5–13 Feb 2028)
 
+> **Pace in hours (955 h course):** [Plans/Video_Course_Plan.md](Plans/Video_Course_Plan.md), sections 1, 2 and 7: the course ends 26 Sep 2027, with dated revisions for every subject. Where dates or video counts differ from this guide, follow that file.
+
 ### 6.1 Phases (90% execution assumed)
 | Phase | Dates | GATE h/week | Videos/week | Content | Practice | Mocks |
 |---|---|---|---|---|---|---|
